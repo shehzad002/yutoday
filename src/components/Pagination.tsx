@@ -17,62 +17,108 @@ export function Pagination({
   return (
     <nav
       aria-label="Pagination"
-      className="mt-10 flex flex-wrap items-center justify-center gap-2 border-t border-[#303030] pt-8"
+      className="mt-10 flex flex-col items-center gap-3 border-t border-[#303030] pt-8"
     >
-      <PageLink
-        href={pageHref(basePath, page - 1)}
-        disabled={page <= 1}
-        label="Previous"
-      />
-      {pages.map((item, index) =>
-        item === "ellipsis" ? (
-          <span key={`e-${index}`} className="px-2 text-sm text-[#777]">
-            …
-          </span>
-        ) : (
-          <Link
-            key={item}
-            href={pageHref(basePath, item)}
-            aria-current={item === page ? "page" : undefined}
-            className={`min-w-10 rounded-full px-3 py-2 text-center text-sm font-semibold ${
-              item === page
-                ? "bg-white text-black"
-                : "bg-[#272727] text-[#f1f1f1] hover:bg-[#3f3f3f]"
-            }`}
-          >
-            {item}
-          </Link>
-        ),
-      )}
-      <PageLink
-        href={pageHref(basePath, page + 1)}
-        disabled={page >= totalPages}
-        label="Next"
-      />
+      <div className="flex items-center gap-1">
+        <NavArrow
+          href={pageHref(basePath, page - 1)}
+          disabled={page <= 1}
+          label="Previous page"
+          direction="prev"
+        />
+
+        {pages.map((item, index) =>
+          item === "ellipsis" ? (
+            <span
+              key={`e-${index}`}
+              className="grid h-9 w-9 place-items-center text-sm text-[#717171]"
+              aria-hidden
+            >
+              …
+            </span>
+          ) : (
+            <Link
+              key={item}
+              href={pageHref(basePath, item)}
+              aria-label={`Page ${item}`}
+              aria-current={item === page ? "page" : undefined}
+              className={`grid h-9 min-w-9 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
+                item === page
+                  ? "bg-white text-black"
+                  : "text-[#aaa] hover:bg-[#272727] hover:text-white"
+              }`}
+            >
+              {item}
+            </Link>
+          ),
+        )}
+
+        <NavArrow
+          href={pageHref(basePath, page + 1)}
+          disabled={page >= totalPages}
+          label="Next page"
+          direction="next"
+        />
+      </div>
+
+      <p className="text-xs text-[#717171]">
+        Page {page} of {totalPages}
+      </p>
     </nav>
   );
 }
 
-function PageLink({
+function NavArrow({
   href,
   disabled,
   label,
+  direction,
 }: {
   href: string;
   disabled: boolean;
   label: string;
+  direction: "prev" | "next";
 }) {
+  const icon = direction === "prev" ? (
+    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" aria-hidden>
+      <path
+        d="M15 6L9 12l6 6"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ) : (
+    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" aria-hidden>
+      <path
+        d="M9 6l6 6-6 6"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+
+  const className =
+    "grid h-9 w-9 place-items-center rounded-lg outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30";
+
   if (disabled) {
     return (
-      <span className="rounded-full px-4 py-2 text-sm font-semibold text-[#555]">{label}</span>
+      <span className={`${className} text-[#3f3f3f]`} aria-disabled="true">
+        {icon}
+      </span>
     );
   }
+
   return (
     <Link
       href={href}
-      className="rounded-full bg-[#272727] px-4 py-2 text-sm font-semibold text-[#f1f1f1] hover:bg-[#3f3f3f]"
+      aria-label={label}
+      className={`${className} text-[#f1f1f1] hover:bg-[#272727]`}
     >
-      {label}
+      {icon}
     </Link>
   );
 }
