@@ -31,16 +31,26 @@ export default async function SearchPage({
   const articles = query ? searchArticles(query) : [];
 
   return (
-    <div className="py-4">
-      <h1 className="text-3xl font-bold">Search</h1>
+    <div className="py-3 sm:py-4">
+      <h1 className="text-2xl font-bold sm:text-3xl">Search</h1>
       <form action="/search" className="mt-4 flex max-w-xl">
+        <label className="sr-only" htmlFor="mobile-search">
+          Search news
+        </label>
         <input
+          id="mobile-search"
           name="q"
           defaultValue={query}
           placeholder="Search news"
-          className="h-11 w-full rounded-l-full border border-[#303030] bg-[#121212] px-4"
+          autoCapitalize="none"
+          autoCorrect="off"
+          enterKeyHint="search"
+          className="h-12 min-w-0 flex-1 rounded-l-full border border-[#303030] bg-[#121212] px-4 text-base outline-none focus:border-[#3ea6ff]"
         />
-        <button type="submit" className="rounded-r-full bg-[#222] px-5">
+        <button
+          type="submit"
+          className="h-12 shrink-0 rounded-r-full bg-[#222] px-5 text-sm font-semibold hover:bg-[#2a2a2a]"
+        >
           Search
         </button>
       </form>
@@ -48,8 +58,10 @@ export default async function SearchPage({
         <p className="mt-4 text-sm text-[#aaa]">
           {articles.length} result{articles.length === 1 ? "" : "s"} for “{query}”
         </p>
-      ) : null}
-      <div className="mt-6 grid gap-x-4 gap-y-8 sm:grid-cols-2 xl:grid-cols-3">
+      ) : (
+        <p className="mt-4 text-sm text-[#aaa]">Type a topic, place, or headline to find briefings.</p>
+      )}
+      <div className="mt-6 grid gap-x-4 gap-y-6 sm:grid-cols-2 sm:gap-y-8 xl:grid-cols-3">
         {articles.map((article) => (
           <VideoCard key={article.slug} article={article} />
         ))}

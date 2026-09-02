@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Roboto } from "next/font/google";
 import Script from "next/script";
 import { SiteShell } from "@/components/SiteShell";
@@ -16,6 +16,13 @@ const roboto = Roboto({
 });
 
 const siteUrl = getSiteUrl();
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#0f0f0f",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

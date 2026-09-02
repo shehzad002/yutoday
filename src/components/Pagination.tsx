@@ -17,9 +17,31 @@ export function Pagination({
   return (
     <nav
       aria-label="Pagination"
-      className="mt-10 flex flex-col items-center gap-3 border-t border-[#303030] pt-8"
+      className="mt-8 flex flex-col items-center gap-3 border-t border-[#303030] pt-6 sm:mt-10 sm:pt-8"
     >
-      <div className="flex items-center gap-1">
+      {/* Mobile: simple prev / page / next */}
+      <div className="flex w-full max-w-sm items-center justify-between gap-3 sm:hidden">
+        <NavArrow
+          href={pageHref(basePath, page - 1)}
+          disabled={page <= 1}
+          label="Previous page"
+          direction="prev"
+          large
+        />
+        <p className="text-sm font-medium text-[#aaa]">
+          Page {page} of {totalPages}
+        </p>
+        <NavArrow
+          href={pageHref(basePath, page + 1)}
+          disabled={page >= totalPages}
+          label="Next page"
+          direction="next"
+          large
+        />
+      </div>
+
+      {/* Desktop / tablet: full page list */}
+      <div className="hidden items-center gap-1 sm:flex">
         <NavArrow
           href={pageHref(basePath, page - 1)}
           disabled={page <= 1}
@@ -31,7 +53,7 @@ export function Pagination({
           item === "ellipsis" ? (
             <span
               key={`e-${index}`}
-              className="grid h-9 w-9 place-items-center text-sm text-[#717171]"
+              className="grid h-10 w-10 place-items-center text-sm text-[#717171]"
               aria-hidden
             >
               …
@@ -42,7 +64,7 @@ export function Pagination({
               href={pageHref(basePath, item)}
               aria-label={`Page ${item}`}
               aria-current={item === page ? "page" : undefined}
-              className={`grid h-9 min-w-9 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
+              className={`grid h-10 min-w-10 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
                 item === page
                   ? "bg-[#272727] text-white ring-1 ring-[#aaa]"
                   : "text-[#aaa] hover:bg-[#272727] hover:text-white"
@@ -61,7 +83,7 @@ export function Pagination({
         />
       </div>
 
-      <p className="text-xs text-[#717171]">
+      <p className="hidden text-xs text-[#717171] sm:block">
         Page {page} of {totalPages}
       </p>
     </nav>
@@ -73,14 +95,16 @@ function NavArrow({
   disabled,
   label,
   direction,
+  large = false,
 }: {
   href: string;
   disabled: boolean;
   label: string;
   direction: "prev" | "next";
+  large?: boolean;
 }) {
   const icon = direction === "prev" ? (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" aria-hidden>
+    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden>
       <path
         d="M15 6L9 12l6 6"
         stroke="currentColor"
@@ -90,7 +114,7 @@ function NavArrow({
       />
     </svg>
   ) : (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" aria-hidden>
+    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden>
       <path
         d="M9 6l6 6-6 6"
         stroke="currentColor"
@@ -101,8 +125,9 @@ function NavArrow({
     </svg>
   );
 
-  const className =
-    "grid h-9 w-9 place-items-center rounded-lg outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30";
+  const className = `grid place-items-center rounded-lg outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
+    large ? "h-11 w-11" : "h-10 w-10"
+  }`;
 
   if (disabled) {
     return (
@@ -116,7 +141,7 @@ function NavArrow({
     <Link
       href={href}
       aria-label={label}
-      className={`${className} text-[#f1f1f1] hover:bg-[#272727]`}
+      className={`${className} bg-[#272727] text-[#f1f1f1] hover:bg-[#3f3f3f] sm:bg-transparent sm:hover:bg-[#272727]`}
     >
       {icon}
     </Link>

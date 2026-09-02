@@ -11,7 +11,7 @@ export function VideoCard({ article }: { article: FeedArticle }) {
   const region = getRegion(article.region);
 
   return (
-    <article>
+    <article className="min-w-0">
       <Link href={`/news/${article.slug}`} className="group block">
         <Thumb article={article} className="mb-3 aspect-video rounded-xl" />
         <div className="flex gap-3">
@@ -22,14 +22,15 @@ export function VideoCard({ article }: { article: FeedArticle }) {
             {(category?.label || "YN").slice(0, 2).toUpperCase()}
           </span>
           <div className="min-w-0">
-            <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-[#f1f1f1] group-hover:text-white">
+            <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-[#f1f1f1] group-hover:text-white sm:text-[15px] sm:leading-5">
               {article.title}
             </h3>
             <p className="mt-1 text-xs text-[#aaaaaa]">
               {region?.label || "World"} · {category?.label || article.category}
             </p>
             <p className="text-xs text-[#aaaaaa]">
-              <ViewsLabel slug={article.slug} initial={article.views} /> · {formatTimeAgo(postedAt(article))}
+              <ViewsLabel slug={article.slug} initial={article.views} /> ·{" "}
+              {formatTimeAgo(postedAt(article))}
             </p>
           </div>
         </div>

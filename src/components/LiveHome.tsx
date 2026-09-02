@@ -72,26 +72,29 @@ export function LiveHome({
   const seconds = Math.max(0, Math.round((now - updatedAt) / 1000));
 
   return (
-    <div className="py-4">
+    <div className="py-3 sm:py-4">
       <CategoryChips active={category} region={region} />
       {page <= 1 ? (
-        <p className="mb-4 text-xs font-semibold tracking-wide text-[#aaa]">
-          <span className="mr-2 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff0000]" />
-          LIVE · updates on this page · {seconds < 5 ? "just now" : `${seconds}s ago`}
+        <p className="mb-3 text-xs font-semibold tracking-wide text-[#aaa] sm:mb-4">
+          <span className="mr-1.5 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff0000]" />
+          <span className="sm:hidden">LIVE · {seconds < 5 ? "now" : `${seconds}s`}</span>
+          <span className="hidden sm:inline">
+            LIVE · updates on this page · {seconds < 5 ? "just now" : `${seconds}s ago`}
+          </span>
         </p>
       ) : (
-        <p className="mb-4 text-xs font-semibold tracking-wide text-[#aaa]">
+        <p className="mb-3 text-xs font-semibold tracking-wide text-[#aaa] sm:mb-4">
           Page {page} of {totalPages} · {total.toLocaleString()} briefings
         </p>
       )}
       {featured ? <FeaturedHero article={featured} /> : null}
       {!featured && !rest.length ? <EmptyNewsroom /> : null}
       {rest.length ? (
-        <section className={featured ? "mt-10" : ""}>
-          <h2 className="mb-4 text-lg font-bold">
+        <section className={featured ? "mt-6 sm:mt-10" : ""}>
+          <h2 className="mb-3 text-base font-bold sm:mb-4 sm:text-lg">
             {page <= 1 ? "Latest briefings" : `Briefings · page ${page}`}
           </h2>
-          <div className="grid gap-x-4 gap-y-8 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+          <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2 sm:gap-y-8 xl:grid-cols-3 2xl:grid-cols-4">
             {rest.map((article) => (
               <VideoCard key={article.slug} article={article} />
             ))}
@@ -105,9 +108,9 @@ export function LiveHome({
 
 function EmptyNewsroom() {
   return (
-    <section className="rounded-2xl bg-[#212121] p-8">
-      <h1 className="text-3xl font-bold">Stories are on the way</h1>
-      <p className="mt-3 max-w-2xl text-[#cfcfcf]">
+    <section className="rounded-2xl bg-[#212121] p-5 sm:p-8">
+      <h1 className="text-2xl font-bold sm:text-3xl">Stories are on the way</h1>
+      <p className="mt-3 max-w-2xl text-sm text-[#cfcfcf] sm:text-base">
         The desk is gathering the latest briefings from the United States, Canada, Europe, Asia, Australia, and Africa.
       </p>
     </section>

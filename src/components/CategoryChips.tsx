@@ -8,8 +8,8 @@ export function CategoryChips({
   region?: string;
 }) {
   return (
-    <div className="mb-2">
-      <div className="scrollbar-none -mx-3 flex gap-2 overflow-x-auto px-3 py-1 md:mx-0 md:px-0">
+    <div className="relative mb-3">
+      <div className="scrollbar-none -mx-3 flex snap-x snap-mandatory gap-2 overflow-x-auto px-3 py-1 md:mx-0 md:snap-none md:px-0">
         {CATEGORIES.map((item) => (
           <Chip
             key={item.slug}
@@ -19,6 +19,10 @@ export function CategoryChips({
           />
         ))}
       </div>
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#0f0f0f] to-transparent md:hidden"
+      />
     </div>
   );
 }
@@ -35,7 +39,7 @@ function Chip({
   return (
     <Link
       href={href}
-      className={`shrink-0 rounded-lg px-3 py-1.5 text-sm font-medium ${
+      className={`inline-flex min-h-11 shrink-0 snap-start items-center rounded-lg px-3.5 py-2 text-sm font-medium ${
         current ? "btn-light" : "bg-[#272727] text-[#f1f1f1] hover:bg-[#3f3f3f]"
       }`}
     >

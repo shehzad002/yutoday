@@ -5,12 +5,22 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { REGIONS } from "@/lib/regions";
 
+const SHORT: Record<string, string> = {
+  "united-states": "US",
+  canada: "CA",
+  europe: "EU",
+  asia: "Asia",
+  australia: "AU",
+  africa: "AF",
+};
+
 export function RegionMenu() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const current = REGIONS.find((region) => pathname === `/region/${region.slug}`);
   const label = current?.label || "All";
+  const shortLabel = current ? SHORT[current.slug] || label : "All";
 
   useEffect(() => {
     setOpen(false);
@@ -37,10 +47,12 @@ export function RegionMenu() {
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
+        aria-label={`Region: ${label}`}
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex max-w-[9.5rem] items-center gap-1 rounded-full bg-[#272727] px-3 py-1 text-xs font-bold tracking-wide hover:bg-[#3f3f3f] md:max-w-none"
+        className="inline-flex h-11 max-w-[4.75rem] items-center gap-1 rounded-full bg-[#272727] px-3 text-xs font-bold tracking-wide hover:bg-[#3f3f3f] sm:max-w-[9.5rem] md:max-w-none"
       >
-        <span className="truncate">{label}</span>
+        <span className="truncate sm:hidden">{shortLabel}</span>
+        <span className="hidden truncate sm:inline">{label}</span>
         <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0 fill-current" aria-hidden>
           <path d="M7 10l5 5 5-5H7z" />
         </svg>
@@ -49,7 +61,7 @@ export function RegionMenu() {
         <div
           role="listbox"
           aria-label="Regions"
-          className="absolute right-0 z-50 mt-2 w-52 rounded-xl bg-[#212121] p-2 shadow-[0_8px_24px_rgba(0,0,0,0.45)]"
+          className="absolute right-0 z-50 mt-2 max-h-[70vh] w-[min(13rem,calc(100vw-1.5rem))] overflow-y-auto rounded-xl bg-[#212121] p-2 shadow-[0_8px_24px_rgba(0,0,0,0.45)]"
         >
           <MenuLink href="/" label="All" current={!current} />
           {REGIONS.map((region) => (
@@ -80,7 +92,7 @@ function MenuLink({
       href={href}
       role="option"
       aria-selected={current}
-      className={`mb-1 block rounded-lg px-3 py-1.5 text-sm font-medium last:mb-0 ${
+      className={`mb-1 flex min-h-11 items-center rounded-lg px-3 py-2.5 text-sm font-medium last:mb-0 ${
         current ? "btn-light" : "text-[#f1f1f1] hover:bg-[#3f3f3f]"
       }`}
     >
