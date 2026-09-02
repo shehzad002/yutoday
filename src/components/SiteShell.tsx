@@ -5,16 +5,34 @@ import { useEffect, useState } from "react";
 import { Header } from "./Header";
 import { Sidebar } from "./Sidebar";
 
+function useIsMobileNav() {
+  const [mobile, setMobile] = useState(false);
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 767px)");
+    const sync = () => setMobile(media.matches);
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
+  return mobile;
+}
+
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const isMobileNav = useIsMobileNav();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
 
+  // Close the mobile drawer if the viewport grows to desktop.
   useEffect(() => {
-    if (!open) return;
+    if (!isMobileNav) setOpen(false);
+  }, [isMobileNav]);
+
+  useEffect(() => {
+    if (!open || !isMobileNav) return;
     const previousBody = document.body.style.overflow;
     const previousHtml = document.documentElement.style.overflow;
     document.body.style.overflow = "hidden";
@@ -23,14 +41,20 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       document.body.style.overflow = previousBody;
       document.documentElement.style.overflow = previousHtml;
     };
-  }, [open]);
+  }, [open, isMobileNav]);
 
   return (
     <div className="min-h-screen overflow-x-clip bg-[#0f0f0f] text-[#f1f1f1]">
-      <Header menuOpen={open} onMenu={() => setOpen((value) => !value)} />
+      <Header
+        menuOpen={open}
+        onMenu={() => {
+          if (!isMobileNav) return;
+          setOpen((value) => !value);
+        }}
+      />
       <div className="md:flex">
         <Sidebar open={open} pathname={pathname} onClose={() => setOpen(false)} />
-        {open ? (
+        {open && isMobileNav ? (
           <button
             type="button"
             aria-label="Close menu"

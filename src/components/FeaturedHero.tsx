@@ -10,19 +10,24 @@ export function FeaturedHero({ article }: { article: FeedArticle }) {
   const region = getRegion(article.region);
 
   return (
-    <section className="grid gap-4 sm:gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(280px,1fr)]">
+    <section className="grid min-w-0 gap-4 sm:gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(260px,1fr)] lg:items-center">
       <Link href={`/news/${article.slug}`} className="group block min-w-0">
-        <Thumb article={article} large className="aspect-video rounded-xl sm:rounded-2xl" />
+        <Thumb
+          article={article}
+          large
+          plainCover
+          className="aspect-video rounded-xl sm:rounded-2xl"
+        />
       </Link>
       <div className="flex min-w-0 flex-col justify-center">
         <p className="mb-2 text-xs font-bold tracking-[0.16em] text-[#ff4d4d]">LATEST</p>
-        <h1 className="article-title text-xl font-bold leading-tight sm:text-2xl md:text-4xl">
+        <h1 className="article-title text-xl font-bold leading-tight sm:text-2xl lg:text-3xl">
           <Link href={`/news/${article.slug}`}>{article.title}</Link>
         </h1>
         <p className="mt-2 text-xs text-[#aaaaaa] sm:mt-3 sm:text-sm">
           {region?.label || "World"} · {category?.label} · {formatTimeAgo(postedAt(article))}
         </p>
-        <p className="article-lead mt-3 line-clamp-3 max-w-xl text-sm leading-6 text-[#d0d0d0] sm:mt-4 md:line-clamp-none md:text-base">
+        <p className="article-lead mt-3 line-clamp-3 max-w-xl text-sm leading-6 text-[#d0d0d0] sm:mt-4 md:text-base">
           {article.excerpt}
         </p>
         <div className="mt-4 flex flex-wrap gap-2 sm:mt-5">

@@ -9,12 +9,14 @@ import type { FeedArticle } from "@/lib/types";
 export function Thumb({
   article,
   className = "",
+  plainCover = false,
 }: {
   article: FeedArticle;
   className?: string;
   large?: boolean;
+  plainCover?: boolean;
 }) {
-  const fallback = coverSrc(article);
+  const fallback = coverSrc(article, { plain: plainCover });
   const remote = mediaSrc(clearThumbnail(article.thumbnail));
   const [showRemote, setShowRemote] = useState(false);
 

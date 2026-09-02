@@ -24,7 +24,7 @@ export function Header({
           onClick={onMenu}
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
-          className="grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-[#272727]"
+          className="grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-[#272727] md:hidden"
         >
           <svg viewBox="0 0 24 24" className="h-6 w-6 fill-current">
             <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />

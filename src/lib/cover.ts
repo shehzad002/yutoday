@@ -45,19 +45,28 @@ function wrapTitle(title: string, maxChars = 26, maxLines = 3) {
   return lines.slice(0, maxLines);
 }
 
-export function coverSrc(article: Pick<FeedArticle, "title" | "category" | "region">) {
+export function coverSrc(
+  article: Pick<FeedArticle, "title" | "category" | "region">,
+  options?: { plain?: boolean },
+) {
   const params = new URLSearchParams({
     t: article.title.slice(0, 140),
     c: article.category || "world",
   });
   if (article.region) params.set("r", article.region);
+  if (options?.plain) params.set("plain", "1");
   return `/cover?${params.toString()}`;
 }
 
-export function buildCoverSvg(title: string, categorySlug = "world") {
+export function buildCoverSvg(
+  title: string,
+  categorySlug = "world",
+  options?: { plain?: boolean },
+) {
   const category = getCategory(categorySlug);
   const [accent, base] = PALETTES[categorySlug] || PALETTES.world;
-  const lines = wrapTitle(title || "YuToday briefing");
+  const plain = Boolean(options?.plain);
+  const lines = plain ? [] : wrapTitle(title || "YuToday briefing");
   const lineSvg = lines
     .map((line, index) => {
       const y = 318 + index * 58;
@@ -80,6 +89,10 @@ export function buildCoverSvg(title: string, categorySlug = "world") {
   <text x="164" y="112" fill="#ffffff" font-size="36" font-family="Arial, Helvetica, sans-serif" font-weight="800">YUTODAY</text>
   <text x="72" y="214" fill="#ffd0d0" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="4">${escapeXml((category?.label || "News").toUpperCase())}</text>
   ${lineSvg}
-  <text x="72" y="656" fill="#ffffff" fill-opacity="0.7" font-size="22" font-family="Arial, Helvetica, sans-serif">Original briefing</text>
+  ${
+    plain
+      ? `<circle cx="980" cy="390" r="110" fill="#ffffff" fill-opacity="0.12"/><path d="M955 340v100l90-50-90-50z" fill="#ffffff" fill-opacity="0.9"/>`
+      : `<text x="72" y="656" fill="#ffffff" fill-opacity="0.7" font-size="22" font-family="Arial, Helvetica, sans-serif">Original briefing</text>`
+  }
 </svg>`;
 }
