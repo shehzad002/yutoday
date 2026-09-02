@@ -296,8 +296,7 @@ export function listArticles(): Article[] {
 }
 
 export function listPublicArticles(): Article[] {
-  // Cap collapse work so category/home paths stay snappy as the archive grows.
-  return collapseNearDuplicates(listArticles().slice(0, 500));
+  return collapseNearDuplicates(listArticles());
 }
 
 export function listLatestArticles(maxHours = 36): Article[] {

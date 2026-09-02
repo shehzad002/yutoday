@@ -1,4 +1,5 @@
 import { LiveHome } from "@/components/LiveHome";
+import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
 import { REGIONS, getRegion } from "@/lib/regions";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
 import { getArticlesByRegion, toFeedArticle, ensureArticles } from "@/lib/store";
@@ -15,34 +16,53 @@ export function generateStaticParams() {
 
 export async function generateMetadata({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ page?: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const { page: pageParam } = await searchParams;
   const region = getRegion(slug);
   if (!region) notFound();
+  const page = parsePage(pageParam);
+  const base = `${getSiteUrl()}/region/${region.slug}`;
   return {
-    title: `${region.label} news`,
+    title: page > 1 ? `${region.label} news · Page ${page}` : `${region.label} news`,
     description: region.description,
-    alternates: { canonical: `${getSiteUrl()}/region/${region.slug}` },
+    alternates: { canonical: page > 1 ? `${base}?page=${page}` : base },
   };
 }
 
 export default async function RegionPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ page?: string }>;
 }) {
   const { slug } = await params;
+  const { page: pageParam } = await searchParams;
   await ensureArticles();
   const region = getRegion(slug);
   if (!region) notFound();
-  const articles = getArticlesByRegion(slug).slice(0, 24);
+  const { items, page, totalPages, total } = paginateItems(
+    getArticlesByRegion(slug),
+    parsePage(pageParam),
+    PAGE_SIZE,
+  );
 
   return (
     <>
-      <JsonLd data={itemListJsonLd(articles, `${region.label} news`)} />
-      <LiveHome initial={articles.map(toFeedArticle)} region={slug} />
+      <JsonLd data={itemListJsonLd(items, `${region.label} news`)} />
+      <LiveHome
+        initial={items.map(toFeedArticle)}
+        region={slug}
+        page={page}
+        totalPages={totalPages}
+        total={total}
+        basePath={`/region/${slug}`}
+      />
     </>
   );
 }

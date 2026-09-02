@@ -1,5 +1,6 @@
 import { LiveHome } from "@/components/LiveHome";
 import { CATEGORIES, getCategory } from "@/lib/categories";
+import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
 import { JsonLd, categoryUrl, itemListJsonLd } from "@/lib/seo";
 import { getArticlesByCategory, toFeedArticle, ensureArticles } from "@/lib/store";
 import type { Metadata } from "next";
@@ -14,35 +15,55 @@ export function generateStaticParams() {
 
 export async function generateMetadata({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ page?: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const { page: pageParam } = await searchParams;
   const category = getCategory(slug);
   if (!category) notFound();
+  const page = parsePage(pageParam);
+  const canonical =
+    page > 1 ? `${categoryUrl(category.slug)}?page=${page}` : categoryUrl(category.slug);
 
   return {
-    title: category.seoTitle,
+    title: page > 1 ? `${category.seoTitle} · Page ${page}` : category.seoTitle,
     description: category.description,
-    alternates: { canonical: categoryUrl(category.slug) },
+    alternates: { canonical },
   };
 }
 
 export default async function CategoryPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ page?: string }>;
 }) {
   const { slug } = await params;
+  const { page: pageParam } = await searchParams;
   await ensureArticles();
   const category = getCategory(slug);
   if (!category) notFound();
-  const articles = getArticlesByCategory(slug).slice(0, 24);
+  const { items, page, totalPages, total } = paginateItems(
+    getArticlesByCategory(slug),
+    parsePage(pageParam),
+    PAGE_SIZE,
+  );
 
   return (
     <>
-      <JsonLd data={itemListJsonLd(articles, `${category.label} news`)} />
-      <LiveHome initial={articles.map(toFeedArticle)} category={slug} />
+      <JsonLd data={itemListJsonLd(items, `${category.label} news`)} />
+      <LiveHome
+        initial={items.map(toFeedArticle)}
+        category={slug}
+        page={page}
+        totalPages={totalPages}
+        total={total}
+        basePath={`/category/${slug}`}
+      />
     </>
   );
 }

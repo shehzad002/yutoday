@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { CategoryChips } from "./CategoryChips";
 import { FeaturedHero } from "./FeaturedHero";
+import { Pagination } from "./Pagination";
 import { VideoCard } from "./VideoCard";
 import type { FeedArticle } from "@/lib/types";
 
@@ -10,24 +11,41 @@ export function LiveHome({
   initial,
   region,
   category,
+  page = 1,
+  totalPages = 1,
+  total = 0,
+  basePath = "/",
 }: {
   initial: FeedArticle[];
   region?: string;
   category?: string;
+  page?: number;
+  totalPages?: number;
+  total?: number;
+  basePath?: string;
 }) {
   const [articles, setArticles] = useState(initial);
   const [updatedAt, setUpdatedAt] = useState(Date.now());
   const [now, setNow] = useState(Date.now());
 
   useEffect(() => {
+    setArticles(initial);
+    setUpdatedAt(Date.now());
+  }, [initial]);
+
+  useEffect(() => {
+    // Live refresh only on page 1 so older pages stay stable while browsing.
+    if (page > 1) return;
+
     const params = new URLSearchParams();
     if (region) params.set("region", region);
     if (category) params.set("category", category);
+    params.set("page", "1");
     const query = params.toString();
 
     const pull = async () => {
       try {
-        const response = await fetch(`/api/latest${query ? `?${query}` : ""}`, {
+        const response = await fetch(`/api/latest?${query}`, {
           cache: "no-store",
         });
         const data = (await response.json()) as { articles?: FeedArticle[] };
@@ -46,22 +64,33 @@ export function LiveHome({
       window.clearInterval(timer);
       window.clearInterval(clock);
     };
-  }, [region, category]);
+  }, [region, category, page]);
 
-  const [featured, ...rest] = articles;
+  const showFeatured = page <= 1;
+  const featured = showFeatured ? articles[0] : undefined;
+  const rest = showFeatured ? articles.slice(1) : articles;
   const seconds = Math.max(0, Math.round((now - updatedAt) / 1000));
 
   return (
     <div className="py-4">
       <CategoryChips active={category} region={region} />
-      <p className="mb-4 text-xs font-semibold tracking-wide text-[#aaa]">
-        <span className="mr-2 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff0000]" />
-        LIVE · updates on this page · {seconds < 5 ? "just now" : `${seconds}s ago`}
-      </p>
-      {featured ? <FeaturedHero article={featured} /> : <EmptyNewsroom />}
+      {page <= 1 ? (
+        <p className="mb-4 text-xs font-semibold tracking-wide text-[#aaa]">
+          <span className="mr-2 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff0000]" />
+          LIVE · updates on this page · {seconds < 5 ? "just now" : `${seconds}s ago`}
+        </p>
+      ) : (
+        <p className="mb-4 text-xs font-semibold tracking-wide text-[#aaa]">
+          Page {page} of {totalPages} · {total.toLocaleString()} briefings
+        </p>
+      )}
+      {featured ? <FeaturedHero article={featured} /> : null}
+      {!featured && !rest.length ? <EmptyNewsroom /> : null}
       {rest.length ? (
-        <section className="mt-10">
-          <h2 className="mb-4 text-lg font-bold">Latest briefings</h2>
+        <section className={featured ? "mt-10" : ""}>
+          <h2 className="mb-4 text-lg font-bold">
+            {page <= 1 ? "Latest briefings" : `Briefings · page ${page}`}
+          </h2>
           <div className="grid gap-x-4 gap-y-8 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
             {rest.map((article) => (
               <VideoCard key={article.slug} article={article} />
@@ -69,6 +98,7 @@ export function LiveHome({
           </div>
         </section>
       ) : null}
+      <Pagination page={page} totalPages={totalPages} basePath={basePath} />
     </div>
   );
 }

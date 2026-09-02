@@ -117,9 +117,27 @@ export function isNearDuplicateStory(left: DedupeFields, right: DedupeFields) {
 /** Keep the first of each near-duplicate cluster (call with newest-first lists). */
 export function collapseNearDuplicates<T extends DedupeFields>(articles: T[]): T[] {
   const kept: T[] = [];
+  const seenTitles = new Set<string>();
+  const seenSlugs = new Set<string>();
+  const seenSources = new Set<string>();
+
   for (const article of articles) {
-    if (kept.some((other) => isNearDuplicateStory(article, other))) continue;
+    const titleKey = normalizeHeadline(article.title);
+    const slugKey = article.slug ? slugBase(article.slug) : "";
+    const sourceKey = article.sourceUrl ? canonicalizeUrl(article.sourceUrl) : "";
+
+    if (titleKey && seenTitles.has(titleKey)) continue;
+    if (slugKey && seenSlugs.has(slugKey)) continue;
+    if (sourceKey && seenSources.has(sourceKey)) continue;
+
+    // Only run fuzzy title checks against the newest kept window.
+    const window = kept.slice(0, 40);
+    if (window.some((other) => isNearDuplicateTitle(article.title, other.title))) continue;
+
     kept.push(article);
+    if (titleKey) seenTitles.add(titleKey);
+    if (slugKey) seenSlugs.add(slugKey);
+    if (sourceKey) seenSources.add(sourceKey);
   }
   return kept;
 }
