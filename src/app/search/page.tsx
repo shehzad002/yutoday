@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import { SearchBox } from "@/components/SearchBox";
 import { VideoCard } from "@/components/VideoCard";
 import { ensureArticles, searchNews, toFeedArticle } from "@/lib/store";
 import type { Metadata } from "next";
@@ -35,35 +37,23 @@ export default async function SearchPage({
   return (
     <div className="py-3 sm:py-4">
       <h1 className="text-2xl font-bold sm:text-3xl">Search</h1>
-      <form action="/search" className="mt-4 flex max-w-xl" autoComplete="off">
-        <label className="sr-only" htmlFor="mobile-search">
-          Search news
-        </label>
-        <input
-          id="mobile-search"
-          name="q"
-          defaultValue={query}
-          placeholder="Search news"
-          autoComplete="off"
-          autoCapitalize="none"
-          autoCorrect="off"
-          spellCheck={false}
-          enterKeyHint="search"
-          className="h-12 min-w-0 flex-1 rounded-l-full border border-[#303030] bg-[#121212] px-4 text-base outline-none focus:border-[#3ea6ff]"
-        />
-        <button
-          type="submit"
-          className="h-12 shrink-0 rounded-r-full bg-[#222] px-5 text-sm font-semibold hover:bg-[#2a2a2a]"
-        >
-          Search
-        </button>
-      </form>
+
+      {/* One search box on small screens; desktop already has it in the header */}
+      <div className="mt-4 max-w-xl md:hidden">
+        <Suspense fallback={<div className="h-12 rounded-full bg-[#121212]" />}>
+          <SearchBox size="page" autoFocus={!query} />
+        </Suspense>
+      </div>
 
       {!query ? (
         <p className="mt-4 text-sm text-[#aaa]">
-          Type a topic, place, or headline — we’ll show top matches, then related stories.
+          Start typing for topic and story suggestions, then press Search.
         </p>
-      ) : null}
+      ) : (
+        <p className="mt-4 hidden text-sm text-[#aaa] md:block">
+          Results for “{query}”
+        </p>
+      )}
 
       {query ? (
         <section className="mt-6">
