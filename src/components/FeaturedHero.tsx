@@ -4,7 +4,6 @@ import { getRegion } from "@/lib/regions";
 import type { FeedArticle } from "@/lib/types";
 import { formatTimeAgo, postedAt } from "@/lib/utils";
 import { Thumb } from "./Thumb";
-import { ViewsLabel } from "./ViewsLabel";
 
 export function FeaturedHero({ article }: { article: FeedArticle }) {
   const category = getCategory(article.category);
@@ -21,9 +20,7 @@ export function FeaturedHero({ article }: { article: FeedArticle }) {
           <Link href={`/news/${article.slug}`}>{article.title}</Link>
         </h1>
         <p className="mt-2 text-xs text-[#aaaaaa] sm:mt-3 sm:text-sm">
-          {region?.label || "World"} · {category?.label} ·{" "}
-          <ViewsLabel slug={article.slug} initial={article.views} /> ·{" "}
-          {formatTimeAgo(postedAt(article))}
+          {region?.label || "World"} · {category?.label} · {formatTimeAgo(postedAt(article))}
         </p>
         <p className="article-lead mt-3 line-clamp-3 max-w-xl text-sm leading-6 text-[#d0d0d0] sm:mt-4 md:line-clamp-none md:text-base">
           {article.excerpt}

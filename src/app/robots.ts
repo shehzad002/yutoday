@@ -7,12 +7,21 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: ["/", "/img/", "/icon", "/apple-icon", "/opengraph-image", "/publisher-logo"],
+        allow: ["/", "/latest", "/img/", "/icon", "/apple-icon", "/opengraph-image", "/publisher-logo"],
         disallow: ["/api/", "/search"],
       },
       {
         userAgent: "Googlebot",
-        allow: ["/", "/img/", "/icon", "/apple-icon", "/opengraph-image", "/publisher-logo", "/news/"],
+        allow: [
+          "/",
+          "/latest",
+          "/img/",
+          "/icon",
+          "/apple-icon",
+          "/opengraph-image",
+          "/publisher-logo",
+          "/news/",
+        ],
         disallow: ["/api/", "/search"],
       },
       {

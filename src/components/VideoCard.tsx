@@ -4,7 +4,6 @@ import { getRegion } from "@/lib/regions";
 import type { FeedArticle } from "@/lib/types";
 import { formatTimeAgo, postedAt } from "@/lib/utils";
 import { Thumb } from "./Thumb";
-import { ViewsLabel } from "./ViewsLabel";
 
 export function VideoCard({ article }: { article: FeedArticle }) {
   const category = getCategory(article.category);
@@ -28,10 +27,7 @@ export function VideoCard({ article }: { article: FeedArticle }) {
             <p className="mt-1 text-xs text-[#aaaaaa]">
               {region?.label || "World"} · {category?.label || article.category}
             </p>
-            <p className="text-xs text-[#aaaaaa]">
-              <ViewsLabel slug={article.slug} initial={article.views} /> ·{" "}
-              {formatTimeAgo(postedAt(article))}
-            </p>
+            <p className="text-xs text-[#aaaaaa]">{formatTimeAgo(postedAt(article))}</p>
           </div>
         </div>
       </Link>

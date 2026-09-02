@@ -16,7 +16,8 @@ function escapeXml(value: string) {
 export async function GET() {
   await ensureArticles();
   const site = getSiteUrl();
-  const items = listPublicArticles()
+  const items = [...listPublicArticles()]
+    .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime())
     .map((article) => {
       const lastmod = article.updatedAt || postedAt(article);
       return `  <url>

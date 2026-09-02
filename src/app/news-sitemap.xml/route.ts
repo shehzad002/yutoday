@@ -16,9 +16,11 @@ function escapeXml(value: string) {
 export async function GET() {
   await ensureArticles();
   const site = getSiteUrl();
+  // Google News sitemap window: keep the freshest two days, newest first.
   const cutoff = Date.now() - 48 * 60 * 60 * 1000;
-  const items = listPublicArticles()
+  const items = [...listPublicArticles()]
     .filter((article) => new Date(postedAt(article)).getTime() >= cutoff)
+    .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime())
     .map((article) => {
       const lastmod = article.updatedAt || postedAt(article);
       const image = articleImageUrl(article.slug);

@@ -4,11 +4,19 @@ import { REGIONS } from "@/lib/regions";
 
 const MAIN = [
   { href: "/", label: "Home", icon: "home" },
+  { href: "/latest", label: "Latest", icon: "latest" },
   { href: "/trending", label: "Trending", icon: "trend" },
   { href: "/search", label: "Search", icon: "search" },
 ];
 
 function Icon({ name }: { name: string }) {
+  if (name === "latest") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">
+        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h5v-2h-4V6h-2v7z" />
+      </svg>
+    );
+  }
   if (name === "trend") {
     return (
       <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">

@@ -38,6 +38,7 @@ export function Header({
         <form
           className="mx-auto hidden w-full min-w-0 max-w-xl md:flex"
           action="/search"
+          autoComplete="off"
           onSubmit={(event) => {
             event.preventDefault();
             if (query.trim()) router.push(`/search?q=${encodeURIComponent(query.trim())}`);
@@ -52,6 +53,10 @@ export function Header({
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search news"
+            autoComplete="off"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
             className="h-10 w-full rounded-l-full border border-[#303030] bg-[#121212] px-4 text-base outline-none focus:border-[#3ea6ff] md:text-sm"
           />
           <button

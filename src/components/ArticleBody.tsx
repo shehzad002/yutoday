@@ -5,8 +5,6 @@ import { formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/u
 import { toFeedArticle } from "@/lib/store";
 import { RelatedCard } from "./RelatedCard";
 import { Thumb } from "./Thumb";
-import { ViewTracker } from "./ViewTracker";
-import { ViewsLabel } from "./ViewsLabel";
 
 export function ArticleBody({
   article,
@@ -20,7 +18,6 @@ export function ArticleBody({
 
   return (
     <div className="grid gap-8 pt-2 lg:grid-cols-[minmax(0,2fr)_minmax(300px,1fr)]">
-      <ViewTracker slug={article.slug} />
       <article className="min-w-0">
         <Thumb article={feed} large className="aspect-video rounded-xl sm:rounded-2xl" />
         <h1 className="article-title mt-4 text-xl font-bold leading-tight sm:text-2xl md:text-3xl">
@@ -46,7 +43,6 @@ export function ArticleBody({
           </Link>
         </div>
         <p className="mt-3 text-sm text-[#aaaaaa]">
-          <ViewsLabel slug={article.slug} initial={article.views} /> ·{" "}
           {formatTimeAgo(postedAt(article))} · {formatReadDuration(feed.readTimeMinutes)} read
           <span className="mt-1 block text-xs text-[#717171] md:mt-0 md:inline md:before:content-['·_']">
             {formatDate(postedAt(article))}

@@ -22,11 +22,16 @@ export async function generateMetadata({
       ? `${SITE_NAME} — Latest news · Page ${page}`
       : `${SITE_NAME} — Watch the latest news`;
   const description =
-    "Live news from the United States, Canada, Europe, Asia, Australia, and Africa. New briefings appear on this page as they are published.";
+    "Live news from the United States, Canada, Europe, Asia, Australia, and Africa. New briefings appear on this page as they are published — see /latest for the newest publications.";
   return {
     title,
     description,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+      types: {
+        "application/rss+xml": `${site}/feed.xml`,
+      },
+    },
     openGraph: {
       type: "website",
       url: canonical,

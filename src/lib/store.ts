@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFile
 import path from "path";
 import { collapseNearDuplicates, canonicalizeUrl, isNearDuplicateStory } from "./dedupe";
 import { inferRegion } from "./regions";
+import { rankSearch } from "./search";
 import type { Article } from "./types";
 import { articlePlainText, estimateReadMinutes, hashString, postedAt } from "./utils";
 
@@ -425,21 +426,11 @@ export function getArticlesByTag(tag: string) {
 }
 
 export function searchArticles(query: string) {
-  const needle = query.trim().toLowerCase();
-  if (!needle) return [];
-  return listPublicArticles().filter((article) => {
-    const haystack = [
-      article.title,
-      article.excerpt,
-      article.lead,
-      article.category,
-      ...article.tags,
-      ...article.keywords,
-    ]
-      .join(" ")
-      .toLowerCase();
-    return haystack.includes(needle);
-  });
+  return rankSearch(listPublicArticles(), query).matches;
+}
+
+export function searchNews(query: string) {
+  return rankSearch(listPublicArticles(), query);
 }
 
 export function getTrending(limit = 12) {
@@ -447,8 +438,9 @@ export function getTrending(limit = 12) {
     .sort((a, b) => {
       const recencyA = Date.now() - new Date(postedAt(a)).getTime();
       const recencyB = Date.now() - new Date(postedAt(b)).getTime();
-      const scoreA = a.views / 100 + 1 / (1 + recencyA / 36e5);
-      const scoreB = b.views / 100 + 1 / (1 + recencyB / 36e5);
+      // Freshness-first ranking (no view counts in the product UI).
+      const scoreA = 1 / (1 + recencyA / 36e5);
+      const scoreB = 1 / (1 + recencyB / 36e5);
       return scoreB - scoreA;
     })
     .slice(0, limit);
@@ -465,7 +457,13 @@ export function getRelated(article: Article, limit = 10) {
       const score = (item: Article) => {
         let value = item.category === article.category ? 5 : 0;
         value += item.tags.filter((tag) => article.tags.includes(tag)).length * 2;
-        return value + item.views / 10000;
+        if (item.region && item.region === article.region) value += 2;
+        const ageHours = Math.max(
+          0,
+          (Date.now() - new Date(postedAt(item)).getTime()) / 3_600_000,
+        );
+        value += 1 / (1 + ageHours / 24);
+        return value;
       };
       return score(b) - score(a);
     })
