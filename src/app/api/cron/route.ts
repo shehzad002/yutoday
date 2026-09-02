@@ -1,5 +1,6 @@
 import { ingestNews } from "@/lib/ingest";
-import { revalidatePath } from "next/cache";
+import { revalidateSeo } from "@/lib/revalidate-seo";
+import { after } from "next/server";
 import { NextRequest, NextResponse } from "next/server";
 
 export const maxDuration = 300;
@@ -11,11 +12,18 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  const result = await ingestNews({ limitPerCategory: 4 });
-  revalidatePath("/");
-  revalidatePath("/trending");
-  revalidatePath("/sitemap.xml");
-  revalidatePath("/news-sitemap.xml");
-  for (const slug of result.slugs) revalidatePath(`/news/${slug}`);
-  return NextResponse.json(result);
+  after(async () => {
+    try {
+      const result = await ingestNews({ limitPerCategory: 4 });
+      revalidateSeo(result.slugs);
+      console.log(
+        `[cron] published=${result.published} skipped=${result.skipped} fetched=${result.fetched}`,
+      );
+      if (result.errors.length) console.error("[cron]", result.errors.join(" | "));
+    } catch (error) {
+      console.error("[cron] ingest failed", error);
+    }
+  });
+
+  return NextResponse.json({ ok: true, started: true }, { status: 202 });
 }
