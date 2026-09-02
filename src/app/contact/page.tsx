@@ -10,9 +10,9 @@ export default function ContactPage() {
   return (
     <article className="mx-auto max-w-3xl py-8">
       <h1 className="text-4xl font-bold">Contact</h1>
-      <p className="mt-4 leading-8 text-[#d0d0d0]">
+      <p className="mt-4 leading-8 text-yn-muted">
         For corrections, sourcing questions, or takedown requests, email{" "}
-        <a className="text-[#3ea6ff]" href="mailto:tips@yutoday.com">
+        <a className="text-yn-link" href="mailto:tips@yutoday.com">
           tips@yutoday.com
         </a>
         . Include the story URL and the change you want made.

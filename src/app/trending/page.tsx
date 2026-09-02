@@ -41,7 +41,7 @@ export default async function TrendingPage({
     <div className="py-3 sm:py-4">
       <JsonLd data={itemListJsonLd(items, "Trending YuToday stories")} />
       <h1 className="mb-2 text-2xl font-bold sm:text-3xl">Trending</h1>
-      <p className="mb-6 text-sm text-[#aaa]">
+      <p className="mb-6 text-sm text-yn-muted">
         Ranked by how recently stories were published
         {totalPages > 1
           ? ` · page ${page} of ${totalPages} · ${total.toLocaleString()} stories`

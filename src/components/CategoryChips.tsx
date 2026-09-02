@@ -21,7 +21,7 @@ export function CategoryChips({
       </div>
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#0f0f0f] to-transparent md:hidden"
+        className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-yn-bg to-transparent md:hidden"
       />
     </div>
   );
@@ -40,7 +40,7 @@ function Chip({
     <Link
       href={href}
       className={`inline-flex min-h-11 shrink-0 snap-start items-center rounded-lg px-3.5 py-2 text-sm font-medium ${
-        current ? "btn-light" : "bg-[#272727] text-[#f1f1f1] hover:bg-[#3f3f3f]"
+        current ? "btn-light" : "bg-yn-chip text-yn-text hover:bg-yn-hover"
       }`}
     >
       {label}

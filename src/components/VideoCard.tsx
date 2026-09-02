@@ -16,18 +16,18 @@ export function VideoCard({ article }: { article: FeedArticle }) {
         <div className="flex gap-3">
           <span
             aria-hidden
-            className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#ff0000] text-xs font-bold"
+            className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-yn-red text-xs font-bold"
           >
             {(category?.label || "YN").slice(0, 2).toUpperCase()}
           </span>
           <div className="min-w-0">
-            <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-[#f1f1f1] group-hover:text-white sm:text-[15px] sm:leading-5">
+            <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-yn-text group-hover:text-yn-text sm:text-[15px] sm:leading-5">
               {article.title}
             </h3>
-            <p className="mt-1 text-xs text-[#aaaaaa]">
+            <p className="mt-1 text-xs text-yn-muted">
               {region?.label || "World"} · {category?.label || article.category}
             </p>
-            <p className="text-xs text-[#aaaaaa]">{formatTimeAgo(postedAt(article))}</p>
+            <p className="text-xs text-yn-muted">{formatTimeAgo(postedAt(article))}</p>
           </div>
         </div>
       </Link>

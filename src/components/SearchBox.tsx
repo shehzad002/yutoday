@@ -96,13 +96,13 @@ export function SearchBox({
 
   const inputClass =
     size === "header"
-      ? "h-10 w-full rounded-l-full border border-[#303030] bg-[#121212] px-4 text-base outline-none focus:border-[#3ea6ff] md:text-sm"
-      : "h-12 w-full rounded-l-full border border-[#303030] bg-[#121212] px-4 text-base outline-none focus:border-[#3ea6ff]";
+      ? "h-10 w-full rounded-l-full border border-yn-line bg-yn-input px-4 text-base outline-none focus:border-yn-link md:text-sm"
+      : "h-12 w-full rounded-l-full border border-yn-line bg-yn-input px-4 text-base outline-none focus:border-yn-link";
 
   const buttonClass =
     size === "header"
-      ? "h-10 shrink-0 rounded-r-full border border-l-0 border-[#303030] bg-[#222] px-5 hover:bg-[#2a2a2a]"
-      : "h-12 shrink-0 rounded-r-full border border-l-0 border-[#303030] bg-[#222] px-5 text-sm font-semibold hover:bg-[#2a2a2a]";
+      ? "h-10 shrink-0 rounded-r-full border border-l-0 border-yn-line bg-yn-chip px-5 hover:bg-yn-hover"
+      : "h-12 shrink-0 rounded-r-full border border-l-0 border-yn-line bg-yn-chip px-5 text-sm font-semibold hover:bg-yn-hover";
 
   return (
     <div className="relative w-full min-w-0" ref={root}>
@@ -173,10 +173,10 @@ export function SearchBox({
         <div
           id={listId}
           role="listbox"
-          className="absolute top-[calc(100%+6px)] right-0 left-0 z-50 overflow-hidden rounded-xl border border-[#303030] bg-[#212121] shadow-[0_12px_40px_rgba(0,0,0,0.45)]"
+          className="yn-shadow absolute top-[calc(100%+6px)] right-0 left-0 z-50 overflow-hidden rounded-xl border border-yn-line bg-yn-panel"
         >
           {suggestions.topics.length ? (
-            <div className="border-b border-[#303030] px-3 py-2 text-[11px] font-bold tracking-wide text-[#aaa]">
+            <div className="border-b border-yn-line px-3 py-2 text-[11px] font-bold tracking-wide text-yn-muted">
               TOPICS
             </div>
           ) : null}
@@ -189,18 +189,18 @@ export function SearchBox({
                 role="option"
                 aria-selected={active === rowIndex}
                 className={`flex items-center gap-3 px-3 py-2.5 text-sm ${
-                  active === rowIndex ? "bg-[#3f3f3f]" : "hover:bg-[#3f3f3f]"
+                  active === rowIndex ? "bg-yn-hover" : "hover:bg-yn-hover"
                 }`}
                 onMouseEnter={() => setActive(rowIndex)}
                 onClick={() => setOpen(false)}
               >
-                <span className="text-[#aaa]">↗</span>
+                <span className="text-yn-muted">↗</span>
                 <span>{topic}</span>
               </Link>
             );
           })}
           {suggestions.stories.length ? (
-            <div className="border-b border-t border-[#303030] px-3 py-2 text-[11px] font-bold tracking-wide text-[#aaa]">
+            <div className="border-b border-t border-yn-line px-3 py-2 text-[11px] font-bold tracking-wide text-yn-muted">
               STORIES
             </div>
           ) : null}
@@ -213,13 +213,13 @@ export function SearchBox({
                 role="option"
                 aria-selected={active === rowIndex}
                 className={`block px-3 py-2.5 ${
-                  active === rowIndex ? "bg-[#3f3f3f]" : "hover:bg-[#3f3f3f]"
+                  active === rowIndex ? "bg-yn-hover" : "hover:bg-yn-hover"
                 }`}
                 onMouseEnter={() => setActive(rowIndex)}
                 onClick={() => setOpen(false)}
               >
                 <span className="line-clamp-1 text-sm font-medium">{story.title}</span>
-                <span className="mt-0.5 block text-xs capitalize text-[#aaa]">{story.category}</span>
+                <span className="mt-0.5 block text-xs capitalize text-yn-muted">{story.category}</span>
               </Link>
             );
           })}

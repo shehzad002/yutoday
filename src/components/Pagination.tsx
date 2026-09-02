@@ -17,7 +17,7 @@ export function Pagination({
   return (
     <nav
       aria-label="Pagination"
-      className="mt-8 flex flex-col items-center gap-3 border-t border-[#303030] pt-6 sm:mt-10 sm:pt-8"
+      className="mt-8 flex flex-col items-center gap-3 border-t border-yn-line pt-6 sm:mt-10 sm:pt-8"
     >
       {/* Mobile: simple prev / page / next */}
       <div className="flex w-full max-w-sm items-center justify-between gap-3 sm:hidden">
@@ -28,7 +28,7 @@ export function Pagination({
           direction="prev"
           large
         />
-        <p className="text-sm font-medium text-[#aaa]">
+        <p className="text-sm font-medium text-yn-muted">
           Page {page} of {totalPages}
         </p>
         <NavArrow
@@ -53,7 +53,7 @@ export function Pagination({
           item === "ellipsis" ? (
             <span
               key={`e-${index}`}
-              className="grid h-10 w-10 place-items-center text-sm text-[#717171]"
+              className="grid h-10 w-10 place-items-center text-sm text-yn-muted"
               aria-hidden
             >
               …
@@ -64,10 +64,10 @@ export function Pagination({
               href={pageHref(basePath, item)}
               aria-label={`Page ${item}`}
               aria-current={item === page ? "page" : undefined}
-              className={`grid h-10 min-w-10 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
+              className={`grid h-10 min-w-10 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-yn-link/40 ${
                 item === page
-                  ? "bg-[#272727] text-white ring-1 ring-[#aaa]"
-                  : "text-[#aaa] hover:bg-[#272727] hover:text-white"
+                  ? "bg-yn-btn-solid text-yn-btn-solid-text"
+                  : "text-yn-muted hover:bg-yn-hover hover:text-yn-text"
               }`}
             >
               {item}
@@ -83,7 +83,7 @@ export function Pagination({
         />
       </div>
 
-      <p className="hidden text-xs text-[#717171] sm:block">
+      <p className="hidden text-xs text-yn-muted sm:block">
         Page {page} of {totalPages}
       </p>
     </nav>
@@ -125,13 +125,13 @@ function NavArrow({
     </svg>
   );
 
-  const className = `grid place-items-center rounded-lg outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white/30 ${
+  const className = `grid place-items-center rounded-lg outline-none transition-colors focus-visible:ring-2 focus-visible:ring-yn-link/40 ${
     large ? "h-11 w-11" : "h-10 w-10"
   }`;
 
   if (disabled) {
     return (
-      <span className={`${className} text-[#3f3f3f]`} aria-disabled="true">
+      <span className={`${className} text-yn-muted`} aria-disabled="true">
         {icon}
       </span>
     );
@@ -141,7 +141,7 @@ function NavArrow({
     <Link
       href={href}
       aria-label={label}
-      className={`${className} bg-[#272727] text-[#f1f1f1] hover:bg-[#3f3f3f] sm:bg-transparent sm:hover:bg-[#272727]`}
+      className={`${className} bg-yn-chip text-yn-text hover:bg-yn-hover sm:bg-transparent sm:hover:bg-yn-chip`}
     >
       {icon}
     </Link>

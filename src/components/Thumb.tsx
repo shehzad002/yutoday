@@ -21,7 +21,7 @@ export function Thumb({
   const [showRemote, setShowRemote] = useState(false);
 
   return (
-    <div className={`relative w-full overflow-hidden bg-[#212121] ${className}`}>
+    <div className={`relative w-full overflow-hidden bg-yn-raised ${className}`}>
       <img
         src={fallback}
         alt={article.title}

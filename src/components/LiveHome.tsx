@@ -75,15 +75,15 @@ export function LiveHome({
     <div className="py-3 sm:py-4">
       <CategoryChips active={category} region={region} />
       {page <= 1 ? (
-        <p className="mb-3 text-xs font-semibold tracking-wide text-[#aaa] sm:mb-4">
-          <span className="mr-1.5 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff0000]" />
+        <p className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
+          <span className="mr-1.5 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-yn-red" />
           <span className="sm:hidden">LIVE · {seconds < 5 ? "now" : `${seconds}s`}</span>
           <span className="hidden sm:inline">
             LIVE · updates on this page · {seconds < 5 ? "just now" : `${seconds}s ago`}
           </span>
         </p>
       ) : (
-        <p className="mb-3 text-xs font-semibold tracking-wide text-[#aaa] sm:mb-4">
+        <p className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
           Page {page} of {totalPages} · {total.toLocaleString()} briefings
         </p>
       )}
@@ -96,7 +96,7 @@ export function LiveHome({
               {page <= 1 ? "Latest briefings" : `Briefings · page ${page}`}
             </h2>
             {page <= 1 && basePath === "/" ? (
-              <a href="/latest" className="shrink-0 text-sm font-semibold text-[#3ea6ff] hover:underline">
+              <a href="/latest" className="shrink-0 text-sm font-semibold text-yn-link hover:underline">
                 View all latest
               </a>
             ) : null}
@@ -115,9 +115,9 @@ export function LiveHome({
 
 function EmptyNewsroom() {
   return (
-    <section className="rounded-2xl bg-[#212121] p-5 sm:p-8">
+    <section className="rounded-2xl bg-yn-raised p-5 sm:p-8">
       <h1 className="text-2xl font-bold sm:text-3xl">Stories are on the way</h1>
-      <p className="mt-3 max-w-2xl text-sm text-[#cfcfcf] sm:text-base">
+      <p className="mt-3 max-w-2xl text-sm text-yn-muted sm:text-base">
         The desk is gathering the latest briefings from the United States, Canada, Europe, Asia, Australia, and Africa.
       </p>
     </section>

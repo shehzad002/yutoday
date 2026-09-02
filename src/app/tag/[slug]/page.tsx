@@ -47,7 +47,7 @@ export default async function TagPage({
   return (
     <div className="py-4">
       <h1 className="text-3xl font-bold">#{slug}</h1>
-      <p className="mt-2 mb-6 text-sm text-[#aaa]">
+      <p className="mt-2 mb-6 text-sm text-yn-muted">
         {total.toLocaleString()} tagged briefings
         {totalPages > 1 ? ` · page ${page} of ${totalPages}` : ""}
       </p>

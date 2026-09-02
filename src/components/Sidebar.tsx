@@ -51,7 +51,7 @@ export function Sidebar({
     <aside
       className={`${
         open ? "translate-x-0" : "-translate-x-full md:translate-x-0"
-      } fixed top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 left-0 z-30 w-[min(18rem,85vw)] overflow-y-auto overscroll-contain bg-[#0f0f0f] px-3 py-3 transition-transform duration-200 ease-out md:sticky md:top-14 md:block md:w-60 md:pb-8`}
+      } fixed top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 left-0 z-30 w-[min(18rem,85vw)] overflow-y-auto overscroll-contain border-r border-yn-line bg-yn-bg px-3 py-3 transition-transform duration-200 ease-out md:sticky md:top-14 md:block md:w-60 md:pb-8`}
     >
       <div className="mb-2 flex items-center justify-between md:hidden">
         <span className="px-3 text-sm font-semibold">Browse</span>
@@ -59,7 +59,7 @@ export function Sidebar({
           type="button"
           aria-label="Close menu"
           onClick={onClose}
-          className="grid h-11 w-11 place-items-center rounded-full hover:bg-[#272727]"
+          className="grid h-11 w-11 place-items-center rounded-full hover:bg-yn-chip"
         >
           <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden>
             <path d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.7 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29l6.3 6.3 6.3-6.3z" />
@@ -74,7 +74,7 @@ export function Sidebar({
             href={item.href}
             onClick={onClose}
             className={`mb-0.5 flex min-h-11 items-center gap-4 rounded-xl px-3 py-3 text-sm ${
-              pathname === item.href ? "bg-[#272727] font-medium" : "hover:bg-[#272727]"
+              pathname === item.href ? "bg-yn-chip font-medium" : "hover:bg-yn-chip"
             }`}
           >
             <Icon name={item.icon} />
@@ -82,8 +82,8 @@ export function Sidebar({
           </Link>
         ))}
       </nav>
-      <hr className="my-3 border-[#3f3f3f]" />
-      <p className="px-3 pb-2 text-xs font-semibold tracking-wide text-[#aaa]">DESKS</p>
+      <hr className="my-3 border-yn-line" />
+      <p className="px-3 pb-2 text-xs font-semibold tracking-wide text-yn-muted">DESKS</p>
       <nav aria-label="Regions">
         {REGIONS.map((region) => (
           <Link
@@ -92,16 +92,16 @@ export function Sidebar({
             onClick={onClose}
             className={`mb-0.5 block min-h-11 rounded-xl px-3 py-3 text-sm ${
               pathname === `/region/${region.slug}`
-                ? "bg-[#272727] font-medium"
-                : "hover:bg-[#272727]"
+                ? "bg-yn-chip font-medium"
+                : "hover:bg-yn-chip"
             }`}
           >
             {region.label}
           </Link>
         ))}
       </nav>
-      <hr className="my-3 border-[#3f3f3f]" />
-      <p className="px-3 pb-2 text-xs font-semibold tracking-wide text-[#aaa]">CHANNELS</p>
+      <hr className="my-3 border-yn-line" />
+      <p className="px-3 pb-2 text-xs font-semibold tracking-wide text-yn-muted">CHANNELS</p>
       <nav aria-label="Categories">
         {CATEGORIES.map((category) => (
           <Link
@@ -110,15 +110,15 @@ export function Sidebar({
             onClick={onClose}
             className={`mb-0.5 block min-h-11 rounded-xl px-3 py-3 text-sm capitalize ${
               pathname === `/category/${category.slug}`
-                ? "bg-[#272727] font-medium"
-                : "hover:bg-[#272727]"
+                ? "bg-yn-chip font-medium"
+                : "hover:bg-yn-chip"
             }`}
           >
             {category.label}
           </Link>
         ))}
       </nav>
-      <hr className="my-3 border-[#3f3f3f]" />
+      <hr className="my-3 border-yn-line" />
       <nav aria-label="Newsroom">
         {[
           ["/editorial-policy", "Editorial policy"],
@@ -128,7 +128,7 @@ export function Sidebar({
             key={href}
             href={href}
             onClick={onClose}
-            className="mb-0.5 block min-h-11 rounded-xl px-3 py-3 text-sm text-[#aaa] hover:bg-[#272727] hover:text-white"
+            className="mb-0.5 block min-h-11 rounded-xl px-3 py-3 text-sm text-yn-muted hover:bg-yn-chip hover:text-yn-text"
           >
             {label}
           </Link>

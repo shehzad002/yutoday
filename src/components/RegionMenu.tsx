@@ -19,7 +19,7 @@ export function RegionMenu() {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const current = REGIONS.find((region) => pathname === `/region/${region.slug}`);
-  const label = current?.label || "All";
+  const label = current?.label || "All regions";
   const shortLabel = current ? SHORT[current.slug] || label : "All";
 
   useEffect(() => {
@@ -49,11 +49,14 @@ export function RegionMenu() {
         aria-expanded={open}
         aria-label={`Region: ${label}`}
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex h-11 max-w-[4.75rem] items-center gap-1 rounded-full bg-[#272727] px-3 text-xs font-bold tracking-wide hover:bg-[#3f3f3f] sm:max-w-[9.5rem] md:max-w-none"
+        className="inline-flex h-10 max-w-[5.5rem] items-center gap-1.5 rounded-full border border-yn-line bg-yn-chip px-3 text-xs font-semibold tracking-wide text-yn-text transition-colors hover:bg-yn-hover sm:max-w-[11rem] md:max-w-none"
       >
+        <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0 fill-current opacity-70" aria-hidden>
+          <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.9 9h-3.2a15.5 15.5 0 0 0-1.3-5.4A8 8 0 0 1 18.9 11zM12 4c.9 0 2.4 2.1 3.1 6H8.9C9.6 6.1 11.1 4 12 4zM5.1 13h3.2a15.5 15.5 0 0 0 1.3 5.4A8 8 0 0 1 5.1 13zm3.2-2H5.1a8 8 0 0 1 4.5-5.4A15.5 15.5 0 0 0 8.3 11zm2.6 0h3.8c-.4 2.2-1.3 4.3-1.9 5.4-.6-1.1-1.5-3.2-1.9-5.4zm3.8 2h-3.8c.4 2.2 1.3 4.3 1.9 5.4.6-1.1 1.5-3.2 1.9-5.4zm.8 5.4a15.5 15.5 0 0 0 1.3-5.4h3.2a8 8 0 0 1-4.5 5.4z" />
+        </svg>
         <span className="truncate sm:hidden">{shortLabel}</span>
-        <span className="hidden truncate sm:inline">{label}</span>
-        <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0 fill-current" aria-hidden>
+        <span className="hidden truncate sm:inline">{current?.label || "All"}</span>
+        <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0 fill-current opacity-70" aria-hidden>
           <path d="M7 10l5 5 5-5H7z" />
         </svg>
       </button>
@@ -61,9 +64,12 @@ export function RegionMenu() {
         <div
           role="listbox"
           aria-label="Regions"
-          className="absolute right-0 z-50 mt-2 max-h-[70vh] w-[min(13rem,calc(100vw-1.5rem))] overflow-y-auto rounded-xl bg-[#212121] p-2 shadow-[0_8px_24px_rgba(0,0,0,0.45)]"
+          className="yn-shadow absolute right-0 z-50 mt-2 max-h-[70vh] w-[min(14rem,calc(100vw-1.5rem))] overflow-y-auto rounded-xl border border-yn-line bg-yn-panel p-2"
         >
-          <MenuLink href="/" label="All" current={!current} />
+          <p className="px-3 py-2 text-[11px] font-bold tracking-wide text-yn-muted">
+            FILTER BY REGION
+          </p>
+          <MenuLink href="/" label="All regions" current={!current} />
           {REGIONS.map((region) => (
             <MenuLink
               key={region.slug}
@@ -93,7 +99,7 @@ function MenuLink({
       role="option"
       aria-selected={current}
       className={`mb-1 flex min-h-11 items-center rounded-lg px-3 py-2.5 text-sm font-medium last:mb-0 ${
-        current ? "btn-light" : "text-[#f1f1f1] hover:bg-[#3f3f3f]"
+        current ? "btn-light" : "text-yn-text hover:bg-yn-hover"
       }`}
     >
       {label}

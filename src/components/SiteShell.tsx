@@ -26,7 +26,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     setOpen(false);
   }, [pathname]);
 
-  // Close the mobile drawer if the viewport grows to desktop.
   useEffect(() => {
     if (!isMobileNav) setOpen(false);
   }, [isMobileNav]);
@@ -44,7 +43,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   }, [open, isMobileNav]);
 
   return (
-    <div className="min-h-screen overflow-x-clip bg-[#0f0f0f] text-[#f1f1f1]">
+    <div className="min-h-screen overflow-x-clip bg-yn-bg text-yn-text">
       <Header
         menuOpen={open}
         onMenu={() => {
@@ -58,35 +57,35 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <button
             type="button"
             aria-label="Close menu"
-            className="fixed inset-0 z-20 bg-black/50 md:hidden"
+            className="fixed inset-0 z-20 bg-yn-overlay md:hidden"
             onClick={() => setOpen(false)}
           />
         ) : null}
         <div className="min-w-0 flex-1">
           <main className="px-3 pb-8 md:px-6 md:pb-10">{children}</main>
-          <footer className="flex flex-wrap gap-x-4 gap-y-3 px-3 pb-[max(2.5rem,env(safe-area-inset-bottom))] text-xs text-[#aaa] md:px-6">
-            <a href="/latest" className="inline-flex min-h-10 items-center">
+          <footer className="flex flex-wrap gap-x-4 gap-y-3 border-t border-yn-line px-3 pt-4 pb-[max(2.5rem,env(safe-area-inset-bottom))] text-xs text-yn-muted md:px-6">
+            <a href="/latest" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Latest
             </a>
-            <a href="/trending" className="inline-flex min-h-10 items-center">
+            <a href="/trending" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Trending
             </a>
-            <a href="/about" className="inline-flex min-h-10 items-center">
+            <a href="/about" className="inline-flex min-h-10 items-center hover:text-yn-text">
               About
             </a>
-            <a href="/editorial-policy" className="inline-flex min-h-10 items-center">
+            <a href="/editorial-policy" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Editorial policy
             </a>
-            <a href="/privacy" className="inline-flex min-h-10 items-center">
+            <a href="/privacy" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Privacy
             </a>
-            <a href="/contact" className="inline-flex min-h-10 items-center">
+            <a href="/contact" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Contact
             </a>
-            <a href="/feed.xml" className="inline-flex min-h-10 items-center">
+            <a href="/feed.xml" className="inline-flex min-h-10 items-center hover:text-yn-text">
               RSS
             </a>
-            <a href="/sitemap.xml" className="inline-flex min-h-10 items-center">
+            <a href="/sitemap.xml" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Sitemap
             </a>
           </footer>

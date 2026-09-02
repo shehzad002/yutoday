@@ -1,14 +1,54 @@
 @import "tailwindcss";
 
+/* Light mode is the default */
 :root {
+  --yn-bg: #ffffff;
+  --yn-raised: #f4f4f4;
+  --yn-hover: #e8e8e8;
+  --yn-line: #e4e4e4;
+  --yn-text: #0f0f0f;
+  --yn-muted: #606060;
+  --yn-red: #e11d1d;
+  --yn-chip: #f2f2f2;
+  --yn-header: rgba(255, 255, 255, 0.92);
+  --yn-input: #ffffff;
+  --yn-input-border: #d0d0d0;
+  --yn-panel: #ffffff;
+  --yn-soft: #f8f8f8;
+  --yn-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --yn-overlay: rgba(0, 0, 0, 0.35);
+  --yn-live-bg: #fff1f1;
+  --yn-live-border: #ffd0d0;
+  --yn-live-text: #b91c1c;
+  --yn-btn-solid: #0f0f0f;
+  --yn-btn-solid-text: #ffffff;
+  --yn-link: #065fd4;
+  --background: #ffffff;
+  --foreground: #0f0f0f;
+}
+
+html.dark {
   --yn-bg: #0f0f0f;
   --yn-raised: #212121;
   --yn-hover: #3f3f3f;
-  --yn-line: #3f3f3f;
+  --yn-line: #303030;
   --yn-text: #f1f1f1;
   --yn-muted: #aaaaaa;
   --yn-red: #ff0000;
   --yn-chip: #272727;
+  --yn-header: rgba(15, 15, 15, 0.95);
+  --yn-input: #121212;
+  --yn-input-border: #303030;
+  --yn-panel: #212121;
+  --yn-soft: #181818;
+  --yn-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --yn-overlay: rgba(0, 0, 0, 0.5);
+  --yn-live-bg: #272727;
+  --yn-live-border: #3f3f3f;
+  --yn-live-text: #ffffff;
+  --yn-btn-solid: #ffffff;
+  --yn-btn-solid-text: #111111;
+  --yn-link: #3ea6ff;
   --background: #0f0f0f;
   --foreground: #f1f1f1;
 }
@@ -24,6 +64,18 @@
   --color-yn-muted: var(--yn-muted);
   --color-yn-red: var(--yn-red);
   --color-yn-chip: var(--yn-chip);
+  --color-yn-header: var(--yn-header);
+  --color-yn-input: var(--yn-input);
+  --color-yn-input-border: var(--yn-input-border);
+  --color-yn-panel: var(--yn-panel);
+  --color-yn-soft: var(--yn-soft);
+  --color-yn-live-bg: var(--yn-live-bg);
+  --color-yn-live-border: var(--yn-live-border);
+  --color-yn-live-text: var(--yn-live-text);
+  --color-yn-btn-solid: var(--yn-btn-solid);
+  --color-yn-btn-solid-text: var(--yn-btn-solid-text);
+  --color-yn-link: var(--yn-link);
+  --color-yn-overlay: var(--yn-overlay);
   --font-sans: var(--font-roboto);
 }
 
@@ -33,9 +85,14 @@
 
 html {
   background: var(--yn-bg);
+  color-scheme: light;
   overflow-x: clip;
   scroll-padding-top: calc(3.5rem + env(safe-area-inset-top));
   -webkit-text-size-adjust: 100%;
+}
+
+html.dark {
+  color-scheme: dark;
 }
 
 body {
@@ -55,14 +112,14 @@ a {
 
 .btn-light,
 a.btn-light {
-  background: #ffffff;
-  color: #111111 !important;
+  background: var(--yn-btn-solid);
+  color: var(--yn-btn-solid-text) !important;
 }
 
 .btn-light:hover,
 a.btn-light:hover {
-  background: #e7e7e7;
-  color: #111111 !important;
+  filter: brightness(0.92);
+  color: var(--yn-btn-solid-text) !important;
 }
 
 button,
@@ -71,7 +128,7 @@ input {
 }
 
 ::selection {
-  background: #ff0000;
+  background: var(--yn-red);
   color: #fff;
 }
 
@@ -111,4 +168,8 @@ button:hover .thumb-zoom {
 
 .scrollbar-none::-webkit-scrollbar {
   display: none;
+}
+
+.yn-shadow {
+  box-shadow: var(--yn-shadow);
 }

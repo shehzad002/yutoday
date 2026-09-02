@@ -158,25 +158,25 @@ export default async function LatestPage({
         <JsonLd key={index} data={node} />
       ))}
 
-      <nav aria-label="Breadcrumb" className="mb-3 text-xs text-[#aaa]">
+      <nav aria-label="Breadcrumb" className="mb-3 text-xs text-yn-muted">
         <ol className="flex flex-wrap items-center gap-1">
           <li>
-            <Link href="/" className="hover:text-white hover:underline">
+            <Link href="/" className="hover:text-yn-text hover:underline">
               Home
             </Link>
           </li>
           <li aria-hidden>/</li>
-          <li className="text-[#f1f1f1]">Latest publications</li>
+          <li className="text-yn-text">Latest publications</li>
         </ol>
       </nav>
 
       <h1 className="mb-2 text-2xl font-bold sm:text-3xl">Latest news publications</h1>
-      <p className="max-w-3xl text-sm leading-6 text-[#cfcfcf] sm:text-base">
+      <p className="max-w-3xl text-sm leading-6 text-yn-muted sm:text-base">
         This is YuToday’s chronological archive — every new briefing appears here as soon as it is
         published, newest first. Use it to catch what just broke across world, politics, business,
         technology, sports, and more.
       </p>
-      <p className="mt-3 text-sm text-[#aaa]">
+      <p className="mt-3 text-sm text-yn-muted">
         Last updated {formatTimeAgo(updatedAt)} · {total.toLocaleString()} publications
         {totalPages > 1 ? ` · page ${page} of ${totalPages}` : ""}
       </p>
@@ -186,7 +186,7 @@ export default async function LatestPage({
           <Link
             key={category.slug}
             href={`/category/${category.slug}`}
-            className="inline-flex min-h-10 items-center rounded-full bg-[#272727] px-3 text-xs font-semibold hover:bg-[#3f3f3f]"
+            className="inline-flex min-h-10 items-center rounded-full bg-yn-chip px-3 text-xs font-semibold hover:bg-yn-hover"
           >
             {category.label}
           </Link>
@@ -194,16 +194,16 @@ export default async function LatestPage({
       </div>
 
       {/* Crawlable plain headline list — distinct from homepage card grid */}
-      <section className="mt-8 rounded-2xl border border-[#303030] bg-[#181818] p-4 sm:p-5">
+      <section className="mt-8 rounded-2xl border border-yn-line bg-yn-soft p-4 sm:p-5">
         <h2 className="text-base font-bold">Newest headlines</h2>
         <ol className="mt-3 space-y-3">
           {items.slice(0, 12).map((article, index) => (
-            <li key={article.slug} className="border-b border-[#303030] pb-3 last:border-0 last:pb-0">
+            <li key={article.slug} className="border-b border-yn-line pb-3 last:border-0 last:pb-0">
               <Link href={`/news/${article.slug}`} className="block hover:underline">
-                <span className="mr-2 text-[#717171]">{index + 1}.</span>
+                <span className="mr-2 text-yn-muted">{index + 1}.</span>
                 <span className="font-medium">{article.title}</span>
               </Link>
-              <p className="mt-1 text-xs text-[#aaa]">
+              <p className="mt-1 text-xs text-yn-muted">
                 {formatTimeAgo(postedAt(article))} · {article.category}
                 <time className="sr-only" dateTime={postedAt(article)}>
                   {postedAt(article)}
@@ -219,7 +219,7 @@ export default async function LatestPage({
         <div className="space-y-10">
           {groups.map((group) => (
             <div key={group.key}>
-              <h3 className="mb-4 text-sm font-bold tracking-wide text-[#ff4d4d] uppercase">
+              <h3 className="mb-4 text-sm font-bold tracking-wide text-yn-red uppercase">
                 {group.label}
               </h3>
               <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2 sm:gap-y-8 xl:grid-cols-3 2xl:grid-cols-4">
