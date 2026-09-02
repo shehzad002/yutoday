@@ -31,4 +31,4 @@ npm run dev
 npm run ingest
 ```
 
-Local `next start` also ingests every 5 minutes. On Vercel, `vercel.json` calls `/api/cron` every 5 minutes (needs a Pro plan for that frequency).
+Local `next start` also ingests every 5 minutes. On Vercel Hobby, cron can run once per day. Upgrade to Pro for a 5-minute desk. Local `npm start` still ingests every 5 minutes.
