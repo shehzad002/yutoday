@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
 
   after(async () => {
     try {
-      const result = await ingestNews({ limitPerCategory: 4 });
+      const result = await ingestNews({ limitPerCategory: 1 });
       revalidateSeo(result.slugs);
       console.log(
         `[cron] published=${result.published} skipped=${result.skipped} fetched=${result.fetched}`,

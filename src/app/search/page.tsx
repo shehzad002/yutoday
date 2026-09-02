@@ -1,8 +1,8 @@
 import { VideoCard } from "@/components/VideoCard";
-import { searchArticles } from "@/lib/store";
+import { ensureArticles, searchArticles } from "@/lib/store";
 import type { Metadata } from "next";
 
-export const revalidate = 30;
+export const revalidate = 60;
 
 export async function generateMetadata({
   searchParams,
@@ -26,6 +26,7 @@ export default async function SearchPage({
   searchParams: Promise<{ q?: string }>;
 }) {
   const { q } = await searchParams;
+  await ensureArticles();
   const query = q?.trim() || "";
   const articles = query ? searchArticles(query) : [];
 

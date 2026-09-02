@@ -40,8 +40,8 @@ export function LiveHome({
       }
     };
 
-    const timer = window.setInterval(pull, 12_000);
-    const clock = window.setInterval(() => setNow(Date.now()), 1000);
+    const timer = window.setInterval(pull, 60_000);
+    const clock = window.setInterval(() => setNow(Date.now()), 15_000);
     return () => {
       window.clearInterval(timer);
       window.clearInterval(clock);

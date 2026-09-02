@@ -2,7 +2,7 @@ import { writeArticleFromNews } from "./ai";
 import { fetchBraveNews, isFreshEnough, newsTimestamp } from "./brave";
 import { CATEGORIES } from "./categories";
 import { REGION_EXTRA, REGIONS, inferRegion } from "./regions";
-import { articleExistsBySource, saveArticle, uniqueSlug } from "./store";
+import { articleExistsBySource, ensureArticles, saveArticle, storyAlreadyCovered, uniqueSlug } from "./store";
 import type { BraveNewsResult } from "./types";
 import { slugify } from "./utils";
 
@@ -43,9 +43,10 @@ async function publishItems(
   region: string,
   limit: number,
   result: IngestResult,
+  seen: { title: string; sourceUrl: string; slug: string }[],
+  maxPublish: number,
 ) {
   let published = 0;
-  // Keep everything from the past day for SEO volume — even minor stories.
   const pool = [...items]
     .sort((a, b) => newsTimestamp(b) - newsTimestamp(a))
     .filter((item) => isFreshEnough(item, 24));
@@ -53,16 +54,21 @@ async function publishItems(
   const candidates = pool.length ? pool : [...items].slice(0, limit);
 
   for (const item of candidates) {
-    if (published >= limit) break;
-    if (articleExistsBySource(item.url)) {
+    if (published >= limit || result.published >= maxPublish) break;
+    if (articleExistsBySource(item.url) || storyAlreadyCovered(item.title, item.url, seen)) {
       result.skipped += 1;
       continue;
     }
     try {
       const category = inferCategory(item) || fallbackCategory;
       const draft = await writeArticleFromNews(item, category, region);
+      if (storyAlreadyCovered(draft.title, item.url, seen, draft.slug || slugify(draft.title))) {
+        result.skipped += 1;
+        continue;
+      }
       const slug = uniqueSlug(draft.slug || slugify(draft.title));
-      const saved = saveArticle({ ...draft, slug, region });
+      const saved = await saveArticle({ ...draft, slug, region });
+      seen.push({ title: saved.title, sourceUrl: saved.sourceUrl, slug: saved.slug });
       result.published += 1;
       result.slugs.push(saved.slug);
       published += 1;
@@ -74,9 +80,21 @@ async function publishItems(
   }
 }
 
+let ingestInFlight: Promise<IngestResult> | null = null;
+
 export async function ingestNews(options: IngestOptions = {}): Promise<IngestResult> {
-  // More stories per desk = more SEO pages. Brave is throttled separately.
-  const limitPerJob = options.limitPerCategory ?? 4;
+  if (ingestInFlight) return ingestInFlight;
+  ingestInFlight = runIngest(options).finally(() => {
+    ingestInFlight = null;
+  });
+  return ingestInFlight;
+}
+
+async function runIngest(options: IngestOptions = {}): Promise<IngestResult> {
+  await ensureArticles(true);
+  // Smaller batches keep the site fast and avoid flooding the homepage.
+  const limitPerJob = options.limitPerCategory ?? 1;
+  const maxPublish = 6;
   const result: IngestResult = {
     fetched: 0,
     published: 0,
@@ -84,9 +102,10 @@ export async function ingestNews(options: IngestOptions = {}): Promise<IngestRes
     errors: [],
     slugs: [],
   };
+  const seen: { title: string; sourceUrl: string; slug: string }[] = [];
 
-  const queryIndex = Math.floor(Date.now() / 300_000) % 2;
-  const jobs = [
+  const queryIndex = Math.floor(Date.now() / 900_000) % 2;
+  const allJobs = [
     ...REGIONS.map((region) => ({
       country: region.country,
       query: region.queries[queryIndex] || region.queries[0],
@@ -94,12 +113,16 @@ export async function ingestNews(options: IngestOptions = {}): Promise<IngestRes
     })),
     ...REGION_EXTRA,
   ];
+  // Rotate desks so each run only covers a few regions.
+  const offset = Math.floor(Date.now() / 900_000) % allJobs.length;
+  const jobs = [...allJobs.slice(offset), ...allJobs.slice(0, offset)].slice(0, 4);
 
   for (const job of jobs) {
+    if (result.published >= maxPublish) break;
     try {
-      const items = await fetchBraveNews(job.query, 20, job.country);
+      const items = await fetchBraveNews(job.query, 12, job.country);
       result.fetched += items.length;
-      await publishItems(items, "world", job.region, limitPerJob, result);
+      await publishItems(items, "world", job.region, limitPerJob, result, seen, maxPublish);
     } catch (error) {
       result.errors.push(
         `${job.region}: ${error instanceof Error ? error.message : "Unknown ingest error"}`,
@@ -107,13 +130,13 @@ export async function ingestNews(options: IngestOptions = {}): Promise<IngestRes
     }
   }
 
-  const topic = CATEGORIES[Math.floor(Date.now() / 300_000) % CATEGORIES.length];
-  if (topic && !options.categories?.length) {
+  const topic = CATEGORIES[Math.floor(Date.now() / 900_000) % CATEGORIES.length];
+  if (topic && !options.categories?.length && result.published < maxPublish) {
     try {
-      const items = await fetchBraveNews(`latest ${topic.label.toLowerCase()} news`, 15, "US");
+      const items = await fetchBraveNews(`latest ${topic.label.toLowerCase()} news`, 10, "US");
       result.fetched += items.length;
       const region = inferRegion(`${topic.label} ${items[0]?.title || ""}`);
-      await publishItems(items, topic.slug, region, 3, result);
+      await publishItems(items, topic.slug, region, 1, result, seen, maxPublish);
     } catch (error) {
       result.errors.push(
         `${topic.slug}: ${error instanceof Error ? error.message : "Unknown ingest error"}`,

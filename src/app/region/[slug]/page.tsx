@@ -1,7 +1,7 @@
 import { LiveHome } from "@/components/LiveHome";
 import { REGIONS, getRegion } from "@/lib/regions";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
-import { getArticlesByRegion, toFeedArticle } from "@/lib/store";
+import { getArticlesByRegion, toFeedArticle, ensureArticles } from "@/lib/store";
 import { getSiteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -34,9 +34,10 @@ export default async function RegionPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  await ensureArticles();
   const region = getRegion(slug);
   if (!region) notFound();
-  const articles = getArticlesByRegion(slug);
+  const articles = getArticlesByRegion(slug).slice(0, 24);
 
   return (
     <>

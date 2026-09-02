@@ -2,15 +2,17 @@ import { ArticleBody } from "@/components/ArticleBody";
 import { JsonLd, articleJsonLd, articleUrl } from "@/lib/seo";
 import { coverSrc } from "@/lib/cover";
 import { getSiteUrl } from "@/lib/site";
-import { getArticle, getRelated, listArticles } from "@/lib/store";
+import { ensureArticles, getArticle, getRelated } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-export const revalidate = 120;
+export const dynamic = "force-dynamic";
+export const dynamicParams = true;
 
 export function generateStaticParams() {
-  return listArticles().map((article) => ({ slug: article.slug }));
+  // Render story pages on demand so deploys stay fast as the archive grows.
+  return [];
 }
 
 export async function generateMetadata({
@@ -19,7 +21,8 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const article = getArticle(slug);
+  await ensureArticles();
+  const article = await getArticle(slug);
   if (!article) notFound();
 
   return {
@@ -58,9 +61,10 @@ export default async function NewsPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const article = getArticle(slug);
+  await ensureArticles();
+  const article = await getArticle(slug);
   if (!article) notFound();
-  const related = getRelated(article, 12);
+  const related = getRelated(article, 8);
 
   return (
     <div className="py-4">

@@ -1,12 +1,11 @@
 import { VideoCard } from "@/components/VideoCard";
-import { getArticlesByTag, listArticles } from "@/lib/store";
+import { ensureArticles, getArticlesByTag } from "@/lib/store";
 import type { Metadata } from "next";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export function generateStaticParams() {
-  const tags = new Set(listArticles().flatMap((article) => article.tags));
-  return [...tags].map((slug) => ({ slug }));
+  return [];
 }
 
 export async function generateMetadata({
@@ -28,6 +27,7 @@ export default async function TagPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  await ensureArticles();
   const articles = getArticlesByTag(slug);
 
   return (

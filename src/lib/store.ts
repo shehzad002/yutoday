@@ -1,5 +1,7 @@
+import { get, list, put } from "@vercel/blob";
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from "fs";
 import path from "path";
+import { collapseNearDuplicates, canonicalizeUrl, isNearDuplicateStory } from "./dedupe";
 import { inferRegion } from "./regions";
 import type { Article } from "./types";
 import { articlePlainText, estimateReadMinutes, hashString, postedAt } from "./utils";
@@ -11,32 +13,50 @@ const LIVE_ARTICLES = process.env.VERCEL
 const VIEWS_PATH = process.env.VERCEL
   ? path.join("/tmp", "yutoday-views.json")
   : path.join(process.cwd(), "data", "views.json");
+const BLOB_PREFIX = "articles/";
+const CATALOG_BLOB = "catalog.json";
+const CATALOG_TTL_MS = 45_000;
 
-let articleCache: { files: string; articles: Article[] } | null = null;
+type CatalogEntry = {
+  slug: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  excerpt: string;
+  lead: string;
+  category: string;
+  region: string;
+  tags: string[];
+  keywords: string[];
+  thumbnail: string;
+  sourceUrl: string;
+  sourceName: string;
+  publishedAt: string;
+  updatedAt: string;
+  readTimeMinutes: number;
+  views: number;
+};
+
+let catalogCache: CatalogEntry[] | null = null;
+let catalogLoadedAt = 0;
+let catalogLock: Promise<void> | null = null;
+let fullArticleCache = new Map<string, Article>();
 
 function ensureDirs() {
   mkdirSync(LIVE_ARTICLES, { recursive: true });
   mkdirSync(path.dirname(VIEWS_PATH), { recursive: true });
 }
 
-function articleFiles() {
-  const paths = new Map<string, string>();
-  for (const dir of LIVE_ARTICLES === BUNDLE_ARTICLES
-    ? [BUNDLE_ARTICLES]
-    : [BUNDLE_ARTICLES, LIVE_ARTICLES]) {
-    if (!existsSync(dir)) continue;
-    for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
-      paths.set(file, path.join(dir, file));
-    }
-  }
-  return [...paths.entries()];
+function blobEnabled() {
+  return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
-function fileSignature() {
-  return articleFiles()
-    .map(([file, full]) => `${file}:${full}`)
-    .sort()
-    .join("|");
+function blobPathname(slug: string) {
+  return `${BLOB_PREFIX}${slug}.json`;
+}
+
+async function streamToText(stream: ReadableStream<Uint8Array>) {
+  return new Response(stream).text();
 }
 
 function readViews() {
@@ -54,61 +74,290 @@ function writeJsonAtomic(filePath: string, value: unknown) {
   renameSync(tmp, filePath);
 }
 
-function withViews(articles: Article[]) {
+function articleToCatalog(article: Article): CatalogEntry {
+  return {
+    slug: article.slug,
+    title: article.title,
+    seoTitle: article.seoTitle || article.title,
+    metaDescription: article.metaDescription || article.excerpt,
+    excerpt: article.excerpt,
+    lead: article.lead || article.excerpt,
+    category: article.category,
+    region:
+      article.region ||
+      inferRegion(`${article.title} ${article.excerpt} ${article.category}`),
+    tags: article.tags || [],
+    keywords: article.keywords || [],
+    thumbnail: article.thumbnail || "",
+    sourceUrl: article.sourceUrl,
+    sourceName: article.sourceName || "",
+    publishedAt: article.publishedAt,
+    updatedAt: article.updatedAt || article.publishedAt,
+    readTimeMinutes:
+      article.readTimeMinutes || estimateReadMinutes(articlePlainText(article)),
+    views: article.views || 0,
+  };
+}
+
+function catalogToArticle(entry: CatalogEntry): Article {
+  return {
+    id: entry.slug,
+    slug: entry.slug,
+    title: entry.title,
+    seoTitle: entry.seoTitle || entry.title,
+    metaDescription: entry.metaDescription || entry.excerpt,
+    excerpt: entry.excerpt,
+    lead: entry.lead || entry.excerpt,
+    sections: [],
+    keyTakeaways: [],
+    faq: [],
+    whatNext: "",
+    category: entry.category,
+    region: entry.region,
+    tags: entry.tags || [],
+    keywords: entry.keywords || [],
+    thumbnail: entry.thumbnail || "",
+    sourceUrl: entry.sourceUrl,
+    sourceName: entry.sourceName || "",
+    publishedAt: entry.publishedAt,
+    updatedAt: entry.updatedAt || entry.publishedAt,
+    readTimeMinutes: entry.readTimeMinutes || 1,
+    views: entry.views || 0,
+    writtenBy: "desk",
+  };
+}
+
+function readArticleFile(filePath: string): Article | null {
+  try {
+    const article = JSON.parse(readFileSync(filePath, "utf8")) as Article;
+    return {
+      ...article,
+      region:
+        article.region ||
+        inferRegion(`${article.title} ${article.excerpt} ${article.category}`),
+    };
+  } catch {
+    return null;
+  }
+}
+
+function buildCatalogFromDisk(): CatalogEntry[] {
+  ensureDirs();
+  const paths = new Map<string, string>();
+  for (const dir of LIVE_ARTICLES === BUNDLE_ARTICLES
+    ? [BUNDLE_ARTICLES]
+    : [BUNDLE_ARTICLES, LIVE_ARTICLES]) {
+    if (!existsSync(dir)) continue;
+    for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
+      paths.set(file, path.join(dir, file));
+    }
+  }
   const views = readViews();
-  return articles.map((article) => ({
-    ...article,
-    views: views[article.slug] ?? 0,
+  return [...paths.values()]
+    .map((filePath) => {
+      const article = readArticleFile(filePath);
+      if (!article) return null;
+      const entry = articleToCatalog(article);
+      entry.views = views[article.slug] ?? entry.views ?? 0;
+      return entry;
+    })
+    .filter((entry): entry is CatalogEntry => Boolean(entry))
+    .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime());
+}
+
+async function persistCatalog(entries: CatalogEntry[]) {
+  if (!blobEnabled()) return;
+  await put(CATALOG_BLOB, JSON.stringify(entries), {
+    access: "private",
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    contentType: "application/json",
+    cacheControlMaxAge: 30,
+  });
+}
+
+async function listArticleBlobs() {
+  const blobs: Awaited<ReturnType<typeof list>>["blobs"] = [];
+  let cursor: string | undefined;
+  do {
+    const page = await list({ prefix: BLOB_PREFIX, cursor, limit: 1000 });
+    blobs.push(...page.blobs);
+    cursor = page.hasMore ? page.cursor : undefined;
+  } while (cursor);
+  return blobs;
+}
+
+async function rebuildCatalogFromBlob() {
+  if (!blobEnabled()) {
+    catalogCache = buildCatalogFromDisk();
+    catalogLoadedAt = Date.now();
+    return;
+  }
+  ensureDirs();
+  const blobs = await listArticleBlobs();
+  const entries: CatalogEntry[] = [];
+  for (let index = 0; index < blobs.length; index += 12) {
+    const batch = blobs.slice(index, index + 12);
+    const parsed = await Promise.all(
+      batch.map(async (blob) => {
+        const file = blob.pathname.split("/").pop();
+        if (!file?.endsWith(".json")) return null;
+        const result = await get(blob.pathname, { access: "private" });
+        if (!result || result.statusCode !== 200) return null;
+        const text = await streamToText(result.stream);
+        writeFileSync(path.join(LIVE_ARTICLES, file), text);
+        const article = JSON.parse(text) as Article;
+        return articleToCatalog(article);
+      }),
+    );
+    for (const entry of parsed) if (entry) entries.push(entry);
+  }
+  const views = readViews();
+  const bySlug = new Map<string, CatalogEntry>();
+  for (const entry of entries) {
+    entry.views = views[entry.slug] ?? entry.views ?? 0;
+    bySlug.set(entry.slug, entry);
+  }
+  catalogCache = [...bySlug.values()].sort(
+    (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
+  );
+  catalogLoadedAt = Date.now();
+  await persistCatalog(catalogCache);
+}
+
+async function loadCatalog(force = false) {
+  if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
+  if (catalogLock) {
+    await catalogLock;
+    if (!force || (catalogLoadedAt && Date.now() - catalogLoadedAt < 2_000)) return;
+  }
+
+  catalogLock = (async () => {
+    if (blobEnabled()) {
+      try {
+        const result = await get(CATALOG_BLOB, {
+          access: "private",
+          useCache: !force,
+        });
+        if (result?.statusCode === 200) {
+          const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
+          if (Array.isArray(parsed) && parsed.length) {
+            catalogCache = parsed.sort(
+              (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
+            );
+            catalogLoadedAt = Date.now();
+            return;
+          }
+        }
+      } catch (error) {
+        console.error("[articles] catalog load failed", error);
+      }
+    }
+
+    catalogCache = buildCatalogFromDisk();
+    catalogLoadedAt = Date.now();
+    if (blobEnabled()) {
+      void persistCatalog(catalogCache).catch(() => undefined);
+    }
+  })()
+    .catch((error) => {
+      console.error("[articles] catalog ensure failed", error);
+      if (!catalogCache) catalogCache = buildCatalogFromDisk();
+      catalogLoadedAt = Date.now();
+    })
+    .finally(() => {
+      catalogLock = null;
+    });
+
+  await catalogLock;
+}
+
+/** Cheap on page views: one catalog.json fetch. */
+export async function ensureArticles(force = false) {
+  await loadCatalog(force);
+}
+
+/** One-time / maintenance: rebuild catalog.json from every article blob. */
+export async function rebuildArticleCatalog() {
+  await rebuildCatalogFromBlob();
+}
+
+function withViews(entries: CatalogEntry[]) {
+  const views = readViews();
+  return entries.map((entry) => ({
+    ...entry,
+    views: views[entry.slug] ?? entry.views ?? 0,
   }));
+}
+
+export function listArticles(): Article[] {
+  const entries = withViews(catalogCache || buildCatalogFromDisk());
+  return entries.map(catalogToArticle);
+}
+
+export function listPublicArticles(): Article[] {
+  // Cap collapse work so category/home paths stay snappy as the archive grows.
+  return collapseNearDuplicates(listArticles().slice(0, 500));
 }
 
 export function listLatestArticles(maxHours = 36): Article[] {
   const cutoff = Date.now() - maxHours * 3_600_000;
-  const latest = listArticles().filter((article) => {
-    const stamp = new Date(postedAt(article)).getTime();
-    return Number.isFinite(stamp) && stamp >= cutoff;
-  });
-  return latest.length ? latest : listArticles().slice(0, 12);
+  const latest = collapseNearDuplicates(
+    listArticles().filter((article) => {
+      const stamp = new Date(postedAt(article)).getTime();
+      return Number.isFinite(stamp) && stamp >= cutoff;
+    }),
+  );
+  return latest.length ? latest : collapseNearDuplicates(listArticles().slice(0, 40));
 }
 
-export function listArticles(): Article[] {
+export async function getArticle(slug: string): Promise<Article | undefined> {
+  const cached = fullArticleCache.get(slug);
+  if (cached) return { ...cached, views: readViews()[slug] ?? cached.views ?? 0 };
+
   ensureDirs();
-  const files = articleFiles();
-
-  if (files.length === 0) return [];
-
-  const signature = fileSignature();
-  if (articleCache && articleCache.files === signature) {
-    return withViews(articleCache.articles);
+  for (const filePath of [
+    path.join(LIVE_ARTICLES, `${slug}.json`),
+    path.join(BUNDLE_ARTICLES, `${slug}.json`),
+  ]) {
+    if (!existsSync(filePath)) continue;
+    const article = readArticleFile(filePath);
+    if (article) {
+      article.views = readViews()[slug] ?? article.views ?? 0;
+      fullArticleCache.set(slug, article);
+      return article;
+    }
   }
 
-  const articles = files
-    .map(([, filePath]) => {
-      const raw = readFileSync(filePath, "utf8");
-      const article = JSON.parse(raw) as Article;
-      return {
-        ...article,
-        region:
-          article.region ||
-          inferRegion(`${article.title} ${article.excerpt} ${article.category}`),
-      };
-    })
-    .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime());
+  if (blobEnabled()) {
+    try {
+      const result = await get(blobPathname(slug), { access: "private" });
+      if (result?.statusCode === 200) {
+        const text = await streamToText(result.stream);
+        writeFileSync(path.join(LIVE_ARTICLES, `${slug}.json`), text);
+        const article = JSON.parse(text) as Article;
+        article.views = readViews()[slug] ?? article.views ?? 0;
+        fullArticleCache.set(slug, article);
+        return article;
+      }
+    } catch (error) {
+      console.error("[articles] getArticle blob failed", slug, error);
+    }
+  }
 
-  articleCache = { files: signature, articles };
-  return withViews(articles);
-}
-
-export function getArticle(slug: string) {
-  return listArticles().find((article) => article.slug === slug);
+  return undefined;
 }
 
 export function getArticlesByCategory(slug: string) {
-  return listArticles().filter((article) => article.category === slug);
+  return collapseNearDuplicates(
+    listArticles().filter((article) => article.category === slug),
+  );
 }
 
 export function getArticlesByRegion(slug: string) {
-  return listArticles().filter((article) => article.region === slug);
+  return collapseNearDuplicates(
+    listArticles().filter((article) => article.region === slug),
+  );
 }
 
 export function toFeedArticle(article: Article) {
@@ -122,18 +371,21 @@ export function toFeedArticle(article: Article) {
     publishedAt: article.publishedAt,
     updatedAt: article.updatedAt,
     views: article.views,
-    readTimeMinutes: estimateReadMinutes(articlePlainText(article)),
+    readTimeMinutes:
+      article.readTimeMinutes || estimateReadMinutes(articlePlainText(article)),
   };
 }
 
 export function getArticlesByTag(tag: string) {
-  return listArticles().filter((article) => article.tags.includes(tag));
+  return collapseNearDuplicates(
+    listArticles().filter((article) => article.tags.includes(tag)),
+  );
 }
 
 export function searchArticles(query: string) {
   const needle = query.trim().toLowerCase();
   if (!needle) return [];
-  return listArticles().filter((article) => {
+  return listPublicArticles().filter((article) => {
     const haystack = [
       article.title,
       article.excerpt,
@@ -149,7 +401,7 @@ export function searchArticles(query: string) {
 }
 
 export function getTrending(limit = 12) {
-  return [...listArticles()]
+  return [...listPublicArticles()]
     .sort((a, b) => {
       const recencyA = Date.now() - new Date(postedAt(a)).getTime();
       const recencyB = Date.now() - new Date(postedAt(b)).getTime();
@@ -161,8 +413,12 @@ export function getTrending(limit = 12) {
 }
 
 export function getRelated(article: Article, limit = 10) {
-  return listArticles()
-    .filter((candidate) => candidate.slug !== article.slug)
+  return collapseNearDuplicates(
+    listPublicArticles().filter(
+      (candidate) =>
+        candidate.slug !== article.slug && !isNearDuplicateStory(candidate, article),
+    ),
+  )
     .sort((a, b) => {
       const score = (item: Article) => {
         let value = item.category === article.category ? 5 : 0;
@@ -175,14 +431,39 @@ export function getRelated(article: Article, limit = 10) {
 }
 
 export function articleExistsBySource(sourceUrl: string) {
-  return listArticles().some((article) => article.sourceUrl === sourceUrl);
+  const canonical = canonicalizeUrl(sourceUrl);
+  return listArticles().some((article) => canonicalizeUrl(article.sourceUrl) === canonical);
+}
+
+export function storyAlreadyCovered(
+  title: string,
+  sourceUrl: string,
+  extra: { title: string; sourceUrl?: string; slug?: string }[] = [],
+  slug?: string,
+) {
+  const candidate = { title, sourceUrl, slug };
+  if (extra.some((item) => isNearDuplicateStory(candidate, item))) return true;
+  return listArticles().some((article) => isNearDuplicateStory(candidate, article));
 }
 
 export function articleExistsBySlug(slug: string) {
   return listArticles().some((article) => article.slug === slug);
 }
 
-export function saveArticle(article: Omit<Article, "id" | "views"> & Partial<Pick<Article, "id" | "views">>) {
+export async function persistArticleBlob(article: Article) {
+  if (!blobEnabled()) return;
+  await put(blobPathname(article.slug), JSON.stringify(article, null, 2), {
+    access: "private",
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    contentType: "application/json",
+    cacheControlMaxAge: 60,
+  });
+}
+
+export async function saveArticle(
+  article: Omit<Article, "id" | "views"> & Partial<Pick<Article, "id" | "views">>,
+) {
   ensureDirs();
   const full: Article = {
     id: article.id || `${Date.now()}-${hashString(article.slug)}`,
@@ -190,7 +471,21 @@ export function saveArticle(article: Omit<Article, "id" | "views"> & Partial<Pic
     views: 0,
   };
   writeJsonAtomic(path.join(LIVE_ARTICLES, `${full.slug}.json`), full);
-  articleCache = null;
+  fullArticleCache.set(full.slug, full);
+
+  const entry = articleToCatalog(full);
+  const current = catalogCache || buildCatalogFromDisk();
+  catalogCache = [entry, ...current.filter((item) => item.slug !== full.slug)].sort(
+    (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
+  );
+  catalogLoadedAt = Date.now();
+
+  try {
+    await persistArticleBlob(full);
+    await persistCatalog(catalogCache);
+  } catch (error) {
+    console.error("[articles] blob put failed", full.slug, error);
+  }
   return full;
 }
 
@@ -199,6 +494,13 @@ export function incrementViews(slug: string) {
   const views = readViews();
   views[slug] = (views[slug] ?? 0) + 1;
   writeJsonAtomic(VIEWS_PATH, views);
+  if (catalogCache) {
+    catalogCache = catalogCache.map((entry) =>
+      entry.slug === slug ? { ...entry, views: views[slug] } : entry,
+    );
+  }
+  const cached = fullArticleCache.get(slug);
+  if (cached) fullArticleCache.set(slug, { ...cached, views: views[slug] });
   return views[slug];
 }
 

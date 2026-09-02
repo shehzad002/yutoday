@@ -1,11 +1,16 @@
-import { incrementViews, listArticles } from "@/lib/store";
+import { ensureArticles, incrementViews, listArticles } from "@/lib/store";
 import { NextRequest, NextResponse } from "next/server";
 
 export async function GET(request: NextRequest) {
   const slug = request.nextUrl.searchParams.get("slug") || "";
+  if (slug) {
+    await ensureArticles();
+    const article = listArticles().find((item) => item.slug === slug);
+    return NextResponse.json({ views: article?.views ?? 0 });
+  }
+  await ensureArticles();
   const views = Object.fromEntries(listArticles().map((article) => [article.slug, article.views]));
-  if (!slug) return NextResponse.json({ views });
-  return NextResponse.json({ views: views[slug] ?? 0 });
+  return NextResponse.json({ views });
 }
 
 export async function POST(request: NextRequest) {

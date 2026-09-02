@@ -23,12 +23,16 @@ export function Thumb({
       <img
         src={fallback}
         alt=""
+        loading="lazy"
+        decoding="async"
         className="absolute inset-0 h-full w-full object-cover"
       />
       {remote ? (
         <img
           src={remote}
           alt=""
+          loading="lazy"
+          decoding="async"
           className={`absolute inset-0 h-full w-full object-cover ${showRemote ? "opacity-100" : "opacity-0"}`}
           onLoad={() => setShowRemote(true)}
           onError={() => setShowRemote(false)}

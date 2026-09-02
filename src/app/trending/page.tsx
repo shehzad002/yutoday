@@ -1,6 +1,6 @@
 import { VideoCard } from "@/components/VideoCard";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
-import { getTrending } from "@/lib/store";
+import { ensureArticles, getTrending } from "@/lib/store";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
@@ -11,7 +11,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/trending" },
 };
 
-export default function TrendingPage() {
+export default async function TrendingPage() {
+  await ensureArticles();
   const articles = getTrending(24);
 
   return (

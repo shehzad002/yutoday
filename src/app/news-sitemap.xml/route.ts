@@ -1,8 +1,8 @@
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
-import { listArticles } from "@/lib/store";
+import { ensureArticles, listArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 
-export const revalidate = 300;
+export const dynamic = "force-dynamic";
 
 function escapeXml(value: string) {
   return value
@@ -12,7 +12,8 @@ function escapeXml(value: string) {
     .replaceAll('"', "&quot;");
 }
 
-export function GET() {
+export async function GET() {
+  await ensureArticles();
   const site = getSiteUrl();
   const cutoff = Date.now() - 48 * 60 * 60 * 1000;
   const items = listArticles()
@@ -41,7 +42,7 @@ ${items}
   return new Response(xml, {
     headers: {
       "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+      "Cache-Control": "public, max-age=0, s-maxage=60, must-revalidate",
     },
   });
 }

@@ -1,7 +1,7 @@
 import { LiveHome } from "@/components/LiveHome";
 import { CATEGORIES, getCategory } from "@/lib/categories";
 import { JsonLd, categoryUrl, itemListJsonLd } from "@/lib/seo";
-import { getArticlesByCategory, toFeedArticle } from "@/lib/store";
+import { getArticlesByCategory, toFeedArticle, ensureArticles } from "@/lib/store";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -34,9 +34,10 @@ export default async function CategoryPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  await ensureArticles();
   const category = getCategory(slug);
   if (!category) notFound();
-  const articles = getArticlesByCategory(slug);
+  const articles = getArticlesByCategory(slug).slice(0, 24);
 
   return (
     <>

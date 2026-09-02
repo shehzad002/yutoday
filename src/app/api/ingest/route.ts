@@ -1,5 +1,5 @@
 import { ingestNews } from "@/lib/ingest";
-import { revalidatePath } from "next/cache";
+import { revalidateSeo } from "@/lib/revalidate-seo";
 import { NextRequest, NextResponse } from "next/server";
 
 function authorized(request: NextRequest) {
@@ -21,11 +21,7 @@ export async function POST(request: NextRequest) {
     categories: body.categories,
   });
 
-  revalidatePath("/");
-  revalidatePath("/trending");
-  revalidatePath("/sitemap.xml");
-  result.slugs.forEach((slug) => revalidatePath(`/news/${slug}`));
-
+  revalidateSeo(result.slugs);
   return NextResponse.json(result);
 }
 

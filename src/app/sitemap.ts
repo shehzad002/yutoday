@@ -1,14 +1,14 @@
 import { CATEGORIES } from "@/lib/categories";
 import { REGIONS } from "@/lib/regions";
 import { getSiteUrl } from "@/lib/site";
-import { listArticles } from "@/lib/store";
+import { ensureArticles, listArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-dynamic";
-export const revalidate = 300;
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  await ensureArticles();
   const site = getSiteUrl();
   const articles = listArticles();
   const staticRoutes = [

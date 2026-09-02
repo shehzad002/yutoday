@@ -1,7 +1,7 @@
 import { LiveHome } from "@/components/LiveHome";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, getSiteUrl } from "@/lib/site";
-import { listLatestArticles, toFeedArticle } from "@/lib/store";
+import { ensureArticles, listLatestArticles, toFeedArticle } from "@/lib/store";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
@@ -18,12 +18,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
-  const articles = listLatestArticles(24).map(toFeedArticle);
+export default async function HomePage() {
+  await ensureArticles();
+  const latest = listLatestArticles(36).slice(0, 24);
+  const articles = latest.map(toFeedArticle);
 
   return (
     <>
-      <JsonLd data={itemListJsonLd(listLatestArticles(24), "Latest YuToday briefings")} />
+      <JsonLd data={itemListJsonLd(latest, "Latest YuToday briefings")} />
       <LiveHome initial={articles} />
     </>
   );
