@@ -1,7 +1,9 @@
 import { LiveHome } from "@/components/LiveHome";
+import { defaultOgImageUrl } from "@/lib/brand-images";
 import { CATEGORIES, getCategory } from "@/lib/categories";
 import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
 import { JsonLd, categoryUrl, itemListJsonLd } from "@/lib/seo";
+import { SITE_NAME } from "@/lib/site";
 import { getArticlesByCategory, toFeedArticle, ensureArticles } from "@/lib/store";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -27,11 +29,26 @@ export async function generateMetadata({
   const page = parsePage(pageParam);
   const canonical =
     page > 1 ? `${categoryUrl(category.slug)}?page=${page}` : categoryUrl(category.slug);
+  const title = page > 1 ? `${category.seoTitle} · Page ${page}` : category.seoTitle;
 
   return {
-    title: page > 1 ? `${category.seoTitle} · Page ${page}` : category.seoTitle,
+    title,
     description: category.description,
     alternates: { canonical },
+    openGraph: {
+      type: "website",
+      siteName: SITE_NAME,
+      url: canonical,
+      title,
+      description: category.description,
+      images: [{ url: defaultOgImageUrl(), width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: category.description,
+      images: [defaultOgImageUrl()],
+    },
   };
 }
 

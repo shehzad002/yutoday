@@ -1,7 +1,7 @@
 import { ArticleBody } from "@/components/ArticleBody";
+import { articleImageUrl } from "@/lib/brand-images";
 import { JsonLd, articleJsonLd, articleUrl } from "@/lib/seo";
-import { coverSrc } from "@/lib/cover";
-import { getSiteUrl } from "@/lib/site";
+import { SITE_NAME, SITE_STAFF } from "@/lib/site";
 import { ensureArticles, getArticle, getRelated } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 import type { Metadata } from "next";
@@ -25,13 +25,26 @@ export async function generateMetadata({
   const article = await getArticle(slug);
   if (!article) notFound();
 
+  const image = {
+    url: articleImageUrl(article.slug),
+    width: 1200,
+    height: 630,
+    alt: article.title,
+    type: "image/jpeg",
+  };
+
   return {
     title: article.seoTitle || article.title,
     description: article.metaDescription,
     keywords: article.keywords,
+    authors: [{ name: SITE_STAFF }],
+    creator: SITE_STAFF,
+    publisher: SITE_NAME,
     alternates: { canonical: articleUrl(article) },
     openGraph: {
       type: "article",
+      siteName: SITE_NAME,
+      locale: "en_US",
       title: article.title,
       description: article.metaDescription,
       url: articleUrl(article),
@@ -39,18 +52,24 @@ export async function generateMetadata({
       modifiedTime: article.updatedAt || postedAt(article),
       section: article.category,
       tags: article.tags,
-      images: [
-        {
-          url: article.thumbnail || `${getSiteUrl()}${coverSrc(article)}`,
-          alt: article.title,
-        },
-      ],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.metaDescription,
-      images: [article.thumbnail || `${getSiteUrl()}${coverSrc(article)}`],
+      images: [image.url],
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
     },
   };
 }

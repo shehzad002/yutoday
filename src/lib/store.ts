@@ -165,8 +165,29 @@ function buildCatalogFromDisk(): CatalogEntry[] {
     .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime());
 }
 
-async function persistCatalog(entries: CatalogEntry[]) {
+async function persistCatalog(entries: CatalogEntry[], opts?: { allowShrink?: boolean }) {
   if (!blobEnabled()) return;
+  // Never wipe a populated Blob catalog with an empty fallback from disk.
+  if (!entries.length) {
+    console.warn("[articles] skip persisting empty catalog");
+    return;
+  }
+  if (!opts?.allowShrink) {
+    try {
+      const existing = await get(CATALOG_BLOB, { access: "private", useCache: false });
+      if (existing?.statusCode === 200) {
+        const prior = JSON.parse(await streamToText(existing.stream)) as CatalogEntry[];
+        if (Array.isArray(prior) && prior.length > entries.length + 5) {
+          console.warn(
+            `[articles] skip persisting smaller catalog (${entries.length} < ${prior.length})`,
+          );
+          return;
+        }
+      }
+    } catch {
+      // If we cannot compare, still write the new index.
+    }
+  }
   await put(CATALOG_BLOB, JSON.stringify(entries), {
     access: "private",
     addRandomSuffix: false,
@@ -222,7 +243,7 @@ async function rebuildCatalogFromBlob() {
     (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
   );
   catalogLoadedAt = Date.now();
-  await persistCatalog(catalogCache);
+  await persistCatalog(catalogCache, { allowShrink: true });
 }
 
 async function loadCatalog(force = false) {
@@ -237,7 +258,8 @@ async function loadCatalog(force = false) {
       try {
         const result = await get(CATALOG_BLOB, {
           access: "private",
-          useCache: !force,
+          // Always bypass CDN cache — an empty/stale catalog must not stick.
+          useCache: false,
         });
         if (result?.statusCode === 200) {
           const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
@@ -252,12 +274,30 @@ async function loadCatalog(force = false) {
       } catch (error) {
         console.error("[articles] catalog load failed", error);
       }
+
+      // On Vercel, article JSON lives in Blob — rebuild index instead of
+      // trusting an empty deploy disk (and never overwrite Blob with []).
+      try {
+        await rebuildCatalogFromBlob();
+        if (catalogCache?.length) return;
+      } catch (error) {
+        console.error("[articles] catalog rebuild failed", error);
+      }
     }
 
-    catalogCache = buildCatalogFromDisk();
-    catalogLoadedAt = Date.now();
-    if (blobEnabled()) {
-      void persistCatalog(catalogCache).catch(() => undefined);
+    const disk = buildCatalogFromDisk();
+    if (disk.length) {
+      catalogCache = disk;
+      catalogLoadedAt = Date.now();
+      if (blobEnabled()) {
+        void persistCatalog(catalogCache).catch(() => undefined);
+      }
+      return;
+    }
+
+    if (!catalogCache) {
+      catalogCache = [];
+      catalogLoadedAt = Date.now();
     }
   })()
     .catch((error) => {

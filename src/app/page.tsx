@@ -1,4 +1,5 @@
 import { LiveHome } from "@/components/LiveHome";
+import { defaultOgImageUrl } from "@/lib/brand-images";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, getSiteUrl } from "@/lib/site";
 import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
@@ -16,18 +17,36 @@ export async function generateMetadata({
   const page = parsePage(pageParam);
   const site = getSiteUrl();
   const canonical = page > 1 ? `${site}/?page=${page}` : `${site}/`;
+  const title =
+    page > 1
+      ? `${SITE_NAME} — Latest news · Page ${page}`
+      : `${SITE_NAME} — Watch the latest news`;
+  const description =
+    "Live news from the United States, Canada, Europe, Asia, Australia, and Africa. New briefings appear on this page as they are published.";
   return {
-    title:
-      page > 1
-        ? `${SITE_NAME} — Latest news · Page ${page}`
-        : `${SITE_NAME} — Watch the latest news`,
-    description:
-      "Live news from the United States, Canada, Europe, Asia, Australia, and Africa. New briefings appear on this page as they are published.",
+    title,
+    description,
     alternates: { canonical },
     openGraph: {
+      type: "website",
       url: canonical,
-      title: `${SITE_NAME} — Watch the latest news`,
+      title,
       description: SITE_DESCRIPTION,
+      images: [
+        {
+          url: defaultOgImageUrl(),
+          width: 1200,
+          height: 630,
+          alt: title,
+          type: "image/png",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [defaultOgImageUrl()],
     },
   };
 }

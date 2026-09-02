@@ -1,6 +1,6 @@
+import { articleImageUrl, publisherLogoUrl } from "./brand-images";
 import { getCategory } from "./categories";
-import { coverSrc } from "./cover";
-import { SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "./site";
+import { CONTACT_EMAIL, SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "./site";
 import type { Article } from "./types";
 import { articlePlainText, postedAt, wordCount } from "./utils";
 
@@ -17,10 +17,12 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${url}/#website`,
     name: SITE_NAME,
     url,
     description: SITE_TAGLINE,
     inLanguage: "en",
+    publisher: { "@id": `${url}/#organization` },
     potentialAction: {
       "@type": "SearchAction",
       target: `${url}/search?q={search_term_string}`,
@@ -34,11 +36,26 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "NewsMediaOrganization",
+    "@id": `${url}/#organization`,
     name: SITE_NAME,
     url,
-    logo: `${url}/logo.svg`,
-    foundingDate: "2026",
+    logo: {
+      "@type": "ImageObject",
+      url: publisherLogoUrl(),
+      width: 512,
+      height: 512,
+    },
+    image: publisherLogoUrl(),
+    foundingDate: "2026-01-01",
     sameAs: [],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "editorial",
+        email: CONTACT_EMAIL,
+        url: `${url}/contact`,
+      },
+    ],
     ethicsPolicy: `${url}/editorial-policy`,
     correctionsPolicy: `${url}/editorial-policy`,
     publishingPrinciples: `${url}/editorial-policy`,
@@ -48,35 +65,52 @@ export function organizationJsonLd() {
 export function articleJsonLd(article: Article) {
   const url = articleUrl(article);
   const category = getCategory(article.category);
+  const imageUrl = articleImageUrl(article.slug);
+  const body = articlePlainText(article);
+  const site = getSiteUrl();
+
   return [
     {
       "@context": "https://schema.org",
       "@type": "NewsArticle",
-      headline: article.title,
+      "@id": `${url}#article`,
+      headline: article.title.slice(0, 110),
       description: article.metaDescription,
       inLanguage: "en",
       image: [
-        article.thumbnail || `${getSiteUrl()}${coverSrc(article)}`,
+        {
+          "@type": "ImageObject",
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+        },
       ],
       datePublished: postedAt(article),
       dateModified: article.updatedAt || postedAt(article),
-      mainEntityOfPage: url,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": url,
+      },
       url,
       articleSection: category?.label || article.category,
       keywords: article.keywords.join(", "),
-      wordCount: wordCount(articlePlainText(article)),
+      wordCount: wordCount(body),
+      articleBody: body.slice(0, 5000),
       author: {
         "@type": "Organization",
         name: SITE_STAFF,
-        url: `${getSiteUrl()}/about`,
+        url: `${site}/about`,
       },
       publisher: {
+        "@id": `${site}/#organization`,
         "@type": "NewsMediaOrganization",
         name: SITE_NAME,
-        url: getSiteUrl(),
+        url: site,
         logo: {
           "@type": "ImageObject",
-          url: `${getSiteUrl()}/logo.svg`,
+          url: publisherLogoUrl(),
+          width: 512,
+          height: 512,
         },
       },
       citation: article.sourceUrl,
@@ -90,7 +124,7 @@ export function articleJsonLd(article: Article) {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: getSiteUrl() },
+        { "@type": "ListItem", position: 1, name: "Home", item: site },
         {
           "@type": "ListItem",
           position: 2,
@@ -122,11 +156,13 @@ export function itemListJsonLd(articles: Article[], name: string) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name,
+    numberOfItems: Math.min(articles.length, 20),
     itemListElement: articles.slice(0, 20).map((article, index) => ({
       "@type": "ListItem",
       position: index + 1,
       url: articleUrl(article),
       name: article.title,
+      image: articleImageUrl(article.slug),
     })),
   };
 }

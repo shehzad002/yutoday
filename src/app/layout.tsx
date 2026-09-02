@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 import Script from "next/script";
 import { SiteShell } from "@/components/SiteShell";
+import { defaultOgImageUrl, publisherLogoUrl } from "@/lib/brand-images";
 import { JsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "@/lib/site";
 import "./globals.css";
@@ -31,12 +32,24 @@ export const metadata: Metadata = {
     "world news",
     "YuToday",
     "yutoday.com",
+    "latest news",
+    "video news",
   ],
   authors: [{ name: SITE_STAFF, url: `${siteUrl}/about` }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
   category: "news",
+  icons: {
+    icon: [
+      { url: "/icon", type: "image/png", sizes: "48x48" },
+      { url: "/icons/icon-192", type: "image/png", sizes: "192x192" },
+    ],
+    apple: [{ url: "/apple-icon", type: "image/png", sizes: "180x180" }],
+    shortcut: ["/icon"],
+  },
+  manifest: "/manifest.webmanifest",
   alternates: {
+    canonical: siteUrl,
     types: {
       "application/rss+xml": `${siteUrl}/feed.xml`,
     },
@@ -48,13 +61,24 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Watch the latest news`,
     description: SITE_DESCRIPTION,
-    images: [{ url: "/og-default.svg", width: 1200, height: 630, alt: SITE_NAME }],
+    images: [
+      {
+        url: defaultOgImageUrl(),
+        width: 1200,
+        height: 630,
+        alt: `${SITE_NAME} — Watch the latest news`,
+        type: "image/png",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE_NAME} — Watch the latest news`,
     description: SITE_DESCRIPTION,
-    images: ["/og-default.svg"],
+    images: [defaultOgImageUrl()],
+  },
+  other: {
+    "msapplication-TileImage": publisherLogoUrl(),
   },
   robots: {
     index: true,

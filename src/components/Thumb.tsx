@@ -22,7 +22,7 @@ export function Thumb({
     <div className={`relative overflow-hidden bg-[#212121] ${className}`}>
       <img
         src={fallback}
-        alt=""
+        alt={article.title}
         loading="lazy"
         decoding="async"
         className="absolute inset-0 h-full w-full object-cover"
@@ -30,7 +30,7 @@ export function Thumb({
       {remote ? (
         <img
           src={remote}
-          alt=""
+          alt={article.title}
           loading="lazy"
           decoding="async"
           className={`absolute inset-0 h-full w-full object-cover ${showRemote ? "opacity-100" : "opacity-0"}`}

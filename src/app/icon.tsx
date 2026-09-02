@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const size = { width: 32, height: 32 };
+/** Google requires favicons that are a multiple of 48px. */
+export const size = { width: 48, height: 48 };
 export const contentType = "image/png";
 
 export default function Icon() {
@@ -14,9 +15,9 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          borderRadius: 6,
+          borderRadius: 10,
           color: "white",
-          fontSize: 18,
+          fontSize: 28,
           fontWeight: 800,
         }}
       >

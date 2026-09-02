@@ -1,5 +1,6 @@
+import { articleImageUrl } from "@/lib/brand-images";
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
-import { ensureArticles, listArticles } from "@/lib/store";
+import { ensureArticles, listPublicArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
@@ -16,11 +17,14 @@ export async function GET() {
   await ensureArticles();
   const site = getSiteUrl();
   const cutoff = Date.now() - 48 * 60 * 60 * 1000;
-  const items = listArticles()
+  const items = listPublicArticles()
     .filter((article) => new Date(postedAt(article)).getTime() >= cutoff)
-    .map(
-      (article) => `  <url>
+    .map((article) => {
+      const lastmod = article.updatedAt || postedAt(article);
+      const image = articleImageUrl(article.slug);
+      return `  <url>
     <loc>${site}/news/${article.slug}</loc>
+    <lastmod>${lastmod}</lastmod>
     <news:news>
       <news:publication>
         <news:name>${SITE_NAME}</news:name>
@@ -29,13 +33,18 @@ export async function GET() {
       <news:publication_date>${postedAt(article)}</news:publication_date>
       <news:title>${escapeXml(article.title)}</news:title>
     </news:news>
-  </url>`,
-    )
+    <image:image>
+      <image:loc>${image}</image:loc>
+      <image:title>${escapeXml(article.title)}</image:title>
+    </image:image>
+  </url>`;
+    })
     .join("\n");
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${items}
 </urlset>`;
 
