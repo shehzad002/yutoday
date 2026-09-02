@@ -1,26 +1,94 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --yn-bg: #0f0f0f;
+  --yn-raised: #212121;
+  --yn-hover: #3f3f3f;
+  --yn-line: #3f3f3f;
+  --yn-text: #f1f1f1;
+  --yn-muted: #aaaaaa;
+  --yn-red: #ff0000;
+  --yn-chip: #272727;
+  --background: #0f0f0f;
+  --foreground: #f1f1f1;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-yn-bg: var(--yn-bg);
+  --color-yn-raised: var(--yn-raised);
+  --color-yn-hover: var(--yn-hover);
+  --color-yn-line: var(--yn-line);
+  --color-yn-text: var(--yn-text);
+  --color-yn-muted: var(--yn-muted);
+  --color-yn-red: var(--yn-red);
+  --color-yn-chip: var(--yn-chip);
+  --font-sans: var(--font-roboto);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--yn-bg);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--yn-bg);
+  color: var(--yn-text);
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.btn-light,
+a.btn-light {
+  background: #ffffff;
+  color: #111111 !important;
+}
+
+.btn-light:hover,
+a.btn-light:hover {
+  background: #e7e7e7;
+  color: #111111 !important;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: #ff0000;
+  color: #fff;
+}
+
+.thumb-zoom {
+  transition: transform 180ms ease;
+}
+
+a:hover .thumb-zoom,
+button:hover .thumb-zoom {
+  transform: scale(1.04);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }

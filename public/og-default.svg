@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f0f0f"/>
+  <rect x="80" y="180" width="120" height="120" rx="24" fill="#ff0000"/>
+  <path d="M122 214v52l48-26-48-26z" fill="#fff"/>
+  <text x="230" y="260" fill="#fff" font-size="72" font-family="Arial, sans-serif" font-weight="800">YUTODAY</text>
+  <text x="230" y="330" fill="#aaa" font-size="36" font-family="Arial, sans-serif">yutoday.com</text>
+</svg>
