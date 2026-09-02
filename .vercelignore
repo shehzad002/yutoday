@@ -2,5 +2,6 @@
 .next
 node_modules
 data/views.json
+content/articles
 .env*
 !*.example
