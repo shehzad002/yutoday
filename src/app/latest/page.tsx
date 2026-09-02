@@ -27,11 +27,22 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     openGraph: {
       type: "website",
       url: canonical,
       title,
       description,
+      siteName: SITE_NAME,
     },
   };
 }

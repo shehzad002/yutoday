@@ -91,9 +91,16 @@ export function LiveHome({
       {!featured && !rest.length ? <EmptyNewsroom /> : null}
       {rest.length ? (
         <section className={featured ? "mt-6 sm:mt-10" : ""}>
-          <h2 className="mb-3 text-base font-bold sm:mb-4 sm:text-lg">
-            {page <= 1 ? "Latest briefings" : `Briefings · page ${page}`}
-          </h2>
+          <div className="mb-3 flex items-end justify-between gap-3 sm:mb-4">
+            <h2 className="text-base font-bold sm:text-lg">
+              {page <= 1 ? "Latest briefings" : `Briefings · page ${page}`}
+            </h2>
+            {page <= 1 && basePath === "/" ? (
+              <a href="/latest" className="shrink-0 text-sm font-semibold text-[#3ea6ff] hover:underline">
+                View all latest
+              </a>
+            ) : null}
+          </div>
           <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2 sm:gap-y-8 xl:grid-cols-3 2xl:grid-cols-4">
             {rest.map((article) => (
               <VideoCard key={article.slug} article={article} />
