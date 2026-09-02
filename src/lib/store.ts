@@ -302,11 +302,14 @@ export function listPublicArticles(): Article[] {
 
 export function listLatestArticles(maxHours = 36): Article[] {
   const cutoff = Date.now() - maxHours * 3_600_000;
+  // Newest-first already; collapse only a small window so pages stay fast.
   const latest = collapseNearDuplicates(
-    listArticles().filter((article) => {
-      const stamp = new Date(postedAt(article)).getTime();
-      return Number.isFinite(stamp) && stamp >= cutoff;
-    }),
+    listArticles()
+      .filter((article) => {
+        const stamp = new Date(postedAt(article)).getTime();
+        return Number.isFinite(stamp) && stamp >= cutoff;
+      })
+      .slice(0, 80),
   );
   return latest.length ? latest : collapseNearDuplicates(listArticles().slice(0, 40));
 }
@@ -320,7 +323,7 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
     path.join(LIVE_ARTICLES, `${slug}.json`),
     path.join(BUNDLE_ARTICLES, `${slug}.json`),
   ]) {
-    if (!existsSync(filePath)) continue;
+    if (!existsSync(/*turbopackIgnore: true*/ filePath)) continue;
     const article = readArticleFile(filePath);
     if (article) {
       article.views = readViews()[slug] ?? article.views ?? 0;
