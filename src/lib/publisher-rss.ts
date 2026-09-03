@@ -2,9 +2,17 @@ import { PUBLISHER_FEEDS } from "./publishers";
 import { fetchRssItems, mapLimit } from "./rss";
 import type { DiscoveredNewsItem } from "./types";
 
+function feedsForThisRun() {
+  if (!process.env.VERCEL) return PUBLISHER_FEEDS;
+  const size = 20;
+  const start = (Math.floor(Date.now() / 600_000) % Math.ceil(PUBLISHER_FEEDS.length / size)) * size;
+  return PUBLISHER_FEEDS.slice(start, start + size);
+}
+
 export async function discoverPublisherRss() {
   const errors: string[] = [];
-  const batches = await mapLimit(PUBLISHER_FEEDS, 12, async (feed) => {
+  const feeds = feedsForThisRun();
+  const batches = await mapLimit(feeds, 12, async (feed) => {
     try {
       const items = await fetchRssItems(feed.url, feed.name);
       return items.slice(0, 25).map(
@@ -31,6 +39,6 @@ export async function discoverPublisherRss() {
   return {
     items: batches.flat(),
     errors,
-    feeds: PUBLISHER_FEEDS.map((feed) => feed.name),
+    feeds: feeds.map((feed) => feed.name),
   };
 }

@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
 
   try {
     const result = await ingestNews({
-      maxPublish: Number(process.env.INGEST_MAX || 12),
+      maxPublish: Number(process.env.INGEST_MAX || 8),
     });
     revalidateSeo(result.slugs);
     console.log(

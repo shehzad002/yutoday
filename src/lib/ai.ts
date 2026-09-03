@@ -199,7 +199,7 @@ function parseDraft(raw: string, fallback: DeskDraft): DeskDraft {
 
 export async function classifyNewsItems(items: DiscoveredNewsItem[]) {
   const fallback = items.map((item) => inferCategoryFallback(item));
-  if (!items.length) return fallback;
+  if (!items.length || process.env.VERCEL) return fallback;
 
   const lines = items
     .map((item, index) => `${index}. ${item.title} — ${(item.description || "").slice(0, 160)}`)
@@ -245,7 +245,7 @@ export async function clusterNewsItems(items: DiscoveredNewsItem[]) {
   }
 
   let clusters = grouped;
-  if (grouped.length > 3 && grouped.length <= 24) {
+  if (!process.env.VERCEL && grouped.length > 3 && grouped.length <= 24) {
     try {
       const lines = items
         .map((item, index) => `${index}. ${item.title} (${item.sourceName || ""})`)
@@ -302,6 +302,7 @@ Return JSON: {"groups":[[0,4],[1],[2,3]]}`,
 }
 
 export async function extractFacts(item: DiscoveredNewsItem) {
+  if (process.env.VERCEL) return item.facts || [];
   const snippets = [item.description, ...(item.extra_snippets || [])].filter(Boolean).join("\n");
   try {
     const raw = await completeMistral(
@@ -383,11 +384,13 @@ Rules:
 
   let draft = fallback;
 
-  try {
-    const raw = await completeMistral(prompt);
-    if (raw) draft = parseDraft(raw, fallback);
-  } catch (error) {
-    console.error("Desk rewrite failed, using fallback compiler:", error);
+  if (!process.env.VERCEL) {
+    try {
+      const raw = await completeMistral(prompt);
+      if (raw) draft = parseDraft(raw, fallback);
+    } catch (error) {
+      console.error("Desk rewrite failed, using fallback compiler:", error);
+    }
   }
 
   const bodyText = [

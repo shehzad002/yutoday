@@ -66,11 +66,11 @@ function toDiscovered(
 }
 
 export async function discoverGoogleNews(options?: { categories?: string[] }) {
-  const countries = uniqueCountries();
+  const countries = process.env.VERCEL ? ["US", "GB", "IN", "AU"] : uniqueCountries();
   const topicCats = options?.categories?.length
     ? CATEGORIES.filter((category) => options.categories?.includes(category.slug))
     : CATEGORIES;
-  const searchDesks = ["US", "GB", "IN", "AU"];
+  const searchDesks = process.env.VERCEL ? ["US"] : ["US", "GB", "IN", "AU"];
 
   const jobs: { url: string; country: string; hint?: string }[] = [];
   for (const country of countries) {
@@ -80,16 +80,20 @@ export async function discoverGoogleNews(options?: { categories?: string[] }) {
     for (const category of topicCats) {
       const topic = TOPIC_BY_CATEGORY[category.slug];
       if (topic) jobs.push({ url: googleNewsTopicUrl(topic, country), country, hint: category.slug });
-      jobs.push({
-        url: googleNewsSearchUrl(category.queries[0] || category.label, country),
-        country,
-        hint: category.slug,
-      });
+      if (!process.env.VERCEL) {
+        jobs.push({
+          url: googleNewsSearchUrl(category.queries[0] || category.label, country),
+          country,
+          hint: category.slug,
+        });
+      }
     }
   }
   jobs.push({ url: googleNewsSearchUrl("breaking news", "US"), country: "US" });
-  jobs.push({ url: googleNewsSearchUrl("trending", "US"), country: "US" });
-  jobs.push({ url: googleNewsSearchUrl("climate change", "US"), country: "US", hint: "climate" });
+  if (!process.env.VERCEL) {
+    jobs.push({ url: googleNewsSearchUrl("trending", "US"), country: "US" });
+    jobs.push({ url: googleNewsSearchUrl("climate change", "US"), country: "US", hint: "climate" });
+  }
 
   const errors: string[] = [];
   const batches = await mapLimit(jobs, 14, async (job) => {

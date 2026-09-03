@@ -51,7 +51,7 @@ export async function discoverStories(options?: { categories?: string[] }): Prom
 
   let items = mergeDiscovered(batches);
 
-  if (gdeltEnabled()) {
+  if (gdeltEnabled() && !process.env.VERCEL) {
     const gdelt = await discoverGdeltGaps(new Set(items.map((item) => item.url)), 120);
     items = mergeDiscovered([items, gdelt.items]);
     errors.push(...gdelt.errors);
