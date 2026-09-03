@@ -133,6 +133,7 @@ async function completeMistral(prompt: string, temperature = 0.3, system?: strin
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
+    signal: AbortSignal.timeout(20_000),
     body: JSON.stringify({
       model,
       temperature,

@@ -148,8 +148,6 @@ async function runIngest(options: IngestOptions = {}): Promise<IngestResult> {
   };
   const seen: { title: string; sourceUrl: string; slug: string }[] = [];
 
-  await backfillMissingThumbnails(result);
-
   const discovered = await discoverStories({ categories: options.categories });
   result.errors.push(...discovered.errors);
   result.notes.push(...discovered.notes);
@@ -178,5 +176,6 @@ async function runIngest(options: IngestOptions = {}): Promise<IngestResult> {
 
   const categories = await classifyInBatches(enriched);
   await publishItems(enriched, categories, result, seen, maxPublish);
+  if (!process.env.VERCEL) await backfillMissingThumbnails(result);
   return result;
 }

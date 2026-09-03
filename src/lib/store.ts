@@ -19,6 +19,10 @@ const BLOB_PREFIX = "articles/";
 const CATALOG_BLOB = "catalog.json";
 const CATALOG_TTL_MS = 45_000;
 
+function blobTimeoutMs() {
+  return process.env.VERCEL ? 12_000 : 2_500;
+}
+
 type CatalogEntry = {
   slug: string;
   title: string;
@@ -196,7 +200,7 @@ async function persistCatalog(entries: CatalogEntry[], opts?: { allowShrink?: bo
     try {
       const existing = await withTimeout(
         get(CATALOG_BLOB, { access: "private", useCache: false }),
-        2500,
+        blobTimeoutMs(),
       );
       if (existing?.statusCode === 200) {
         const prior = JSON.parse(await streamToText(existing.stream)) as CatalogEntry[];
@@ -207,8 +211,9 @@ async function persistCatalog(entries: CatalogEntry[], opts?: { allowShrink?: bo
           return;
         }
       }
-    } catch {
-      // If we cannot compare, still write the new index.
+    } catch (error) {
+      console.warn("[articles] skip persisting catalog; could not compare with blob", error);
+      return;
     }
   }
   await put(CATALOG_BLOB, JSON.stringify(entries), {
@@ -290,7 +295,7 @@ async function loadCatalog(force = false) {
           access: "private",
           useCache: false,
         }),
-        2500,
+        blobTimeoutMs(),
       );
       if (result?.statusCode === 200) {
         const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
@@ -306,6 +311,11 @@ async function loadCatalog(force = false) {
       console.error("[articles] catalog load failed", error);
     }
 
+    if (catalogCache?.length) {
+      catalogLoadedAt = Date.now();
+      return;
+    }
+
     const disk = buildCatalogFromDisk();
     if (disk.length) {
       catalogCache = disk;
@@ -313,10 +323,8 @@ async function loadCatalog(force = false) {
       return;
     }
 
-    if (!catalogCache) {
-      catalogCache = [];
-      catalogLoadedAt = Date.now();
-    }
+    catalogCache = catalogCache || [];
+    catalogLoadedAt = 0;
   })()
     .catch((error) => {
       console.error("[articles] catalog ensure failed", error);
@@ -562,7 +570,21 @@ export async function saveArticle(
   fullArticleCache.set(full.slug, full);
 
   const entry = articleToCatalog(full);
-  const current = catalogCache || buildCatalogFromDisk();
+  let current = catalogCache || buildCatalogFromDisk();
+  if (blobReadEnabled() && current.length < 20) {
+    try {
+      const result = await withTimeout(
+        get(CATALOG_BLOB, { access: "private", useCache: false }),
+        blobTimeoutMs(),
+      );
+      if (result?.statusCode === 200) {
+        const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
+        if (Array.isArray(parsed) && parsed.length > current.length) current = parsed;
+      }
+    } catch {
+      // Keep the in-memory catalog if Blob cannot be merged this round.
+    }
+  }
   catalogCache = [entry, ...current.filter((item) => item.slug !== full.slug)].sort(
     (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
   );
