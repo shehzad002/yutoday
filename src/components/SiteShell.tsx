@@ -79,6 +79,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             <a href="/privacy" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Privacy
             </a>
+            <a href="/terms" className="inline-flex min-h-10 items-center hover:text-yn-text">
+              Terms
+            </a>
+            <a href="/disclaimer" className="inline-flex min-h-10 items-center hover:text-yn-text">
+              Disclaimer
+            </a>
             <a href="/contact" className="inline-flex min-h-10 items-center hover:text-yn-text">
               Contact
             </a>

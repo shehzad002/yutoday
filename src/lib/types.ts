@@ -49,23 +49,23 @@ export type FeedArticle = Pick<
   | "readTimeMinutes"
 >;
 
-export type BraveNewsResult = {
+export type NewsDiscoverySource = "google-rss" | "publisher-rss" | "gdelt";
+
+export type DiscoveredNewsItem = {
   title: string;
   url: string;
   description?: string;
-  age?: string;
-  page_age?: string;
   extra_snippets?: string[];
+  sourceName?: string;
+  publishedAt?: string;
   thumbnail?: {
     src?: string;
     original?: string;
   };
-  meta_url?: {
-    hostname?: string;
-    favicon?: string;
-  };
-  profile?: {
-    name?: string;
-    url?: string;
-  };
+  discovery: NewsDiscoverySource;
+  country?: string;
+  categoryHint?: string;
+  facts?: string[];
+  age?: string;
+  page_age?: string;
 };

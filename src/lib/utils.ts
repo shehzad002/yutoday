@@ -48,6 +48,19 @@ export function formatTimeAgo(dateInput: string | Date) {
   return `${years} year${years === 1 ? "" : "s"} ago`;
 }
 
+export function formatCompactTimeAgo(dateInput: string | Date) {
+  const date = typeof dateInput === "string" ? new Date(dateInput) : dateInput;
+  const diff = Date.now() - date.getTime();
+  if (!Number.isFinite(diff) || diff < 45_000) return "now";
+  const minutes = Math.round(diff / 60_000);
+  if (minutes < 60) return `${minutes}m ago`;
+  const hours = Math.floor(diff / 3_600_000);
+  if (hours < 24) return `${hours}h ago`;
+  const days = Math.floor(hours / 24);
+  if (days < 30) return `${days}d ago`;
+  return formatTimeAgo(date);
+}
+
 export function formatReadDuration(minutes: number) {
   const totalSeconds = Math.max(45, Math.round(minutes * 60));
   const mins = Math.floor(totalSeconds / 60);

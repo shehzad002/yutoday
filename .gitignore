@@ -37,6 +37,9 @@ yarn-error.log*
 # local view counters
 /data/views.json
 
+# local article data (managed by Vercel Blob in production)
+/content/articles/*.json
+
 # vercel
 .vercel
 

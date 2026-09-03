@@ -24,10 +24,10 @@ export function VideoCard({ article }: { article: FeedArticle }) {
             <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-yn-text group-hover:text-yn-text sm:text-[15px] sm:leading-5">
               {article.title}
             </h3>
-            <p className="mt-1 text-xs text-yn-muted">
+            <p className="mt-1 text-xs leading-5 text-yn-muted">
               {region?.label || "World"} · {category?.label || article.category}
+              <span className="font-semibold text-yn-text"> · {formatTimeAgo(postedAt(article))}</span>
             </p>
-            <p className="text-xs text-yn-muted">{formatTimeAgo(postedAt(article))}</p>
           </div>
         </div>
       </Link>

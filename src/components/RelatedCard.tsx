@@ -16,8 +16,10 @@ export function RelatedCard({ article }: { article: Article }) {
       />
       <div className="min-w-0 flex-1">
         <h3 className="line-clamp-2 text-sm font-semibold leading-5">{article.title}</h3>
-        <p className="mt-1 text-xs text-yn-muted">{category?.label}</p>
-        <p className="text-xs text-yn-muted">{formatTimeAgo(postedAt(article))}</p>
+        <p className="mt-1 text-xs leading-5 text-yn-muted">
+          {category?.label}
+          <span className="font-semibold text-yn-text"> · {formatTimeAgo(postedAt(article))}</span>
+        </p>
       </div>
     </Link>
   );

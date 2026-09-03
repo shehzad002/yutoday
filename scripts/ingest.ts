@@ -15,7 +15,7 @@ function loadEnv() {
 async function main() {
   loadEnv();
   const result = await ingestNews({
-    limitPerCategory: Number(process.env.INGEST_LIMIT || 4),
+    maxPublish: Number(process.env.INGEST_MAX || process.env.INGEST_LIMIT || 80),
   });
   console.log(JSON.stringify(result, null, 2));
   if (result.errors.length) process.exitCode = 1;

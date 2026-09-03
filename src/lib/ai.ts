@@ -1,5 +1,7 @@
 import { CATEGORIES, isCategorySlug } from "./categories";
-import type { Article, ArticleFaq, ArticleSection, BraveNewsResult } from "./types";
+import { isNearDuplicateTitle } from "./dedupe";
+import { pickClusterLead } from "./thumbnail";
+import type { Article, ArticleFaq, ArticleSection, DiscoveredNewsItem } from "./types";
 import { clearThumbnail } from "./media";
 import {
   clampText,
@@ -24,11 +26,31 @@ type DeskDraft = {
   category: string;
 };
 
-function sourceName(item: BraveNewsResult) {
-  return item.profile?.name || item.meta_url?.hostname || hostnameFromUrl(item.url);
+function sourceName(item: DiscoveredNewsItem) {
+  return item.sourceName || hostnameFromUrl(item.url);
 }
 
-function fallbackDraft(item: BraveNewsResult, category: string): DeskDraft {
+const CATEGORY_RULES: [string, string[]][] = [
+  ["sports", ["nfl", "nba", "mlb", "soccer", "football", "tennis", "olympics", "match"]],
+  ["politics", ["election", "president", "congress", "senate", "white house", "governor", "vote"]],
+  ["business", ["stock", "market", "economy", "fed", "inflation", "shares", "earnings"]],
+  ["technology", ["apple", "google", "microsoft", "app", "chip", "software", "cyber"]],
+  ["science", ["nasa", "space", "study", "researchers", "scientists"]],
+  ["health", ["hospital", "vaccine", "cdc", "outbreak", "doctor", "medical"]],
+  ["entertainment", ["movie", "oscar", "netflix", "celebrity", "album", "actor"]],
+  ["climate", ["climate", "hurricane", "wildfire", "flood", "emissions"]],
+];
+
+export function inferCategoryFallback(item: DiscoveredNewsItem) {
+  if (item.categoryHint && isCategorySlug(item.categoryHint)) return item.categoryHint;
+  const text = `${item.title} ${item.description || ""}`.toLowerCase();
+  for (const [slug, words] of CATEGORY_RULES) {
+    if (words.some((word) => text.includes(word))) return slug;
+  }
+  return "world";
+}
+
+function fallbackDraft(item: DiscoveredNewsItem, category: string): DeskDraft {
   const title = clampText(item.title.replace(/\s+\|\s+.+$/, ""), 70);
   const snippets = [item.description, ...(item.extra_snippets || [])]
     .filter(Boolean)
@@ -100,7 +122,7 @@ function extractJson(raw: string) {
   return (fenced?.[1] || raw).trim();
 }
 
-async function completeMistral(prompt: string) {
+async function completeMistral(prompt: string, temperature = 0.3, system?: string) {
   const apiKey = process.env.MISTRAL_API_KEY;
   if (!apiKey) return null;
 
@@ -113,12 +135,13 @@ async function completeMistral(prompt: string) {
     },
     body: JSON.stringify({
       model,
-      temperature: 0.3,
+      temperature,
       response_format: { type: "json_object" },
       messages: [
         {
           role: "system",
           content:
+            system ||
             "You are a YuToday staff editor. Write original news briefings for readers and search. Never copy a source article verbatim. Never mention artificial intelligence, language models, automation, or how the newsroom is staffed. Return only valid JSON.",
         },
         { role: "user", content: prompt },
@@ -173,14 +196,149 @@ function parseDraft(raw: string, fallback: DeskDraft): DeskDraft {
   }
 }
 
+export async function classifyNewsItems(items: DiscoveredNewsItem[]) {
+  const fallback = items.map((item) => inferCategoryFallback(item));
+  if (!items.length) return fallback;
+
+  const lines = items
+    .map((item, index) => `${index}. ${item.title} — ${(item.description || "").slice(0, 160)}`)
+    .join("\n");
+
+  try {
+    const raw = await completeMistral(
+      `Classify each numbered headline into one category slug.
+Allowed: ${CATEGORIES.map((entry) => entry.slug).join(", ")}
+Headlines:
+${lines}
+Return JSON: {"items":[{"index":0,"category":"world"}]}`,
+      0.1,
+      "You classify news headlines. Return only valid JSON. Never mention AI.",
+    );
+    if (!raw) return fallback;
+    const parsed = JSON.parse(extractJson(raw)) as {
+      items?: { index?: number; category?: string }[];
+    };
+    return items.map((item, index) => {
+      const hit = parsed.items?.find((entry) => entry.index === index);
+      if (hit?.category && isCategorySlug(hit.category)) return hit.category;
+      return fallback[index] || inferCategoryFallback(item);
+    });
+  } catch {
+    return fallback;
+  }
+}
+
+export async function clusterNewsItems(items: DiscoveredNewsItem[]) {
+  if (items.length <= 1) return items;
+
+  const grouped: DiscoveredNewsItem[][] = [];
+  for (const item of items) {
+    const bucket = grouped.find((cluster) =>
+      cluster.some(
+        (other) =>
+          other.url === item.url || isNearDuplicateTitle(other.title, item.title),
+      ),
+    );
+    if (bucket) bucket.push(item);
+    else grouped.push([item]);
+  }
+
+  let clusters = grouped;
+  if (grouped.length > 3 && grouped.length <= 24) {
+    try {
+      const lines = items
+        .map((item, index) => `${index}. ${item.title} (${item.sourceName || ""})`)
+        .join("\n");
+      const raw = await completeMistral(
+        `Group numbered headlines that are the same news event. Different events stay separate.
+Headlines:
+${lines}
+Return JSON: {"groups":[[0,4],[1],[2,3]]}`,
+        0.1,
+        "You cluster duplicate news headlines. Return only valid JSON.",
+      );
+      if (raw) {
+        const parsed = JSON.parse(extractJson(raw)) as { groups?: number[][] };
+        if (Array.isArray(parsed.groups) && parsed.groups.length) {
+          const used = new Set<number>();
+          const next: DiscoveredNewsItem[][] = [];
+          for (const group of parsed.groups) {
+            const cluster = group
+              .filter((index) => items[index] && !used.has(index))
+              .map((index) => {
+                used.add(index);
+                return items[index];
+              });
+            if (cluster.length) next.push(cluster);
+          }
+          items.forEach((item, index) => {
+            if (!used.has(index)) next.push([item]);
+          });
+          clusters = next;
+        }
+      }
+    } catch {
+      clusters = grouped;
+    }
+  }
+
+  return clusters.map((cluster) => {
+    const lead = pickClusterLead(cluster);
+    const image = cluster.find((item) => item.thumbnail?.src || item.thumbnail?.original);
+    const realUrl = cluster.find((item) => item.url && !/news\.google\.com/i.test(item.url));
+    const snippets = cluster
+      .map((item) => item.description)
+      .filter(Boolean)
+      .slice(0, 5) as string[];
+    return {
+      ...lead,
+      url: realUrl?.url || lead.url,
+      sourceName: realUrl?.sourceName || lead.sourceName,
+      thumbnail: image?.thumbnail || lead.thumbnail,
+      extra_snippets: [...new Set([...(lead.extra_snippets || []), ...snippets])].slice(0, 6),
+    };
+  });
+}
+
+export async function extractFacts(item: DiscoveredNewsItem) {
+  const snippets = [item.description, ...(item.extra_snippets || [])].filter(Boolean).join("\n");
+  try {
+    const raw = await completeMistral(
+      `Extract only confirmed facts from this news item. No invented details.
+Headline: ${item.title}
+Outlet: ${sourceName(item)}
+Text:
+${snippets || "(headline only)"}
+Return JSON: {"facts":["..."],"who":"","what":"","when":"","where":""}`,
+      0.1,
+      "You extract verified news facts. If unknown, say unconfirmed. Return only valid JSON.",
+    );
+    if (!raw) return item.facts || [];
+    const parsed = JSON.parse(extractJson(raw)) as {
+      facts?: string[];
+      who?: string;
+      what?: string;
+      when?: string;
+      where?: string;
+    };
+    const structured = [parsed.who, parsed.what, parsed.when, parsed.where]
+      .map((value) => value?.trim())
+      .filter(Boolean) as string[];
+    return [...new Set([...(parsed.facts || []), ...structured])].slice(0, 10);
+  } catch {
+    return item.facts || [];
+  }
+}
+
 export async function writeArticleFromNews(
-  item: BraveNewsResult,
+  item: DiscoveredNewsItem,
   category: string,
   region = "united-states",
 ): Promise<Omit<Article, "id" | "views">> {
   const fallback = fallbackDraft(item, category);
   const outlet = sourceName(item);
-  const snippets = [item.description, ...(item.extra_snippets || [])]
+  const facts = item.facts?.length ? item.facts : await extractFacts(item);
+  const snippets = [item.description, ...(item.extra_snippets || []), ...facts]
     .filter(Boolean)
     .map((snippet, index) => `${index + 1}. ${snippet}`)
     .join("\n");
@@ -190,8 +348,9 @@ export async function writeArticleFromNews(
 Source outlet: ${outlet}
 Source URL: ${item.url}
 Headline: ${item.title}
-Age: ${item.age || "unknown"}
-Published: ${item.page_age || "unknown"}
+Published: ${item.publishedAt || item.page_age || item.age || "unknown"}
+Confirmed facts:
+${facts.join("\n") || "(none extracted)"}
 Snippets:
 ${snippets || "(no extra snippets)"}
 

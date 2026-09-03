@@ -7,10 +7,11 @@ async function tick() {
   if (running) return;
   running = true;
   try {
-    const result = await ingestNews({ limitPerCategory: 4 });
+    const result = await ingestNews({ maxPublish: Number(process.env.INGEST_MAX || 80) });
     console.log(
-      `[newsroom] fetched=${result.fetched} published=${result.published} skipped=${result.skipped}`,
+      `[newsroom] fetched=${result.fetched} published=${result.published} skipped=${result.skipped} google=${result.discovery.googleNews} rss=${result.discovery.publisherRss} gdelt=${result.discovery.gdelt}`,
     );
+    if (result.notes.length) console.log("[newsroom]", result.notes.join(" | "));
     if (result.errors.length) console.error("[newsroom]", result.errors.join(" | "));
   } catch (error) {
     console.error("[newsroom] ingest failed", error);

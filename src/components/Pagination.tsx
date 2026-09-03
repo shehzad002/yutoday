@@ -66,7 +66,7 @@ export function Pagination({
               aria-current={item === page ? "page" : undefined}
               className={`grid h-10 min-w-10 place-items-center rounded-lg px-2 text-sm font-medium outline-none transition-colors focus-visible:ring-2 focus-visible:ring-yn-link/40 ${
                 item === page
-                  ? "bg-yn-btn-solid text-yn-btn-solid-text"
+                  ? "btn-light"
                   : "text-yn-muted hover:bg-yn-hover hover:text-yn-text"
               }`}
             >

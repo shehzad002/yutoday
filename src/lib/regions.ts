@@ -51,7 +51,22 @@ export const REGIONS: Region[] = [
   },
 ];
 
-/** Extra Brave country targets mapped into the desks above. Only ISO codes Brave accepts. */
+export function regionFromCountry(country: string) {
+  const code = country.toUpperCase();
+  if (code === "US") return "united-states";
+  if (code === "CA") return "canada";
+  if (["GB", "DE", "FR", "IE", "IT", "ES", "NL", "BE", "CH", "AT", "PL", "SE", "NO", "DK"].includes(code)) {
+    return "europe";
+  }
+  if (["JP", "IN", "KR", "ID", "HK", "SG", "CN", "TW", "PH", "MY", "TH", "VN", "PK", "BD"].includes(code)) {
+    return "asia";
+  }
+  if (["AU", "NZ"].includes(code)) return "australia";
+  if (["ZA", "NG", "KE", "GH", "EG", "ET", "MA", "TZ", "UG"].includes(code)) return "africa";
+  return inferRegion(country);
+}
+
+/** Extra country desks rotated through Google News / GDELT. */
 export const REGION_EXTRA: { country: string; query: string; region: string }[] = [
   { country: "DE", query: "breaking news", region: "europe" },
   { country: "FR", query: "breaking news", region: "europe" },

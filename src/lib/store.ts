@@ -2,6 +2,7 @@ import { get, list, put } from "@vercel/blob";
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from "fs";
 import path from "path";
 import { collapseNearDuplicates, canonicalizeUrl, isNearDuplicateStory } from "./dedupe";
+import { clearThumbnail } from "./media";
 import { inferRegion } from "./regions";
 import { rankSearch } from "./search";
 import type { Article } from "./types";
@@ -50,6 +51,24 @@ function ensureDirs() {
 
 function blobEnabled() {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+}
+
+function blobReadEnabled() {
+  return Boolean(process.env.VERCEL) && blobEnabled();
+}
+
+async function withTimeout<T>(work: Promise<T>, ms: number) {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([
+      work,
+      new Promise<T>((_, reject) => {
+        timer = setTimeout(() => reject(new Error("blob timeout")), ms);
+      }),
+    ]);
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
 }
 
 function blobPathname(slug: string) {
@@ -173,9 +192,12 @@ async function persistCatalog(entries: CatalogEntry[], opts?: { allowShrink?: bo
     console.warn("[articles] skip persisting empty catalog");
     return;
   }
-  if (!opts?.allowShrink) {
+  if (!opts?.allowShrink && blobReadEnabled()) {
     try {
-      const existing = await get(CATALOG_BLOB, { access: "private", useCache: false });
+      const existing = await withTimeout(
+        get(CATALOG_BLOB, { access: "private", useCache: false }),
+        2500,
+      );
       if (existing?.statusCode === 200) {
         const prior = JSON.parse(await streamToText(existing.stream)) as CatalogEntry[];
         if (Array.isArray(prior) && prior.length > entries.length + 5) {
@@ -248,6 +270,13 @@ async function rebuildCatalogFromBlob() {
 }
 
 async function loadCatalog(force = false) {
+  if (!blobReadEnabled()) {
+    if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
+    catalogCache = buildCatalogFromDisk();
+    catalogLoadedAt = Date.now();
+    return;
+  }
+
   if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
   if (catalogLock) {
     await catalogLock;
@@ -255,44 +284,32 @@ async function loadCatalog(force = false) {
   }
 
   catalogLock = (async () => {
-    if (blobEnabled()) {
-      try {
-        const result = await get(CATALOG_BLOB, {
+    try {
+      const result = await withTimeout(
+        get(CATALOG_BLOB, {
           access: "private",
-          // Always bypass CDN cache — an empty/stale catalog must not stick.
           useCache: false,
-        });
-        if (result?.statusCode === 200) {
-          const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
-          if (Array.isArray(parsed) && parsed.length) {
-            catalogCache = parsed.sort(
-              (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
-            );
-            catalogLoadedAt = Date.now();
-            return;
-          }
+        }),
+        2500,
+      );
+      if (result?.statusCode === 200) {
+        const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
+        if (Array.isArray(parsed) && parsed.length) {
+          catalogCache = parsed.sort(
+            (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
+          );
+          catalogLoadedAt = Date.now();
+          return;
         }
-      } catch (error) {
-        console.error("[articles] catalog load failed", error);
       }
-
-      // On Vercel, article JSON lives in Blob — rebuild index instead of
-      // trusting an empty deploy disk (and never overwrite Blob with []).
-      try {
-        await rebuildCatalogFromBlob();
-        if (catalogCache?.length) return;
-      } catch (error) {
-        console.error("[articles] catalog rebuild failed", error);
-      }
+    } catch (error) {
+      console.error("[articles] catalog load failed", error);
     }
 
     const disk = buildCatalogFromDisk();
     if (disk.length) {
       catalogCache = disk;
       catalogLoadedAt = Date.now();
-      if (blobEnabled()) {
-        void persistCatalog(catalogCache).catch(() => undefined);
-      }
       return;
     }
 
@@ -336,22 +353,53 @@ export function listArticles(): Article[] {
   return entries.map(catalogToArticle);
 }
 
+function thumbnailKey(url: string) {
+  const clean = clearThumbnail(url);
+  if (!clean) return "";
+  try {
+    const parsed = new URL(clean);
+    return `${parsed.hostname}${parsed.pathname}`.replace(/=s0-w\d+.*$/i, "");
+  } catch {
+    return clean;
+  }
+}
+
+function dropRepeatedThumbs(articles: Article[]) {
+  const counts = new Map<string, number>();
+  for (const article of articles) {
+    const key = thumbnailKey(article.thumbnail);
+    if (!key) continue;
+    counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  return articles.map((article) => {
+    const key = thumbnailKey(article.thumbnail);
+    if (key && (counts.get(key) || 0) >= 3) {
+      return { ...article, thumbnail: "" };
+    }
+    return article;
+  });
+}
+
 export function listPublicArticles(): Article[] {
-  return collapseNearDuplicates(listArticles());
+  return dropRepeatedThumbs(collapseNearDuplicates(listArticles()));
 }
 
 export function listLatestArticles(maxHours = 36): Article[] {
   const cutoff = Date.now() - maxHours * 3_600_000;
   // Newest-first already; collapse only a small window so pages stay fast.
-  const latest = collapseNearDuplicates(
-    listArticles()
-      .filter((article) => {
-        const stamp = new Date(postedAt(article)).getTime();
-        return Number.isFinite(stamp) && stamp >= cutoff;
-      })
-      .slice(0, 80),
+  const latest = dropRepeatedThumbs(
+    collapseNearDuplicates(
+      listArticles()
+        .filter((article) => {
+          const stamp = new Date(postedAt(article)).getTime();
+          return Number.isFinite(stamp) && stamp >= cutoff;
+        })
+        .slice(0, 80),
+    ),
   );
-  return latest.length ? latest : collapseNearDuplicates(listArticles().slice(0, 40));
+  return latest.length
+    ? latest
+    : dropRepeatedThumbs(collapseNearDuplicates(listArticles().slice(0, 40)));
 }
 
 export async function getArticle(slug: string): Promise<Article | undefined> {
@@ -527,6 +575,35 @@ export async function saveArticle(
     console.error("[articles] blob put failed", full.slug, error);
   }
   return full;
+}
+
+export async function updateArticle(slug: string, patch: Partial<Article>) {
+  const current =
+    fullArticleCache.get(slug) ||
+    readArticleFile(path.join(LIVE_ARTICLES, `${slug}.json`)) ||
+    readArticleFile(path.join(BUNDLE_ARTICLES, `${slug}.json`));
+  if (!current) return undefined;
+  const next: Article = {
+    ...current,
+    ...patch,
+    slug: current.slug,
+    id: current.id,
+    views: current.views,
+    updatedAt: new Date().toISOString(),
+  };
+  writeJsonAtomic(path.join(LIVE_ARTICLES, `${next.slug}.json`), next);
+  fullArticleCache.set(next.slug, next);
+  const entry = articleToCatalog(next);
+  const currentCatalog = catalogCache || buildCatalogFromDisk();
+  catalogCache = currentCatalog.map((item) => (item.slug === next.slug ? entry : item));
+  catalogLoadedAt = Date.now();
+  try {
+    await persistArticleBlob(next);
+    await persistCatalog(catalogCache);
+  } catch (error) {
+    console.error("[articles] blob update failed", next.slug, error);
+  }
+  return next;
 }
 
 export function incrementViews(slug: string) {

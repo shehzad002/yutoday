@@ -50,16 +50,19 @@ export function Header({
             </svg>
           </Link>
 
-          <span className="hidden items-center gap-1.5 rounded-full border border-yn-live-border bg-yn-live-bg px-3 py-1.5 text-[11px] font-bold tracking-[0.08em] text-yn-live-text sm:inline-flex">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-yn-red opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-yn-red" />
+          <div className="flex h-9 items-center gap-0.5 rounded-lg border border-yn-line bg-yn-bg px-0.5 shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
+            <span
+              className="hidden items-center gap-1.5 px-2.5 text-[11px] font-semibold uppercase tracking-[0.06em] text-yn-text sm:inline-flex"
+              title="Live coverage"
+            >
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-yn-red" aria-hidden />
+              Live
             </span>
-            LIVE
-          </span>
-
-          <RegionMenu />
-          <ThemeToggle />
+            <span className="hidden h-4 w-px bg-yn-line sm:block" aria-hidden />
+            <RegionMenu />
+            <span className="h-4 w-px bg-yn-line" aria-hidden />
+            <ThemeToggle />
+          </div>
         </div>
       </div>
     </header>

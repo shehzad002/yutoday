@@ -12,38 +12,22 @@ export function FeaturedHero({ article }: { article: FeedArticle }) {
   return (
     <section className="grid min-w-0 gap-4 sm:gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(260px,1fr)] lg:items-center">
       <Link href={`/news/${article.slug}`} className="group block min-w-0">
-        <Thumb
-          article={article}
-          large
-          plainCover
-          className="aspect-video rounded-xl sm:rounded-2xl"
-        />
+        <Thumb article={article} className="aspect-video rounded-xl sm:rounded-2xl" />
       </Link>
       <div className="flex min-w-0 flex-col justify-center">
         <p className="mb-2 text-xs font-bold tracking-[0.16em] text-yn-red">LATEST</p>
         <h1 className="article-title text-xl font-bold leading-tight sm:text-2xl lg:text-3xl">
           <Link href={`/news/${article.slug}`}>{article.title}</Link>
         </h1>
-        <p className="mt-2 text-xs text-yn-muted sm:mt-3 sm:text-sm">
-          {region?.label || "World"} · {category?.label} · {formatTimeAgo(postedAt(article))}
+        <p className="mt-2 text-xs sm:mt-3 sm:text-sm">
+          <span className="text-yn-muted">
+            {region?.label || "World"} · {category?.label}
+          </span>
+          <span className="font-semibold text-yn-text"> · {formatTimeAgo(postedAt(article))}</span>
         </p>
         <p className="article-lead mt-3 line-clamp-3 max-w-xl text-sm leading-6 text-yn-muted sm:mt-4 md:text-base">
           {article.excerpt}
         </p>
-        <div className="mt-4 flex flex-wrap gap-2 sm:mt-5">
-          <Link
-            href={`/news/${article.slug}`}
-            className="btn-light inline-flex min-h-11 items-center rounded-full px-5 py-2 text-sm font-semibold"
-          >
-            Watch
-          </Link>
-          <Link
-            href={`/category/${article.category}`}
-            className="inline-flex min-h-11 items-center rounded-full bg-yn-chip px-5 py-2 text-sm font-semibold hover:bg-yn-hover"
-          >
-            More {category?.label}
-          </Link>
-        </div>
       </div>
     </section>
   );

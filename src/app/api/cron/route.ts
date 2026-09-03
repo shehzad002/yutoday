@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
 
   after(async () => {
     try {
-      const result = await ingestNews({ limitPerCategory: 1 });
+      const result = await ingestNews({ maxPublish: Number(process.env.INGEST_MAX || 40) });
       revalidateSeo(result.slugs);
       console.log(
         `[cron] published=${result.published} skipped=${result.skipped} fetched=${result.fetched}`,

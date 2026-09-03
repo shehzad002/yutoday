@@ -23,28 +23,21 @@ export function ArticleBody({
         <h1 className="article-title mt-4 text-xl font-bold leading-tight sm:text-2xl md:text-3xl">
           {article.title}
         </h1>
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex min-w-0 items-center gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-yn-red text-sm font-bold">
-              {(category?.label || "YN").slice(0, 2).toUpperCase()}
-            </span>
-            <div className="min-w-0">
-              <Link href={`/category/${article.category}`} className="font-semibold hover:underline">
-                {category?.label} Desk
-              </Link>
-              <p className="text-xs text-yn-muted">Published by YuToday Staff</p>
-            </div>
+        <div className="mt-3 flex min-w-0 items-center gap-3">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-yn-red text-sm font-bold">
+            {(category?.label || "YN").slice(0, 2).toUpperCase()}
+          </span>
+          <div className="min-w-0">
+            <Link href={`/category/${article.category}`} className="font-semibold hover:underline">
+              {category?.label} Desk
+            </Link>
+            <p className="text-xs text-yn-muted">Published by YuToday Staff</p>
           </div>
-          <Link
-            href={`/category/${article.category}`}
-            className="inline-flex min-h-11 items-center rounded-full bg-yn-chip px-4 py-2 text-sm font-semibold hover:bg-yn-hover"
-          >
-            Subscribe
-          </Link>
         </div>
-        <p className="mt-3 text-sm text-yn-muted">
-          {formatTimeAgo(postedAt(article))} · {formatReadDuration(feed.readTimeMinutes)} read
-          <span className="mt-1 block text-xs text-yn-muted md:mt-0 md:inline md:before:content-['·_']">
+        <p className="mt-3 text-sm">
+          <span className="font-semibold text-yn-text">{formatTimeAgo(postedAt(article))}</span>
+          <span className="text-yn-muted"> · {formatReadDuration(feed.readTimeMinutes)} read</span>
+          <span className="mt-1 block text-xs font-medium text-yn-text md:mt-0 md:inline md:before:content-['·_']">
             {formatDate(postedAt(article))}
           </span>
         </p>
