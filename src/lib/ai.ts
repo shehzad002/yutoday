@@ -57,8 +57,8 @@ function fallbackDraft(item: DiscoveredNewsItem, category: string): DeskDraft {
     .join(" ");
   const outlet = sourceName(item);
   const lead = item.description
-    ? `${item.description} This YuToday briefing is based on reporting first published by ${outlet}.`
-    : `${title} is developing. YuToday is tracking the publicly reported facts and will update this briefing as more detail is confirmed.`;
+    ? `${clampText(item.description, 240)} ${outlet} first reported the story. This YuToday briefing gathers the confirmed facts, what changed, and what to watch next.`
+    : `${title}: details are still coming in. This YuToday briefing covers the confirmed facts from ${outlet} and will be updated as more is verified.`;
 
   const context =
     snippets ||
@@ -133,7 +133,7 @@ async function completeMistral(prompt: string, temperature = 0.3, system?: strin
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
-    signal: AbortSignal.timeout(20_000),
+    signal: AbortSignal.timeout(process.env.VERCEL ? 12_000 : 20_000),
     body: JSON.stringify({
       model,
       temperature,
@@ -384,13 +384,32 @@ Rules:
 
   let draft = fallback;
 
-  if (!process.env.VERCEL) {
-    try {
-      const raw = await completeMistral(prompt);
-      if (raw) draft = parseDraft(raw, fallback);
-    } catch (error) {
-      console.error("Desk rewrite failed, using fallback compiler:", error);
-    }
+  try {
+    const raw = await completeMistral(
+      process.env.VERCEL
+        ? `Write an original ${category} news briefing. Do not copy the source.
+
+Outlet: ${outlet}
+URL: ${item.url}
+Headline: ${item.title}
+Facts:
+${facts.join("\n") || snippets || "(headline only)"}
+
+Return JSON:
+title (50-70 chars, unique, not a paste of the source headline),
+seoTitle (50-60 chars, include Latest or Update),
+metaDescription (145-160 chars),
+slug, excerpt, lead (who/what/when/where/why),
+sections: 4 objects {heading, body} 80-140 words each,
+keyTakeaways: 4, faq: 4 {question, answer}, whatNext,
+tags: 5, keywords: 5, category: one of ${CATEGORIES.map((entry) => entry.slug).join(", ")}
+
+Original wording. Credit ${outlet} once. No invented quotes or numbers.`
+        : prompt,
+    );
+    if (raw) draft = parseDraft(raw, fallback);
+  } catch (error) {
+    console.error("Desk rewrite failed, using fallback compiler:", error);
   }
 
   const bodyText = [

@@ -7,7 +7,20 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: ["/", "/latest", "/img/", "/icon", "/apple-icon", "/opengraph-image", "/publisher-logo"],
+        allow: [
+          "/",
+          "/latest",
+          "/news/",
+          "/category/",
+          "/region/",
+          "/img/",
+          "/icon",
+          "/apple-icon",
+          "/opengraph-image",
+          "/publisher-logo",
+          "/news-sitemap.xml",
+          "/feed.xml",
+        ],
         disallow: ["/api/", "/search"],
       },
       {
@@ -15,12 +28,16 @@ export default function robots(): MetadataRoute.Robots {
         allow: [
           "/",
           "/latest",
+          "/news/",
+          "/category/",
+          "/region/",
           "/img/",
           "/icon",
           "/apple-icon",
           "/opengraph-image",
           "/publisher-logo",
-          "/news/",
+          "/news-sitemap.xml",
+          "/feed.xml",
         ],
         disallow: ["/api/", "/search"],
       },
@@ -30,13 +47,9 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: "Googlebot-News",
-        allow: ["/", "/news/", "/news-sitemap.xml", "/img/"],
+        allow: ["/", "/news/", "/latest", "/news-sitemap.xml", "/img/"],
       },
     ],
-    sitemap: [
-      `${site}/sitemap.xml`,
-      `${site}/news-sitemap.xml`,
-      `${site}/image-sitemap.xml`,
-    ],
+    sitemap: [`${site}/sitemap.xml`, `${site}/news-sitemap.xml`, `${site}/image-sitemap.xml`],
   };
 }

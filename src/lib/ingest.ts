@@ -1,6 +1,7 @@
 import { classifyNewsItems, clusterNewsItems, extractFacts, writeArticleFromNews } from "./ai";
 import { discoverStories } from "./discovery";
 import { isFreshEnough, newsTimestamp } from "./news";
+import { notifySearchEngines } from "./notify-index";
 import { inferRegion, regionFromCountry } from "./regions";
 import {
   articleExistsBySource,
@@ -104,6 +105,7 @@ async function publishItems(
       seen.push({ title: saved.title, sourceUrl: saved.sourceUrl, slug: saved.slug });
       result.published += 1;
       result.slugs.push(saved.slug);
+      void notifySearchEngines([saved.slug]);
     } catch (error) {
       result.errors.push(error instanceof Error ? error.message : "Could not save story");
     }

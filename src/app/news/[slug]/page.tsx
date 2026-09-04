@@ -41,6 +41,12 @@ export async function generateMetadata({
     creator: SITE_STAFF,
     publisher: SITE_NAME,
     alternates: { canonical: articleUrl(article) },
+    other: {
+      news_keywords: article.keywords.slice(0, 8).join(", ") || article.tags.slice(0, 8).join(", "),
+      "parsely-title": article.title,
+      "parsely-section": article.category,
+      "parsely-pub-date": postedAt(article),
+    },
     openGraph: {
       type: "article",
       siteName: SITE_NAME,
