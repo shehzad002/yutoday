@@ -1,7 +1,7 @@
 import { CATEGORIES } from "@/lib/categories";
 import { REGIONS } from "@/lib/regions";
 import { getSiteUrl } from "@/lib/site";
-import { ensureArticles, listPublicArticles } from "@/lib/store";
+import { ensureArticles, listSearchableArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
 import type { MetadataRoute } from "next";
 
@@ -19,7 +19,7 @@ function articlePriority(published: string) {
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await ensureArticles();
   const site = getSiteUrl();
-  const articles = [...listPublicArticles()].sort(
+  const articles = [...listSearchableArticles()].sort(
     (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
   );
   const now = new Date();

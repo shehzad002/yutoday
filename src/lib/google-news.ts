@@ -1,5 +1,6 @@
 import { CATEGORIES } from "./categories";
 import { REGION_EXTRA, REGIONS } from "./regions";
+import { mergeDiscovered } from "./news";
 import { fetchRssItems, mapLimit } from "./rss";
 import type { DiscoveredNewsItem } from "./types";
 
@@ -38,13 +39,28 @@ export function googleNewsTopicUrl(topic: string, country: string) {
   return googleRss(`/headlines/section/topic/${topic}`, country);
 }
 
-export function googleNewsSearchUrl(query: string, country: string) {
+export function googleNewsSearchUrl(query: string, country: string, window = "1d") {
   const url = new URL("https://news.google.com/rss/search");
-  url.searchParams.set("q", `${query} when:1d`);
+  url.searchParams.set("q", window ? `${query} when:${window}` : query);
   url.searchParams.set("hl", `en-${country}`);
   url.searchParams.set("gl", country);
   url.searchParams.set("ceid", ceid(country));
   return url.toString();
+}
+
+export async function discoverQueryNews(query: string) {
+  const jobs = [
+    { url: googleNewsSearchUrl(query, "US", ""), country: "US" },
+    { url: googleNewsSearchUrl(query, "GB", ""), country: "GB" },
+  ];
+  const batches = await mapLimit(jobs, 2, async (job) => {
+    try {
+      return toDiscovered(await fetchRssItems(job.url, "Google News"), job.country);
+    } catch {
+      return [] as DiscoveredNewsItem[];
+    }
+  });
+  return mergeDiscovered(batches);
 }
 
 function toDiscovered(

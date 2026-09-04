@@ -1,4 +1,4 @@
-import { ensureArticles, listPublicArticles } from "@/lib/store";
+import { ensureArticles, listSearchableArticles } from "@/lib/store";
 import { suggestSearch } from "@/lib/search";
 import { NextRequest, NextResponse } from "next/server";
 
@@ -11,7 +11,7 @@ export async function GET(request: NextRequest) {
   }
 
   await ensureArticles();
-  const suggestions = suggestSearch(listPublicArticles(), q, 8);
+  const suggestions = suggestSearch(listSearchableArticles(), q, 8);
   return NextResponse.json(suggestions, {
     headers: {
       "Cache-Control": "public, s-maxage=30, stale-while-revalidate=120",

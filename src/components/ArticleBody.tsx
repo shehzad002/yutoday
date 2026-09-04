@@ -56,7 +56,9 @@ export function ArticleBody({
           {article.title}
         </h1>
         <p className="mt-2 text-sm font-semibold text-yn-muted">
-          Latest {category?.label?.toLowerCase() || "news"} briefing
+          {article.onDemand
+            ? "Archive briefing · found via search"
+            : `Latest ${category?.label?.toLowerCase() || "news"} briefing`}
         </p>
         <div className="mt-3 flex min-w-0 items-center gap-3">
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-yn-red text-sm font-bold">

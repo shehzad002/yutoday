@@ -40,7 +40,8 @@ type CatalogEntry = {
   publishedAt: string;
   updatedAt: string;
   readTimeMinutes: number;
-  views: number;
+    views: number;
+    onDemand?: boolean;
 };
 
 let catalogCache: CatalogEntry[] | null = null;
@@ -120,6 +121,7 @@ function articleToCatalog(article: Article): CatalogEntry {
     readTimeMinutes:
       article.readTimeMinutes || estimateReadMinutes(articlePlainText(article)),
     views: article.views || 0,
+    onDemand: Boolean(article.onDemand),
   };
 }
 
@@ -148,6 +150,7 @@ function catalogToArticle(entry: CatalogEntry): Article {
     updatedAt: entry.updatedAt || entry.publishedAt,
     readTimeMinutes: entry.readTimeMinutes || 1,
     views: entry.views || 0,
+    onDemand: Boolean(entry.onDemand),
     writtenBy: "desk",
   };
 }
@@ -390,7 +393,17 @@ function dropRepeatedThumbs(articles: Article[]) {
   });
 }
 
+function liveArticles() {
+  return listArticles().filter((article) => !article.onDemand);
+}
+
+/** Homepage, latest, feeds — excludes on-demand archive lookups. */
 export function listPublicArticles(): Article[] {
+  return dropRepeatedThumbs(collapseNearDuplicates(liveArticles()));
+}
+
+/** Search and article lookup — includes on-demand archive briefings. */
+export function listSearchableArticles(): Article[] {
   return dropRepeatedThumbs(collapseNearDuplicates(listArticles()));
 }
 
@@ -399,7 +412,7 @@ export function listLatestArticles(maxHours = 36): Article[] {
   // Newest-first already; collapse only a small window so pages stay fast.
   const latest = dropRepeatedThumbs(
     collapseNearDuplicates(
-      listArticles()
+      liveArticles()
         .filter((article) => {
           const stamp = new Date(postedAt(article)).getTime();
           return Number.isFinite(stamp) && stamp >= cutoff;
@@ -409,7 +422,7 @@ export function listLatestArticles(maxHours = 36): Article[] {
   );
   return latest.length
     ? latest
-    : dropRepeatedThumbs(collapseNearDuplicates(listArticles().slice(0, 40)));
+    : dropRepeatedThumbs(collapseNearDuplicates(liveArticles().slice(0, 40)));
 }
 
 export async function getArticle(slug: string): Promise<Article | undefined> {
@@ -451,13 +464,13 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
 
 export function getArticlesByCategory(slug: string) {
   return collapseNearDuplicates(
-    listArticles().filter((article) => article.category === slug),
+    liveArticles().filter((article) => article.category === slug),
   );
 }
 
 export function getArticlesByRegion(slug: string) {
   return collapseNearDuplicates(
-    listArticles().filter((article) => article.region === slug),
+    liveArticles().filter((article) => article.region === slug),
   );
 }
 
@@ -479,16 +492,16 @@ export function toFeedArticle(article: Article) {
 
 export function getArticlesByTag(tag: string) {
   return collapseNearDuplicates(
-    listArticles().filter((article) => article.tags.includes(tag)),
+    liveArticles().filter((article) => article.tags.includes(tag)),
   );
 }
 
 export function searchArticles(query: string) {
-  return rankSearch(listPublicArticles(), query).matches;
+  return rankSearch(listSearchableArticles(), query).matches;
 }
 
 export function searchNews(query: string) {
-  return rankSearch(listPublicArticles(), query);
+  return rankSearch(listSearchableArticles(), query);
 }
 
 export function getTrending(limit = 12) {

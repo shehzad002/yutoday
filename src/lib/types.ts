@@ -40,6 +40,7 @@ export type Article = {
   readTimeMinutes: number;
   views: number;
   isDemo?: boolean;
+  onDemand?: boolean;
   writtenBy: "ai" | "desk";
 };
 
