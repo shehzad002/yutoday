@@ -5,6 +5,7 @@ import type { Article, ArticleFaq, ArticleSection, DiscoveredNewsItem } from "./
 import { clearThumbnail } from "./media";
 import {
   clampText,
+  cleanNewsText,
   estimateReadMinutes,
   hostnameFromUrl,
   slugify,
@@ -425,12 +426,18 @@ Original wording. Credit ${outlet} once. No invented quotes or numbers.`
     title: draft.title,
     seoTitle: draft.seoTitle,
     metaDescription: draft.metaDescription,
-    excerpt: draft.excerpt,
-    lead: draft.lead,
-    sections: draft.sections,
-    keyTakeaways: draft.keyTakeaways,
-    faq: draft.faq,
-    whatNext: draft.whatNext,
+    excerpt: cleanNewsText(draft.excerpt),
+    lead: cleanNewsText(draft.lead),
+    sections: draft.sections.map((section) => ({
+      heading: cleanNewsText(section.heading),
+      body: cleanNewsText(section.body),
+    })),
+    keyTakeaways: draft.keyTakeaways.map((item) => cleanNewsText(item)).filter(Boolean),
+    faq: draft.faq.map((item) => ({
+      question: cleanNewsText(item.question),
+      answer: cleanNewsText(item.answer),
+    })),
+    whatNext: cleanNewsText(draft.whatNext),
     category: draft.category,
     region,
     tags: draft.tags.map((tag) => slugify(tag)).filter(Boolean),

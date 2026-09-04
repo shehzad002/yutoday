@@ -27,16 +27,17 @@ export default function OpenGraphImage() {
             style={{
               width: 72,
               height: 72,
-              background: "#ff0000",
-              borderRadius: 18,
+              background: "#c8102e",
+              borderRadius: 999,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               fontSize: 40,
               fontWeight: 800,
+              border: "3px solid #ffffff",
             }}
           >
-            ▶
+            Y
           </div>
           <div style={{ fontSize: 42, fontWeight: 800, letterSpacing: 1 }}>{SITE_NAME}</div>
         </div>

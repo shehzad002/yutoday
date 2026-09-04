@@ -42,16 +42,17 @@ export function OgCard({
           style={{
             width: 64,
             height: 64,
-            background: "#ff0000",
-            borderRadius: 16,
+            background: "#c8102e",
+            borderRadius: 999,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             fontSize: 34,
             fontWeight: 800,
+            border: "3px solid #ffffff",
           }}
         >
-          ▶
+          Y
         </div>
         <div style={{ fontSize: 34, fontWeight: 800 }}>YUTODAY</div>
       </div>

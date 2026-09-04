@@ -10,7 +10,7 @@ export async function GET() {
         style={{
           width: "100%",
           height: "100%",
-          background: "#0f0f0f",
+          background: "#111111",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -18,19 +18,30 @@ export async function GET() {
       >
         <div
           style={{
-            width: 360,
-            height: 360,
-            background: "#ff0000",
-            borderRadius: 80,
+            width: 380,
+            height: 380,
+            background: "#c8102e",
+            borderRadius: 999,
             display: "flex",
+            flexDirection: "column",
             alignItems: "center",
             justifyContent: "center",
             color: "white",
-            fontSize: 200,
+            fontSize: 210,
             fontWeight: 800,
+            border: "14px solid #ffffff",
           }}
         >
-          ▶
+          Y
+          <div
+            style={{
+              width: 160,
+              height: 16,
+              background: "#f4d35e",
+              borderRadius: 8,
+              marginTop: 8,
+            }}
+          />
         </div>
       </div>
     ),
@@ -38,7 +49,7 @@ export async function GET() {
       width: 512,
       height: 512,
       headers: {
-        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800",
+        "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
       },
     },
   );

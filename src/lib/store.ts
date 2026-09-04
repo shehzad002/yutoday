@@ -6,7 +6,7 @@ import { clearThumbnail } from "./media";
 import { inferRegion } from "./regions";
 import { rankSearch } from "./search";
 import type { Article } from "./types";
-import { articlePlainText, estimateReadMinutes, hashString, postedAt } from "./utils";
+import { articlePlainText, cleanNewsText, estimateReadMinutes, hashString, postedAt } from "./utils";
 
 const BUNDLE_ARTICLES = path.join(process.cwd(), "content", "articles");
 const LIVE_ARTICLES = process.env.VERCEL
@@ -105,8 +105,8 @@ function articleToCatalog(article: Article): CatalogEntry {
     title: article.title,
     seoTitle: article.seoTitle || article.title,
     metaDescription: article.metaDescription || article.excerpt,
-    excerpt: article.excerpt,
-    lead: article.lead || article.excerpt,
+    excerpt: cleanNewsText(article.excerpt),
+    lead: cleanNewsText(article.lead || article.excerpt),
     category: article.category,
     region:
       article.region ||
@@ -478,7 +478,7 @@ export function toFeedArticle(article: Article) {
   return {
     slug: article.slug,
     title: article.title,
-    excerpt: article.excerpt,
+    excerpt: cleanNewsText(article.excerpt),
     category: article.category,
     region: article.region,
     thumbnail: article.thumbnail,

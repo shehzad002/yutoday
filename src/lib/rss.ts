@@ -119,7 +119,12 @@ export function parseFeed(xml: string, fallbackName?: string): ParsedRssItem[] {
     items.push({
       title: title.replace(/\s+\|\s+.+$/, ""),
       url,
-      description: stripTags(descriptionHtml).slice(0, 600) || undefined,
+      description: stripTags(descriptionHtml)
+        .replace(/\b(read more|continue reading|click here)\s*[:\-–]?\s*https?:\/\/\S+/gi, "")
+        .replace(/https?:\/\/\S+/gi, "")
+        .replace(/\s{2,}/g, " ")
+        .trim()
+        .slice(0, 600) || undefined,
       publishedAt: publishedAt && !Number.isNaN(Date.parse(publishedAt))
         ? new Date(publishedAt).toISOString()
         : undefined,

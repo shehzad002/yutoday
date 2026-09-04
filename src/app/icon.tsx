@@ -11,17 +11,18 @@ export default function Icon() {
         style={{
           width: "100%",
           height: "100%",
-          background: "#ff0000",
+          background: "#c8102e",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          borderRadius: 10,
+          borderRadius: 999,
           color: "white",
-          fontSize: 28,
+          fontSize: 26,
           fontWeight: 800,
+          border: "2px solid #ffffff",
         }}
       >
-        ▶
+        Y
       </div>
     ),
     size,

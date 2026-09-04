@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getCategory } from "@/lib/categories";
 import { getRegion } from "@/lib/regions";
 import type { Article } from "@/lib/types";
-import { formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/utils";
+import { cleanNewsText, formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/utils";
 import { toFeedArticle } from "@/lib/store";
 import { RelatedCard } from "./RelatedCard";
 import { StoryPhoto, StoryVideoEmbed } from "./StoryMedia";
@@ -84,7 +84,7 @@ export function ArticleBody({
         </p>
 
         <div className="mt-5 rounded-2xl bg-yn-raised p-4 md:p-5">
-          <p className="article-lead text-[15px] leading-7 sm:text-base">{article.lead}</p>
+          <p className="article-lead text-[15px] leading-7 sm:text-base">{cleanNewsText(article.lead)}</p>
           {article.keyTakeaways.length ? (
             <div className="mt-5">
               <h2 className="text-sm font-bold uppercase tracking-wide text-yn-muted">
@@ -92,7 +92,7 @@ export function ArticleBody({
               </h2>
               <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6">
                 {article.keyTakeaways.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>{cleanNewsText(item)}</li>
                 ))}
               </ul>
             </div>
@@ -114,7 +114,7 @@ export function ArticleBody({
                   key={paragraph.slice(0, 24)}
                   className="mb-4 text-[15px] leading-7 text-yn-text sm:text-base sm:leading-8"
                 >
-                  {paragraph}
+                  {cleanNewsText(paragraph)}
                 </p>
               ))}
               {(article.images || [])[index] ? (
@@ -131,7 +131,7 @@ export function ArticleBody({
             <section>
               <h2 className="mb-3 text-lg font-bold sm:text-xl">What happens next</h2>
               <p className="text-[15px] leading-7 text-yn-text sm:text-base sm:leading-8">
-                {article.whatNext}
+                {cleanNewsText(article.whatNext)}
               </p>
             </section>
           ) : null}
@@ -144,7 +144,7 @@ export function ArticleBody({
               {article.faq.map((item) => (
                 <details key={item.question} className="rounded-xl bg-yn-raised px-4 py-3">
                   <summary className="cursor-pointer py-1 font-semibold">{item.question}</summary>
-                  <p className="mt-2 text-sm leading-7 text-yn-muted">{item.answer}</p>
+                  <p className="mt-2 text-sm leading-7 text-yn-muted">{cleanNewsText(item.answer)}</p>
                 </details>
               ))}
             </div>
