@@ -1,5 +1,6 @@
 import { REGION_EXTRA, REGIONS } from "./regions";
 import type { DiscoveredNewsItem } from "./types";
+import { cleanHeadline } from "./utils";
 
 type GdeltArticle = {
   url?: string;
@@ -70,7 +71,7 @@ function toItem(article: GdeltArticle, country?: string): DiscoveredNewsItem | n
       )
     : NaN;
   return {
-    title: article.title,
+    title: cleanHeadline(article.title),
     url: article.url,
     sourceName: article.domain,
     publishedAt: Number.isNaN(seen) ? undefined : new Date(seen).toISOString(),

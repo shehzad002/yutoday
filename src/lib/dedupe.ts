@@ -1,3 +1,5 @@
+import { cleanHeadline } from "./utils";
+
 const STOP_WORDS = new Set([
   "a",
   "an",
@@ -52,7 +54,7 @@ function stem(word: string) {
 }
 
 export function normalizeHeadline(title: string) {
-  return title
+  return cleanHeadline(title)
     .toLowerCase()
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")

@@ -5,6 +5,7 @@ import type { Article, ArticleFaq, ArticleSection, DiscoveredNewsItem } from "./
 import { clearThumbnail } from "./media";
 import {
   clampText,
+  cleanHeadline,
   cleanNewsText,
   estimateReadMinutes,
   hostnameFromUrl,
@@ -173,7 +174,7 @@ function parseDraft(raw: string, fallback: DeskDraft): DeskDraft {
       : fallback.faq;
 
     return {
-      title: parsed.title?.trim() || fallback.title,
+      title: cleanHeadline(parsed.title?.trim() || fallback.title),
       seoTitle: clampText(parsed.seoTitle?.trim() || fallback.seoTitle, 60),
       metaDescription: clampText(
         parsed.metaDescription?.trim() || fallback.metaDescription,
@@ -423,8 +424,8 @@ Original wording. Credit ${outlet} once. No invented quotes or numbers.`
 
   return {
     slug: draft.slug || fallback.slug,
-    title: draft.title,
-    seoTitle: draft.seoTitle,
+    title: cleanHeadline(draft.title),
+    seoTitle: cleanHeadline(draft.seoTitle),
     metaDescription: cleanNewsText(draft.metaDescription),
     excerpt: cleanNewsText(draft.excerpt),
     lead: cleanNewsText(draft.lead),

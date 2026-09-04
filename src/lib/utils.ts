@@ -113,8 +113,65 @@ export function unique<T>(items: T[]) {
   return [...new Set(items)];
 }
 
-export function cleanNewsText(value: string) {
+const HTML_NAMED: Record<string, string> = {
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  quot: '"',
+  apos: "'",
+  nbsp: " ",
+  rsquo: "\u2019",
+  lsquo: "\u2018",
+  rdquo: "\u201D",
+  ldquo: "\u201C",
+  ndash: "\u2013",
+  mdash: "\u2014",
+  hellip: "\u2026",
+  pound: "£",
+  euro: "€",
+  copy: "©",
+  reg: "®",
+  trade: "™",
+};
+
+function fromCodePoint(code: number) {
+  if (!Number.isFinite(code) || code < 1 || code > 0x10ffff) return "";
+  if (code === 160) return " ";
+  try {
+    return String.fromCodePoint(code);
+  } catch {
+    return "";
+  }
+}
+
+function decodeHtmlEntitiesOnce(value: string) {
   return value
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec) => fromCodePoint(Number(dec)))
+    .replace(/&([a-z]+);/gi, (match, name: string) => HTML_NAMED[name.toLowerCase()] ?? match);
+}
+
+/** Turn `doctor&#8217;s` / `&amp;#8216;ragging&amp;#8217;` into real punctuation. */
+export function decodeHtmlEntities(value: string) {
+  if (!value || !value.includes("&")) return value;
+  let current = value;
+  for (let i = 0; i < 3; i += 1) {
+    const next = decodeHtmlEntitiesOnce(current);
+    if (next === current) break;
+    current = next;
+  }
+  return current;
+}
+
+export function cleanHeadline(value: string) {
+  return decodeHtmlEntities(value || "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function cleanNewsText(value: string) {
+  return decodeHtmlEntities(value || "")
     .replace(/\b(read more|continue reading|read the full(?: story| article)?|click here|see more|learn more)\s*[:\-–]?\s*https?:\/\/\S+/gi, "")
     .replace(/https?:\/\/[^\s)>\]]+/gi, "")
     .replace(/\b(read more|continue reading|click here|see more)\s*[:\-–.…]*\s*$/gi, "")

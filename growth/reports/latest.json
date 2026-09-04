@@ -1,0 +1,89 @@
+{
+  "at": "2026-09-04T23:17:08.286Z",
+  "score": 100,
+  "pages": {
+    "/": {
+      "status": 200,
+      "ms": 2253
+    },
+    "/latest": {
+      "status": 200,
+      "ms": 3311
+    },
+    "/news-sitemap.xml": {
+      "status": 200,
+      "ms": 2916
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "ms": 2648
+    },
+    "/robots.txt": {
+      "status": 200,
+      "ms": 81
+    },
+    "/ads.txt": {
+      "status": 200,
+      "ms": 230
+    },
+    "/a8f3c91e4b2d70c6e15a9f4d8b3c27e1.txt": {
+      "status": 200,
+      "ms": 83
+    },
+    "/privacy": {
+      "status": 200,
+      "ms": 82
+    },
+    "/terms": {
+      "status": 200,
+      "ms": 89
+    },
+    "/about": {
+      "status": 200,
+      "ms": 90
+    },
+    "/contact": {
+      "status": 200,
+      "ms": 90
+    },
+    "/editorial-policy": {
+      "status": 200,
+      "ms": 89
+    },
+    "/api/latest": {
+      "status": 200,
+      "ms": 2087
+    }
+  },
+  "latest": {
+    "total": 3133,
+    "newest": "Brazilian Supreme Court justices at odds as election and probe into f…",
+    "newestAgeHours": 0.10992472222222222,
+    "stubCards": 0
+  },
+  "sample": {
+    "slug": "brazilian-supreme-court-justices-at-odds-as-election-and-probe-into-f",
+    "hasNewsArticle": true,
+    "hasCanonical": true,
+    "thin": false
+  },
+  "newsSitemapUrls": 1626,
+  "findings": [
+    {
+      "level": "ok",
+      "id": "fresh-desk",
+      "message": "Newest story Brazilian Supreme Court justices at odds as election and probe into f… (0.1h)."
+    },
+    {
+      "level": "ok",
+      "id": "news-sitemap",
+      "message": "News sitemap has 1626 URLs."
+    },
+    {
+      "level": "ok",
+      "id": "pinged",
+      "message": "Pinged Google sitemap + IndexNow for homepage, latest, and newest stories."
+    }
+  ],
+  "next": []
+}

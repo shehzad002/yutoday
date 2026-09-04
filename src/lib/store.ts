@@ -6,7 +6,7 @@ import { clearThumbnail } from "./media";
 import { inferRegion } from "./regions";
 import { rankSearch } from "./search";
 import type { Article } from "./types";
-import { articlePlainText, cleanNewsText, estimateReadMinutes, hashString, postedAt } from "./utils";
+import { articlePlainText, cleanHeadline, cleanNewsText, estimateReadMinutes, hashString, postedAt } from "./utils";
 
 const BUNDLE_ARTICLES = path.join(process.cwd(), "content", "articles");
 const LIVE_ARTICLES = process.env.VERCEL
@@ -99,11 +99,22 @@ function writeJsonAtomic(filePath: string, value: unknown) {
   renameSync(tmp, filePath);
 }
 
+function sanitizeCatalogEntry(entry: CatalogEntry): CatalogEntry {
+  return {
+    ...entry,
+    title: cleanHeadline(entry.title),
+    seoTitle: cleanHeadline(entry.seoTitle || entry.title),
+    metaDescription: cleanNewsText(entry.metaDescription || entry.excerpt),
+    excerpt: cleanNewsText(entry.excerpt),
+    lead: cleanNewsText(entry.lead || entry.excerpt),
+  };
+}
+
 function articleToCatalog(article: Article): CatalogEntry {
   return {
     slug: article.slug,
-    title: article.title,
-    seoTitle: article.seoTitle || article.title,
+    title: cleanHeadline(article.title),
+    seoTitle: cleanHeadline(article.seoTitle || article.title),
     metaDescription: cleanNewsText(article.metaDescription || article.excerpt),
     excerpt: cleanNewsText(article.excerpt),
     lead: cleanNewsText(article.lead || article.excerpt),
@@ -129,8 +140,8 @@ function catalogToArticle(entry: CatalogEntry): Article {
   return {
     id: entry.slug,
     slug: entry.slug,
-    title: entry.title,
-    seoTitle: entry.seoTitle || entry.title,
+    title: cleanHeadline(entry.title),
+    seoTitle: cleanHeadline(entry.seoTitle || entry.title),
     metaDescription: cleanNewsText(entry.metaDescription || entry.excerpt),
     excerpt: cleanNewsText(entry.excerpt),
     lead: cleanNewsText(entry.lead || entry.excerpt),
@@ -159,6 +170,8 @@ function sanitizeArticle(article: Article): Article {
   return {
     ...article,
     images: article.images || [],
+    title: cleanHeadline(article.title),
+    seoTitle: cleanHeadline(article.seoTitle || article.title),
     metaDescription: cleanNewsText(article.metaDescription || article.excerpt),
     excerpt: cleanNewsText(article.excerpt),
     lead: cleanNewsText(article.lead || article.excerpt),
@@ -321,7 +334,7 @@ async function loadCatalog(force = false) {
       if (result?.statusCode === 200) {
         const parsed = JSON.parse(await streamToText(result.stream)) as CatalogEntry[];
         if (Array.isArray(parsed) && parsed.length) {
-          catalogCache = parsed.sort(
+          catalogCache = parsed.map(sanitizeCatalogEntry).sort(
             (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
           );
           catalogLoadedAt = Date.now();
@@ -493,7 +506,7 @@ export function getArticlesByRegion(slug: string) {
 export function toFeedArticle(article: Article) {
   return {
     slug: article.slug,
-    title: article.title,
+    title: cleanHeadline(article.title),
     excerpt: cleanNewsText(article.excerpt),
     category: article.category,
     region: article.region,

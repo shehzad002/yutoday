@@ -1,4 +1,4 @@
-import { hostnameFromUrl } from "./utils";
+import { cleanHeadline, cleanNewsText, hostnameFromUrl } from "./utils";
 
 export type ParsedRssItem = {
   title: string;
@@ -10,16 +10,7 @@ export type ParsedRssItem = {
 };
 
 function decodeXml(value: string) {
-  return value
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&#038;/g, "&")
-    .replace(/&#x2F;/gi, "/")
-    .trim();
+  return cleanHeadline(value);
 }
 
 function stripTags(value: string) {
@@ -117,14 +108,9 @@ export function parseFeed(xml: string, fallbackName?: string): ParsedRssItem[] {
       undefined;
 
     items.push({
-      title: title.replace(/\s+\|\s+.+$/, ""),
+      title: cleanHeadline(title.replace(/\s+\|\s+.+$/, "")),
       url,
-      description: stripTags(descriptionHtml)
-        .replace(/\b(read more|continue reading|click here)\s*[:\-–]?\s*https?:\/\/\S+/gi, "")
-        .replace(/https?:\/\/\S+/gi, "")
-        .replace(/\s{2,}/g, " ")
-        .trim()
-        .slice(0, 600) || undefined,
+      description: cleanNewsText(stripTags(descriptionHtml)).slice(0, 600) || undefined,
       publishedAt: publishedAt && !Number.isNaN(Date.parse(publishedAt))
         ? new Date(publishedAt).toISOString()
         : undefined,
