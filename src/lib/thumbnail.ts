@@ -1,6 +1,6 @@
 import { clearThumbnail } from "./media";
 import { mapLimit } from "./rss";
-import type { DiscoveredNewsItem } from "./types";
+import type { DiscoveredNewsItem, StoryVideo } from "./types";
 
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
@@ -45,24 +45,68 @@ function decodeHtmlUrl(value: string) {
     .replace(/^\/\//, "https://");
 }
 
-export function extractHtmlImage(html: string) {
+export function extractHtmlImages(html: string, limit = 8) {
+  const found: string[] = [];
+  const add = (raw?: string) => {
+    const image = usableImage(decodeHtmlUrl(raw || ""));
+    if (!image || found.includes(image)) return;
+    found.push(image);
+  };
+
   const patterns = [
-    /<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]+content=["']([^"']+)["']/i,
-    /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image(?::secure_url)?["']/i,
-    /<meta[^>]+name=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i,
-    /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image(?::src)?["']/i,
-    /<link[^>]+rel=["']image_src["'][^>]+href=["']([^"']+)["']/i,
-    /"thumbnailUrl"\s*:\s*"(https?:[^"]+)"/i,
-    /"image"\s*:\s*"(https?:[^"]+)"/i,
-    /"image"\s*:\s*\{\s*"url"\s*:\s*"(https?:[^"]+)"/i,
-    /<img[^>]+src=["'](https?:\/\/[^"']+)["']/i,
+    /<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]+content=["']([^"']+)["']/gi,
+    /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image(?::secure_url)?["']/gi,
+    /<meta[^>]+name=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/gi,
+    /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image(?::src)?["']/gi,
+    /<link[^>]+rel=["']image_src["'][^>]+href=["']([^"']+)["']/gi,
+    /"thumbnailUrl"\s*:\s*"(https?:[^"]+)"/gi,
+    /"contentUrl"\s*:\s*"(https?:[^"]+\.(?:jpe?g|png|webp)[^"]*)"/gi,
+    /"image"\s*:\s*"(https?:[^"]+)"/gi,
+    /"image"\s*:\s*\{\s*"url"\s*:\s*"(https?:[^"]+)"/gi,
+    /<img[^>]+src=["'](https?:\/\/[^"']+)["']/gi,
   ];
   for (const pattern of patterns) {
-    const match = html.match(pattern);
-    const image = usableImage(decodeHtmlUrl(match?.[1] || ""));
-    if (image) return image;
+    for (const match of html.matchAll(pattern)) {
+      add(match[1]);
+      if (found.length >= limit) return found;
+    }
   }
-  return "";
+  return found;
+}
+
+export function extractHtmlImage(html: string) {
+  return extractHtmlImages(html, 1)[0] || "";
+}
+
+function youtubeId(value: string) {
+  return (
+    value.match(
+      /(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/i,
+    )?.[1] || ""
+  );
+}
+
+function vimeoId(value: string) {
+  return value.match(/(?:player\.)?vimeo\.com\/(?:video\/)?(\d+)/i)?.[1] || "";
+}
+
+export function extractStoryVideo(html: string): StoryVideo | undefined {
+  const blobs = [
+    ...html.matchAll(
+      /(?:og:video(?::url|:secure_url)?|twitter:player|embedUrl|contentUrl)["'][^>"]*["']([^"']+)/gi,
+    ),
+    ...html.matchAll(/<iframe[^>]+src=["']([^"']+)["']/gi),
+    ...html.matchAll(/https?:\/\/(?:www\.)?(?:youtube(?:-nocookie)?\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)[a-zA-Z0-9_-]{11}/gi),
+    ...html.matchAll(/https?:\/\/(?:player\.)?vimeo\.com\/(?:video\/)?\d+/gi),
+  ].map((match) => decodeHtmlUrl(match[1] || match[0] || ""));
+
+  for (const value of blobs) {
+    const yt = youtubeId(value);
+    if (yt) return { provider: "youtube", id: yt, url: `https://www.youtube.com/watch?v=${yt}` };
+    const vim = vimeoId(value);
+    if (vim) return { provider: "vimeo", id: vim, url: `https://vimeo.com/${vim}` };
+  }
+  return undefined;
 }
 
 function parseGartUrl(text: string) {
@@ -208,21 +252,29 @@ export async function enrichStoryMedia(item: DiscoveredNewsItem): Promise<Discov
     url = (await publisherUrlFromGoogleHtml(url, googleHtml)) || url;
   }
 
-  let image = usableImage(item.thumbnail?.src || item.thumbnail?.original);
-  if (!image && googleHtml) {
-    image = extractHtmlImage(googleHtml);
+  let pageHtml = googleHtml;
+  if (!pageHtml && url) {
+    pageHtml = await fetchHtml(
+      url,
+      isGoogleNewsUrl(url)
+        ? { Cookie: GOOGLE_COOKIE, Referer: "https://news.google.com/" }
+        : undefined,
+    );
   }
-  if (!image && url) {
-    image = await fetchPageImage(url);
-  }
+
+  const gallery = extractHtmlImages(pageHtml);
+  let image = usableImage(item.thumbnail?.src || item.thumbnail?.original) || gallery[0] || "";
   if (!image) {
     image = await gdeltImageForTitle(item.title);
   }
+  const extras = gallery.filter((src) => src !== image).slice(0, 5);
 
   return {
     ...item,
     url,
     thumbnail: image ? { src: image, original: image } : item.thumbnail,
+    images: extras,
+    video: extractStoryVideo(pageHtml),
   };
 }
 

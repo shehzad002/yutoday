@@ -141,6 +141,7 @@ function catalogToArticle(entry: CatalogEntry): Article {
     tags: entry.tags || [],
     keywords: entry.keywords || [],
     thumbnail: entry.thumbnail || "",
+    images: [],
     sourceUrl: entry.sourceUrl,
     sourceName: entry.sourceName || "",
     publishedAt: entry.publishedAt,
@@ -156,6 +157,7 @@ function readArticleFile(filePath: string): Article | null {
     const article = JSON.parse(readFileSync(filePath, "utf8")) as Article;
     return {
       ...article,
+      images: article.images || [],
       region:
         article.region ||
         inferRegion(`${article.title} ${article.excerpt} ${article.category}`),

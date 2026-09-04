@@ -134,6 +134,22 @@ export function articleJsonLd(article: Article) {
         },
       },
       citation: article.sourceUrl,
+      ...(article.video
+        ? {
+            video: {
+              "@type": "VideoObject",
+              name: article.title,
+              description: article.metaDescription,
+              thumbnailUrl: imageUrl,
+              embedUrl:
+                article.video.provider === "youtube"
+                  ? `https://www.youtube-nocookie.com/embed/${article.video.id}`
+                  : `https://player.vimeo.com/video/${article.video.id}`,
+              contentUrl: article.video.url,
+              uploadDate: postedAt(article),
+            },
+          }
+        : {}),
       isAccessibleForFree: true,
       speakable: {
         "@type": "SpeakableSpecification",

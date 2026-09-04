@@ -5,6 +5,7 @@ import type { Article } from "@/lib/types";
 import { formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/utils";
 import { toFeedArticle } from "@/lib/store";
 import { RelatedCard } from "./RelatedCard";
+import { StoryPhoto, StoryVideoEmbed } from "./StoryMedia";
 import { Thumb } from "./Thumb";
 
 export function ArticleBody({
@@ -46,7 +47,11 @@ export function ArticleBody({
             ) : null}
           </ol>
         </nav>
-        <Thumb article={feed} large className="aspect-video rounded-xl sm:rounded-2xl" />
+        {article.video ? (
+          <StoryVideoEmbed video={article.video} title={article.title} />
+        ) : (
+          <Thumb article={feed} large className="aspect-video rounded-xl sm:rounded-2xl" />
+        )}
         <h1 className="article-title mt-4 text-xl font-bold leading-tight sm:text-2xl md:text-3xl">
           {article.title}
         </h1>
@@ -92,8 +97,14 @@ export function ArticleBody({
           ) : null}
         </div>
 
+        {article.video && article.thumbnail ? (
+          <div className="mt-6">
+            <Thumb article={feed} large className="aspect-video rounded-xl sm:rounded-2xl" />
+          </div>
+        ) : null}
+
         <div className="prose-news mt-8 space-y-8">
-          {article.sections.map((section) => (
+          {article.sections.map((section, index) => (
             <section key={section.heading}>
               <h2 className="mb-3 text-lg font-bold sm:text-xl">{section.heading}</h2>
               {section.body.split(/\n{2,}/).map((paragraph) => (
@@ -104,7 +115,15 @@ export function ArticleBody({
                   {paragraph}
                 </p>
               ))}
+              {(article.images || [])[index] ? (
+                <div className="mt-5">
+                  <StoryPhoto src={article.images[index]} alt={article.title} />
+                </div>
+              ) : null}
             </section>
+          ))}
+          {(article.images || []).slice(article.sections.length).map((src) => (
+            <StoryPhoto key={src} src={src} alt={article.title} />
           ))}
           {article.whatNext ? (
             <section>

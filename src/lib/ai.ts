@@ -436,6 +436,8 @@ Original wording. Credit ${outlet} once. No invented quotes or numbers.`
     tags: draft.tags.map((tag) => slugify(tag)).filter(Boolean),
     keywords: draft.keywords,
     thumbnail: clearThumbnail(item.thumbnail?.src, item.thumbnail?.original),
+    images: (item.images || []).map((url) => clearThumbnail(url)).filter(Boolean).slice(0, 5),
+    video: item.video,
     sourceUrl: item.url,
     sourceName: outlet,
     publishedAt: new Date().toISOString(),

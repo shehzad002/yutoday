@@ -1,3 +1,9 @@
+export type StoryVideo = {
+  provider: "youtube" | "vimeo";
+  id: string;
+  url: string;
+};
+
 export type ArticleSection = {
   heading: string;
   body: string;
@@ -25,6 +31,8 @@ export type Article = {
   tags: string[];
   keywords: string[];
   thumbnail: string;
+  images: string[];
+  video?: StoryVideo;
   sourceUrl: string;
   sourceName: string;
   publishedAt: string;
@@ -62,6 +70,8 @@ export type DiscoveredNewsItem = {
     src?: string;
     original?: string;
   };
+  images?: string[];
+  video?: StoryVideo;
   discovery: NewsDiscoverySource;
   country?: string;
   categoryHint?: string;
