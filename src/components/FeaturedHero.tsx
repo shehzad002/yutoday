@@ -16,9 +16,9 @@ export function FeaturedHero({ article }: { article: FeedArticle }) {
       </Link>
       <div className="flex min-w-0 flex-col justify-center">
         <p className="mb-2 text-xs font-bold tracking-[0.16em] text-yn-red">LATEST</p>
-        <h1 className="article-title text-xl font-bold leading-tight sm:text-2xl lg:text-3xl">
+        <h2 className="article-title text-xl font-bold leading-tight sm:text-2xl lg:text-3xl">
           <Link href={`/news/${article.slug}`}>{article.title}</Link>
-        </h1>
+        </h2>
         <p className="mt-2 text-xs sm:mt-3 sm:text-sm">
           <span className="text-yn-muted">
             {region?.label || "World"} · {category?.label}

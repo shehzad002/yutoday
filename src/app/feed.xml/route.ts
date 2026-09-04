@@ -40,11 +40,13 @@ export async function GET() {
      xmlns:media="http://search.yahoo.com/mrss/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>YuToday</title>
+    <title>YuToday — Latest news today</title>
     <link>${site}</link>
     <atom:link href="${site}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Latest news briefings from YuToday.</description>
+    <description>Latest news today and breaking briefings from YuToday.</description>
     <language>en-us</language>
+    <ttl>15</ttl>
+    <category>News</category>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}
   </channel>

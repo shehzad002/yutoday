@@ -29,7 +29,9 @@ export function LiveHome({
     <div className="py-3 sm:py-4">
       <CategoryChips active={category} region={region} />
       {page <= 1 ? (
-        <p className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">Latest briefings</p>
+        <h1 className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
+          Latest news today
+        </h1>
       ) : (
         <p className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
           Page {page} of {totalPages} · {total.toLocaleString()} briefings

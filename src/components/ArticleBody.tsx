@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getCategory } from "@/lib/categories";
+import { getRegion } from "@/lib/regions";
 import type { Article } from "@/lib/types";
 import { formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/utils";
 import { toFeedArticle } from "@/lib/store";
@@ -14,15 +15,44 @@ export function ArticleBody({
   related: Article[];
 }) {
   const category = getCategory(article.category);
+  const region = getRegion(article.region);
   const feed = toFeedArticle(article);
 
   return (
     <div className="grid gap-8 pt-2 lg:grid-cols-[minmax(0,2fr)_minmax(300px,1fr)]">
       <article className="min-w-0">
+        <nav aria-label="Breadcrumb" className="mb-3 text-xs text-yn-muted">
+          <ol className="flex flex-wrap items-center gap-1">
+            <li>
+              <Link href="/" className="hover:text-yn-text hover:underline">
+                Latest news
+              </Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li>
+              <Link href={`/category/${article.category}`} className="hover:text-yn-text hover:underline">
+                {category?.label || "News"}
+              </Link>
+            </li>
+            {article.region ? (
+              <>
+                <li aria-hidden="true">/</li>
+                <li>
+                  <Link href={`/region/${article.region}`} className="hover:text-yn-text hover:underline">
+                    {region?.label || article.region.replace(/-/g, " ")}
+                  </Link>
+                </li>
+              </>
+            ) : null}
+          </ol>
+        </nav>
         <Thumb article={feed} large className="aspect-video rounded-xl sm:rounded-2xl" />
         <h1 className="article-title mt-4 text-xl font-bold leading-tight sm:text-2xl md:text-3xl">
           {article.title}
         </h1>
+        <p className="mt-2 text-sm font-semibold text-yn-muted">
+          Latest {category?.label?.toLowerCase() || "news"} briefing
+        </p>
         <div className="mt-3 flex min-w-0 items-center gap-3">
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-yn-red text-sm font-bold">
             {(category?.label || "YN").slice(0, 2).toUpperCase()}
@@ -31,11 +61,15 @@ export function ArticleBody({
             <Link href={`/category/${article.category}`} className="font-semibold hover:underline">
               {category?.label} Desk
             </Link>
-            <p className="text-xs text-yn-muted">Published by YuToday Staff</p>
+            <p className="text-xs text-yn-muted">
+              By <span className="font-medium text-yn-text">YuToday Staff</span>
+            </p>
           </div>
         </div>
         <p className="mt-3 text-sm">
-          <span className="font-semibold text-yn-text">{formatTimeAgo(postedAt(article))}</span>
+          <time dateTime={postedAt(article)} className="font-semibold text-yn-text">
+            {formatTimeAgo(postedAt(article))}
+          </time>
           <span className="text-yn-muted"> · {formatReadDuration(feed.readTimeMinutes)} read</span>
           <span className="mt-1 block text-xs font-medium text-yn-text md:mt-0 md:inline md:before:content-['·_']">
             {formatDate(postedAt(article))}

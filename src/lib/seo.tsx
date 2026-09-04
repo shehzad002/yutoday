@@ -48,6 +48,13 @@ export function organizationJsonLd() {
     image: publisherLogoUrl(),
     foundingDate: "2026-01-01",
     sameAs: [],
+    knowsAbout: [
+      "breaking news",
+      "world news",
+      "business news",
+      "politics",
+      "technology",
+    ],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -75,8 +82,11 @@ export function articleJsonLd(article: Article) {
       "@type": "NewsArticle",
       "@id": `${url}#article`,
       headline: article.title.slice(0, 110),
+      alternativeHeadline: article.seoTitle || `${article.title} — latest update`,
       description: article.metaDescription,
-      inLanguage: "en",
+      inLanguage: "en-US",
+      genre: "news",
+      thumbnailUrl: imageUrl,
       image: [
         {
           "@type": "ImageObject",
@@ -87,19 +97,29 @@ export function articleJsonLd(article: Article) {
       ],
       datePublished: postedAt(article),
       dateModified: article.updatedAt || postedAt(article),
+      dateline: article.region || "World",
       mainEntityOfPage: {
         "@type": "WebPage",
         "@id": url,
       },
+      isPartOf: { "@id": `${site}/#website` },
       url,
       articleSection: category?.label || article.category,
-      keywords: article.keywords.join(", "),
+      keywords: [...article.keywords, category?.label || "", "latest news"]
+        .filter(Boolean)
+        .join(", "),
       wordCount: wordCount(body),
       articleBody: body.slice(0, 5000),
+      about: article.keywords.slice(0, 4).map((keyword) => ({
+        "@type": "Thing",
+        name: keyword,
+      })),
       author: {
-        "@type": "Organization",
+        "@type": "Person",
         name: SITE_STAFF,
+        jobTitle: "Editor",
         url: `${site}/about`,
+        worksFor: { "@id": `${site}/#organization` },
       },
       publisher: {
         "@id": `${site}/#organization`,
@@ -149,6 +169,20 @@ export function articleJsonLd(article: Article) {
         }
       : null,
   ].filter(Boolean);
+}
+
+export function collectionPageJsonLd(name: string, description: string, path = "/") {
+  const site = getSiteUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    description,
+    url: `${site}${path}`,
+    isPartOf: { "@id": `${site}/#website` },
+    about: { "@type": "Thing", name: "Latest news" },
+    inLanguage: "en-US",
+  };
 }
 
 export function itemListJsonLd(articles: Article[], name: string) {

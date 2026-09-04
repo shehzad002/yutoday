@@ -1,6 +1,6 @@
 import { LiveHome } from "@/components/LiveHome";
 import { defaultOgImageUrl } from "@/lib/brand-images";
-import { JsonLd, itemListJsonLd } from "@/lib/seo";
+import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, getSiteUrl } from "@/lib/site";
 import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
 import { ensureArticles, listPublicArticles, toFeedArticle } from "@/lib/store";
@@ -19,12 +19,12 @@ export async function generateMetadata({
   const canonical = page > 1 ? `${site}/?page=${page}` : `${site}/`;
   const title =
     page > 1
-      ? `${SITE_NAME} — Latest news · Page ${page}`
-      : `${SITE_NAME} — Watch the latest news`;
+      ? `Latest news today · Page ${page} | ${SITE_NAME}`
+      : `Latest news today | ${SITE_NAME}`;
   const description =
-    "Live news from the United States, Canada, Europe, Asia, Australia, and Africa. New briefings appear on this page as they are published — see /latest for the newest publications.";
+    "Latest news today from the United States, Canada, Europe, Asia, Australia, and Africa. Breaking briefings update as stories develop.";
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: {
       canonical,
@@ -68,7 +68,14 @@ export default async function HomePage({
 
   return (
     <>
-      <JsonLd data={itemListJsonLd(items, "Latest YuToday briefings")} />
+      <JsonLd
+        data={collectionPageJsonLd(
+          "Latest news today",
+          "Latest news today from the United States, Canada, Europe, Asia, Australia, and Africa.",
+          page > 1 ? `/?page=${page}` : "/",
+        )}
+      />
+      <JsonLd data={itemListJsonLd(items, "Latest news today")} />
       <LiveHome
         initial={items.map(toFeedArticle)}
         page={page}

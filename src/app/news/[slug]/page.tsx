@@ -33,16 +33,32 @@ export async function generateMetadata({
     type: "image/jpeg",
   };
 
+  const headline = article.seoTitle || article.title;
+  const newsKeywords = [
+    ...article.keywords,
+    article.category,
+    "latest news",
+    "breaking news",
+    SITE_NAME,
+  ]
+    .filter(Boolean)
+    .slice(0, 10);
+
   return {
-    title: article.seoTitle || article.title,
+    title: { absolute: headline.includes(SITE_NAME) ? headline : `${headline} | ${SITE_NAME}` },
     description: article.metaDescription,
-    keywords: article.keywords,
-    authors: [{ name: SITE_STAFF }],
+    keywords: newsKeywords,
+    authors: [{ name: SITE_STAFF, url: "/about" }],
     creator: SITE_STAFF,
     publisher: SITE_NAME,
+    category: "news",
     alternates: { canonical: articleUrl(article) },
     other: {
-      news_keywords: article.keywords.slice(0, 8).join(", ") || article.tags.slice(0, 8).join(", "),
+      news_keywords: newsKeywords.join(", "),
+      "article:section": article.category,
+      "article:published_time": postedAt(article),
+      "article:modified_time": article.updatedAt || postedAt(article),
+      "article:author": SITE_STAFF,
       "parsely-title": article.title,
       "parsely-section": article.category,
       "parsely-pub-date": postedAt(article),
