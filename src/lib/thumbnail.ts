@@ -63,11 +63,15 @@ export function extractHtmlImages(html: string, limit = 8) {
     /"contentUrl"\s*:\s*"(https?:[^"]+\.(?:jpe?g|png|webp)[^"]*)"/gi,
     /"image"\s*:\s*"(https?:[^"]+)"/gi,
     /"image"\s*:\s*\{\s*"url"\s*:\s*"(https?:[^"]+)"/gi,
-    /<img[^>]+src=["'](https?:\/\/[^"']+)["']/gi,
+    /<img[^>]+src=["'](https?:\/\/[^"']+\.(?:jpe?g|png|webp)(?:\?[^"']*)?)["']/gi,
   ];
   for (const pattern of patterns) {
     for (const match of html.matchAll(pattern)) {
-      add(match[1]);
+      const raw = match[1] || "";
+      if (/related|sidebar|widget|avatar|sprite|emoji|icon|logo|share|button|badge/i.test(raw)) {
+        continue;
+      }
+      add(raw);
       if (found.length >= limit) return found;
     }
   }
@@ -267,7 +271,7 @@ export async function enrichStoryMedia(item: DiscoveredNewsItem): Promise<Discov
   if (!image) {
     image = await gdeltImageForTitle(item.title);
   }
-  const extras = gallery.filter((src) => src !== image).slice(0, 5);
+  const extras = gallery.filter((src) => src !== image).slice(0, 3);
 
   return {
     ...item,

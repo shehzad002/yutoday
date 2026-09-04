@@ -1,4 +1,7 @@
-import { mediaSrc } from "@/lib/media";
+"use client";
+
+import { useState } from "react";
+import { clearThumbnail, mediaSrc } from "@/lib/media";
 import type { StoryVideo } from "@/lib/types";
 
 export function StoryVideoEmbed({ video, title }: { video: StoryVideo; title: string }) {
@@ -27,16 +30,24 @@ export function StoryVideoEmbed({ video, title }: { video: StoryVideo; title: st
 }
 
 export function StoryPhoto({ src, alt }: { src: string; alt: string }) {
-  const url = mediaSrc(src);
+  const url = mediaSrc(clearThumbnail(src));
+  const [visible, setVisible] = useState(false);
   if (!url) return null;
   return (
-    <figure className="overflow-hidden rounded-xl bg-yn-raised sm:rounded-2xl">
+    <figure
+      className={`overflow-hidden rounded-xl bg-yn-raised sm:rounded-2xl ${visible ? "" : "hidden"}`}
+    >
       <img
         src={url}
         alt={alt}
         loading="lazy"
         decoding="async"
         className="max-h-[420px] w-full object-cover"
+        onLoad={(event) => {
+          const image = event.currentTarget;
+          if (image.naturalWidth >= 240 && image.naturalHeight >= 140) setVisible(true);
+        }}
+        onError={() => setVisible(false)}
       />
     </figure>
   );

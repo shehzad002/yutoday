@@ -32,8 +32,9 @@ function upscaleGooglePhoto(url: string) {
 
 function isJunkThumbnail(url: string) {
   if (!/^https?:\/\//i.test(url)) return true;
+  if (/\.(svg|ico|gif)(\?|$)/i.test(url)) return true;
   if (
-    /news\.google\.com|gstatic\.com\/gnews\/logo|google\.com\/images\/branding|favicon|sprite|1x1|pixel|\/70x70\/|\/16x16\/|\/32x32\//i.test(
+    /news\.google\.com|gstatic\.com\/gnews\/logo|google\.com\/images\/branding|favicon|sprite|1x1|pixel|emoji|avatar|\/70x70\/|\/16x16\/|\/24x24\/|\/32x32\/|\/48x48\//i.test(
       url,
     )
   ) {

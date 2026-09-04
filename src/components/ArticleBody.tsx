@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getCategory } from "@/lib/categories";
 import { getRegion } from "@/lib/regions";
 import type { Article } from "@/lib/types";
+import { clearThumbnail } from "@/lib/media";
 import { cleanNewsText, formatDate, formatReadDuration, formatTimeAgo, postedAt } from "@/lib/utils";
 import { toFeedArticle } from "@/lib/store";
 import { RelatedCard } from "./RelatedCard";
@@ -18,6 +19,7 @@ export function ArticleBody({
   const category = getCategory(article.category);
   const region = getRegion(article.region);
   const feed = toFeedArticle(article);
+  const photos = (article.images || []).map((src) => clearThumbnail(src)).filter(Boolean);
 
   return (
     <div className="grid gap-8 pt-2 lg:grid-cols-[minmax(0,2fr)_minmax(300px,1fr)]">
@@ -117,14 +119,14 @@ export function ArticleBody({
                   {cleanNewsText(paragraph)}
                 </p>
               ))}
-              {(article.images || [])[index] ? (
+              {photos[index] ? (
                 <div className="mt-5">
-                  <StoryPhoto src={article.images[index]} alt={article.title} />
+                  <StoryPhoto src={photos[index]} alt={article.title} />
                 </div>
               ) : null}
             </section>
           ))}
-          {(article.images || []).slice(article.sections.length).map((src) => (
+          {photos.slice(article.sections.length).map((src) => (
             <StoryPhoto key={src} src={src} alt={article.title} />
           ))}
           {article.whatNext ? (

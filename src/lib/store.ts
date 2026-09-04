@@ -169,7 +169,7 @@ function catalogToArticle(entry: CatalogEntry): Article {
 function sanitizeArticle(article: Article): Article {
   return {
     ...article,
-    images: article.images || [],
+    images: (article.images || []).map((src) => clearThumbnail(src)).filter(Boolean),
     title: cleanHeadline(article.title),
     seoTitle: cleanHeadline(article.seoTitle || article.title),
     metaDescription: cleanNewsText(article.metaDescription || article.excerpt),
