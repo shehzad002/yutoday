@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Header } from "./Header";
+import { RouteProgress } from "./RouteProgress";
 import { Sidebar } from "./Sidebar";
 
 function useIsMobileNav() {
@@ -44,6 +45,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-yn-bg text-yn-text">
+      <RouteProgress />
       <Header
         menuOpen={open}
         onMenu={() => {

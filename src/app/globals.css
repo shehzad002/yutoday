@@ -173,3 +173,32 @@ button:hover .thumb-zoom {
 .yn-shadow {
   box-shadow: var(--yn-shadow);
 }
+
+.yn-route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  height: 3px;
+  width: 100%;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--yn-red) 18%, transparent);
+}
+
+.yn-route-progress::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40%;
+  background: var(--yn-red);
+  animation: yn-route-slide 0.9s ease-in-out infinite;
+}
+
+@keyframes yn-route-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
