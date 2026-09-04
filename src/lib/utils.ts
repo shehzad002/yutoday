@@ -115,9 +115,9 @@ export function unique<T>(items: T[]) {
 
 export function cleanNewsText(value: string) {
   return value
-    .replace(/\b(read more|continue reading|read the full(?: story| article)?|click here|see more)\s*[:\-–]?\s*https?:\/\/\S+/gi, "")
+    .replace(/\b(read more|continue reading|read the full(?: story| article)?|click here|see more|learn more)\s*[:\-–]?\s*https?:\/\/\S+/gi, "")
     .replace(/https?:\/\/[^\s)>\]]+/gi, "")
-    .replace(/\b(read more|continue reading|click here|see more)\s*[:\-–.]?\s*$/gi, "")
+    .replace(/\b(read more|continue reading|click here|see more)\s*[:\-–.…]*\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
     .replace(/\s+([.,;!?])/g, "$1")
     .trim();

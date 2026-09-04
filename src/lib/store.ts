@@ -104,7 +104,7 @@ function articleToCatalog(article: Article): CatalogEntry {
     slug: article.slug,
     title: article.title,
     seoTitle: article.seoTitle || article.title,
-    metaDescription: article.metaDescription || article.excerpt,
+    metaDescription: cleanNewsText(article.metaDescription || article.excerpt),
     excerpt: cleanNewsText(article.excerpt),
     lead: cleanNewsText(article.lead || article.excerpt),
     category: article.category,
@@ -131,9 +131,9 @@ function catalogToArticle(entry: CatalogEntry): Article {
     slug: entry.slug,
     title: entry.title,
     seoTitle: entry.seoTitle || entry.title,
-    metaDescription: entry.metaDescription || entry.excerpt,
-    excerpt: entry.excerpt,
-    lead: entry.lead || entry.excerpt,
+    metaDescription: cleanNewsText(entry.metaDescription || entry.excerpt),
+    excerpt: cleanNewsText(entry.excerpt),
+    lead: cleanNewsText(entry.lead || entry.excerpt),
     sections: [],
     keyTakeaways: [],
     faq: [],
@@ -155,16 +155,32 @@ function catalogToArticle(entry: CatalogEntry): Article {
   };
 }
 
+function sanitizeArticle(article: Article): Article {
+  return {
+    ...article,
+    images: article.images || [],
+    metaDescription: cleanNewsText(article.metaDescription || article.excerpt),
+    excerpt: cleanNewsText(article.excerpt),
+    lead: cleanNewsText(article.lead || article.excerpt),
+    sections: (article.sections || []).map((section) => ({
+      heading: cleanNewsText(section.heading),
+      body: cleanNewsText(section.body),
+    })),
+    keyTakeaways: (article.keyTakeaways || []).map((item) => cleanNewsText(item)),
+    faq: (article.faq || []).map((item) => ({
+      question: cleanNewsText(item.question),
+      answer: cleanNewsText(item.answer),
+    })),
+    whatNext: cleanNewsText(article.whatNext || ""),
+    region:
+      article.region ||
+      inferRegion(`${article.title} ${article.excerpt} ${article.category}`),
+  };
+}
+
 function readArticleFile(filePath: string): Article | null {
   try {
-    const article = JSON.parse(readFileSync(filePath, "utf8")) as Article;
-    return {
-      ...article,
-      images: article.images || [],
-      region:
-        article.region ||
-        inferRegion(`${article.title} ${article.excerpt} ${article.category}`),
-    };
+    return sanitizeArticle(JSON.parse(readFileSync(filePath, "utf8")) as Article);
   } catch {
     return null;
   }
@@ -449,7 +465,7 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
       if (result?.statusCode === 200) {
         const text = await streamToText(result.stream);
         writeFileSync(path.join(LIVE_ARTICLES, `${slug}.json`), text);
-        const article = JSON.parse(text) as Article;
+        const article = sanitizeArticle(JSON.parse(text) as Article);
         article.views = readViews()[slug] ?? article.views ?? 0;
         fullArticleCache.set(slug, article);
         return article;

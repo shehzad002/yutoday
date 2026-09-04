@@ -425,7 +425,7 @@ Original wording. Credit ${outlet} once. No invented quotes or numbers.`
     slug: draft.slug || fallback.slug,
     title: draft.title,
     seoTitle: draft.seoTitle,
-    metaDescription: draft.metaDescription,
+    metaDescription: cleanNewsText(draft.metaDescription),
     excerpt: cleanNewsText(draft.excerpt),
     lead: cleanNewsText(draft.lead),
     sections: draft.sections.map((section) => ({
