@@ -63,8 +63,8 @@ export function v2CronMaxDiscover() {
 }
 
 export function v2CronMaxResearch() {
-  const n = Number(process.env.V2_CRON_MAX_RESEARCH || 8);
-  return Math.min(40, Math.max(1, Number.isFinite(n) ? n : 8));
+  const n = Number(process.env.V2_CRON_MAX_RESEARCH || 5);
+  return Math.min(40, Math.max(1, Number.isFinite(n) ? n : 5));
 }
 
 /** Rough Mistral small chat cost estimate per 1K tokens (USD). */

@@ -99,6 +99,7 @@ async function mirrorReadyDraftToBlob(draft: V2DraftArticle) {
     access: "private",
     contentType: "application/json",
     addRandomSuffix: false,
+    allowOverwrite: true,
   });
 }
 
@@ -208,6 +209,7 @@ export async function settleReadyDraft(
         access: "private",
         contentType: "application/json",
         addRandomSuffix: false,
+        allowOverwrite: true,
       });
       await del(readyDraftKey(clusterId));
     } catch (error) {

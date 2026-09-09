@@ -47,6 +47,7 @@ async function acquireDeskLock(): Promise<boolean> {
     access: "private",
     contentType: "application/json",
     addRandomSuffix: false,
+    allowOverwrite: true,
   });
   return true;
 }
@@ -57,6 +58,7 @@ async function releaseDeskLock() {
     access: "private",
     contentType: "application/json",
     addRandomSuffix: false,
+    allowOverwrite: true,
   });
 }
 
