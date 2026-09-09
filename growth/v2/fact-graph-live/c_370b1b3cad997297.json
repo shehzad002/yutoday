@@ -1,0 +1,37 @@
+{
+  "clusterId": "c_370b1b3cad997297",
+  "title": "Harry and Meghan remain ‘private citizens,’ King Charles says",
+  "factGraphValid": false,
+  "action": "HOLD_FACT_GRAPH",
+  "reason": "event_purity=0.313;contaminants=n-are-private-citizens-king-charles-says:In the letter Charles makes clear that the couple should not|n-are-private-citizens-king-charles-says:The couple left Britain and quit royal duties in 2020 amid a",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 0.313,
+  "coreAudit": [
+    {
+      "claim": "Harry | lost | 2024 legal challenge government body's decision | nums:2024",
+      "subject": "Harry",
+      "predicate": "lost",
+      "object": "2024 legal challenge government body's decision",
+      "sources": 1,
+      "entailment": "SUPPORTED",
+      "numericBinding": {
+        "value": "2024",
+        "unit": null,
+        "metric": "quantity",
+        "entity": "Harry",
+        "location": null,
+        "date": "2024",
+        "comparisonBaseline": null
+      },
+      "integrityConfidence": 0.99,
+      "eventMatchScore": 0.55,
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/king-charles-prince-harry-meghan-private-citizens-uk-return/",
+          "text": "Harry lost a 2024 legal challenge against a government body's decision to downgrade his security detail on visits back to the U"
+        }
+      ]
+    }
+  ],
+  "writerProvenanceStripped": true
+}

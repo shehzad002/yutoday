@@ -1,0 +1,16 @@
+{
+ "text": "Trump announced that his administration would now be referring to Lake Ontario as Lake America.",
+ "facts": [
+  {
+   "subject": "Trump",
+   "predicate": "announced",
+   "object": "that his administration would now be referring to Lake Ontario as Lake America",
+   "evidence": "Trump announced that his administration would now be referring to Lake Ontario as Lake America.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

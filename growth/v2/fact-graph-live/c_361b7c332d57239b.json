@@ -1,0 +1,11 @@
+{
+  "clusterId": "c_361b7c332d57239b",
+  "title": "Is Polymarket Legal in California? September 2026 Status",
+  "factGraphValid": false,
+  "action": "HOLD_FACT_GRAPH",
+  "reason": "event_purity=0.313;contaminants=m/prediction/news/polymarket-california/:Qualifying $10 deposit must be used before trading credits. |m/prediction/news/polymarket-california/:The $50 trading bonus is non-withdrawable. Credits cannot be",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 0.313,
+  "coreAudit": [],
+  "writerProvenanceStripped": true
+}

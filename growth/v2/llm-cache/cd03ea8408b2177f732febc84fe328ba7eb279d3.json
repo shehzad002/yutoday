@@ -1,0 +1,38 @@
+{
+ "text": "The latest quarterly report from the Bureau of Health Information has shone a light on the state of NSW's public health system.\n\nThe report, focused on data between April to June 2026, revealed Sydney's busiest emergency departments.\n\nSouth-west Sydney hospitals had some of the highest attendance rates and episodes of mental health care.",
+ "facts": [
+  {
+   "subject": "Bureau of Health Information",
+   "predicate": "shone a light on",
+   "object": "the state of NSW's public health system",
+   "evidence": "The latest quarterly report from the Bureau of Health Information has shone a light on the state of NSW's public health system.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "report",
+   "predicate": "revealed",
+   "object": "Sydney's busiest emergency departments",
+   "evidence": "The report, focused on data between April to June 2026, revealed Sydney's busiest emergency departments.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South-west Sydney hospitals",
+   "predicate": "had",
+   "object": "some of the highest attendance rates and episodes of mental health care",
+   "evidence": "South-west Sydney hospitals had some of the highest attendance rates and episodes of mental health care.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

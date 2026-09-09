@@ -1,0 +1,16 @@
+{
+ "text": "The company said a completed ban would affect sales in the US.",
+ "facts": [
+  {
+   "subject": "The company",
+   "predicate": "said",
+   "object": "a completed ban would affect sales in the US",
+   "evidence": "The company said a completed ban would affect sales in the US.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_16791e244cd558e8",
+  "title": "Witkoff touts 'substantive progress' after peace talks with Ukraine, Russia",
+  "sources": [
+    "https://apnews.com/article/russia-ukraine-war-drone-missile-strike-4e0ec548753451b1611e3123202850ea",
+    "https://www.abc.net.au/news/2026-08-22/civilians-killed-in-ukrainian-drone-strikes-over-russia-/107067556"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "FACT_CONFLICT:FACT_CONFLICT:numeric quantity 200 vs 16 entity=Ukraine",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://apnews.com/article/russia-ukraine-war-drone-missile-strike-4e0ec548753451b1611e3123202850ea",
+      "sample": [
+        "A large-scale Ukrainian attack struck industrial infrastructure in Russia’s southwestern Samara region Saturday, a Russian official said.",
+        "Ivan Noskov, head of the region’s capital, Samara, said air defense forces had repelled a “massive” missile attack, with “localized damage” to the city’s industrial sites. He also said that medical assistance has been provided to those injured in the attack, but did not give furt",
+        "Ukraine has stepped up its long-range aerial attacks on Russian military industries and energy facilities, aiming to cut Moscow’s revenue for the war and make Russians feel the consequences of the invasion, now in its fifth year."
+      ]
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-08-22/civilians-killed-in-ukrainian-drone-strikes-over-russia-/107067556",
+      "sample": [
+        "Ukraine and Russia continue to trade strikes, with Ukraine hitting Russian oil and economic infrastructure.",
+        "Russia's defence ministry says it downed hundreds of Ukrainian drones, with at least 10 people killed in recent strikes.",
+        "Russian forces have retaliated by targeting Kyiv with ballistic missiles and launching drones at other cities across the country."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_0084e50166833a8a",
+  "title": "Israeli attacks kill one, injure 10 in southern Lebanon",
+  "factGraphValid": false,
+  "action": "RESEARCH_MORE",
+  "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 0.7,
+  "coreAudit": [
+    {
+      "claim": "Hezbollah | launched | two drones towards Israeli soldiers operating | loc:Israel",
+      "subject": "Hezbollah",
+      "predicate": "launched",
+      "object": "two drones towards Israeli soldiers operating",
+      "sources": 1,
+      "entailment": "SUPPORTED",
+      "numericBinding": null,
+      "integrityConfidence": 0.99,
+      "eventMatchScore": 1,
+      "evidence": [
+        {
+          "url": "https://ca.news.yahoo.com/israeli-strikes-kill-four-lebanon-084941148.html",
+          "text": "Israel's army said it was striking south Lebanon after Hezbollah fighters launched two drones towards Israeli soldiers operating in Israel's self-declared \"security zone\" in the south"
+        }
+      ]
+    }
+  ],
+  "writerProvenanceStripped": true
+}

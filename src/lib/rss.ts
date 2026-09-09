@@ -1,3 +1,4 @@
+import { looksLikeOutletName } from "./story-quality";
 import { cleanHeadline, cleanNewsText, hostnameFromUrl } from "./utils";
 
 export type ParsedRssItem = {
@@ -95,10 +96,10 @@ export function parseFeed(xml: string, fallbackName?: string): ParsedRssItem[] {
     });
     if (!title || !url || !/^https?:\/\//i.test(url)) continue;
 
-    const sourceName =
-      tagValue(block, ["source", "dc:creator", "author", "name"]) ||
-      fallbackName ||
-      hostnameFromUrl(url);
+    const author = stripTags(tagValue(block, ["source", "dc:creator", "author", "name"]));
+    const sourceName = looksLikeOutletName(author)
+      ? author
+      : fallbackName || hostnameFromUrl(url);
     const publishedAt =
       tagValue(block, ["pubDate", "published", "updated", "dc:date", "date"]) || undefined;
     const thumbnail =

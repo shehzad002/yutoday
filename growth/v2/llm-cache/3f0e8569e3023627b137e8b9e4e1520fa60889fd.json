@@ -1,0 +1,280 @@
+{
+ "text": "It's the question that just doesn't seem to go away - can Trent Alexander-Arnold really work in midfield?\n\nGareth Southgate played him there for England during Euro 2024 before ending the experiment after only two group games.\n\nJurgen Klopp's entire Liverpool gameplan relied on his ability to step into the middle and spray passes around... albeit from a starting position of right-back.\n\nAnd now Jose Mourinho has become the latest manager to dabble, picking the 27-year-old in midfield for Real Madrid's Champions League win over Inter Milan on Tuesday.\n\nHaving struggled to establish himself as Real's first-choice full-back since moving to the Bernabeu last summer, could this be the moment he finally clicks in the middle of the park?\n\n\"He has played midfield with England and Liverpool... but he is not a midfielder,\" insisted Mourinho after his side's edgy 2-1 win.\n\n\"He has played very well. He has interpreted what he needed to really well, tactically.\n\nSo while Mourinho was \"very grateful\" for Alexander-Arnold's efforts in the middle, don't expect to see him play there on a regular basis.\n\nThe former Liverpool player's inclusion in midfield was largely circumstantial, with suspensions for Eduardo Camavinga, Arda Guler and Bernardo Silva leaving Mourinho short on options.\n\nAlexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle. His passing accuracy was also down at 83.3%.\n\nHe was substituted shortly after Inter pulled one back on 77 minutes, prompting whistles around the stadium - although this could well have been frustration Madrid supporters felt at their team's performance rather than at Alexander-Arnold individually.\n\nIt was the first competitive match in which Alexander-Arnold and fellow right-back Denzel Dumfries had started together. He started both for a pre-season friendly against Fiorentina, with Alexander-Arnold operating at right",
+ "facts": [
+  {
+   "subject": "Gareth Southgate",
+   "predicate": "played",
+   "object": "Trent Alexander-Arnold in midfield for England during Euro 2024",
+   "evidence": "Gareth Southgate played him there for England during Euro 2024 before ending the experiment after only two group games.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Gareth Southgate",
+   "predicate": "ended",
+   "object": "the experiment after only two group games",
+   "evidence": "Gareth Southgate played him there for England during Euro 2024 before ending the experiment after only two group games.",
+   "date": null,
+   "location": null,
+   "quantity": "two group games",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jurgen Klopp",
+   "predicate": "relied",
+   "object": "on Trent Alexander-Arnold's ability to step into the middle and spray passes around",
+   "evidence": "Jurgen Klopp's entire Liverpool gameplan relied on his ability to step into the middle and spray passes around... albeit from a starting position of right-back.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jose Mourinho",
+   "predicate": "picked",
+   "object": "Trent Alexander-Arnold in midfield for Real Madrid's Champions League win over Inter Milan on Tuesday",
+   "evidence": "And now Jose Mourinho has become the latest manager to dabble, picking the 27-year-old in midfield for Real Madrid's Champions League win over Inter Milan on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jose Mourinho",
+   "predicate": "became",
+   "object": "the latest manager to dabble",
+   "evidence": "And now Jose Mourinho has become the latest manager to dabble, picking the 27-year-old in midfield for Real Madrid's Champions League win over Inter Milan on Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "moved",
+   "object": "to the Bernabeu last summer",
+   "evidence": "Having struggled to establish himself as Real's first-choice full-back since moving to the Bernabeu last summer, could this be the moment he finally clicks in the middle of the park?",
+   "date": "last summer",
+   "location": "the Bernabeu",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "struggled",
+   "object": "to establish himself as Real's first-choice full-back",
+   "evidence": "Having struggled to establish himself as Real's first-choice full-back since moving to the Bernabeu last summer, could this be the moment he finally clicks in the middle of the park?",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jose Mourinho",
+   "predicate": "insisted",
+   "object": "\"He has played midfield with England and Liverpool... but he is not a midfielder\"",
+   "evidence": "\"He has played midfield with England and Liverpool... but he is not a midfielder,\" insisted Mourinho after his side's edgy 2-1 win.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Jose Mourinho"
+  },
+  {
+   "subject": "Jose Mourinho",
+   "predicate": "was",
+   "object": "\"very grateful\" for Alexander-Arnold's efforts in the middle",
+   "evidence": "So while Mourinho was \"very grateful\" for Alexander-Arnold's efforts in the middle, don't expect to see him play there on a regular basis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Eduardo Camavinga",
+   "predicate": "received",
+   "object": "a suspension",
+   "evidence": "The former Liverpool player's inclusion in midfield was largely circumstantial, with suspensions for Eduardo Camavinga, Arda Guler and Bernardo Silva leaving Mourinho short on options.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Arda Guler",
+   "predicate": "received",
+   "object": "a suspension",
+   "evidence": "The former Liverpool player's inclusion in midfield was largely circumstantial, with suspensions for Eduardo Camavinga, Arda Guler and Bernardo Silva leaving Mourinho short on options.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bernardo Silva",
+   "predicate": "received",
+   "object": "a suspension",
+   "evidence": "The former Liverpool player's inclusion in midfield was largely circumstantial, with suspensions for Eduardo Camavinga, Arda Guler and Bernardo Silva leaving Mourinho short on options.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "lined up",
+   "object": "alongside Federico Valverde",
+   "evidence": "Alexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "created",
+   "object": "two chances",
+   "evidence": "Alexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle.",
+   "date": null,
+   "location": null,
+   "quantity": "two chances",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "attempted",
+   "object": "more crosses than any other Real player",
+   "evidence": "Alexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "failed",
+   "object": "to win a tackle",
+   "evidence": "Alexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "had",
+   "object": "a passing accuracy of 83.3%",
+   "evidence": "His passing accuracy was also down at 83.3%.",
+   "date": null,
+   "location": null,
+   "quantity": "83.3%",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "was substituted",
+   "object": "shortly after Inter pulled one back on 77 minutes",
+   "evidence": "He was substituted shortly after Inter pulled one back on 77 minutes, prompting whistles around the stadium - although this could well have been frustration Madrid supporters felt at their team's performance rather than at Alexander-Arnold individually.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Inter",
+   "predicate": "pulled",
+   "object": "one back on 77 minutes",
+   "evidence": "He was substituted shortly after Inter pulled one back on 77 minutes, prompting whistles around the stadium - although this could well have been frustration Madrid supporters felt at their team's performance rather than at Alexander-Arnold individually.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "started",
+   "object": "both for a pre-season friendly against Fiorentina",
+   "evidence": "It was the first competitive match in which Alexander-Arnold and fellow right-back Denzel Dumfries had started together. He started both for a pre-season friendly against Fiorentina, with Alexander-Arnold operating at right-back while Dumfries played further forward on the same side.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Denzel Dumfries",
+   "predicate": "started",
+   "object": "both for a pre-season friendly against Fiorentina",
+   "evidence": "It was the first competitive match in which Alexander-Arnold and fellow right-back Denzel Dumfries had started together. He started both for a pre-season friendly against Fiorentina, with Alexander-Arnold operating at right-back while Dumfries played further forward on the same side.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "operated",
+   "object": "at right-back",
+   "evidence": "He started both for a pre-season friendly against Fiorentina, with Alexander-Arnold operating at right-back while Dumfries played further forward on the same side.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Denzel Dumfries",
+   "predicate": "played",
+   "object": "further forward on the same side",
+   "evidence": "He started both for a pre-season friendly against Fiorentina, with Alexander-Arnold operating at right-back while Dumfries played further forward on the same side.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "had to fight",
+   "object": "to start with Dani Carvajal last season",
+   "evidence": "But in the same way Alexander-Arnold had to fight to start with Dani Carvajal last season, he is doing the same this season with Dumfries.",
+   "date": "last season",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trent Alexander-Arnold",
+   "predicate": "is doing",
+   "object": "the same this season with Dumfries",
+   "evidence": "But in the same way Alexander-Arnold had to fight to start with Dani Carvajal last season, he is doing the same this season with Dumfries.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "The Ministry suspended all border crossings on Tuesday.",
+ "facts": [
+  {
+   "subject": "The Ministry",
+   "predicate": "suspended",
+   "object": "all border crossings",
+   "evidence": "The Ministry suspended all border crossings on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

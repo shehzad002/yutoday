@@ -1,0 +1,40 @@
+{
+ "text": "A Melbourne council has become the second local government in Australia to ban glasses with in-built cameras from its leisure centres, playgrounds and childcare centres.\n\nThere will be an exception for people who are hearing impaired, have low vision or other disabilities who are aided by the smart glasses.\n\nThe City of Yarra will now lobby the federal government to temporarily ban the importation of smart glasses until Australia's privacy laws better address wearable technologies.",
+ "facts": [
+  {
+   "subject": "A Melbourne council",
+   "predicate": "has become",
+   "object": "the second local government in Australia to ban glasses with in-built cameras from its leisure centres, playgrounds and childcare centres",
+   "evidence": "A Melbourne council has become the second local government in Australia to ban glasses with in-built cameras from its leisure centres, playgrounds and childcare centres.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A Melbourne council",
+   "predicate": "ban",
+   "family": "banned",
+   "object": "glasses with in-built cameras from its leisure centres, playgrounds and childcare centres",
+   "evidence": "A Melbourne council has become the second local government in Australia to ban glasses with in-built cameras from its leisure centres, playgrounds and childcare centres.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The City of Yarra",
+   "predicate": "will now lobby",
+   "family": "called_for",
+   "object": "the federal government to temporarily ban the importation of smart glasses until Australia's privacy laws better address wearable technologies",
+   "evidence": "The City of Yarra will now lobby the federal government to temporarily ban the importation of smart glasses until Australia's privacy laws better address wearable technologies.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

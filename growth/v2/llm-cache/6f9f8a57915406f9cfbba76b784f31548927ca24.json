@@ -1,0 +1,38 @@
+{
+ "text": "This year, the noise at the Billie Jean King National Tennis Center has officially become A Problem. But changing it would mean changing society\n\nT he first thing you notice while sitting in the upper tiers of Arthur Ashe Stadium is the noise. A persistent exterior hum filters up from ground level, fed by the massive ventilation and cooling units that sit outside \n\nNew York is famously noisy, and the US Open, as the most glamorous annual sporting event in town, has always been loud in sympathy with its environment. Indeed, the brashness of the American grand slam has historically b\n\nInfluencers have been fingered as the main culprit: one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match; another group of dancing TikTokers went viral with their balcony rou",
+ "facts": [
+  {
+   "subject": "one creator",
+   "predicate": "filming",
+   "object": "with a ring light",
+   "evidence": "one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match;",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "one creator",
+   "predicate": "caused",
+   "object": "a brief stoppage in Naomi Osaka’s first-round match",
+   "evidence": "one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match;",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "another group of dancing TikTokers",
+   "predicate": "went viral",
+   "object": "with their balcony routine",
+   "evidence": "another group of dancing TikTokers went viral with their balcony rou",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

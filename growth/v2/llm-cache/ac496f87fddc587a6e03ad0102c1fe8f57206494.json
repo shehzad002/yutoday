@@ -1,0 +1,27 @@
+{
+ "text": "Courtney Lawes has signed for Sale as he targets an England recall.",
+ "facts": [
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "has signed",
+   "object": "for Sale",
+   "evidence": "Courtney Lawes has signed for Sale as he targets an England recall.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "targets",
+   "object": "an England recall",
+   "evidence": "Courtney Lawes has signed for Sale as he targets an England recall.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

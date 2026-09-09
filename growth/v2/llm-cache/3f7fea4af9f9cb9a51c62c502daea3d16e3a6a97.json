@@ -1,0 +1,16 @@
+{
+ "text": "The big difference this season is that the first NFL regular-season game will take place on a Wednesday night.",
+ "facts": [
+  {
+   "subject": "the first NFL regular-season game",
+   "predicate": "will take place",
+   "object": "on a Wednesday night",
+   "evidence": "The big difference this season is that the first NFL regular-season game will take place on a Wednesday night.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

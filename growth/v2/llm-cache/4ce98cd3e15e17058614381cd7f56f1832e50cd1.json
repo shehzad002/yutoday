@@ -1,0 +1,16 @@
+{
+ "text": "Hurricane Lowell is forecast to affect Hawaii on Monday.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "is forecast to affect",
+   "object": "Hawaii",
+   "evidence": "Hurricane Lowell is forecast to affect Hawaii on Monday.",
+   "date": "Monday",
+   "location": "Hawaii",
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  }
+ ]
+}

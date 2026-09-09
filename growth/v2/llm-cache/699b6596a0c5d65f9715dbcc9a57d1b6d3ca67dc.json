@@ -1,0 +1,29 @@
+{
+ "text": "Creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+ "facts": [
+  {
+   "subject": "Trey Parker",
+   "predicate": "have announced",
+   "family": "announced",
+   "object": "they are changing the name of the series",
+   "evidence": "Creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Matt Stone",
+   "predicate": "have announced",
+   "family": "announced",
+   "object": "they are changing the name of the series",
+   "evidence": "Creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

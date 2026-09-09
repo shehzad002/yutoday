@@ -1,0 +1,51 @@
+{
+ "text": "Hernandez went 2-for-3 with a three-run home run, a walk, a stolen base and two total runs scored in Monday's 6-3 win over the Reds.\n\nHernandez has gone 13-for-29 (.448) during his active eight-game hitting streak, adding two homers and 11 RBI in that span. The veteran outfielder is rounding into form at just the right time of the year. He's up to a.261 average and.740 OPS with 13 homers, four steals, 55 RBI, 55 runs scored, 17 doubles and a triple over 108 contests.",
+ "facts": [
+  {
+   "subject": "Hernandez",
+   "predicate": "went",
+   "family": "scored_or_defeated",
+   "object": "2-for-3 with a three-run home run, a walk, a stolen base and two total runs scored in Monday's 6-3 win over the Reds",
+   "evidence": "Hernandez went 2-for-3 with a three-run home run, a walk, a stolen base and two total runs scored in Monday's 6-3 win over the Reds.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hernandez",
+   "predicate": "has gone",
+   "family": "scored_or_defeated",
+   "object": "13-for-29 (.448) during his active eight-game hitting streak, adding two homers and 11 RBI in that span",
+   "evidence": "Hernandez has gone 13-for-29 (.448) during his active eight-game hitting streak, adding two homers and 11 RBI in that span.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hernandez",
+   "predicate": "is rounding into form",
+   "object": "at just the right time of the year",
+   "evidence": "The veteran outfielder is rounding into form at just the right time of the year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hernandez",
+   "predicate": "is up to",
+   "object": "a .261 average and .740 OPS with 13 homers, four steals, 55 RBI, 55 runs scored, 17 doubles and a triple over 108 contests",
+   "evidence": "He's up to a.261 average and.740 OPS with 13 homers, four steals, 55 RBI, 55 runs scored, 17 doubles and a triple over 108 contests.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

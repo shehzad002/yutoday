@@ -1,6 +1,9 @@
 import { clearThumbnail } from "./media";
 import { mapLimit } from "./rss";
+import { discoveredFromExtraction, extractSourceParagraphs } from "./source-article";
 import type { DiscoveredNewsItem, StoryVideo } from "./types";
+import { cleanNewsText, decodeHtmlEntities } from "./utils";
+import { unwrapGoogleNewsToPublisher, isGoogleNewsUrl as isGoogleNewsArticleUrl } from "./v2/google-news-resolve";
 
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
@@ -43,6 +46,31 @@ function decodeHtmlUrl(value: string) {
     .replace(/&#x2F;/gi, "/")
     .replace(/\\u003d/g, "=")
     .replace(/^\/\//, "https://");
+}
+
+function extractHtmlDescription(html: string) {
+  if (!html) return "";
+  const keys = ["og:description", "twitter:description", "description"];
+  for (const key of keys) {
+    const named = html.match(
+      new RegExp(
+        `<meta[^>]+(?:property|name)=["']${key}["'][^>]+content=["']([^"']+)["']`,
+        "i",
+      ),
+    );
+    const reversed = html.match(
+      new RegExp(
+        `<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${key}["']`,
+        "i",
+      ),
+    );
+    const raw = named?.[1] || reversed?.[1] || "";
+    const text = cleanNewsText(decodeHtmlEntities(raw));
+    if (text.length >= 60) return text.slice(0, 500);
+  }
+  const paragraph = html.match(/<p[^>]*>([\s\S]{80,400}?)<\/p>/i);
+  const text = cleanNewsText(decodeHtmlEntities((paragraph?.[1] || "").replace(/<[^>]+>/g, " ")));
+  return text.length >= 60 ? text.slice(0, 500) : "";
 }
 
 export function extractHtmlImages(html: string, limit = 8) {
@@ -187,9 +215,9 @@ async function publisherUrlFromGoogleHtml(url: string, html: string) {
 }
 
 export async function unwrapGoogleNewsUrl(url: string) {
-  if (!isGoogleNewsUrl(url)) return url;
-  const html = await fetchHtml(url, { Cookie: GOOGLE_COOKIE, Referer: "https://news.google.com/" });
-  return (await publisherUrlFromGoogleHtml(url, html)) || url;
+  if (!isGoogleNewsArticleUrl(url)) return url;
+  const resolved = await unwrapGoogleNewsToPublisher(url);
+  return resolved || url;
 }
 
 export async function fetchPageImage(url: string) {
@@ -272,10 +300,22 @@ export async function enrichStoryMedia(item: DiscoveredNewsItem): Promise<Discov
     image = await gdeltImageForTitle(item.title);
   }
   const extras = gallery.filter((src) => src !== image).slice(0, 3);
+  const pageDek = extractHtmlDescription(pageHtml);
+  const paragraphs = extractSourceParagraphs(pageHtml);
+  const enriched = discoveredFromExtraction(
+    {
+      ...item,
+      url,
+      description:
+        item.description && item.description.length >= 80
+          ? item.description
+          : paragraphs[0] || pageDek || item.description,
+    },
+    paragraphs,
+  );
 
   return {
-    ...item,
-    url,
+    ...enriched,
     thumbnail: image ? { src: image, original: image } : item.thumbnail,
     images: extras,
     video: extractStoryVideo(pageHtml),

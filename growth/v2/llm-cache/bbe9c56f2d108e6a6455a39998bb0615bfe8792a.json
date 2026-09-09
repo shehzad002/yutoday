@@ -1,0 +1,17 @@
+{
+ "text": "The United Kingdom imposed sanctions on the Iranian airline on Tuesday.",
+ "facts": [
+  {
+   "subject": "The United Kingdom",
+   "predicate": "imposed",
+   "family": "imposed",
+   "object": "sanctions on the Iranian airline",
+   "evidence": "The United Kingdom imposed sanctions on the Iranian airline on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

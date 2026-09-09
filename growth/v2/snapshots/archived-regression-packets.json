@@ -1,0 +1,1071 @@
+{
+ "generatedAt": "2026-09-08T21:30:00.000Z",
+ "note": "Frozen article passages for archived extraction replay. Do not treat live fetch failure as EXTRACTION_REGRESSION.",
+ "packets": [
+  {
+   "id": "settlement_ban",
+   "kind": "recovery",
+   "clusterId": "c_92392964d43ff39b",
+   "title": "Canada, France, UK to ban imports from Israeli settlements",
+   "gold": "FALSE_REJECT",
+   "expectedMultiCore": [
+    {
+     "subject": "Britain",
+     "predicate": "announced",
+     "object": "settlement import ban"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://thehill.com/policy/international/6077070-canada-france-uk-to-ban-imports-from-israeli-settlements/",
+     "name": "The Hill",
+     "family": "thehill.com",
+     "tier": "B",
+     "paras": [
+      "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+      "“One year ago, we recognized the State of Palestine,” the nations wrote in a statement. “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up for our values, befo",
+      "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlem",
+      "The E1 section is a 4.5-square-mile area that lies to the east of Jerusalem. The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.",
+      "The Israeli government’s plan includes seven residential compounds with a total of 1,234 housing units, according to The Times of Israel. A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bi"
+     ],
+     "passages": [
+      {
+       "text": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“One year ago, we recognized the State of Palestine,” the nations wrote in a statement. “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up for our values, befo",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlem",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The E1 section is a 4.5-square-mile area that lies to the east of Jerusalem. The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The Israeli government’s plan includes seven residential compounds with a total of 1,234 housing units, according to The Times of Israel. A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bi",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.al-monitor.com/originals/2026/09/uk-france-canada-ban-imports-israeli-settlements",
+     "name": "Al-Monitor",
+     "family": "al-monitor.com",
+     "tier": "C",
+     "paras": [
+      "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+      "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+      "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+      "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.",
+      "\"All too often the Israeli government has turned a blind eye to this and worse, members of it have made statements and taken actions to support the forced displacement of Palestinians.\""
+     ],
+     "passages": [
+      {
+       "text": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"All too often the Israeli government has turned a blind eye to this and worse, members of it have made statements and taken actions to support the forced displacement of Palestinians.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "south_park_rename",
+   "kind": "recovery",
+   "clusterId": "c_873e8dbe3fb30c5f",
+   "title": "‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump",
+   "gold": "FALSE_REJECT",
+   "expectedMultiCore": [
+    {
+     "subject": "Trey Parker",
+     "predicate": "said",
+     "object": "name change"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-changing-name-season-29-premiere-1236694350/",
+     "name": "Hollywood Reporter",
+     "family": "hollywoodreporter.com",
+     "tier": "C",
+     "paras": [
+      "South Park says its “changing its name” ahead of the show’s 29th season.",
+      "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+      "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of South Park to SOUTH AMERICA,” the duo wrote in a press release. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+      "South Park released some season 29 art showing the change (below). It wasn’t immediately clear if the change was just a one-day gag or if the production plans to continue the joke into the new season. One thing seems certain: The show’s hea",
+      "The move mocks President Trump’s fixation with trying to change the names of geographic features to say “America” — such as directing the federal government to refer to the Gulf of Mexico and Lake Ontario as the Gulf of America and Lake Ame"
+     ],
+     "passages": [
+      {
+       "text": "South Park says its “changing its name” ahead of the show’s 29th season.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of South Park to SOUTH AMERICA,” the duo wrote in a press release. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "South Park released some season 29 art showing the change (below). It wasn’t immediately clear if the change was just a one-day gag or if the production plans to continue the joke into the new season. One thing seems certain: The show’s hea",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The move mocks President Trump’s fixation with trying to change the names of geographic features to say “America” — such as directing the federal government to refer to the Gulf of Mexico and Lake Ontario as the Gulf of America and Lake Ame",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://variety.com/2026/tv/news/south-park-south-america-trump-lake-america-1236854908/",
+     "name": "variety.com",
+     "family": "variety.com",
+     "tier": "C",
+     "paras": [
+      "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+      "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of ‘South Park’ to ‘South America,'” the pair shared in a statement. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+      "The switch is “South Park’s” latest shot at President Donald Trump, whom the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration. That incl",
+      "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name. Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America follow",
+      "“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia."
+     ],
+     "passages": [
+      {
+       "text": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of ‘South Park’ to ‘South America,'” the pair shared in a statement. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The switch is “South Park’s” latest shot at President Donald Trump, whom the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration. That incl",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name. Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America follow",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "canada_retaliatory_tariffs",
+   "kind": "gold_true_reject",
+   "clusterId": "c_45530d95a5c57fa0",
+   "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+   "gold": "TRUE_REJECT",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12050985/donald-trump-tariffs-retaliation-consumer-impact/",
+     "name": "Global News",
+     "family": "globalnews.ca",
+     "tier": "B",
+     "paras": [
+      "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.",
+      "Tariffs are taxes or duties applied for importing certain goods, and as businesses generally face heightened costs, including from these new counter-tariff measures, experts say they may choose to pass them along to consumers by raising sti",
+      "These latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive sectors.",
+      "Although the U.S. tariffs are mainly felt by American businesses and consumers, at least in the near term, some experts say Canada’s counter-tariff measures in response could soon lead to higher prices for Canadian consumers.",
+      "“The longer this goes on, the longer that increased cost of business is kind of with us, the more it’s going to reduce our economy overall.”"
+     ],
+     "passages": [
+      {
+       "text": "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Tariffs are taxes or duties applied for importing certain goods, and as businesses generally face heightened costs, including from these new counter-tariff measures, experts say they may choose to pass them along to consumers by raising sti",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "These latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive sectors.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Although the U.S. tariffs are mainly felt by American businesses and consumers, at least in the near term, some experts say Canada’s counter-tariff measures in response could soon lead to higher prices for Canadian consumers.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“The longer this goes on, the longer that increased cost of business is kind of with us, the more it’s going to reduce our economy overall.”",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.theguardian.com/world/2026/sep/07/canada-tariffs-us-trump",
+     "name": "The Guardian",
+     "family": "guardian",
+     "tier": "B",
+     "paras": [
+      "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+      "Canada’s retaliatory tariffs on billions of dollars’ worth of American imports have come into effect, escalating a trade fight that has been marked by intensifying tensions between the US president, Donald Trump, and the Canadian prime mini",
+      "The tariffs took effect at 12.01am on Tuesday, and range from 15% to 50% and apply to products covering $20bn in imports from the US. The measures target sectors including steel, dairy, appliances, agricultural equipment, pulp and paper, an",
+      "The retaliatory tariffs come “as a result of the United States’ decision to impose a 50% tariff on $20bn of Canadian goods effective August 22”, the Canadian government said.",
+      "Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States. “In too many areas, they wanted dependency, not a true economic partnership,” said Carney. “We can’t let American goods into Canada tari"
+     ],
+     "passages": [
+      {
+       "text": "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Canada’s retaliatory tariffs on billions of dollars’ worth of American imports have come into effect, escalating a trade fight that has been marked by intensifying tensions between the US president, Donald Trump, and the Canadian prime mini",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The tariffs took effect at 12.01am on Tuesday, and range from 15% to 50% and apply to products covering $20bn in imports from the US. The measures target sectors including steel, dairy, appliances, agricultural equipment, pulp and paper, an",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The retaliatory tariffs come “as a result of the United States’ decision to impose a 50% tariff on $20bn of Canadian goods effective August 22”, the Canadian government said.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States. “In too many areas, they wanted dependency, not a true economic partnership,” said Carney. “We can’t let American goods into Canada tari",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ],
+   "auditNote": "Audited 2026-09-09. Global News never states verbally that Canada imposed or enacted the counter-tariffs; it presupposes them nominally ('new counter-tariff measures', “Canada’s counter-tariff measures”). Its only verbal action claim is Trump imposing 50% tariffs, reported as a completed observed act, while the Guardian reports Trump announcing them. Merging a completed act with an announcement is forbidden, and admitting presupposed nominals as assertions would let any noun phrase become a claim. The prior recovery came from a hardcoded regex that manufactured an agent for a nominal mention. Frozen here so that producing any multi-source CORE from these two sources is treated as a precision regression."
+  },
+  {
+   "id": "carney_us_ties",
+   "kind": "recovery",
+   "clusterId": "c_d9a1a7b78559e652",
+   "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+   "gold": "UNKNOWN",
+   "expectedMultiCore": [
+    {
+     "subject": "Mark Carney",
+     "predicate": "said",
+     "object": "economic ties"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://thehill.com/business/6077085-mark-carney-canada-u-s-easy-ties/",
+     "name": "The Hill",
+     "family": "thehill.com",
+     "tier": "B",
+     "paras": [
+      "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+      "“The past 40 years has been a period of deeper economic integration with the United States. Truth is, it was easy business, but it meant we relied too much on one economic partner. It’s clear that time is over,” Carney said in a video poste",
+      "The prime minister continued, “This is why our plan, since I came into office, has been development and diversification, not denial, waiting to go back to some good old days, and not continued dependence.”",
+      "Trade tensions between the U.S. and Canada have flared over the past few weeks after negotiations between the two countries broke down. A trade war ensued, with Washington and Ottawa slapping tariffs on each other’s goods.",
+      "Canada’s retaliatory tariffs on $27.6 billion of American products went into effect Tuesday. Fifteen percent, 25 percent and 50 percent tariffs were imposed on close to 6 percent of what the U.S. exported to Canada last year."
+     ],
+     "passages": [
+      {
+       "text": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "“The past 40 years has been a period of deeper economic integration with the United States. Truth is, it was easy business, but it meant we relied too much on one economic partner. It’s clear that time is over,” Carney said in a video poste",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The prime minister continued, “This is why our plan, since I came into office, has been development and diversification, not denial, waiting to go back to some good old days, and not continued dependence.”",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Trade tensions between the U.S. and Canada have flared over the past few weeks after negotiations between the two countries broke down. A trade war ensued, with Washington and Ottawa slapping tariffs on each other’s goods.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Canada’s retaliatory tariffs on $27.6 billion of American products went into effect Tuesday. Fifteen percent, 25 percent and 50 percent tariffs were imposed on close to 6 percent of what the U.S. exported to Canada last year.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.news.com.au/breaking-news/canadas-countertariffs-take-effect-on-various-us-goods/news-story/dcc612dd87812d8561dfd133208a112b",
+     "name": "News.com.au",
+     "family": "com.au",
+     "tier": "B",
+     "paras": [
+      "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+      "With the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.",
+      "\"We have everything we need to pivot and prosper,\" Carney said. \"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+      "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.",
+      "In the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations."
+     ],
+     "passages": [
+      {
+       "text": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "With the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"We have everything we need to pivot and prosper,\" Carney said. \"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "In the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archived_c_29993a04fe3a49a6",
+   "kind": "archived_other",
+   "clusterId": "c_29993a04fe3a49a6",
+   "title": "US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Business",
+   "gold": "UNKNOWN",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://thehill.com/homenews/administration/6076934-trump-sanctions-iran-airlines/",
+     "name": "The Hill",
+     "family": "thehill.com",
+     "tier": "B",
+     "paras": [
+      "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar",
+      "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war stalled out.",
+      "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+      "This includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer. The aircraft originated from a retired fleet and passed through ECT Aviation",
+      "Mahan Air was originally sanctioned in 2011 for being a critical asset for the IRGC, the military branch tasked with ensuring the survival of the Islamic Republic, responsible for global terrorist attacks and a sponsor of proxy military gro"
+     ],
+     "passages": [
+      {
+       "text": "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war stalled out.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "This includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer. The aircraft originated from a retired fleet and passed through ECT Aviation",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Mahan Air was originally sanctioned in 2011 for being a critical asset for the IRGC, the military branch tasked with ensuring the survival of the Islamic Republic, responsible for global terrorist attacks and a sponsor of proxy military gro",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.foxbusiness.com/politics/us-hits-iranian-airlines-sweeping-sanctions-under-operation-economic-outcast",
+     "name": "Fox Business",
+     "family": "foxbusiness.com",
+     "tier": "C",
+     "paras": [
+      "video US economic efforts are 'really squeezing' Iran: Sen Dave McCormick Sen. Dave McCormick, R-Pa., discusses the impact on energy costs from the Iran war, the economic pressure on the Iran and his key messages for the GOP midterm convent",
+      "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+      "Treasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"",
+      "\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines. \"Let this be a warning to anyone doing business with Iran’s remaining a",
+      "The Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement"
+     ],
+     "passages": [
+      {
+       "text": "video US economic efforts are 'really squeezing' Iran: Sen Dave McCormick Sen. Dave McCormick, R-Pa., discusses the impact on energy costs from the Iran war, the economic pressure on the Iran and his key messages for the GOP midterm convent",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Treasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines. \"Let this be a warning to anyone doing business with Iran’s remaining a",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archived_c_6a61197638300eb6",
+   "kind": "archived_other",
+   "clusterId": "c_6a61197638300eb6",
+   "title": "Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi",
+   "gold": "FALSE_REJECT",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://www.seattletimes.com/nation-world/hurricane-lowells-bands-bring-rain-fierce-wind-and-outages-on-kaua%ca%bbi/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+     "name": "Seattle Times",
+     "family": "seattletimes.com",
+     "tier": "C",
+     "paras": [
+      "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+      "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+      "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Eme",
+      "On Kauaʻi, known as the Garden Island for its rich, tropical rainforests and verdant valleys, a rain gauge at Mount Waialeale in the middle of the island reported more than 17 inches as of early Tuesday.",
+      "More than 33,000 customers — about 90% of the island — were out of power, according to the Kauaʻi Island Utility Cooperative."
+     ],
+     "passages": [
+      {
+       "text": "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Eme",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "On Kauaʻi, known as the Garden Island for its rich, tropical rainforests and verdant valleys, a rain gauge at Mount Waialeale in the middle of the island reported more than 17 inches as of early Tuesday.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "More than 33,000 customers — about 90% of the island — were out of power, according to the Kauaʻi Island Utility Cooperative.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.cbsnews.com/news/hurricane-lowell-hawaii-heavy-rain-strong-winds-waves/",
+     "name": "CBS News",
+     "family": "cbs",
+     "tier": "B",
+     "paras": [
+      "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said. The storm has also left tens of thousands of homes and businesses ",
+      "The hurricane, now a Category 1, had maximum sustained winds of 80 mph on Tuesday, after initially approaching the islands as a major Category 3 storm. It was expected to become a tropical storm later in the day.",
+      "As of the latest advisory at 8 a.m. Tuesday local time, Lowell was 190 miles northwest of Lihue, the county seat of Kauai County, which includes the islands of Kauai and Niihau, and 285 miles northwest of Honolulu. It was moving northward a",
+      "Hurricane-force winds extended outward as much as 70 miles from Lowell's center.",
+      "Lowell had the potential of pouring up to 2 feet of rain on parts of the island chain as well as producing \"life-threatening surf and rip current conditions\" and even some tornadoes, the hurricane center said."
+     ],
+     "passages": [
+      {
+       "text": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said. The storm has also left tens of thousands of homes and businesses ",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The hurricane, now a Category 1, had maximum sustained winds of 80 mph on Tuesday, after initially approaching the islands as a major Category 3 storm. It was expected to become a tropical storm later in the day.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "As of the latest advisory at 8 a.m. Tuesday local time, Lowell was 190 miles northwest of Lihue, the county seat of Kauai County, which includes the islands of Kauai and Niihau, and 285 miles northwest of Honolulu. It was moving northward a",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Hurricane-force winds extended outward as much as 70 miles from Lowell's center.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Lowell had the potential of pouring up to 2 feet of rain on parts of the island chain as well as producing \"life-threatening surf and rip current conditions\" and even some tornadoes, the hurricane center said.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archived_c_0915780eb1e2b59c",
+   "kind": "archived_other",
+   "clusterId": "c_0915780eb1e2b59c",
+   "title": "Bombardier caught in the crossfire of escalating U.S.-Canada feud",
+   "gold": "UNKNOWN",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/bombardier-trump-jets-canada-tariffs-us/",
+     "name": "CBS News",
+     "family": "cbs",
+     "tier": "B",
+     "paras": [
+      "Canadian aircraft maker Bombardier is an emblem of the intricate economic relationship between the U.S. and its northern neighbor, and a prime example of how the countries' escalating trade feud can ensnare employers with thousands of worke",
+      "On Truth Social, Mr. Trump threatened on Monday to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America.",
+      "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday. \"If they want our Market, they mus",
+      "Wall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.",
+      "The business jet \"market remains historically tight, and a ban on Bombardier products would severely disrupt U.S. customers\" who already face multi-year waits for private jets, analysts with investment bank Stifel said in a report."
+     ],
+     "passages": [
+      {
+       "text": "Canadian aircraft maker Bombardier is an emblem of the intricate economic relationship between the U.S. and its northern neighbor, and a prime example of how the countries' escalating trade feud can ensnare employers with thousands of worke",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "On Truth Social, Mr. Trump threatened on Monday to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday. \"If they want our Market, they mus",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Wall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The business jet \"market remains historically tight, and a ban on Bombardier products would severely disrupt U.S. customers\" who already face multi-year waits for private jets, analysts with investment bank Stifel said in a report.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://malaysia.news.yahoo.com/trump-declares-canada-bombardier-jets-202445800.html",
+     "name": "malaysia.news.yahoo.com",
+     "family": "named:malaysia.news.yahoo.com",
+     "tier": "C",
+     "paras": [
+      "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"",
+      "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\" he wrote in a Truth Social post Monday. \"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"",
+      "Trump's post closed with a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"",
+      "Monday's post lands a fortnight into a renewed trade war with Canada that shows no sign of easing. The U.S.'s 50 percent tariffs took effect last month on roughly $28 billion of Canadian exports after Prime Minister Mark Carney walked away ",
+      "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month."
+     ],
+     "passages": [
+      {
+       "text": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\" he wrote in a Truth Social post Monday. \"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Trump's post closed with a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Monday's post lands a fortnight into a renewed trade war with Canada that shows no sign of easing. The U.S.'s 50 percent tariffs took effect last month on roughly $28 billion of Canadian exports after Prime Minister Mark Carney walked away ",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "true_reject_c_575aa40055025e92",
+   "kind": "gold_true_reject",
+   "clusterId": "c_575aa40055025e92",
+   "title": "US Open 2026 quarter-finals: Tiafoe v Michelsen after Sabalenka edges out Noskova – live",
+   "gold": "TRUE_REJECT",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/sport/2026/sep/07/us-open-tennis-influencers-noise-weed",
+     "name": "theguardian.com",
+     "family": "guardian",
+     "paras": [
+      "This year, the noise at the Billie Jean King National Tennis Center has officially become A Problem. But changing it would mean changing society",
+      "T he first thing you notice while sitting in the upper tiers of Arthur Ashe Stadium is the noise. A persistent exterior hum filters up from ground level, fed by the massive ventilation and cooling units that sit outside ",
+      "New York is famously noisy, and the US Open, as the most glamorous annual sporting event in town, has always been loud in sympathy with its environment. Indeed, the brashness of the American grand slam has historically b",
+      "Influencers have been fingered as the main culprit: one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match; another group of dancing TikTokers went viral with their balcony rou"
+     ],
+     "passages": [
+      {
+       "text": "This year, the noise at the Billie Jean King National Tennis Center has officially become A Problem. But changing it would mean changing society",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "T he first thing you notice while sitting in the upper tiers of Arthur Ashe Stadium is the noise. A persistent exterior hum filters up from ground level, fed by the massive ventilation and cooling units that sit outside ",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "New York is famously noisy, and the US Open, as the most glamorous annual sporting event in town, has always been loud in sympathy with its environment. Indeed, the brashness of the American grand slam has historically b",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Influencers have been fingered as the main culprit: one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match; another group of dancing TikTokers went viral with their balcony rou",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://apnews.com/article/us-open-day-10-results-99a07a19881cd4250fd2ce58f2d2257a",
+     "name": "apnews.com",
+     "family": "ap",
+     "paras": [
+      "1 of 4 | Aryna Sabalenka, of Belarus, celebrates winning a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP",
+      "2 of 4 | Linda Noskova, of the Czech Republic, reacts during a match against Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot",
+      "3 of 4 | Aryna Sabalenka, of Belarus, reacts during a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot",
+      "4 of 4 | Linda Noskova, of the Czech Republic, returns the ball to Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Photo/Kirsty W"
+     ],
+     "passages": [
+      {
+       "text": "1 of 4 | Aryna Sabalenka, of Belarus, celebrates winning a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "2 of 4 | Linda Noskova, of the Czech Republic, reacts during a match against Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "3 of 4 | Aryna Sabalenka, of Belarus, reacts during a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "4 of 4 | Linda Noskova, of the Czech Republic, returns the ball to Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Photo/Kirsty W",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "true_reject_c_da0cc0171035bd20",
+   "kind": "gold_true_reject",
+   "clusterId": "c_da0cc0171035bd20",
+   "title": "England coaches tell Lawes and Marchant they need to prove themselves in Prem",
+   "gold": "TRUE_REJECT",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/sport/2026/sep/08/england-coaches-tell-lawes-and-marchant-they-need-to-prove-themselves-in-prem",
+     "name": "theguardian.com",
+     "family": "guardian",
+     "paras": [
+      "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.",
+      "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+      "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+      "While both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be na"
+     ],
+     "passages": [
+      {
+       "text": "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "While both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be na",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.bbc.com/sport/rugby-union/articles/c1d9qzd320xo?amp;at_campaign=rss",
+     "name": "bbc.com",
+     "family": "bbc",
+     "paras": [
+      "Former England captain Courtney Lawes is set to leave French side Brive at the end of the season.",
+      "Lawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.",
+      "In a statement, Brive said Lawes has a \"desire to seize the opportunity of a new challenge\" back in England, with Leicester Tigers reportedly interested in signing the 37-year-old flanker.",
+      "Lawes retired from international rugby at the end of the 2023 World Cup in France but playing in the Prem again could open the door to an England return."
+     ],
+     "passages": [
+      {
+       "text": "Former England captain Courtney Lawes is set to leave French side Brive at the end of the season.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Lawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "In a statement, Brive said Lawes has a \"desire to seize the opportunity of a new challenge\" back in England, with Leicester Tigers reportedly interested in signing the 37-year-old flanker.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Lawes retired from international rugby at the end of the 2023 World Cup in France but playing in the Prem again could open the door to an England return.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "true_reject_c_b14bb2d645d8842c",
+   "kind": "gold_true_reject",
+   "clusterId": "c_b14bb2d645d8842c",
+   "title": "U.S. downplays Iran's seizure of unmanned sub in Hormuz Strait",
+   "gold": "TRUE_REJECT",
+   "expectedMultiCore": [],
+   "sources": [
+    {
+     "url": "https://dohanews.co/qatar-pm-fm-meets-iranian-foreign-minister-in-tehran-to-discuss-mediation-and-strait-of-hormuz-de-escalation/",
+     "name": "dohanews.co",
+     "family": "dohanews.co",
+     "paras": [
+      "Qatar’s prime minister meets Iran’s foreign minister in Tehran to discuss a temporary Strait of Hormuz shipping corridor, mine-clearing efforts and regional de-escalation",
+      "Qatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reop",
+      "During the talks, the two officials reviewed the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue, aiming to bolster regional security and stability.",
+      "According to a statement published by the Qatari Foreign Ministry, discussions focused heavily on a proposed interim framework that includes establishing a temporary joint shipping corridor through the Strait of Hormuz a"
+     ],
+     "passages": [
+      {
+       "text": "Qatar’s prime minister meets Iran’s foreign minister in Tehran to discuss a temporary Strait of Hormuz shipping corridor, mine-clearing efforts and regional de-escalation",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Qatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reop",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "During the talks, the two officials reviewed the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue, aiming to bolster regional security and stability.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "According to a statement published by the Qatari Foreign Ministry, discussions focused heavily on a proposed interim framework that includes establishing a temporary joint shipping corridor through the Strait of Hormuz a",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    },
+    {
+     "url": "https://www.tehrantimes.com/news/529843/FM-briefs-parliamentary-committee-on-regional-security-and-Hormuz",
+     "name": "tehrantimes.com",
+     "family": "tehrantimes.com",
+     "paras": [
+      "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hor",
+      "Commission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.",
+      "He said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”",
+      "The parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports. Tehran has strongly rejected Washington’s attempts to dictate the ter"
+     ],
+     "passages": [
+      {
+       "text": "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hor",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "Commission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "He said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      },
+      {
+       "text": "The parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports. Tehran has strongly rejected Washington’s attempts to dictate the ter",
+       "pageZone": "ARTICLE_BODY",
+       "containerType": "article",
+       "containerSelector": "archived_snapshot",
+       "extractionMethod": "dom_article"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

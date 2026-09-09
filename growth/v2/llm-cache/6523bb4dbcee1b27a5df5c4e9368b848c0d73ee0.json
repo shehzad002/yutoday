@@ -1,0 +1,17 @@
+{
+ "text": "President Trump on Monday threatened Canadian aircraft maker Bombardier, posting on Truth Social that it must start building in the U.S. to access the American market.",
+ "facts": [
+  {
+   "subject": "President Trump",
+   "predicate": "threatened",
+   "family": "threatened",
+   "object": "Canadian aircraft maker Bombardier",
+   "evidence": "President Trump on Monday threatened Canadian aircraft maker Bombardier, posting on Truth Social that it must start building in the U.S. to access the American market.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

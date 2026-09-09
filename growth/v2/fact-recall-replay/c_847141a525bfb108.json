@@ -1,0 +1,24 @@
+{
+  "clusterId": "c_847141a525bfb108",
+  "title": "Australia politics live: John Howard warns about limiting immigration; Barnaby Joyce says super plan to have ‘minute’ inflationary effect",
+  "humanGold": false,
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCoreCount": 0,
+  "multiCore": [],
+  "allCore": [
+    {
+      "claim": "John Howard | won | 't stop terrorism | type:RESULT",
+      "sources": 1
+    },
+    {
+      "claim": "John Howard | warned | political parties banning migration certain countries",
+      "sources": 1
+    },
+    {
+      "claim": "Australia | launched | strong defence Australia’s superannuation system labelle",
+      "sources": 1
+    }
+  ],
+  "recovered": false
+}

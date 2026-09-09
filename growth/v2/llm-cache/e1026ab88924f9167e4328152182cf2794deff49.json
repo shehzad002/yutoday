@@ -1,0 +1,16 @@
+{
+ "text": "Jim Geoghan, the co-creator of The Suite Life of Zack & Cody, died Sunday, September 7, in Los Angeles at the age of 79.",
+ "facts": [
+  {
+   "subject": "Jim Geoghan",
+   "predicate": "died",
+   "object": "Sunday, September 7, in Los Angeles at the age of 79",
+   "evidence": "Jim Geoghan, the co-creator of The Suite Life of Zack & Cody, died Sunday, September 7, in Los Angeles at the age of 79.",
+   "date": "2023-09-07",
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

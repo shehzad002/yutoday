@@ -1,0 +1,27 @@
+{
+ "text": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler.",
+ "facts": [
+  {
+   "subject": "Focus Features",
+   "predicate": "has wrapped production on",
+   "object": "its adaptation of the classic Sylvia Plath novel The Bell Jar",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Focus Features",
+   "predicate": "confirming",
+   "object": "the supporting cast, which includes Danielle Deadwyler",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NavIcon } from "@/components/NavIcon";
 import { CATEGORIES } from "@/lib/categories";
 import { REGIONS } from "@/lib/regions";
 
@@ -8,35 +9,6 @@ const MAIN = [
   { href: "/trending", label: "Trending", icon: "trend" },
   { href: "/search", label: "Search", icon: "search" },
 ];
-
-function Icon({ name }: { name: string }) {
-  if (name === "latest") {
-    return (
-      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">
-        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h5v-2h-4V6h-2v7z" />
-      </svg>
-    );
-  }
-  if (name === "trend") {
-    return (
-      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">
-        <path d="M14 4h6v6h-2V7.4l-5.3 5.3-4-4L3 14.4 4.4 16l5.3-5.3 4 4L20 6.8V10h2V4h-8z" />
-      </svg>
-    );
-  }
-  if (name === "search") {
-    return (
-      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">
-        <path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.5 21.5 20l-6-6zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
-      </svg>
-    );
-  }
-  return (
-    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current">
-      <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
-    </svg>
-  );
-}
 
 export function Sidebar({
   open,
@@ -51,7 +23,7 @@ export function Sidebar({
     <aside
       className={`${
         open ? "translate-x-0" : "-translate-x-full md:translate-x-0"
-      } fixed top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 left-0 z-30 w-[min(18rem,85vw)] overflow-y-auto overscroll-contain border-r border-yn-line bg-yn-bg px-3 py-3 transition-transform duration-200 ease-out md:sticky md:top-14 md:block md:w-60 md:pb-8`}
+      } fixed top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 left-0 z-30 w-[min(18rem,85vw)] overflow-y-auto overscroll-contain border-r border-yn-line bg-yn-bg px-3 py-3 transition-transform duration-200 ease-out md:sticky md:top-14 md:bottom-auto md:block md:h-fit md:max-h-none md:w-60 md:overflow-visible md:overscroll-auto md:pb-8`}
     >
       <div className="mb-2 flex items-center justify-between md:hidden">
         <span className="px-3 text-sm font-semibold">Browse</span>
@@ -73,12 +45,12 @@ export function Sidebar({
             key={item.href}
             href={item.href}
             onClick={onClose}
-            className={`mb-0.5 flex min-h-11 items-center gap-4 rounded-xl px-3 py-3 text-sm ${
+            className={`mb-0.5 flex min-h-11 items-center gap-3 rounded-xl px-2.5 py-2 text-sm ${
               pathname === item.href ? "bg-yn-chip font-medium" : "hover:bg-yn-chip"
             }`}
           >
-            <Icon name={item.icon} />
-            {item.label}
+            <NavIcon name={item.icon} active={pathname === item.href} />
+            <span className="truncate">{item.label}</span>
           </Link>
         ))}
       </nav>

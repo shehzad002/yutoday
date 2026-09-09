@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_583d3a991cdacf93",
+  "title": "Witnesses 'intimidated' before murder trial over brothers killed in Mexico",
+  "sources": [
+    "https://www.abc.net.au/news/2026-09-08/jake-callum-robinson-murder-trial-begins-mexico/107118046",
+    "https://www.smh.com.au/world/north-america/we-want-to-find-out-why-parents-face-men-accused-of-killing-australian-brothers-as-mexico-trial-begins-20260908-p60vax.html"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.abc.net.au/news/2026-09-08/jake-callum-robinson-murder-trial-begins-mexico/107118046",
+      "sample": [
+        "A trial has begun for three men accused of murdering two Australian brothers and their American friend in Mexico, but the alleged killers have been removed from the courtroom after prosecutors said witnesses had been intimidated.",
+        "Jesús Gerardo, also known as \"El Kekas\", Irineo Francisco and Ángel Jesús are facing a number of charges for the alleged killing of Jake and Callum Robinson and Carter Rhoad in 2024.",
+        "Witnesses have been intimidated in the lead-up to the trial for three men accused of killing two Australian brothers in Mexico, prosecutors have told a Mexican court."
+      ]
+    },
+    {
+      "url": "https://www.smh.com.au/world/north-america/we-want-to-find-out-why-parents-face-men-accused-of-killing-australian-brothers-as-mexico-trial-begins-20260908-p60vax.html",
+      "sample": [
+        "The mother of two Australians killed on a surf trip in Mexico says her sons would want their parents to be there, as a replacement judge begins presiding over a trial of three men accused of murdering the brothers and their American friend.",
+        "Jake, 30, and Callum Robinson, 33, were allegedly murdered, along with their friend Carter Rhoad, 30, while on a surfing trip in the state of Baja California on Mexico’s Pacific coast in April 2024.",
+        "The Perth brothers had been camping in a remote beachside area when they were attacked. Their bodies were found dumped in a clifftop shaft several days after they went missing. They had gunshot wounds to their heads."
+      ]
+    }
+  ]
+}

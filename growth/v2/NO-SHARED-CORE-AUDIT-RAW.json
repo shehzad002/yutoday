@@ -1,0 +1,1894 @@
+[
+  {
+    "clusterId": "c_83551477cb7a4a1c",
+    "title": "Israel targets UK in response to sanctions on settlements in West Bank",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.smh.com.au/world/europe/israel-targets-uk-in-response-to-sanctions-on-settlements-in-west-bank-20260909-p60vlu.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+        "name": "David Crowe",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "London: Israel has slammed a move by a dozen countries to impose trade sanctions on Israeli settlements in the West Bank, launching a furious diplomatic response after Britain accused it of allowing “ethnic cleansing” in the contested lands.",
+          "Israeli Foreign Minister Gideon Sa’ar rebuked the British government for what he called its “morally distorted” decision to punish the country and the settlers, declaring that Israel had to respond to the “hostile” moves.",
+          "The dispute also intensified arguments within Israel over Prime Minister Benjamin Netanyahu in the lead-up to the country’s elections on October 27, with a key political rival accusing him of being taken by surprise by the international action.",
+          "British Foreign Secretary Ed Miliband led the sanctions push by blaming Israel for allowing illegal settlements in the West Bank and failing to stop “ethnic cleansing” and violence against Palestinian communities losing their land.",
+          "While Israel targeted Britain with its response, including the closure of the consulate in Jerusalem, countries ranging from Canada to Denmark, France and Sweden also backed the trade moves over the settlements.",
+          "Miliband said terrorist group Hamas should play no role in the future governance of Gaza, and he declared in parliament that Israel had the right to stop terrorism, protect its people and defend its territory."
+        ],
+        "facts": [
+          {
+            "role": "uncertainty",
+            "spo": "diplomatic response after Britain | launched | it of allowing · it of allowing",
+            "claim": "diplomatic response after Britain | launched:accused | it of allowing · it of allowing | type:ALLEGATION | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "uncertainty",
+            "spo": "British Foreign Secretary Ed Miliband | lost | land",
+            "claim": "British Foreign Secretary Ed Miliband | lost:accused | land | type:ALLEGATION | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/c4g7zen0vveo",
+        "name": "BBC",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The UK has announced sanctions on illegal Israeli settlements in the occupied West Bank, accusing Israel's government of turning a blind eye to the \"ethnic cleansing\" of Palestinians by settlers.",
+          "Foreign Secretary Ed Miliband said the move marked the \"beginning of a new approach\" to the Israeli-Palestinian conflict, which \"not only calls out injustice and suffering but acts\".",
+          "Israel's Foreign Minister Gideon Saar responded by accusing him of spreading an \"outrageous lie\" and announced counter-measures including shutting the UK's consulate in East Jerusalem.",
+          "The UK sanctions will ban settlement goods but also act against companies and individuals providing services for settlement expansion.",
+          "The sanctions were launched alongside France and Canada, who in a joint statement with the UK said the action \"marks a further turning point in our approach to protecting the two-state solution\".",
+          "Settlements are illegal under international law, and there has been a rise in violence towards Palestinians in the West Bank by settlers in recent months."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "The UK | announced | sanctions illegal Israeli settlements occupied West",
+            "claim": "The UK | announced:accused | sanctions illegal Israeli settlements occupied West | type:ALLEGATION | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Israel's Foreign Minister Gideon Saar | announced | counter-measures including shutting UK's consulate East",
+            "claim": "Israel's Foreign Minister Gideon Saar | announced:accused | counter-measures including shutting UK's consulate East | type:ALLEGATION | dateType:effectiveDate | loc:East Jerusalem",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "The UK | banned | settlement goods act companies individuals providing",
+            "claim": "The UK | banned | settlement goods act companies individuals providing | type:FORECAST",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "France | launched | alongside France Canada, joint statement UK",
+            "claim": "France | launched | alongside France Canada, joint statement UK | type:QUOTE",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Palestinians | rise | violence towards Palestinians West Bank settlers",
+            "claim": "Palestinians | rise | violence towards Palestinians West Bank settlers | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Palestinians | agree | ethnic cleansing Palestinians areas West Bank,",
+            "claim": "Palestinians | agree | ethnic cleansing Palestinians areas West Bank, | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "uncertainty",
+        "spo": "diplomatic response after Britain | launched | it of allowing · it of allowing",
+        "claim": "diplomatic response after Britain | launched:accused | it of allowing · it of allowing | type:ALLEGATION | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "uncertainty",
+        "spo": "British Foreign Secretary Ed Miliband | lost | land",
+        "claim": "British Foreign Secretary Ed Miliband | lost:accused | land | type:ALLEGATION | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "The UK | announced | sanctions illegal Israeli settlements occupied West",
+        "claim": "The UK | announced:accused | sanctions illegal Israeli settlements occupied West | type:ALLEGATION | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Israel's Foreign Minister Gideon Saar | announced | counter-measures including shutting UK's consulate East",
+        "claim": "Israel's Foreign Minister Gideon Saar | announced:accused | counter-measures including shutting UK's consulate East | type:ALLEGATION | dateType:effectiveDate | loc:East Jerusalem",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "The UK | banned | settlement goods act companies individuals providing",
+        "claim": "The UK | banned | settlement goods act companies individuals providing | type:FORECAST",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "France | launched | alongside France Canada, joint statement UK",
+        "claim": "France | launched | alongside France Canada, joint statement UK | type:QUOTE",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Palestinians | rise | violence towards Palestinians West Bank settlers",
+        "claim": "Palestinians | rise | violence towards Palestinians West Bank settlers | dateType:effectiveDate",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_9615d556a0e98f6b",
+    "title": "Floods surge in Hawaii as Hurricane Lowell roars",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.theguardian.com/us-news/2026/sep/08/hawaii-hurricane-lowell",
+        "name": "theguardian.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Islands of Kauai and Ni’ihau are under hurricane warning, while Oahu is under a tropical storm warning",
+          "Damaging winds and heavy rains from Hurricane Lowell were pelting Hawaii ’s western islands on Tuesday, bringing the threat of floods, mudslides and tornadoes.",
+          "The islands of Kauai and Ni’ihau are under a hurricane warning, while Oahu, the state’s most populated island with close to 1 million residents, was under a tropical storm warning.",
+          "Flooding and mudslides will be the biggest risk through the day, said the National Hurricane Center’s Eric Blake.",
+          "The center of the storm was passing west of the islands and moving away, but tropical storm-force winds extended nearly 200 miles (320km), the National Hurricane Center said. On Kauai, sustained winds measured just above 50mph (80km/h) at Lihue airport.",
+          "Some wind gusts reached 80mph, according to the hurricane center. But the force of the sustained winds had decreased by early Tuesday and the storm was expected to weaken in the coming days."
+        ],
+        "facts": [
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect | nums:1 million",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "National Hurricane Center | pass | west islands moving away, tropical storm-force",
+            "claim": "National Hurricane Center | pass | west islands moving away, tropical storm-force | nums:200",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "National Weather Service | warned | ooding surf across islands through least",
+            "claim": "National Weather Service | warned | ooding surf across islands through least",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.yahoo.com/news/weather-news/articles/possibly-1st-ever-tornado-watch-112450323.html",
+        "name": "yahoo.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Hurricane Lowell is passing just to the west of the islands, but its wind, rainfall and storm surge footprint are within range to cause impacts as we expected. At the time of writing early Tuesday morning, the islands of Kauai and Niihau in Hawaii were under a hurricane warning. ",
+          "I also noticed something very unusual last night: A tornado watch was issued. Though tornadoes have certainly formed in the state of Hawaii, this may be the first time in history that a \"watch\" has been issued in the state. Let's dig deeper.",
+          "As of this morning and into the day on Tuesday, the center of Hurricane Lowell is passing very close to Niihau. Forecasters expect the storm to take more of a northwestward than westward motion, then slow some as it moves past the Hawaiian Islands.",
+          "Down from its Category 5 peak earlier, Lowell is still a Category 2 hurricane with winds near 110 miles per hour and even higher gusts. \"Hurricane-force winds extend outward up to 70 miles (110 km) from the center and tropical-storm-force winds extend outward up to 195 miles (315",
+          "That's why the various warnings are posted. Winds could be stronger on more elevated terrain in Kauai. The storm is also expected to produce flooding and mudslides with 4 inches to isolated values of 2 feet possible in Kauai, the Big Island and Oahu.",
+          "We know that tornadoes are a common feature on the \"dirty side\" of the hurricane eye. As storms approach land, the right-front quadrant will typically have the strongest winds, most intense storm surge and the potential for tornadoes."
+        ],
+        "facts": [
+          {
+            "role": "status",
+            "spo": "Hurricane Lowell | pass | west islands, wind, rainfall storm surge",
+            "claim": "Hurricane Lowell | pass | west islands, wind, rainfall storm surge",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect | date:Tuesday | loc:Hawaii",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "warning | warning_status | effect",
+            "claim": "warning | warning_status | effect | loc:Oahu",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Hurricane Lowell | pass | very close Niihau",
+            "claim": "Hurricane Lowell | pass | very close Niihau | dateType:eventDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "The threat for tornadoes | announced | islands, zero",
+            "claim": "The threat for tornadoes | announced | islands, zero | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Remember | warned | issued tornado identified observer doppler radar",
+            "claim": "Remember | warned | issued tornado identified observer doppler radar | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "status",
+        "spo": "warning | warning_status | effect",
+        "claim": "warning | warning_status | effect",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "warning | warning_status | effect",
+        "claim": "warning | warning_status | effect",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "warning | warning_status | effect",
+        "claim": "warning | warning_status | effect",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "warning | warning_status | effect",
+        "claim": "warning | warning_status | effect | nums:1 million",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "National Hurricane Center | pass | west islands moving away, tropical storm-force",
+        "claim": "National Hurricane Center | pass | west islands moving away, tropical storm-force | nums:200",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "Hurricane Lowell | pass | west islands, wind, rainfall storm surge",
+        "claim": "Hurricane Lowell | pass | west islands, wind, rainfall storm surge",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "warning | warning_status | effect",
+        "claim": "warning | warning_status | effect | date:Tuesday | loc:Hawaii",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Hurricane Lowell | pass | very close Niihau",
+        "claim": "Hurricane Lowell | pass | very close Niihau | dateType:eventDate",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_27d3156692255211",
+    "title": "Here’s How DoorDash Is Rewarding Football Fans Who Order In on Saturdays",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.rollingstone.com/product-recommendations/lifestyle/doordash-streaks-deals-giveaway-sweepstakes-rewards-1235621846/",
+        "name": "Rolling Stone",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission.",
+          "Football fans are dedicated. This season, DoorDash is rewarding that dedication with deals and massive prizes as part of its DoorDash Streaks promotion.",
+          "Here’s how it works: *Football fans show up for kickoff every Saturday and place DoorDash orders of $20 or more — be it wings from a local restaurant, groceries, or beverages for your watch party. This will automatically unlock DoorDash deals, with no strings attached. In other w",
+          "However, if you rack up enough qualifying DoorDash orders in a month, things get even more interesting. You’ll automatically be entered into a monthly prize drawing and a grand prize drawing later in the season — no additional sign-up required.",
+          "The September DoorDash streaks prize is a brand-new Dodge Charger SRT Hellcat, and another 1,000 fans who qualify will each get a $250 DoorDash gift card. The grand prize for those who hit the streak every month will be $757,500 toward a new house (sanction-free) and a new fridge",
+          "BONUS : Use code DASHGAMEDAY3Q26 to receive 30% off your first grocery or retail order of $35+, up to $20 off."
+        ],
+        "facts": [
+          {
+            "role": "uncertainty",
+            "spo": "Rolling Stone | received | affiliate commission",
+            "claim": "Rolling Stone | received:possible | affiliate commission | type:FORECAST",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Football | ordered | $20 — wings local restaurant, groceries,",
+            "claim": "Football | ordered | $20 — wings local restaurant, groceries, | type:ANNOUNCED_ACTION | nums:20",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "In other words, if | ordered | part football-watching routine, you’ll start saving",
+            "claim": "In other words, if | ordered | part football-watching routine, you’ll start saving | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "DoorDash | ordered | month, things get interesting",
+            "claim": "DoorDash | ordered | month, things get interesting | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "DASHGAMEDAY3Q26 | received | 30% off grocery retail order $35+,",
+            "claim": "DASHGAMEDAY3Q26 | received | 30% off grocery retail order $35+, | nums:30,35,20",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.yahoo.com/lifestyle/articles/doordash-pay-saturday-college-football-130000580.html",
+        "name": "yahoo.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "TL;DR: Starting Sept. 5, DoorDash's Streaks program rewards college football fans for ordering on Saturdays: 1,000 fans who place four qualifying $20+ orders get $250 in DoorDash credit, one fan wins a Dodge Charger SRT Hellcat, and college students nationwide can get free Studen",
+          "Saturday college football and DoorDash orders already go hand in hand — now DoorDash is making sure you get something back for it.",
+          "The company's Streaks program is returning for the 2026 season, and starting Sept. 5, fans can score everything from game-day credit to free DashPass to a literal muscle car, just for doing what they were already going to do anyway: order food and watch the games.",
+          "1,000 fans who place four qualifying orders (each with a $20+ subtotal) will get $250 in DoorDash credit to cover a Saturday watch-party order for their crew. Basically, keep ordering through the season, and DoorDash foots the bill for one big one. One fan will also win a Dodge C",
+          "DoorDash is also giving college students nationwide a free Student DashPass through Oct. 12, which helps reduce delivery costs for game-day orders all season long. If you're in school and ordering food most Saturdays anyway, this one's an easy way to save.",
+          "Every month that fans hit their Streak milestone, they earn an entry toward the grand prize: $757,500 toward the house of their dreams, plus a new fridge stocked with a year's supply of Dr. Pepper. So the more consistently you're ordering on Saturdays, the more entries you're rac"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat, college students",
+            "claim": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat, college students | type:RESULT | loc:DoorDash | nums:5,1,000,20,250",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "DoorDash | ordered | go hand hand — now DoorDash",
+            "claim": "DoorDash | ordered | go hand hand — now DoorDash | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "DashPass | scored_or_defeated | everything game-day credit free DashPass literal",
+            "claim": "DashPass | scored_or_defeated | everything game-day credit free DashPass literal | nums:5",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "DoorDash | ordered | (each $20+ subtotal) get $250 DoorDash",
+            "claim": "DoorDash | ordered | (each $20+ subtotal) get $250 DoorDash | type:ANNOUNCED_ACTION | loc:DoorDash | nums:1,000,20,250",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Basically | ordered | through season, DoorDash foots bill one",
+            "claim": "Basically | ordered | through season, DoorDash foots bill one | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat — ultimate",
+            "claim": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat — ultimate | type:RESULT",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "12, which helps reduce | cut | delivery costs game-day orders season long",
+            "claim": "12, which helps reduce | cut | delivery costs game-day orders season long | type:RESULT | nums:12",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Saturdays | ordered | food Saturdays anyway, one's easy way",
+            "claim": "Saturdays | ordered | food Saturdays anyway, one's easy way | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Saturdays | ordered | Saturdays, entries you're racking up toward",
+            "claim": "Saturdays | ordered | Saturdays, entries you're racking up toward | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "status",
+            "spo": "October's | ordered | well past September",
+            "claim": "October's | ordered | well past September | type:ANNOUNCED_ACTION",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "uncertainty",
+        "spo": "Rolling Stone | received | affiliate commission",
+        "claim": "Rolling Stone | received:possible | affiliate commission | type:FORECAST",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Football | ordered | $20 — wings local restaurant, groceries,",
+        "claim": "Football | ordered | $20 — wings local restaurant, groceries, | type:ANNOUNCED_ACTION | nums:20",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "DoorDash | ordered | month, things get interesting",
+        "claim": "DoorDash | ordered | month, things get interesting | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "DASHGAMEDAY3Q26 | received | 30% off grocery retail order $35+,",
+        "claim": "DASHGAMEDAY3Q26 | received | 30% off grocery retail order $35+, | nums:30,35,20",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat, college students",
+        "claim": "Dodge Charger SRT Hellcat | won | Dodge Charger SRT Hellcat, college students | type:RESULT | loc:DoorDash | nums:5,1,000,20,250",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "DoorDash | ordered | go hand hand — now DoorDash",
+        "claim": "DoorDash | ordered | go hand hand — now DoorDash | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "DashPass | scored_or_defeated | everything game-day credit free DashPass literal",
+        "claim": "DashPass | scored_or_defeated | everything game-day credit free DashPass literal | nums:5",
+        "sources": 1
+      },
+      {
+        "role": "status",
+        "spo": "DoorDash | ordered | (each $20+ subtotal) get $250 DoorDash",
+        "claim": "DoorDash | ordered | (each $20+ subtotal) get $250 DoorDash | type:ANNOUNCED_ACTION | loc:DoorDash | nums:1,000,20,250",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Basically | ordered | through season, DoorDash foots bill one",
+        "claim": "Basically | ordered | through season, DoorDash foots bill one | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "12, which helps reduce | cut | delivery costs game-day orders season long",
+        "claim": "12, which helps reduce | cut | delivery costs game-day orders season long | type:RESULT | nums:12",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Saturdays | ordered | food Saturdays anyway, one's easy way",
+        "claim": "Saturdays | ordered | food Saturdays anyway, one's easy way | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Saturdays | ordered | Saturdays, entries you're rac",
+        "claim": "Saturdays | ordered | Saturdays, entries you're rac | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_ceeca3bc8657e6ee",
+    "title": "UN welcomes countries' move to restrict trade with illegal Israeli settlements",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-welcomes-countries-move-restrict-trade-illegal-israeli-settlements",
+        "name": "Fleur Hargreaves",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The United Nations human rights office on Tuesday commended the plans by the 12 countries to introduce restrictions on trade in goods with illegal Israeli settlements.",
+          "“The seriousness of the situation in the West Bank calls for urgent and concrete measures,” said the spokesperson to the UN High Commissioner for Human Rights, Volker Türk.",
+          "Egypt, Jordan and the Palestinian Presidency also issued statements on Tuesday welcoming the measures by 11 European countries and Canada to sanction illegal Israeli settlements."
+        ],
+        "facts": []
+      },
+      {
+        "url": "https://nationalpost.com/news/politics/canada-promises-trade-ban-on-goods-from-illegal-israeli-settlements-in-new-joint-statement",
+        "name": "National Post",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Anand called on Benjamin Netanyahu's Israeli government to crack down on increasing Israeli settler violence in the West Bank",
+          "OTTAWA — Canada says it intends to ban all trade with goods tied to Israeli settlements in the West Bank, joining several European countries in a joint statement promising harsher measures against Israelis the governments say are undermining a two-state solution.",
+          "In the statement, Foreign Affairs Minister Anita Anand and her counterparts in the U.K., France, and nine other countries called on Israel’s government to crack down on settler violence in the West Bank. The 12 foreign ministers also specifically criticized an apartment developme",
+          "“We firmly oppose actions tantamount to the annexation of Palestinian land and forcible displacement of the Palestinian people,” they said in Tuesday’s statement."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "West Bank | banned | trade goods tied Israeli settlements West",
+            "claim": "West Bank | banned | trade goods tied Israeli settlements West",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "West Bank | cut | West Bank territory half",
+            "claim": "West Bank | cut | West Bank territory half | type:RESULT | nums:12",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "West Bank | banned | trade goods tied Israeli settlements West",
+        "claim": "West Bank | banned | trade goods tied Israeli settlements West",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_20359292a84b7222",
+    "title": "US Open 2026 quarter-finals: Aryna Sabalenka beats Linda Noskova in deciding tie-break – live",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.theguardian.com/sport/2026/sep/07/us-open-tennis-influencers-noise-weed",
+        "name": "Katy Murrells (now) and Taha Hashim (earlier)",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "This year, the noise at the Billie Jean King National Tennis Center has officially become A Problem. But changing it would mean changing society",
+          "T he first thing you notice while sitting in the upper tiers of Arthur Ashe Stadium is the noise. A persistent exterior hum filters up from ground level, fed by the massive ventilation and cooling units that sit outside the stadium, the clack of the Long Island Rail Road to the n",
+          "New York is famously noisy, and the US Open, as the most glamorous annual sporting event in town, has always been loud in sympathy with its environment. Indeed, the brashness of the American grand slam has historically been its major selling point, the signature that distinguishe",
+          "Influencers have been fingered as the main culprit: one “creator” filming with a ring light caused a brief stoppage in Naomi Osaka’s first-round match; another group of dancing TikTokers went viral with their balcony routine during a match last week; various players have griped a",
+          "How bad are things really, though? It’s true that the grounds at the US Open this year have felt at times oppressively crowded. But the shoving obliviousness of the fans – the constant staring at phones, the almost universal lack of spatial awareness, the inconsiderate jostling i",
+          "Tournament organizers have no standing to complain about all those naughty influencers when they themselves have so cravenly courted the very commercial dollar that brings influencers through the gates; a tournament built on brand activations and clammy promotional partnerships, "
+        ],
+        "facts": []
+      },
+      {
+        "url": "https://www.sabcnews.com/sabcnews/sabalenka-survives-noskova-test-to-reach-us-open-semis/",
+        "name": "SABC News",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "World number one Aryna Sabalenka survived her toughest test of the tournament to beat Wimbledon champion Linda Noskova 7-6 (1), 3-6 7-6 (10-7) on Tuesday and reach the US Open semi-finals for a sixth consecutive year.",
+          "Defending champion Sabalenka had not dropped a set before facing the Czech sixth seed, who fired 18 aces and saved seven of nine break points but faltered when leading by a break in the final set.",
+          "Sabalenka next plays the winner of an all-American clash between Jessica Pegula and Emma Navarro.",
+          "The Belarusian broke in the second game, whipping a forehand into the corner that Noskova did not even attempt to chase down, but the Czech broke back with a pair of powerful groundstrokes from the baseline in the ninth.",
+          "Sabalenka sprinted through the opening set tiebreak before a double fault gave Noskova a 4-2 lead in the second set. She screamed in frustration when a pair of double faults midway through the third helped her opponent secure another break.",
+          "Sabalenka recovered to level in the eighth game, however, and was in her element in the decisive tiebreak, where she clinched it with an ace."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Defending | fir | 18 aces saved seven nine break",
+            "claim": "Defending | fir | 18 aces saved seven nine break | dateType:effectiveDate | nums:18",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Defending | fir | 18 aces saved seven nine break",
+        "claim": "Defending | fir | 18 aces saved seven nine break | dateType:effectiveDate | nums:18",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_147179d07b953028",
+    "title": "Saudi civil defence sends 'potential danger' warning for three areas near Yemen",
+    "sameEventPass": 2,
+    "sameEventReject": 6,
+    "sources": [
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-sends-potential-danger-warning-three-areas-near",
+        "name": "Fleur Hargreaves",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Saudi authorities on Tuesday issued brief alerts warning of potential danger in three areas bordering Yemen, hours after overnight strikes from the Houthis injured dozens in the south of the kingdom.",
+          "\"A warning has been issued by the National Early Warning Platform in the Najran Province to alert of a potential danger,\" civil defence said in a statement on X, after issuing similar messages for Abha city and Jazan province. Shortly after, they said the danger had passed.",
+          "A warning has been issued by the National Early Warning Platform in the Najran Province to alert of a potential danger. Please follow the instructions below: pic.twitter.com/pqCoUOsITg"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Houthis | warned | potential danger three areas bordering Yemen,",
+            "claim": "Houthis | warned | potential danger three areas bordering Yemen, | dateType:eventDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Shortly | pass | after, danger passed",
+            "claim": "Shortly | pass | after, danger passed",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "National Early Warning Platform | warned | issued National Early Platform Najran Province",
+            "claim": "National Early Warning Platform | warned | issued National Early Platform Najran Province | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://abcnews.com/International/wireStory/houthi-attacks-saudi-arabia-wound-73-people-officials-136263886",
+        "name": "ABC News - Breaking News, Latest News and Videos",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "CAIRO -- The Iranian-backed Houthi rebel group in Yemen launched a wave of attacks on Saudi Arabia on Tuesday, wounding more than 70 people and igniting fires at oil facilities and utilities in the kingdom, authorities said.",
+          "The attack was a major escalation in renewed fighting between an important U.S. ally and the Iranian proxy group. It also threatened to further destabilize a region rocked by nearly three years of wars and deliver a new blow to the global economy.",
+          "Weeks of clashes have added pressure to limited global oil supplies as the Houthis target a shipping route Saudi Arabia has used to transport oil to world markets while the Strait of Hormuz is throttled due to the U.S.-Iran war. Tuesday’s attacks hit Saudi oil facilities connecte",
+          "The attacks early Tuesday came hours after the rebels blamed Saudi Arabia for an airstrike that hit a prison in Yemen’s northern province of Jawf. At least seven people, including a child, were killed and seven others were wounded.",
+          "The rebels hit “civilian and economic facilities” in the Saudi cities of Abha, Jazan, Najran and Khamis Mushait, said Maj. Gen. Turki al-Malki, a spokesperson for the Saudi-led coalition fighting in Yemen."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Houthi rebels | launched | attacks Saudi Arabia",
+            "claim": "Houthi rebels | launched | attacks Saudi Arabia | nums:70",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "At least seven people, | died_or_killed | seven others wounded",
+            "claim": "At least seven people, | died_or_killed | seven others wounded | type:RESULT",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "Houthis | warned | potential danger three areas bordering Yemen,",
+        "claim": "Houthis | warned | potential danger three areas bordering Yemen, | dateType:eventDate",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Shortly | pass | after, danger passed",
+        "claim": "Shortly | pass | after, danger passed",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "National Early Warning Platform | warned | issued National Early Platform Najran Province",
+        "claim": "National Early Warning Platform | warned | issued National Early Platform Najran Province | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Houthi rebels | launched | attacks Saudi Arabia",
+        "claim": "Houthi rebels | launched | attacks Saudi Arabia | nums:70",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "At least seven people, | died_or_killed | seven others wounded",
+        "claim": "At least seven people, | died_or_killed | seven others wounded | type:RESULT",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_873e8dbe3fb30c5f",
+    "title": "‘South Park’ Skewers Trump — And Paramount — With Name Change To ‘South America’",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://deadline.com/2026/09/south-park-name-change-trump-1237071080/",
+        "name": "Deadline",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "As it heads into its 29th season this month, South Park announced a change of its name — to South America.",
+          "The announcement is a troll of Donald Trump and his drive to rename buildings, bodies of water and even a state.",
+          "Creators Trey Parker and Matt Stone also got in a dig at Paramount, the parent company of Comedy Central and Paramount+, where the new season will premiere next week."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "South America | announced | change name — South America",
+            "claim": "South America | announced | change name — South America | type:ANNOUNCED_ACTION",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://au.lifestyle.yahoo.com/south-park-changes-name-south-170302546.html",
+        "name": "au.lifestyle.yahoo.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Ahead of the premiere of the show's 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+          "\"Inspired by the bravery and patriotism of Apple and Google, we are changing the name of 'South Park' to 'South America,'\" the pair shared in a statement. \"We especially want to thank our parent company Paramount — a Skydance Capitulation.\"",
+          "The switch is \"South Park's\" latest shot at President Donald Trump, whom the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration. That included showing Trump being lovers with Sat",
+          "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name. Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America following a trade dispute with Canada, while h",
+          "\"South Park\" Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Trey Parker | announced | changing name series",
+            "claim": "Trey Parker | announced | changing name series | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "America | ordered | change names major geographic bodies include",
+            "claim": "America | ordered | change names major geographic bodies include | type:ANNOUNCED_ACTION",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "South America | announced | change name — South America",
+        "claim": "South America | announced | change name — South America | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Trey Parker | announced | changing name series",
+        "claim": "Trey Parker | announced | changing name series | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "America | ordered | change names major geographic bodies include",
+        "claim": "America | ordered | change names major geographic bodies include | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_615c01ab0d7f7677",
+    "title": "Deputy Prime Minister and Minister of Foreign Affairs meets with Ambassador of the State of Israel to Thailand - กระทรวงการต่างประเทศ",
+    "sameEventPass": 2,
+    "sameEventReject": 5,
+    "sources": [
+      {
+        "url": "https://mfa.go.th/en/content/dpm-fm-meets-israel-amb-8-sep-2026-en?cate=5d5bcb4e15e39c306000683e",
+        "name": "Google News",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "On 8 September 2026, H.E. Mr. Sihasak Phuangketkeow, Deputy Prime Minister and Minister of Foreign Affairs, met with H.E. Mrs. Alona Fisher-Kamm, Ambassador of the State of Israel to Thailand.",
+          "Both sides exchanged views on overall bilateral relations between Thailand and Israel, as well as specific issues that may affect or hinder the promotion of people-to-people relations and the expansion of cooperation in tourism. In this connection, both sides underlined the impor"
+        ],
+        "facts": []
+      },
+      {
+        "url": "https://thethaiger.com/news/national/foreign-minister-warns-israeli-ambassador-misconduct",
+        "name": "thethaiger.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Thailand’s foreign minister has raised concerns directly with the Israeli ambassador over alleged lawbreaking and disruptive behaviour by some Israeli nationals, warning that failure to address the problem could affect relations.",
+          "Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow made the remarks today, September 8, after meeting Israeli Ambassador to Thailand Alona Fisher-Kamm.",
+          "Sihasak said the discussion was direct and focused on concerns among Thai people over several incidents involving Israelis in Thailand. Many are tourists, while some have entered the country to conduct business or stay for longer periods.",
+          "He said cases had been reported involving Israelis conducting business or staying long-term while allegedly violating Thai law. Sihasak told the ambassador that Thailand would enforce its laws firmly in such cases.",
+          "He stressed that the approach was not discriminatory towards Israelis and would apply equally to foreign nationals of any nationality who break Thai law.",
+          "As an example, Sihasak pointed to recent deportation orders involving one Israeli national and one French national."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Sihasak | ordered | involving one Israeli national one French",
+            "claim": "Sihasak | ordered | involving one Israeli national one French | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "uncertainty",
+            "spo": "Thailand | warned | failure address issue affect relations Thailand",
+            "claim": "Thailand | warned:possible | failure address issue affect relations Thailand | type:FORECAST",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Sihasak | ordered | involving one Israeli national one French",
+        "claim": "Sihasak | ordered | involving one Israeli national one French | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_f80e714eef8b8c6a",
+    "title": "Smithsonian chief to retire as Trump fights to reshape the institution - The Washington Post",
+    "sameEventPass": 2,
+    "sameEventReject": 8,
+    "sources": [
+      {
+        "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-kyiv-missiles-b3046302.html",
+        "name": "The Independent",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Russian ballistic missiles rain on Ukraine just a day after US peace envoys held a press conference in Kyiv alongside Zelensky",
+          "Donald Trump has told Russian president Vladimir Putin that he wants the US to restore ties with Moscow in a “constructive and frank” phone call on Tuesday, the Kremlin has said.",
+          "The pair held the hour-long call following the visit by US envoys Steve Witkoff and Jared Kushner to Kyiv and Moscow, in a renewed push to bring an end to the Ukraine war.",
+          "Putin shared Russia’s assessment of the battlefield situation and told his US counterpart what Washington could do to bring an end to the fighting sooner, Kremlin aide Yuri Ushakov said.",
+          "They also discussed the possibility of mending the relationship between Washington and Moscow, the Kremlin said, with Putin",
+          "The call came after at least three people were killed and 10 injured in a major Russian air attack on Kyiv, in which Volodymyr Zelensky said Moscow tried to “cause as much harm to life as possible” with “ballistic missiles, cruise and anti-ship missiles, and jet-powered ‘shaheds’"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Volodymyr Zelensky | died_or_killed | 10 injured major Russian air attack",
+            "claim": "Volodymyr Zelensky | died_or_killed | 10 injured major Russian air attack | type:QUOTE | nums:10",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.yahoo.com/news/articles/trump-told-putin-wants-swift-150028766.html",
+        "name": "yahoo.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "MOSCOW, Sept 8 (Reuters) - U.S. President Donald Trump told Russian President Vladimir Putin on Tuesday in a phone call that ‌he wanted a swift end to the war in Ukraine, ‌something that would allow U.S.-Russia ties to be fully restored, the Kremlin said.",
+          "Kremlin aide ​Yuri Ushakov told reporters that the pair had discussed the outcome of U.S. peace negotiators' weekend visit to Moscow and Kyiv - something he said both leaders had rated \"with a plus sign\" - and said that Putin had ‌told Trump what he ⁠believed the United States co",
+          "Putin had also given Trump his assessment of what ⁠the situation on the battlefield was and had made it clear that Russia had no hostile plans towards Europe, Ushakov said.",
+          "\"Donald Trump clearly emphasised the ​desirability of ​bringing the conflict to an ​end as soon as possible, ‌which would immediately open up prospects – impressive and far-reaching ones at that – for the full restoration of relations between the U.S. and Russia,\" said Ushakov.",
+          "\"In his view, this would have a particular impact on trade and economic ties, promising enormous benefits for both countries. Donald Trump ‌is keen to see a breakthrough ​achieved during his presidency. Vladimir Vladimirovich Putin ​supported this approach\".",
+          "Ushakov - who said ​Putin and Trump had also agreed on the ‌need to continue prisoner exchanges - said he ​was not able ​to get into more details about what had been discussed, but described the conversation as constructive and said the two leaders had ​agreed they would stay ‌in"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Ushakov | agre | ‌need prisoner exchanges - ​was able",
+            "claim": "Ushakov | agre | ‌need prisoner exchanges - ​was able | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Volodymyr Zelensky | died_or_killed | 10 injured major Russian air attack",
+        "claim": "Volodymyr Zelensky | died_or_killed | 10 injured major Russian air attack | type:QUOTE | nums:10",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Ushakov | agre | ‌need prisoner exchanges - ​was able",
+        "claim": "Ushakov | agre | ‌need prisoner exchanges - ​was able",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_e3bbacf23c67eba4",
+    "title": "UK, France, Canada to ban imports from Israeli settlements",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.nbcnews.com/world/united-kingdom/uk-announces-trade-ban-israeli-west-bank-goods-burnham-huckabee-rcna596536",
+        "name": "nbcnews.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "LONDON — Israel will close the British consulate in Jerusalem in response to United Kingdom sanctions on occupied West Bank settlements, the country’s foreign minister said Tuesday.",
+          "Israeli Foreign Minister Gideon Saar announced the move as part of a series of countermeasures against the U.K. for its decision to ban trade with the Israeli settlements.",
+          "In a statement, Saar said Israel would also expel U.K. representatives from a joint military center monitoring the Gaza ceasefire and end U.K. training of the Palestinian Authority’s security forces in the West Bank.",
+          "In addition, Israel will prevent the entry into Israel of 12 elected U.K. officials, as well as other British citizens Saar said were “involved in antisemitic and anti-Israel activity.”",
+          "Earlier, the U.K. banned trade with Israeli settlements in the occupied West Bank, where it says “settler terrorists” are carrying out “ethnic cleansing” of Palestinians.",
+          "U.S. Ambassador Huckabee condemns ‘Israeli terrorists’ for siege of West Bank homes 04:03 Foreign Secretary Ed Miliband said the U.K. will ban imports of all goods from the settlements and bar companies from providing services for the settlements, including financing, constructio"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Israeli Foreign Minister Gideon Saar | announced | move part series countermeasures UK decision",
+            "claim": "Israeli Foreign Minister Gideon Saar | announced | move part series countermeasures UK decision | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "British | voted | UK officials, well British citizens Saar",
+            "claim": "British | voted | UK officials, well British citizens Saar | type:OFFICIAL_STATEMENT | nums:12",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Palestinians | banned | trade Israeli settlements occupied West Bank,",
+            "claim": "Palestinians | banned | trade Israeli settlements occupied West Bank,",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Foreign Secretary Ed Miliband | banned | k homes 04:03 Foreign Secretary Ed",
+            "claim": "Foreign Secretary Ed Miliband | banned | k homes 04:03 Foreign Secretary Ed | type:ANNOUNCED_ACTION | nums:04,03",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Palestinians | agree | ethnic cleansing Palestinians areas West Bank,",
+            "claim": "Palestinians | agree | ethnic cleansing Palestinians areas West Bank, | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.al-monitor.com/originals/2026/09/uk-france-canada-ban-imports-israeli-settlements",
+        "name": "Al-Monitor",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+          "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+          "The trio of Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+          "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" said Britain's foreign minister Ed Miliband, announcing the import ban and other measures in parliament.",
+          "\"All too often the Israeli government has turned a blind eye to this and worse, members of it have made statements and taken actions to support the forced displacement of Palestinians.\"",
+          "London, Paris and Ottawa joined nine other European countries in issuing a joint statement saying they planned to introduce or support restrictions on trade with Israeli settlements."
+        ],
+        "facts": [
+          {
+            "role": "uncertainty",
+            "spo": "Palestinians | banned | imports Israeli settlements occupied West k,",
+            "claim": "Palestinians | banned:accused | imports Israeli settlements occupied West k, | type:ALLEGATION | dateType:announcementDate | loc:Israeli",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Israel's West Bank | announced | trade curbs response Israel's West Bank",
+            "claim": "Israel's West Bank | announced | trade curbs response Israel's West Bank | type:ANNOUNCED_ACTION | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Britain's | announced | angry response, ordering closure Britain's consulate",
+            "claim": "Britain's | announced | angry response, ordering closure Britain's consulate | type:ANNOUNCED_ACTION | loc:Jerusalem | nums:12",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "European Union | block | members",
+            "claim": "European Union | block | members | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "Israeli Foreign Minister Gideon Saar | announced | move part series countermeasures UK decision",
+        "claim": "Israeli Foreign Minister Gideon Saar | announced | move part series countermeasures UK decision | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "British | voted | UK officials, well British citizens Saar",
+        "claim": "British | voted | UK officials, well British citizens Saar | type:OFFICIAL_STATEMENT | nums:12",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Palestinians | banned | trade Israeli settlements occupied West Bank,",
+        "claim": "Palestinians | banned | trade Israeli settlements occupied West Bank,",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Foreign Secretary Ed Miliband | banned | k homes 04:03 Foreign Secretary Ed",
+        "claim": "Foreign Secretary Ed Miliband | banned | k homes 04:03 Foreign Secretary Ed | type:ANNOUNCED_ACTION | nums:04,03",
+        "sources": 1
+      },
+      {
+        "role": "uncertainty",
+        "spo": "Palestinians | banned | imports Israeli settlements occupied West k,",
+        "claim": "Palestinians | banned:accused | imports Israeli settlements occupied West k, | type:ALLEGATION | dateType:announcementDate | loc:Israeli",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Israel's West Bank | announced | trade curbs response Israel's West Bank",
+        "claim": "Israel's West Bank | announced | trade curbs response Israel's West Bank | type:ANNOUNCED_ACTION | dateType:effectiveDate",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_fff3b29a2a1936c2",
+    "title": "OpenAI Just Claimed a Huge Math Discovery. Some Academics Are Crying Foul",
+    "sameEventPass": 2,
+    "sameEventReject": 2,
+    "sources": [
+      {
+        "url": "https://www.wired.com/story/openai-navier-stokes-math-discovery-academics/",
+        "name": "Will Knight, Maxwell Zeff",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The announcement appears to demonstrate the stunning power for AI to advance mathematics. But it has been marred by claims from another mathematician, Tristan Buckmaster, who says that OpenAI rushed ahead to solve the problem after learning of the work of Buckmaster and a colleag",
+          "Sebastien Bubeck, a mathematician and AI researcher at OpenAI, said in a press briefing that the company began training a new AI model with advanced mathematical capabilities on August 28.",
+          "After reading rumors that Anthropic was making progress toward solving Navier-Stokes, Bubeck said the company decided to dedicate more resources to tackling the problem. The company had more than 1,000 agents tackle the problem over more than 50 hours before discovering that it h",
+          "“I thought there must be a mistake somewhere,” Bubeck said. “And on Sunday morning we had the final solution, Lean-formalized and everything.” (Lean is a programming language that can be used to formalize mathematical proofs.)",
+          "OpenAI noted that solving this problem required using considerably more computing power than it had previously spent on solving mathematical problems. The amount required cost “in the millions of dollars,” said Mark Chen, head of research at OpenAI.",
+          "On Monday, Alpöge and Buckmaster, a mathematician at NYU, posted documents claiming key advances in an area relevant to the Navier-Stokes problem. The pair says they used several AI models, including Claude and Codex, to complete their work."
+        ],
+        "facts": [
+          {
+            "role": "uncertainty",
+            "spo": "Navier-Stokes | announced | Navier-Stokes problem solved internal OpenAI model",
+            "claim": "Navier-Stokes | announced:possible | Navier-Stokes problem solved internal OpenAI model | type:FORECAST | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Bubeck | deni | company ever inspected pair’s Codex prompts",
+            "claim": "Bubeck | deni:denied | company ever inspected pair’s Codex prompts",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/openai-claims-blockbuster-math-breakthrough-amid-swirl-of-controversy/",
+        "name": "Scientific American",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Prior to the announcement, rumors were circulating online among mathematicians over the proof’s origins—OpenAI has denied all allegations",
+          "For the second time ever, someone has solved one of the seven Millennium Prize Problems —math’s biggest targets, each worth a $1-million prize. But unlike the first time, that someone is an artificial intelligence start-up.",
+          "Today OpenAI announced that its internal model has proved that the Navier-Stokes equations, which mathematicians use to study how fluids move, are fatally flawed. The reveal comes after mathematician Tristan Buckmaster alleged that OpenAI had tackled the proof after the company b",
+          "OpenAI’s proof shows that, on rare occasion, the Navier-Stokes equations “blow up,” meaning they dictate that a fluid’s speed becomes infinite at some points, something that is impossible in nature. The company says the proof has been certified using the programming language Lean",
+          "If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today.",
+          "The night before OpenAI announced the proof, Buckmaster posted on social media that he and Alp&ouml;ge, who is a mathematician and an employee of Anthropic, had blown up the Euler equations, widely seen by the field as a step toward solving the Navier-Stokes problem. In a stateme"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "circulating online among mathematicians | deni | allegations",
+            "claim": "circulating online among mathematicians | deni:denied | allegations | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "OpenAI | announced | internal model proved Navier-Stokes equations, ",
+            "claim": "OpenAI | announced | internal model proved Navier-Stokes equations,  | type:ANNOUNCED_ACTION | date:Today",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Buckmaster | announced | proof, Buckmaster posted social media ",
+            "claim": "Buckmaster | announced | proof, Buckmaster posted social media  | type:ANNOUNCED_ACTION | dateType:publicationDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "circulating online among mathematicians | deni | allegations",
+        "claim": "circulating online among mathematicians | deni:denied | allegations | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "OpenAI | announced | internal model proved Navier-Stokes equations, ",
+        "claim": "OpenAI | announced | internal model proved Navier-Stokes equations,  | type:ANNOUNCED_ACTION | date:Today",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Buckmaster | announced | proof, Buckmaster posted social media ",
+        "claim": "Buckmaster | announced | proof, Buckmaster posted social media  | type:ANNOUNCED_ACTION | dateType:publicationDate",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_cbaf112c3d0bf894",
+    "title": "Burnham says Britain will ‘continue to act in support of our values’ after UK launches sanctions on Israel – UK politics live",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.theguardian.com/world/2026/sep/08/uk-accuses-israeli-terrorists-ethnic-cleansing-west-bank-government-backing",
+        "name": "The Guardian UK",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Ed Miliband announces sanctions on trade with settlements as PM says in the Guardian it is time to act",
+          "Settler terrorists supported by Benjamin Netanyahu’s government are committing ethnic cleansing in the West Bank, Ed Miliband has said, in the UK’s starkest condemnation since the foundation of the Israeli state.",
+          "Andy Burnham, the prime minister, said he would “not stand by” as horrific suffering continued, writing in the Guardian that for too long, the UK had been hesitant to act, “fearful of being accused of being anti-Israel”.",
+          "In the Commons, the foreign secretary said the government would now take the official position that Israel’s occupation of the West Bank was unlawful in its entirety, as he announced sweeping sanctions on trade with Israeli settlements.",
+          "The dramatic shift in the UK’s position comes after a summer of intense diplomacy against a backdrop of increasing settler violence in the West Bank, which has resulted in 12 nations – including France and Canada – announcing they would impose sanctions.",
+          "In a joint statement Burnham, Emmanuel Macron and Mark Carney said: “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up for our values, before it is too late.”"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Ed Miliband | announced | sanctions trade settlements PM Guardian time",
+            "claim": "Ed Miliband | announced | sanctions trade settlements PM Guardian time | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "West Bank | announced | sweeping sanctions trade Israeli settlements",
+            "claim": "West Bank | announced | sweeping sanctions trade Israeli settlements | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "West Bank | announced | impose sanctions",
+            "claim": "West Bank | announced | impose sanctions | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Labour MP Diane Abbott | banned | entering Israel",
+            "claim": "Labour MP Diane Abbott | banned | entering Israel | type:ANNOUNCED_ACTION | loc:Jerusalem | nums:12",
+            "sources": 1
+          },
+          {
+            "role": "uncertainty",
+            "spo": "Palestinian | cut | off north south West Bank, threatening",
+            "claim": "Palestinian | cut:possible | off north south West Bank, threatening | type:FORECAST | dateType:effectiveDate",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.the-gazette.co.uk/news/national/26532727.britain-stands-values-andy-burnham-says-west-bank-sanctions/",
+        "name": "the-gazette.co.uk",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "In a statement, the organisation said: “As proud Brits who love our country, and who also have deep religious, cultural and family ties to Israel, we feel a deep sense of anguish about this breakdown in relations.",
+          "“We are also impacted directly by heightened rhetoric about the conflict, including policies that focus on the actions of the Israeli government and do not sufficiently address responsibilities of Palestinian leaders and malign actors in the region.”"
+        ],
+        "facts": []
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Ed Miliband | announced | sanctions trade settlements PM Guardian time",
+        "claim": "Ed Miliband | announced | sanctions trade settlements PM Guardian time | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "West Bank | announced | sweeping sanctions trade Israeli settlements",
+        "claim": "West Bank | announced | sweeping sanctions trade Israeli settlements | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "West Bank | announced | impose sanctions",
+        "claim": "West Bank | announced | impose sanctions | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_4de2f26cde513c52",
+    "title": "Patriots at Seahawks: Why the NFL season is opening on a Wednesday for just the second time in 107 years",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.cbssports.com/nfl/news/patriots-at-seahawks-why-nfl-season-is-opening-wednesday/",
+        "name": "John Breech",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The first game of the NFL season is usually played on a Thursday night, but that won't be happening this year. For just the second time in league history, the NFL will be kicking off on a Wednesday, so be sure to mark your calendar for 8:20 p.m. ET on Sept. 9.",
+          "Opening the season on a Wednesday is so rare that the league has been doing its best over the past couple of weeks to remind people exactly when the game will be played.",
+          "In case you didn't know... Football starts Wednesday 😉 NEvsSEA – Wednesday 8:20pm ET on NBC/Peacock Stream on @NFLPlus pic.twitter.com/muayov8Npk",
+          "The opening game between the Seahawks and Patriots will be televised by NBC, which ended up taking its two lead NFL announcers -- Mike Tirico and Cris Collinsworth -- and throwing them in a commercial with the Hump Day camel in order to remind everyone that the first game of the ",
+          "The best way to get over the midweek hump? NFL Kickoff - and it's only three weeks away! 🏈 📺: Patriots vs Seahawks, Wednesday September 9 7ET on NBC & Peacock pic.twitter.com/TRaofO7ff1",
+          "So why in the world did the NFL decide to move the opener to Wednesday this year? Glad you asked."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "The first game of | won | 't happening year",
+            "claim": "The first game of | won | 't happening year | type:RESULT",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "The NFL's | won | 't one-time thing",
+            "claim": "The NFL's | won | 't one-time thing | type:RESULT | loc:Australia",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.usatoday.com/story/sports/nfl/2026/09/04/when-does-nfl-season-start-time-tv-week-1-prediction/91598467007/",
+        "name": "usatoday.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Opening night features a must-see Super Bowl rematch, with the reigning champion Seattle Seahawks hosting the New England Patriots, who they soundly defeated, 29-13, to win their second Lombardi Trophy in franchise history this past February at Levi's Stadium.",
+          "The Seahawks, led by quarterback Sam Darnold, are aiming to become the first team since the Kansas City Chiefs in 2024 to repeat as Super Bowl champions.",
+          "Quarterback Drake Maye and the Patriots are out for revenge after a disappointing effort in Super Bowl 60.",
+          "With the season kickoff approaching, here's how to watch, stream and our prediction for the Super Bowl rematch between the Seahawks and Patriots:",
+          "The big difference this season is that the first NFL regular-season game will take place on a Wednesday night.",
+          "That's because the Los Angeles Rams and San Francisco 49ers will square off in the first-ever NFL regular-season game in Australia at the Melbourne Cricket Ground the following night on Thursday, Sept. 10 at 8:35 p.m."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "New England Patriots | won | Lombardi Trophy franchise history past February",
+            "claim": "New England Patriots | won | Lombardi Trophy franchise history past February | type:RESULT | loc:Levi | nums:29,13",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Santa Clara | announced | Seahawks control play large majority night",
+            "claim": "Santa Clara | announced | Seahawks control play large majority night | type:ANNOUNCED_ACTION | loc:Santa Clara",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Some | announced | independent",
+            "claim": "Some | announced | independent | type:ANNOUNCED_ACTION",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "The first game of | won | 't happening year",
+        "claim": "The first game of | won | 't happening year | type:RESULT",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "New England Patriots | won | Lombardi Trophy franchise history past February",
+        "claim": "New England Patriots | won | Lombardi Trophy franchise history past February | type:RESULT | loc:Levi | nums:29,13",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_981227b7d513c345",
+    "title": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie Join Billie Eilish and Carey Mulligan in ‘The Bell Jar’",
+    "sameEventPass": 2,
+    "sameEventReject": 2,
+    "sources": [
+      {
+        "url": "https://tribune.com.pk/story/2628175/the-bell-jar-adds-danielle-deadwyler-ike-barinholtz-and-connor-storrie-to-cast",
+        "name": "The Express Tribune",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Sylvia Plath’s The Bell Jar was first published in 1963 and remains one of the author’s most recognised works",
+          "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+          "Focus Features has confirmed the full cast for the film, which stars Eilish as Esther Greenwood. The project marks the two-time Oscar-winning singer-songwriter’s feature film acting debut.",
+          "Eilish takes on the role of Esther, the protagonist of Plath’s semi-autobiographical novel. The story follows the aspiring young writer after she lands a magazine internship in New York City, chronicling her struggles with ambition, identity and mental health as she faces the res",
+          "Production on The Bell Jar has now wrapped, with Polley directing from her own adapted screenplay. The filmmaker previously won the Academy Award for Best Adapted Screenplay for Women Talking.",
+          "Mulligan stars as Esther’s mother, Mrs. Greenwood, a role Variety previously reported she had signed on to play. The Oscar- and Emmy-nominated actress joins Eilish in the film’s central ensemble as the story follows Esther’s increasingly difficult experiences."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Sylvia Plath | announced | one author’s recognised works",
+            "claim": "Sylvia Plath | announced | one author’s recognised works | type:ANNOUNCED_ACTION | dateType:publicationDate | nums:1963",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Esther Greenwood | announced | full cast film, ",
+            "claim": "Esther Greenwood | announced | full cast film,  | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "context",
+            "spo": "Best Adapted Screenplay | won | Academy Award Best Adapted Screenplay Women",
+            "claim": "Best Adapted Screenplay | won | Academy Award Best Adapted Screenplay Women | type:BACKGROUND",
+            "sources": 1
+          },
+          {
+            "role": "context",
+            "spo": "Mrs Greenwood | signed | play",
+            "claim": "Mrs Greenwood | signed:reported | play | type:BACKGROUND",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Maggie Kuntz | announced | cast Doreen, Esther’s best friend York",
+            "claim": "Maggie Kuntz | announced | cast Doreen, Esther’s best friend York | type:ANNOUNCED_ACTION | loc:New York",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "The Bell Jar | announced | one author’s recognised works",
+            "claim": "The Bell Jar | announced | one author’s recognised works | type:ANNOUNCED_ACTION | dateType:publicationDate | nums:1963",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://ca.news.yahoo.com/danielle-deadwyler-ella-beatty-ike-180000404.html",
+        "name": "ca.news.yahoo.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: B",
+          "We previously reported on Beatty being in final talks; Storrie had been heavily rumored as part of the cast.",
+          "The only novel penned by American writer and poet Plath, The Bell Jar is a semi-autobiographical work charting a young woman's descent into mental illness and the burden of societal pressures. Originally published in 1963, the book paralleled Plath's own experiences with depressi",
+          "The Bell Jar marks 10-time Grammy winner Eilish's feature acting debut. She plays the lead role of Esther Greenwood, with Mulligan as Mrs. Greenwood, Deadwyler as Dr. Nolan, Hawco as Buddy Willard, Taylor as Jay Cee, Beatty as Joan, Kuntz as Doreen, Barinholtz as Lenny, and Storr",
+          "Sarah Polley directs from her own adapted screenplay, in her first feature outing since winning the Oscar for Best Adapted Screenplay for Women Talking in 2023. The film is produced by Plan B, Studiocanal and Joy Coalition."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Originally | died_or_killed | suicide month novel's UK publication",
+            "claim": "Originally | died_or_killed | suicide month novel's UK publication | type:RESULT | dateType:effectiveDate | nums:1963",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Sylvia Plath | announced | one author’s recognised works",
+        "claim": "Sylvia Plath | announced | one author’s recognised works | type:ANNOUNCED_ACTION | dateType:publicationDate | nums:1963",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Esther Greenwood | announced | full cast film, ",
+        "claim": "Esther Greenwood | announced | full cast film,  | type:ANNOUNCED_ACTION",
+        "sources": 1
+      },
+      {
+        "role": "context",
+        "spo": "Best Adapted Screenplay | won | Academy Award Best Adapted Screenplay Women",
+        "claim": "Best Adapted Screenplay | won | Academy Award Best Adapted Screenplay Women | type:BACKGROUND",
+        "sources": 1
+      },
+      {
+        "role": "context",
+        "spo": "Mrs Greenwood | signed | play",
+        "claim": "Mrs Greenwood | signed:reported | play | type:BACKGROUND",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Danielle Deadwyler | announced | supporting cast, includes Danielle Deadwyler (",
+        "claim": "Danielle Deadwyler | announced | supporting cast, includes Danielle Deadwyler ( | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_056cc7e0573ee21c",
+    "title": "Palestine Action co-founder blasts UK sanctions on Israel as 'symbolic' and 'ineffective'",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-action-co-founder-blasts-uk-sanctions-israel-symbolic-and",
+        "name": "Fleur Hargreaves",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The co-founder of Palestine Action, Huda Ammori, has criticised the UK government's hypocrisy in proscribing the direct action group as a \"terrorist\" organisation while claiming to stand up for international law by banning trade with Israeli settlements.",
+          "“Britain has no issue with sanctioning and criminalising its own citizens for disrupting the Israeli weapons industry during a genocide,” Ammori said in a post to X.",
+          "Replying to a post by a Bloomberg journalist who said British diplomats told the US that the UK’s new Israeli settlements policy is “largely symbolic”, she argued that London’s new sanctions on Israeli settlements don’t go far enough, calling them “symbolic” and “ineffective”.",
+          "Thousands have been arrested, mostly pensioners, for holding placards in protest at the ban on Palestine Action.",
+          "Britain has no issue with sanctioning and criminalising its own citizens as terrorists for disrupting the Israeli weapons industry during a genocide. However, they can only issue 'symbolic' and ineffective sanctions on the entity committing a genocide."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Palestine Action | arrested | , mostly pensioners, holding placards protest",
+            "claim": "Palestine Action | arrested | , mostly pensioners, holding placards protest | type:RESULT",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/live/cmp8djn8983gt?app-referrer=deep-link",
+        "name": "bbc.co.uk",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Burnham seeks to gather supporters on the left - and go further than his predecessor published at 18:37 BST 18:37 BST Chris Mason Political editor",
+          "There is little doubt that today marks another significant shift in Britain’s posture in the Middle East, just as did the recognition of a Palestinian state did almost exactly one year ago.",
+          "It is both, senior figures argue, a logical extension of that decision from 12 months ago, but also - in words and actions - an expression of Andy Burnham’s desire to go further than his predecessor Keir Starmer was willing to.",
+          "It is, the Foreign Secretary Ed Miliband believes, a re-assertion of the logic of eventually arriving at a two state solution - a viable Palestinian state alongside Israel.",
+          "Miliband, I’m told, was alive to what he saw as the necessity of a response to accelerating settler violence as soon as he arrived at the Foreign Office in July.",
+          "Sources talk of the diplomatic effort put into securing the breadth of co-ordinated international action today."
+        ],
+        "facts": []
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "Palestine Action | arrested | , mostly pensioners, holding placards protest",
+        "claim": "Palestine Action | arrested | , mostly pensioners, holding placards protest | type:RESULT",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_da0cc0171035bd20",
+    "title": "England coaches tell Lawes and Marchant they need to prove themselves in Prem",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.theguardian.com/sport/2026/sep/08/england-coaches-tell-lawes-and-marchant-they-need-to-prove-themselves-in-prem",
+        "name": "Gerard Meagher",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.",
+          "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+          "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Français before agreeing a move to the north-west.",
+          "While both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be named in late October.",
+          "“It is great to have [Courtney] back, [he has] unbelievable experience, [he’s] an England legend and he is back in pre-season, as everyone is, flying,” the England senior assistant coach Richard Wigglesworth said. “There is a real excitement about watching him back in the Prem so",
+          "“I have actually bumped into Joe Marchant walking around living quite close to me so I caught up with him and it is great to have him back. We want as much quality as we can have in the league but they are going to have to go and play well because there are some good players in t"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Courtney Lawes | warned | must go “over above” performances rivals",
+            "claim": "Courtney Lawes | warned | must go “over above” performances rivals",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Stade Fran | agree | move north-west",
+            "claim": "Stade Fran | agree | move north-west | loc:Stade Fran",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "South Africa | signed | fatigue Six Nations",
+            "claim": "South Africa | signed | fatigue Six Nations | type:RESULT",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.bbc.com/sport/rugby-union/articles/c1d9qzd320xo?amp;at_campaign=rss",
+        "name": "bbc.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Former England captain Courtney Lawes is set to leave French side Brive at the end of the season.",
+          "Lawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.",
+          "In a statement, Brive said Lawes has a \"desire to seize the opportunity of a new challenge\" back in England, with Leicester Tigers reportedly interested in signing the 37-year-old flanker.",
+          "Lawes retired from international rugby at the end of the 2023 World Cup in France but playing in the Prem again could open the door to an England return.",
+          "Rugby Football Union (RFU) overseas rules means head coach Steve Borthwick can only pick players for next year's tournament in Australia who are based in England.",
+          "\"I'm having an experience in Brive that I'll never forget, both on and off the pitch,\" said Lawes."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Leicester Tigers | signed | 37-year-old flanker",
+            "claim": "Leicester Tigers | signed:reported | 37-year-old flanker | type:QUOTE | loc:England | nums:37",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "Courtney Lawes | warned | must go “over above” performances rivals",
+        "claim": "Courtney Lawes | warned | must go “over above” performances rivals",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Stade Fran | agree | move north-west",
+        "claim": "Stade Fran | agree | move north-west | loc:Stade Fran",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Leicester Tigers | signed | 37-year-old flanker",
+        "claim": "Leicester Tigers | signed:reported | 37-year-old flanker | type:QUOTE | loc:England | nums:37",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_f736bc584756e096",
+    "title": "Lonnie Bunch Is Leaving the Smithsonian",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.theatlantic.com/culture/2026/09/lonnie-bunch-will-leave-smithsonian/688544/?utm_source=feed",
+        "name": "The Atlantic",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "After months of clashes with the White House, the historian and leader of the institution is retiring later this year.",
+          "Smithsonian Secretary Lonnie Bunch plans to announce his retirement from the institution at the end of this year, bringing to a close a tenure marked by unprecedented pressure on the museum complex from a White House keen on controlling how to tell the nation’s history. A person ",
+          "Bunch’s exit will leave the Smithsonian, which is partially federally funded, with a vacuum at the top as it faces escalating efforts from the Trump administration to influence its work. Bunch, known to be diplomatic and evenhanded, had largely staved off the White House’s encroa",
+          "Before becoming secretary, Bunch was best known as the founding director of the National Museum of African American History and Culture."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Smithsonian Secretary Lonnie Bunch | announced | retirement institution end year, bringing close",
+            "claim": "Smithsonian Secretary Lonnie Bunch | announced | retirement institution end year, bringing close | type:ANNOUNCED_ACTION | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "The Atlantic | announced | departure Atlantic",
+            "claim": "The Atlantic | announced | departure Atlantic | type:ANNOUNCED_ACTION",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "White House | ordered | memos criticizing museums threatened withhold funding",
+            "claim": "White House | ordered | memos criticizing museums threatened withhold funding | type:ANNOUNCED_ACTION | nums:18",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "American History | signed | executive order calling signage added exterior",
+            "claim": "American History | signed | executive order calling signage added exterior | type:OPINION",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://abcnews.com/US/smithsonian-secretary-lonnie-bunch-resigns-amid-attacks-trump/story?id=136278030",
+        "name": "abcnews.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Smithsonian Secretary Lonnie Bunch is stepping down from his position, the institution said Tuesday, after seven years of leading the world's largest museum, education and research complex.",
+          "\"I have fought for as long as I can. I love this country and I love the Smithsonian and I will always work to defend our more perfect Union,\" Bunch told ABC News in a statement, confirming his resignation on Tuesday.",
+          "Bunch’s resignation comes amid mounting attacks against the Smithsonian from the Trump administration, which has accused Smithsonian leadership of presenting a “radical view” of American history and threatening to withhold federal funds and support.",
+          "“It is with very mixed emotions and heartfelt gratitude that I announce my retirement from the Smithsonian,” Bunch said in a statement. “I have spent nearly half of my life working at and being part of the Smithsonian family, and what a privilege it has been. There is no place li",
+          "Bunch, who has been a part of the Smithsonian Institution for the past 38 years, was named secretary in June 2019, making him the first African American and first historian to serve in the role. Bunch did not reference the ongoing attacks from the White House in his parting state"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Smithsonian | announced | resignation Tuesday",
+            "claim": "Smithsonian | announced | resignation Tuesday | type:ANNOUNCED_ACTION | dateType:announcementDate",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Smithsonian Secretary Lonnie Bunch | announced | retirement institution end year, bringing close",
+        "claim": "Smithsonian Secretary Lonnie Bunch | announced | retirement institution end year, bringing close | type:ANNOUNCED_ACTION | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "Smithsonian | announced | resignation Tuesday",
+        "claim": "Smithsonian | announced | resignation Tuesday | type:ANNOUNCED_ACTION | dateType:announcementDate",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_a3859f94f554a1cf",
+    "title": "U.S. to Loan $1.9 Billion to Restart a Shuttered Nuclear Plant in Iowa",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/09/08/googles-revived-nuclear-power-plant-gets-1-9b-loan-from-us-government/",
+        "name": "techcrunch.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Last October, Google said it would bring an Iowa nuclear power plant back from the dead. Now the facility’s owner, NextEra Energy, has received a $1.9 billion loan from the U.S. Department of Energy to finance the refurbishment.",
+          "The sizable loan is the second of its kind, suggesting that the Trump administration views revived nuclear power as a key source of electricity for tech companies seeking to power their AI data centers. Last year, the Department of Energy extended a $1 billion loan to Constellati"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "NextEra Energy | received | $1.9 billion loan US Department Energy",
+            "claim": "NextEra Energy | received | $1.9 billion loan US Department Energy | nums:1.9 billion",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://thenationaldesk.com/news/americas-news-now/energy-department-announces-19-billion-loan-to-restart-iowa-nuclear-plant-nextera-energy-duane-arnold-president-trump-kim-reynolds",
+        "name": "The National Desk",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "WASHINGTON (TNND) — The Energy Department on Tuesday announced a $1.9 billion loan to NextEra Energy to finance the restart of the Duane Arnold Nuclear Plant in Iowa.",
+          "The Duane Arnold Nuclear Plant is Iowa's only nuclear power plant and will power nearly 500,000 homes once it's restarted, according to the Energy Department.",
+          "The plant halted operations in 2020 after being damaged by a derecho, a widespread, long-lived windstorm that moves in a straight line and is paired with rapidly moving rain or thunderstorms, The Hill reported.",
+          "“Returning 615 megawatts of reliable baseload generation will drive down electricity costs, while supporting thousands of American jobs. This Administration is pursuing a comprehensive nuclear strategy, restarting existing reactors, increasing the output of our nuclear fleet, and",
+          "Google and NextEra Energy announced a deal last year to restart the nuclear plant, which allows the tech giant to purchase power from the plant for its AI and cloud infrastructure.",
+          "\"Restarting Duane Arnold is about delivering new power to meet new demand while generating billions of dollars in economic value for Iowans,\" NextEra Energy CEO John Ketchum said in a statement. \"Just as importantly, it shows how America can support rapid economic growth and risi"
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Duane Arnold Nuclear Plant | announced | $1.9 billion loan NextEra Energy finance",
+            "claim": "Duane Arnold Nuclear Plant | announced | $1.9 billion loan NextEra Energy finance | type:ANNOUNCED_ACTION | dateType:announcementDate | loc:Iowa | nums:1.9 billion",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "NextEra Energy | announced | deal year restart nuclear plant, allows",
+            "claim": "NextEra Energy | announced | deal year restart nuclear plant, allows | type:ANNOUNCED_ACTION",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "NextEra Energy | received | $1.9 billion loan US Department Energy",
+        "claim": "NextEra Energy | received | $1.9 billion loan US Department Energy | nums:1.9 billion",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Duane Arnold Nuclear Plant | announced | $1.9 billion loan NextEra Energy finance",
+        "claim": "Duane Arnold Nuclear Plant | announced | $1.9 billion loan NextEra Energy finance | type:ANNOUNCED_ACTION | dateType:announcementDate | loc:Iowa | nums:1.9 billion",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "NextEra Energy | announced | deal year restart nuclear plant, allows",
+        "claim": "NextEra Energy | announced | deal year restart nuclear plant, allows | type:ANNOUNCED_ACTION",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_9ff12f1baad41727",
+    "title": "FM briefs parliamentary committee on regional security and Hormuz Strait of Hormuz - Tehran Times",
+    "sameEventPass": 2,
+    "sameEventReject": 0,
+    "sources": [
+      {
+        "url": "https://www.tehrantimes.com/news/529843/FM-briefs-parliamentary-committee-on-regional-security-and-Hormuz",
+        "name": "Tehran Times",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hormuz, as Iran continues to confront US pressure over the stra",
+          "Commission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.",
+          "He said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”",
+          "The parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports. Tehran has strongly rejected Washington’s attempts to dictate the terms of maritime traffic in the area, stressing that the secur",
+          "Iran has repeatedly emphasized that the Strait of Hormuz is under the effective control of its armed forces and that any arrangement concerning maritime traffic must take into account the country’s security interests. Tehran has also been coordinating with Oman on a framework for",
+          "The renewed parliamentary focus on Hormuz reflects the waterway’s central role in Iran’s regional security strategy. Located between Iran to the north and Oman to the south, the narrow passage connects the Persian Gulf to the Gulf of Oman and the Arabian Sea."
+        ],
+        "facts": [
+          {
+            "role": "core",
+            "spo": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway",
+            "claim": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Washington | rejected | Washington’s attempts dictate terms maritime traffic",
+            "claim": "Washington | rejected | Washington’s attempts dictate terms maritime traffic",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "the current crisis, around | pass | through waterway each day, making one",
+            "claim": "the current crisis, around | pass | through waterway each day, making one",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Islamic Republic | confronted | external pressure defending national interests Persian",
+            "claim": "Islamic Republic | confronted | external pressure defending national interests Persian",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-destroyed-us-drone-over-strait-hormuz",
+        "name": "Fleur Hargreaves",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "Iran's Islamic Revolutionary Guard Corps (IRGC) said on Tuesday that it had destroyed a US MQ1 drone flying over the Strait of Hormuz, according to Iran's Tasnim news agency.",
+          "The US is yet to confirm this statement, which comes after the IRGC claimed to have also captured an unmanned US submersible at the entrance of the Strait of Hormuz."
+        ],
+        "facts": []
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "core",
+        "spo": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure stra",
+        "claim": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure stra",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Washington | rejected | Washington’s attempts dictate terms maritime traffic",
+        "claim": "Washington | rejected | Washington’s attempts dictate terms maritime traffic",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  },
+  {
+    "clusterId": "c_ee0def6849f00de9",
+    "title": "The White House made a \"Tetris\" clone. The Tetris Company was not amused.",
+    "sameEventPass": 2,
+    "sameEventReject": 1,
+    "sources": [
+      {
+        "url": "https://arstechnica.com/gaming/2026/09/the-white-house-made-a-tetris-clone-the-tetris-company-was-not-amused/",
+        "name": "arstechnica.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "An anti-immigration-themed adaptation of Tetris was removed from the White House website over the weekend. The move comes days after The Tetris Company disavowed any involvement with the game and said that it “take[s] copyright infringement very seriously.”",
+          "The White House’s “Build the Wall” game asked players to stop a “Zombie Border siege” by stacking Tetris -styled bricks in an attempt to “hold the line.” Unlike in Tetris, though, the blocks in “Build the Wall” don’t disappear when you complete a line, meaning each brick contribu",
+          "Amerika Garcia Grewal, co-director of Texas migrant rights group Frontera Federation, told AFP last week that the makers of the game “have lost touch with what it means to be human and care for others.”",
+          "“Build The Wall” was one of five simple web games that went up on a new “Arcade” section of WhiteHouse.gov (as well as an alternative arcade.gov URL) just before Labor Day weekend. The game’s previous URL now returns a 404 / Page Not Found error and has done so since sometime aft",
+          "In a statement on Friday, a spokesperson for The Tetris Company said it was “reviewing the matter” and that the company “was not involved in the creation of ‘Build the Wall’ and did not authorize or license the Tetris brand or intellectual property for the game.” The company reit",
+          "P.S. The Tetris Company was not involved in the creation of ‘Build the Wall’."
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "Southern Border | block | “Build Wall” don’t disappear complete line,",
+            "claim": "Southern Border | block | “Build Wall” don’t disappear complete line, | loc:Tetris",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "Border Breached | block | inevitably fill up well",
+            "claim": "Border Breached | block | inevitably fill up well",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Amerika Garcia Grewal | lost | touch means human care others",
+            "claim": "Amerika Garcia Grewal | lost | touch means human care others | type:RESULT | date:last week",
+            "sources": 1
+          },
+          {
+            "role": "core",
+            "spo": "Other Trump Arcade | announced | site today",
+            "claim": "Other Trump Arcade | announced | site today | type:ANNOUNCED_ACTION | date:today",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "White House Arcade | launched | White House Arcade site, White House",
+            "claim": "White House Arcade | launched | White House Arcade site, White House | loc:Sega",
+            "sources": 1
+          }
+        ]
+      },
+      {
+        "url": "https://www.theverge.com/games/991451/white-house-pulls-racist-tetris-clone",
+        "name": "theverge.com",
+        "ok": true,
+        "reason": "ok",
+        "sampleParas": [
+          "The White House has taken down its racist Tetris ripoff days after launching a website dedicated to “arcade” games, as spotted earlier by Kotaku. The Tetris clone, called “Build the Wall,” involved stacking different-sized blocks to prevent a “zombie border siege.”",
+          "It’s not clear why the White House removed the title, though the Tetris Company previously said that it’s looking into the situation. “For more than 40 years, Tetris has brought people together across generations and cultures through play and joy,” Tetris spokesperson Kerri Brusc",
+          "The Verge reached out to the Tetris Company with a request for comment but didn’t immediately hear back.",
+          "Other “games” that align with President Donald Trump’s agenda are still available on the White House’s website, including the Flappy Bird ripoff “Flappy Bill,” a Tapper -like game called “Supply Line,” “Trump Savings Tycoon,” and “Rio Run.”"
+        ],
+        "facts": [
+          {
+            "role": "detail",
+            "spo": "The White House | launched | website dedicated “arcade” games, spotted earlier",
+            "claim": "The White House | launched | website dedicated “arcade” games, spotted earlier | dateType:effectiveDate",
+            "sources": 1
+          },
+          {
+            "role": "detail",
+            "spo": "The Tetris | block | prevent “zombie border siege",
+            "claim": "The Tetris | block | prevent “zombie border siege",
+            "sources": 1
+          }
+        ]
+      }
+    ],
+    "mergedFacts": [
+      {
+        "role": "detail",
+        "spo": "Unlike | block | “Build Wall” don’t disappear complete line,",
+        "claim": "Unlike | block | “Build Wall” don’t disappear complete line, | loc:Tetris",
+        "sources": 1
+      },
+      {
+        "role": "core",
+        "spo": "Amerika Garcia Grewal | lost | touch means human care others",
+        "claim": "Amerika Garcia Grewal | lost | touch means human care others | type:RESULT | date:last week",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "The White House | launched | website dedicated “arcade” games, spotted earlier",
+        "claim": "The White House | launched | website dedicated “arcade” games, spotted earlier | dateType:effectiveDate",
+        "sources": 1
+      },
+      {
+        "role": "detail",
+        "spo": "The Tetris | block | prevent “zombie border siege",
+        "claim": "The Tetris | block | prevent “zombie border siege",
+        "sources": 1
+      }
+    ],
+    "multiCore": []
+  }
+]

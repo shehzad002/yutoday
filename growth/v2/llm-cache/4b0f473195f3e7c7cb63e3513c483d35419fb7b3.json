@@ -1,0 +1,192 @@
+{
+ "text": "WASHINGTON, Sept 8 (Reuters) - Iran's Revolutionary Guards said on Tuesday it had captured a U.S. uncrewed submarine ‌at the entrance to the Strait of Hormuz, offering a rare ‌glimpse into how underwater drones are being used in military operations.\n\nIranian state media said the ​vessel was a Dive-LD, a large autonomous underwater vehicle built by California defense firm Anduril. The 19-foot (5.8-metre) submersible can carry out missions including mine countermeasures, seabed mapping, intelligence gathering and the inspection of underwater infrastructure such as cables and pipelines, ‌the company has said.\n\n\"We trapped ⁠one of the most modern, intelligent and unmanned submarines of the terrorist American army at the entrance to the Strait ⁠of Hormuz. This submersible is equipped with the latest technologies,\" the Revolutionary Guards Navy said in a statement carried by Iranian state media.\n\nIn response, a Pentagon ​spokesperson said ​an underwater drone had \"malfunctioned more than a ​day ago.\"\n\n\"It was surveying regional ‌waters in support of ongoing operations. The defective drone was an older model that neither collected sensitive data nor carried any classified sonar or radar equipment,\" the spokesperson said.\n\nReuters could not independently verify Iran's claims and the Pentagon did not address them in its statement.\n\nThe U.S. military is investing heavily ​in unmanned naval systems, including underwater and surface ​vessels, as it seeks cheaper ​ways to monitor vast areas of ocean, gather intelligence and ‌track adversary ships and submarines without ​putting sailors at risk.\n\nAccording ​to Anduril's website, Dive-LD can operate for up to 10 days without returning to base and is designed to dive to depths of ​as much as 6,000 ‌metres (19,700 feet). Dive-LD units cost about $2.5 million each, U.S. military news ​site DefenseScoop reported in 2024.\n\n(Reporting by Idrees Ali, Joe Brock and ​David Jeans; Editing by Cynthia Osterman)",
+ "facts": [
+  {
+   "subject": "Iran's Revolutionary Guards",
+   "predicate": "said",
+   "object": "it had captured a U.S. uncrewed submarine at the entrance to the Strait of Hormuz",
+   "evidence": "Iran's Revolutionary Guards said on Tuesday it had captured a U.S. uncrewed submarine ‌at the entrance to the Strait of Hormuz, offering a rare ‌glimpse into how underwater drones are being used in military operations.",
+   "date": "Sept 8",
+   "location": "entrance to the Strait of Hormuz",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iran's Revolutionary Guards",
+   "predicate": "had captured",
+   "object": "a U.S. uncrewed submarine",
+   "evidence": "Iran's Revolutionary Guards said on Tuesday it had captured a U.S. uncrewed submarine ‌at the entrance to the Strait of Hormuz, offering a rare ‌glimpse into how underwater drones are being used in military operations.",
+   "date": "Sept 8",
+   "location": "entrance to the Strait of Hormuz",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Iran's Revolutionary Guards"
+  },
+  {
+   "subject": "Iranian state media",
+   "predicate": "said",
+   "object": "the vessel was a Dive-LD",
+   "evidence": "Iranian state media said the ​vessel was a Dive-LD, a large autonomous underwater vehicle built by California defense firm Anduril.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Anduril",
+   "predicate": "built",
+   "object": "a large autonomous underwater vehicle",
+   "evidence": "Iranian state media said the ​vessel was a Dive-LD, a large autonomous underwater vehicle built by California defense firm Anduril.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the company",
+   "predicate": "has said",
+   "object": "the 19-foot submersible can carry out missions including mine countermeasures, seabed mapping, intelligence gathering and the inspection of underwater infrastructure such as cables and pipelines",
+   "evidence": "The 19-foot (5.8-metre) submersible can carry out missions including mine countermeasures, seabed mapping, intelligence gathering and the inspection of underwater infrastructure such as cables and pipelines, ‌the company has said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the company"
+  },
+  {
+   "subject": "the Revolutionary Guards Navy",
+   "predicate": "said",
+   "object": "We trapped one of the most modern, intelligent and unmanned submarines of the terrorist American army at the entrance to the Strait of Hormuz",
+   "evidence": "\"We trapped ⁠one of the most modern, intelligent and unmanned submarines of the terrorist American army at the entrance to the Strait ⁠of Hormuz. This submersible is equipped with the latest technologies,\" the Revolutionary Guards Navy said in a statement carried by Iranian state media.",
+   "date": null,
+   "location": "entrance to the Strait of Hormuz",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Revolutionary Guards Navy"
+  },
+  {
+   "subject": "the Revolutionary Guards Navy",
+   "predicate": "trapped",
+   "object": "one of the most modern, intelligent and unmanned submarines of the terrorist American army",
+   "evidence": "\"We trapped ⁠one of the most modern, intelligent and unmanned submarines of the terrorist American army at the entrance to the Strait ⁠of Hormuz. This submersible is equipped with the latest technologies,\" the Revolutionary Guards Navy said in a statement carried by Iranian state media.",
+   "date": null,
+   "location": "entrance to the Strait of Hormuz",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Revolutionary Guards Navy"
+  },
+  {
+   "subject": "the Revolutionary Guards Navy",
+   "predicate": "said",
+   "object": "This submersible is equipped with the latest technologies",
+   "evidence": "\"We trapped ⁠one of the most modern, intelligent and unmanned submarines of the terrorist American army at the entrance to the Strait ⁠of Hormuz. This submersible is equipped with the latest technologies,\" the Revolutionary Guards Navy said in a statement carried by Iranian state media.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Revolutionary Guards Navy"
+  },
+  {
+   "subject": "a Pentagon spokesperson",
+   "predicate": "said",
+   "object": "an underwater drone had malfunctioned more than a day ago",
+   "evidence": "In response, a Pentagon ​spokesperson said ​an underwater drone had \"malfunctioned more than a ​day ago.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Pentagon spokesperson"
+  },
+  {
+   "subject": "an underwater drone",
+   "predicate": "had malfunctioned",
+   "object": "more than a day ago",
+   "evidence": "In response, a Pentagon ​spokesperson said ​an underwater drone had \"malfunctioned more than a ​day ago.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Pentagon spokesperson"
+  },
+  {
+   "subject": "It",
+   "predicate": "was surveying",
+   "object": "regional waters in support of ongoing operations",
+   "evidence": "\"It was surveying regional ‌waters in support of ongoing operations.",
+   "date": null,
+   "location": "regional waters",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Pentagon spokesperson"
+  },
+  {
+   "subject": "The defective drone",
+   "predicate": "was",
+   "object": "an older model that neither collected sensitive data nor carried any classified sonar or radar equipment",
+   "evidence": "\"The defective drone was an older model that neither collected sensitive data nor carried any classified sonar or radar equipment,\" the spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Pentagon spokesperson"
+  },
+  {
+   "subject": "the U.S. military",
+   "predicate": "is investing",
+   "object": "heavily in unmanned naval systems, including underwater and surface vessels",
+   "evidence": "The U.S. military is investing heavily ​in unmanned naval systems, including underwater and surface ​vessels, as it seeks cheaper ​ways to monitor vast areas of ocean, gather intelligence and ‌track adversary ships and submarines without ​putting sailors at risk.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "it",
+   "predicate": "seeks",
+   "object": "cheaper ways to monitor vast areas of ocean, gather intelligence and track adversary ships and submarines without putting sailors at risk",
+   "evidence": "The U.S. military is investing heavily ​in unmanned naval systems, including underwater and surface ​vessels, as it seeks cheaper ​ways to monitor vast areas of ocean, gather intelligence and ‌track adversary ships and submarines without ​putting sailors at risk.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dive-LD",
+   "predicate": "can operate",
+   "object": "for up to 10 days without returning to base",
+   "evidence": "According ​to Anduril's website, Dive-LD can operate for up to 10 days without returning to base and is designed to dive to depths of ​as much as 6,000 ‌metres (19,700 feet).",
+   "date": null,
+   "location": null,
+   "quantity": "up to 10 days",
+   "modality": "completed",
+   "attributedTo": "Anduril's website"
+  },
+  {
+   "subject": "Dive-LD",
+   "predicate": "is designed to dive",
+   "object": "to depths of as much as 6,000 metres",
+   "evidence": "According ​to Anduril's website, Dive-LD can operate for up to 10 days without returning to base and is designed to dive to depths of ​as much as 6,000 ‌metres (19,700 feet).",
+   "date": null,
+   "location": null,
+   "quantity": "6,000 metres",
+   "modality": "completed",
+   "attributedTo": "Anduril's website"
+  },
+  {
+   "subject": "DefenseScoop",
+   "predicate": "reported",
+   "object": "Dive-LD units cost about $2.5 million each in 2024",
+   "evidence": "Dive-LD units cost about $2.5 million each, U.S. military news ​site DefenseScoop reported in 2024.",
+   "date": "2024",
+   "location": null,
+   "quantity": "$2.5 million",
+   "modality": "announced",
+   "attributedTo": "DefenseScoop"
+  }
+ ]
+}

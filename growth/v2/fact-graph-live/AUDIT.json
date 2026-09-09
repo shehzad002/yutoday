@@ -1,0 +1,276 @@
+{
+  "generatedAt": "2026-09-07T21:15:55.790Z",
+  "mode": "STOP_BEFORE_WRITING",
+  "researched": 10,
+  "graphValid": 0,
+  "coreFactsAudited": 7,
+  "suspectFalse": 0,
+  "corePrecision": 1,
+  "target": ">=95% CORE precision; ZERO materially false multi-supported CORE",
+  "pass": true,
+  "packets": [
+    {
+      "clusterId": "c_0084e50166833a8a",
+      "title": "Israeli attacks kill one, injure 10 in southern Lebanon",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.7,
+      "coreAudit": [
+        {
+          "claim": "Hezbollah | launched | two drones towards Israeli soldiers operating | loc:Israel",
+          "subject": "Hezbollah",
+          "predicate": "launched",
+          "object": "two drones towards Israeli soldiers operating",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": null,
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 1,
+          "evidence": [
+            {
+              "url": "https://ca.news.yahoo.com/israeli-strikes-kill-four-lebanon-084941148.html",
+              "text": "Israel's army said it was striking south Lebanon after Hezbollah fighters launched two drones towards Israeli soldiers operating in Israel's self-declared \"security zone\" in the south"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_16791e244cd558e8",
+      "title": "Witkoff touts 'substantive progress' after peace talks with Ukraine, Russia",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.833,
+      "coreAudit": [],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_1b72e21725e48114",
+      "title": "New Mexico Democrats push back over Trump posts about renaming the state ‘New America’ - NBC News",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 1,
+      "coreAudit": [
+        {
+          "claim": "In January | signed | executive order renaming Gulf Mexico “Gulf | date:January 2025 | nums:2025",
+          "subject": "In January",
+          "predicate": "signed",
+          "object": "executive order renaming Gulf Mexico “Gulf",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": {
+            "value": "2025",
+            "unit": null,
+            "metric": "quantity",
+            "entity": "In January",
+            "location": null,
+            "date": "2025",
+            "comparisonBaseline": null
+          },
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 0.7999999999999999,
+          "evidence": [
+            {
+              "url": "https://www.nbcnews.com/politics/donald-trump/new-mexico-democrats-push-back-trump-posts-renaming-state-new-america-rcna596473",
+              "text": "In January 2025, on his first day back in office, Trump signed an executive order renaming the Gulf of Mexico as the “Gulf of America"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_277ccbeeab7e1572",
+      "title": "Search continues for hundreds trapped in hydro-plant after Nepal floods",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.625,
+      "coreAudit": [],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_2819080e2fcb3ce0",
+      "title": "Kushner attributes the lack of progress on Gaza to upcoming Israeli elections",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 1,
+      "coreAudit": [
+        {
+          "claim": "Israel | launched | aimed preventing imminent threats soldiers foil",
+          "subject": "Israel",
+          "predicate": "launched",
+          "object": "aimed preventing imminent threats soldiers foil",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": null,
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 0.55,
+          "evidence": [
+            {
+              "url": "https://www.cbsnews.com/news/jared-kushner-gaza-peace-deal-israel-elections/",
+              "text": "Israel says the strikes are aimed at preventing imminent threats to its soldiers and to foil efforts by Hamas to regroup and rearm"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_29c26d08d33ec263",
+      "title": "Joey Barton: Former footballer to stay in custody ahead of assault trial next year - Sky News",
+      "factGraphValid": false,
+      "action": "HOLD_FACT_GRAPH",
+      "reason": "event_purity=0.286;contaminants=ievous-bodily-harm-in-golf-club-incident:He pleaded not guilty to causing grievous bodily harm with i|ievous-bodily-harm-in-golf-club-incident:Judge Andrew Menary set a trial date of 1 September, with th",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.286,
+      "coreAudit": [],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_2dd6eb1d25c24da3",
+      "title": "‘South Park’ Mocks Trump While Celebrating Emmy Win for Outstanding Animated Program",
+      "factGraphValid": false,
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.8,
+      "coreAudit": [
+        {
+          "claim": "President Donald Trump Sunday | won | Outstanding Animated Program | loc:President Donald Trump Sunday",
+          "subject": "President Donald Trump Sunday",
+          "predicate": "won",
+          "object": "Outstanding Animated Program",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": null,
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 1,
+          "evidence": [
+            {
+              "url": "https://variety.com/2026/tv/news/south-park-trump-emmy-win-outstanding-animated-program-1236854156/",
+              "text": "“ South Park ” threw one final jab at President Donald Trump Sunday night as the show celebrated its Emmy win for Outstanding Animated Program"
+            },
+            {
+              "url": "https://variety.com/2026/tv/news/south-park-trump-emmy-win-outstanding-animated-program-1236854156/",
+              "text": "“South Park” threw one final jab at President Donald Trump Sunday night as the show celebrated its Emmy win for Outstanding Animated Program"
+            }
+          ]
+        },
+        {
+          "claim": "Outstanding Animated Program | won | 13 years | nums:13",
+          "subject": "Outstanding Animated Program",
+          "predicate": "won",
+          "object": "13 years",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": {
+            "value": "13",
+            "unit": null,
+            "metric": "quantity",
+            "entity": "Outstanding Animated Program",
+            "location": null,
+            "date": null,
+            "comparisonBaseline": null
+          },
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 1,
+          "evidence": [
+            {
+              "url": "https://deadline.com/2026/09/south-park-trolls-donald-trump-emmy-win-animated-program-1237069894/",
+              "text": "Don’t call it a comeback — Comedy Central’s South Park, which returned to the Outstanding Animated Program category with its first nomination in five years, landed its first win in 13 years"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_361b7c332d57239b",
+      "title": "Is Polymarket Legal in California? September 2026 Status",
+      "factGraphValid": false,
+      "action": "HOLD_FACT_GRAPH",
+      "reason": "event_purity=0.313;contaminants=m/prediction/news/polymarket-california/:Qualifying $10 deposit must be used before trading credits. |m/prediction/news/polymarket-california/:The $50 trading bonus is non-withdrawable. Credits cannot be",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.313,
+      "coreAudit": [],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_370b1b3cad997297",
+      "title": "Harry and Meghan remain ‘private citizens,’ King Charles says",
+      "factGraphValid": false,
+      "action": "HOLD_FACT_GRAPH",
+      "reason": "event_purity=0.313;contaminants=n-are-private-citizens-king-charles-says:In the letter Charles makes clear that the couple should not|n-are-private-citizens-king-charles-says:The couple left Britain and quit royal duties in 2020 amid a",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.313,
+      "coreAudit": [
+        {
+          "claim": "Harry | lost | 2024 legal challenge government body's decision | nums:2024",
+          "subject": "Harry",
+          "predicate": "lost",
+          "object": "2024 legal challenge government body's decision",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": {
+            "value": "2024",
+            "unit": null,
+            "metric": "quantity",
+            "entity": "Harry",
+            "location": null,
+            "date": "2024",
+            "comparisonBaseline": null
+          },
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 0.55,
+          "evidence": [
+            {
+              "url": "https://www.cbsnews.com/news/king-charles-prince-harry-meghan-private-citizens-uk-return/",
+              "text": "Harry lost a 2024 legal challenge against a government body's decision to downgrade his security detail on visits back to the U"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    },
+    {
+      "clusterId": "c_378905db1daf4fe5",
+      "title": "Armed Ohio man arrested after charging at Democratic candidate for governor, Amy Acton",
+      "factGraphValid": false,
+      "action": "HOLD_FACT_GRAPH",
+      "reason": "event_purity=0.438;contaminants=tack-ohio-vivek-ramaswamy-polls-12413129:Havas, a registered Republican and licensed nurse whose vote|tack-ohio-vivek-ramaswamy-polls-12413129:\"This kind of violence has no place in Ohio,\" Acton's campai",
+      "multiSupportedCoreFacts": 0,
+      "eventPurity": 0.438,
+      "coreAudit": [
+        {
+          "claim": "Democratic Senator Sherrod Brown | lost | Ohio reelection bid recent national election",
+          "subject": "Democratic Senator Sherrod Brown",
+          "predicate": "lost",
+          "object": "Ohio reelection bid recent national election",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "numericBinding": null,
+          "integrityConfidence": 0.99,
+          "eventMatchScore": 0.7999999999999999,
+          "evidence": [
+            {
+              "url": "https://www.newsweek.com/amy-acton-attack-ohio-vivek-ramaswamy-polls-12413129",
+              "text": "Democratic Senator Sherrod Brown also lost his Ohio reelection bid in the most recent national election"
+            }
+          ]
+        }
+      ],
+      "writerProvenanceStripped": true
+    }
+  ]
+}

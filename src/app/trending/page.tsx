@@ -1,11 +1,11 @@
 import { Pagination } from "@/components/Pagination";
 import { VideoCard } from "@/components/VideoCard";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
-import { ensureArticles, getTrending, toFeedArticle } from "@/lib/store";
+import { parsePage } from "@/lib/pagination";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import type { Metadata } from "next";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 30;
 
 export async function generateMetadata({
   searchParams,
@@ -28,14 +28,9 @@ export default async function TrendingPage({
   searchParams: Promise<{ page?: string }>;
 }) {
   const { page: pageParam } = await searchParams;
-  await ensureArticles();
-  // Freshness-first ranking across the full public archive.
-  const ranked = getTrending(10_000);
-  const { items, page, totalPages, total } = paginateItems(
-    ranked,
-    parsePage(pageParam),
-    PAGE_SIZE,
-  );
+  const { items, page, totalPages, total } = await getFeedPage({
+    page: parsePage(pageParam),
+  });
 
   return (
     <div className="py-3 sm:py-4">

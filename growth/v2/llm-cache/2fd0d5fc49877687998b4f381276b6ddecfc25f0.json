@@ -1,0 +1,95 @@
+{
+ "text": "All European Union Member States agree that Israeli settlements in the occupied West Bank are illegal under international law, the EU's High Representative for Foreign Affairs and Security Policy said.\n\nIn a post on X, Kaja Kallas indicated that the UK and 11 other countries backed trade sanctions targeting illegal Israeli settlements in the West Bank.\n\n\"The EU remains the largest donor of humanitarian assistance to Gaza and the West Bank,\" she said.\n\n\"We remain firmly committed to supporting a comprehensive, just and lasting peace based on the two-State solution, with two states living side-by-side in peace within secure and recognised borders.\"\n\nThe UK and 11 other countries today announced their support for trade sanctions targeting illegal Israeli settlements in the West Bank. All EU Member States agree that Israeli settlements in the West Bank are illegal under international law. The Israeli Government’s settlement…",
+ "facts": [
+  {
+   "subject": "EU's High Representative for Foreign Affairs and Security Policy",
+   "predicate": "said",
+   "family": "said",
+   "object": "All European Union Member States agree that Israeli settlements in the occupied West Bank are illegal under international law",
+   "evidence": "All European Union Member States agree that Israeli settlements in the occupied West Bank are illegal under international law, the EU's High Representative for Foreign Affairs and Security Policy said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Kaja Kallas",
+   "predicate": "indicated",
+   "family": "said",
+   "object": "the UK and 11 other countries backed trade sanctions targeting illegal Israeli settlements in the West Bank",
+   "evidence": "In a post on X, Kaja Kallas indicated that the UK and 11 other countries backed trade sanctions targeting illegal Israeli settlements in the West Bank.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "she",
+   "predicate": "said",
+   "family": "said",
+   "object": "\"The EU remains the largest donor of humanitarian assistance to Gaza and the West Bank\"",
+   "evidence": "\"The EU remains the largest donor of humanitarian assistance to Gaza and the West Bank,\" she said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "she",
+   "predicate": "said",
+   "family": "said",
+   "object": "\"We remain firmly committed to supporting a comprehensive, just and lasting peace based on the two-State solution, with two states living side-by-side in peace within secure and recognised borders.\"",
+   "evidence": "\"We remain firmly committed to supporting a comprehensive, just and lasting peace based on the two-State solution, with two states living side-by-side in peace within secure and recognised borders.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "UK",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "their support for trade sanctions targeting illegal Israeli settlements in the West Bank",
+   "evidence": "The UK and 11 other countries today announced their support for trade sanctions targeting illegal Israeli settlements in the West Bank.",
+   "date": "today",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "11 other countries",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "their support for trade sanctions targeting illegal Israeli settlements in the West Bank",
+   "evidence": "The UK and 11 other countries today announced their support for trade sanctions targeting illegal Israeli settlements in the West Bank.",
+   "date": "today",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "All EU Member States",
+   "predicate": "agree",
+   "object": "that Israeli settlements in the West Bank are illegal under international law",
+   "evidence": "All EU Member States agree that Israeli settlements in the West Bank are illegal under international law.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

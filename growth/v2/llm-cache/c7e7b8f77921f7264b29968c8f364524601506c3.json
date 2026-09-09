@@ -1,0 +1,27 @@
+{
+ "text": "Jaguar Land Rover confirmed it will eliminate about 4,000 positions in a $2.3 billion cost-saving programme.\n\nUnion officials said they were briefed on the layoffs.",
+ "facts": [
+  {
+   "subject": "Jaguar Land Rover",
+   "predicate": "confirmed",
+   "object": "it will eliminate about 4,000 positions in a $2.3 billion cost-saving programme",
+   "evidence": "Jaguar Land Rover confirmed it will eliminate about 4,000 positions in a $2.3 billion cost-saving programme.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Union officials",
+   "predicate": "said",
+   "object": "they were briefed on the layoffs",
+   "evidence": "Union officials said they were briefed on the layoffs.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Union officials"
+  }
+ ]
+}

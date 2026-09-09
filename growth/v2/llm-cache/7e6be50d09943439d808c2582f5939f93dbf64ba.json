@@ -1,0 +1,16 @@
+{
+ "text": "NextEra Energy has received a $1.9 billion loan from the U.S. Department of Energy to finance the refurbishment.",
+ "facts": [
+  {
+   "subject": "NextEra Energy",
+   "predicate": "has received",
+   "object": "a $1.9 billion loan from the U.S. Department of Energy",
+   "evidence": "NextEra Energy has received a $1.9 billion loan from the U.S. Department of Energy to finance the refurbishment.",
+   "date": null,
+   "location": null,
+   "quantity": "$1.9 billion",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

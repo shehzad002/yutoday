@@ -1,0 +1,16 @@
+{
+ "text": "The Iranian-backed Houthi rebel group in Yemen launched a wave of attacks on Saudi Arabia on Tuesday, wounding more than 70 people.",
+ "facts": [
+  {
+   "subject": "Houthi rebel group",
+   "predicate": "launched",
+   "object": "a wave of attacks on Saudi Arabia",
+   "evidence": "The Iranian-backed Houthi rebel group in Yemen launched a wave of attacks on Saudi Arabia on Tuesday, wounding more than 70 people.",
+   "date": "Tuesday",
+   "location": "Yemen",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

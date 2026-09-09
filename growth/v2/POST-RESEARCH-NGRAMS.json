@@ -1,0 +1,349 @@
+[
+  {
+    "title": "Hurricane Lowell Approaches Western Hawaii as Category 3 Storm",
+    "expr": 0.533,
+    "ngram": 8,
+    "textSim": 0.725,
+    "finger": 0.15,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "life-threatening surf and rip current conditions across many",
+      "surf and rip current conditions across many of",
+      "and rip current conditions across many of the",
+      "rip current conditions across many of the hawaiian",
+      "current conditions across many of the hawaiian islands"
+    ],
+    "hits": [
+      {
+        "source": "CBS News",
+        "grams": [
+          "life-threatening surf and rip current conditions across many",
+          "surf and rip current conditions across many of",
+          "and rip current conditions across many of the",
+          "rip current conditions across many of the hawaiian",
+          "current conditions across many of the hawaiian islands"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "apnews.com",
+        "grams": [
+          "urged residents and visitors to prepare for heavy",
+          "residents and visitors to prepare for heavy rains",
+          "and visitors to prepare for heavy rains flooding",
+          "visitors to prepare for heavy rains flooding and"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Harry loses 2024 legal challenge over UK security downgrade",
+    "expr": 0.465,
+    "ngram": 8,
+    "textSim": 0.745,
+    "finger": 0,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "government body's decision to downgrade his security detail",
+      "2024 legal challenge against government body's decision to",
+      "legal challenge against government body's decision to downgrade",
+      "challenge against government body's decision to downgrade his",
+      "against government body's decision to downgrade his security"
+    ],
+    "hits": [
+      {
+        "source": "National Post",
+        "grams": [],
+        "kinds": []
+      },
+      {
+        "source": "CBS News",
+        "grams": [
+          "government body's decision to downgrade his security detail",
+          "2024 legal challenge against government body's decision to",
+          "legal challenge against government body's decision to downgrade",
+          "challenge against government body's decision to downgrade his",
+          "against government body's decision to downgrade his security",
+          "have two children archie born in 2019 and",
+          "two children archie born in 2019 and lilibet",
+          "children archie born in 2019 and lilibet born"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Israeli Airstrikes Kill 12 in Southern Lebanon, Hospital Damaged in Tyre",
+    "expr": 0.413,
+    "ngram": 8,
+    "textSim": 0.675,
+    "finger": 0.15,
+    "factualNgramShare": 0,
+    "sampleGrams": [],
+    "hits": [
+      {
+        "source": "uk.news.yahoo.com",
+        "grams": [],
+        "kinds": []
+      },
+      {
+        "source": "AP News",
+        "grams": [],
+        "kinds": []
+      }
+    ]
+  },
+  {
+    "title": "Warriors' Eden Park Move, Tuivasa-Sheck's Return, and Boyd's Season-End Injury",
+    "expr": 0.592,
+    "ngram": 8,
+    "textSim": 0.869,
+    "finger": 0,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "crowd record of 47 363 from the 1988",
+      "record of 47 363 from the 1988 world",
+      "of 47 363 from the 1988 world cup",
+      "47 363 from the 1988 world cup final",
+      "four-time title-winner fisher-harris and former panthers back-rower kurt"
+    ],
+    "hits": [
+      {
+        "source": "Dan Walsh",
+        "grams": [
+          "crowd record of 47 363 from the 1988",
+          "record of 47 363 from the 1988 world",
+          "of 47 363 from the 1988 world cup",
+          "47 363 from the 1988 world cup final",
+          "four-time title-winner fisher-harris and former panthers back-rower kurt",
+          "title-winner fisher-harris and former panthers back-rower kurt capewell",
+          "fisher-harris and former panthers back-rower kurt capewell tuivasa-sheck"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "nzherald.co.nz",
+        "grams": [],
+        "kinds": []
+      }
+    ]
+  },
+  {
+    "title": "AfD secures automatic control of Saxony-Anhalt government after state election",
+    "expr": 0.708,
+    "ngram": 6,
+    "textSim": 0.913,
+    "finger": 0,
+    "factualNgramShare": 0,
+    "sampleGrams": [],
+    "hits": [
+      {
+        "source": "CBS News",
+        "grams": [],
+        "kinds": []
+      },
+      {
+        "source": "apnews.com",
+        "grams": [],
+        "kinds": []
+      }
+    ]
+  },
+  {
+    "title": "Trump’s 2026 Greenland oil project approval sparks Canadian tariff response",
+    "expr": 0.442,
+    "ngram": 8,
+    "textSim": 0.742,
+    "finger": 0.05,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "has been ripping off the united states for",
+      "been ripping off the united states for years",
+      "vice president jd vance visited maine on monday"
+    ],
+    "hits": [
+      {
+        "source": "The Globe and Mail",
+        "grams": [
+          "has been ripping off the united states for",
+          "been ripping off the united states for years",
+          "vice president jd vance visited maine on monday"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "ca.news.yahoo.com",
+        "grams": [],
+        "kinds": []
+      }
+    ]
+  },
+  {
+    "title": "Joey Barton appears via video link in Liverpool prison plea hearing",
+    "expr": 0.653,
+    "ngram": 8,
+    "textSim": 0.688,
+    "finger": 0.225,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "september with the case expected to last seven",
+      "with the case expected to last seven days",
+      "guilty to causing grievous bodily harm with intent"
+    ],
+    "hits": [
+      {
+        "source": "Press Association",
+        "grams": [
+          "september with the case expected to last seven",
+          "with the case expected to last seven days",
+          "guilty to causing grievous bodily harm with intent"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "uk.news.yahoo.com",
+        "grams": [],
+        "kinds": []
+      }
+    ]
+  },
+  {
+    "title": "UK to Ban Trade with Illegal Israeli Settlements",
+    "expr": 0.521,
+    "ngram": 8,
+    "textSim": 0.869,
+    "finger": 0.1,
+    "factualNgramShare": 0.11,
+    "sampleGrams": [
+      "illegal israeli settlements in the occupied west bank",
+      "right to withhold power and water from gaza",
+      "this government will not acquiesce in the destruction",
+      "government will not acquiesce in the destruction of",
+      "will not acquiesce in the destruction of the"
+    ],
+    "hits": [
+      {
+        "source": "aljazeera.com",
+        "grams": [
+          "illegal israeli settlements in the occupied west bank",
+          "right to withhold power and water from gaza",
+          "this government will not acquiesce in the destruction",
+          "government will not acquiesce in the destruction of",
+          "will not acquiesce in the destruction of the",
+          "not acquiesce in the destruction of the two-state",
+          "acquiesce in the destruction of the two-state solution",
+          "in the destruction of the two-state solution we"
+        ],
+        "kinds": [
+          "mostly_factual",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "The Guardian",
+        "grams": [
+          "no longer ignore the violence and pressure exerted"
+        ],
+        "kinds": [
+          "expressive"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Iran Strikes Strait of Hormuz Amid US Dispute; Israel and Hezbollah Clash in Lebanon",
+    "expr": 0.561,
+    "ngram": 8,
+    "textSim": 0.842,
+    "finger": 0.05,
+    "factualNgramShare": 0,
+    "sampleGrams": [
+      "hezbollah infrastructure sites across southern lebanon in response",
+      "infrastructure sites across southern lebanon in response to",
+      "to remove threats while remaining committed to the",
+      "remove threats while remaining committed to the ceasefire",
+      "threats while remaining committed to the ceasefire agreement"
+    ],
+    "hits": [
+      {
+        "source": "CBS News",
+        "grams": [
+          "hezbollah infrastructure sites across southern lebanon in response",
+          "infrastructure sites across southern lebanon in response to",
+          "to remove threats while remaining committed to the",
+          "remove threats while remaining committed to the ceasefire",
+          "threats while remaining committed to the ceasefire agreement",
+          "building in the lebanese town of kfar rumman"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      },
+      {
+        "source": "abc.net.au",
+        "grams": [
+          "supreme leader ayatollah mojtaba khamenei accused the us",
+          "leader ayatollah mojtaba khamenei accused the us of",
+          "ayatollah mojtaba khamenei accused the us of failing",
+          "mojtaba khamenei accused the us of failing to",
+          "khamenei accused the us of failing to implement"
+        ],
+        "kinds": [
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive",
+          "expressive"
+        ]
+      }
+    ]
+  }
+]

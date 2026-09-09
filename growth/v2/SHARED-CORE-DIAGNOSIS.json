@@ -1,0 +1,4136 @@
+{
+  "generatedAt": "2026-09-09T01:30:54.398Z",
+  "n": 15,
+  "classCounts": {
+    "OTHER": 1,
+    "CLAIM_EXTRACTION_FAILURE": 2,
+    "MAX_COMMON_CLAIM_FAILURE": 4,
+    "PASSAGE_RECALL_FAILURE": 3,
+    "ENTITY_NORMALIZATION_FAILURE": 1,
+    "ROLE_NORMALIZATION_FAILURE": 2,
+    "PREDICATE_EQUIVALENCE_FAILURE": 2
+  },
+  "stageCounts": {
+    "projected": 9,
+    "subject_entity": 22,
+    "predicate": 98,
+    "role_direction": 146,
+    "object": 3,
+    "equivalent": 2
+  },
+  "rows": [
+    {
+      "clusterId": "c_437ae6764ed59d8d",
+      "title": "Canada Imposes New Tariffs on U.S. Goods After Trump’s Latest Levies",
+      "classification": "OTHER",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/business/economy/trump-escalates-trade-war-canada-moving-ban-import-autos-dairy-alcohol-rcna596666",
+          "family": "nbc",
+          "paras": 14
+        },
+        {
+          "url": "https://www.clickondetroit.com/news/local/2026/09/08/canada-imposes-retaliatory-tariffs-on-us-goods-raising-concerns-for-michigan-businesses/",
+          "family": "clickondetroit.com",
+          "paras": 12
+        }
+      ],
+      "factCounts": {
+        "a": 8,
+        "b": 3,
+        "aCore": 5,
+        "bCore": 3,
+        "mergedMultiAny": 1,
+        "mergedMultiCore": 1
+      },
+      "nearestStage": "projected",
+      "nearestPair": {
+        "a": "Canada | imposed | counter tariffs",
+        "b": "Canada | imposed | tariffs 27.6 billion Canadian dollars’ worth",
+        "roleA": "core",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.17
+      },
+      "stageHistogram": {
+        "projected": 1,
+        "subject_entity": 1,
+        "predicate": 12,
+        "role_direction": 9,
+        "object": 1
+      },
+      "predicatesA": [
+        "imposed",
+        "told",
+        "removed",
+        "announced",
+        "retaliated",
+        "said"
+      ],
+      "predicatesB": [
+        "imposed",
+        "said"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "Monday was also when Canada’s latest swath of retaliatory duties took effect, hitting hundreds of products, including steel, dairy, household appliances, farm equipment, paper and electronics with duties of 15% to 50%.",
+        "b": "The new duties range from 15% to 50% and apply to products including dairy, steel, appliances, farm equipment, paper goods and electronics.",
+        "jac": 0.43478260869565216
+      },
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Canada",
+          "predicate": "imposed",
+          "object": "counter tariffs",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada",
+            "action": "imposed",
+            "patient": "counter tariffs",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Senior Trump administration officials said in a call with reporters that the move was in direct response to Canada’s latest retaliatory tariffs, which took effect at 12:01 am Tuesday"
+        },
+        {
+          "role": "detail",
+          "subject": "America",
+          "predicate": "imposed",
+          "object": "Trump introduced sweeping duties Canada, America’s",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "united states",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "America",
+            "action": "imposed",
+            "patient": "Trump introduced sweeping duties Canada, America’s",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "They were imposed after Trump introduced sweeping duties on Canada, America’s longtime northern ally"
+        },
+        {
+          "role": "detail",
+          "subject": "White House",
+          "predicate": "told",
+          "object": "reporters call ",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "white house",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "White House",
+            "action": "told",
+            "patient": "reporters call ",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "A senior Trump administration official told reporters on the call that the White House also completed “housekeeping” on tariffs already in place"
+        },
+        {
+          "role": "detail",
+          "subject": "Tariffs",
+          "predicate": "removed",
+          "object": "replaced duties all-terrain vehicles, cheeses motorboats",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "tariffs",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Tariffs",
+            "action": "removed",
+            "patient": "replaced duties all-terrain vehicles, cheeses motorboats",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Tariffs on cement, road salt and hospital pads were removed and replaced with duties on all-terrain vehicles, some cheeses and motorboats"
+        },
+        {
+          "role": "core",
+          "subject": "A White House",
+          "predicate": "announced",
+          "object": "table",
+          "date": null,
+          "location": null,
+          "nums": [
+            "50"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "a white house",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "A White House",
+            "action": "announced",
+            "patient": "table",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "A White House official also said on Tuesday’s call that Trump’s plan for 50% duties on cars and trucks remains on the table"
+        },
+        {
+          "role": "core",
+          "subject": "Canada’s",
+          "predicate": "retaliated",
+          "object": "tariffs",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada s",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada’s",
+            "action": "retaliated",
+            "patient": "tariffs",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "For nearly a year, US officials have taken issue with Canada’s retaliatory tariffs"
+        },
+        {
+          "role": "core",
+          "subject": "Canadian",
+          "predicate": "said",
+          "object": "ignore Trump’s renaming",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "said",
+            "patient": "ignore Trump’s renaming",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "” Canadian officials have said they will ignore Trump’s renaming"
+        },
+        {
+          "role": "core",
+          "subject": "Canada",
+          "predicate": "retaliated",
+          "object": "duties took effect, hitting hundreds products,",
+          "date": null,
+          "location": null,
+          "nums": [
+            "15",
+            "50"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada",
+            "action": "retaliated",
+            "patient": "duties took effect, hitting hundreds products,",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Monday was also when Canada’s latest swath of retaliatory duties took effect, hitting hundreds of products, including steel, dairy, household appliances, farm equipment, paper and electronics with duties of 15% to 50%"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Canada",
+          "predicate": "imposed",
+          "object": "tariffs 27.6 billion Canadian dollars’ worth",
+          "date": null,
+          "location": "US",
+          "nums": [
+            "27.6 billion",
+            "20 billion"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada",
+            "action": "imposed",
+            "patient": "tariffs 27.6 billion Canadian dollars’ worth",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Canada has imposed new tariffs on 27.6 billion Canadian dollars’ worth of US imports — about $20 billion in US currency — raising concerns about the potential impact on Michigan businesses and consumers"
+        },
+        {
+          "role": "core",
+          "subject": "President Trump",
+          "predicate": "imposed",
+          "object": "Canadian goods month",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "trump",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "President Trump",
+            "action": "imposed",
+            "patient": "Canadian goods month",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The tariffs took effect just after midnight Tuesday in response to duties President Trump imposed on Canadian goods last month"
+        },
+        {
+          "role": "core",
+          "subject": "Canada Jim Blanchard",
+          "predicate": "said",
+          "object": "trade disputes difficult resolve once begin",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada jim blanchard",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada Jim Blanchard",
+            "action": "said",
+            "patient": "trade disputes difficult resolve once begin",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Former US Ambassador to Canada Jim Blanchard said trade disputes can be difficult to resolve once they begin"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_1cf94e24135c19dc",
+      "title": "One Nation compares relationship with media to domestic violence",
+      "classification": "CLAIM_EXTRACTION_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.afr.com/politics/federal/who-comes-second-will-decide-if-one-nation-wins-labor-seats-20260901-p60tgy",
+          "family": "afr.com",
+          "paras": 2
+        },
+        {
+          "url": "https://www.theage.com.au/national/victoria/one-nation-s-policies-ill-thought-and-detrimental-20260908-p60vhl.html",
+          "family": "com.au",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 0,
+        "b": 2,
+        "aCore": 0,
+        "bCore": 2,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "other",
+      "stageHistogram": {},
+      "predicatesA": [],
+      "predicatesB": [
+        "said",
+        "cut"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Fair Work Commission",
+          "predicate": "said",
+          "object": "$850 million $1.55 billion stripped Australian",
+          "date": null,
+          "location": "Australian",
+          "nums": [
+            "850 million",
+            "1.55 billion"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "fair work commission",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Fair Work Commission",
+            "action": "said",
+            "patient": "$850 million $1.55 billion stripped Australian",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "One Nation should pursue wage threat Recently, the Fair Work Commission stated that between $850 million and $1.55 billion had been stripped from Australian workers through wage theft"
+        },
+        {
+          "role": "core",
+          "subject": "One Nation",
+          "predicate": "cut",
+          "object": "tax legal ones thus making cheap",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "one nation",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "One Nation",
+            "action": "cut",
+            "patient": "tax legal ones thus making cheap",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Now, One Nation and the Coalition have come up with a simple answer to the complex problem of illegal cigarettes and vapes: Reduce the tax on legal ones thus making more cheap products available"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_0f381cf9f2ec6233",
+      "title": "Iran's IRGC warns oil tankers off Kuwait, Bahrain 'will be targeted'",
+      "classification": "MAX_COMMON_CLAIM_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-irgc-warns-oil-tankers-kuwait-bahrain-will-be-targeted",
+          "family": "middleeasteye.net",
+          "paras": 2
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/1/us-military-says-launching-new-attacks-on-iran",
+          "family": "aljazeera.com",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 1,
+        "b": 7,
+        "aCore": 1,
+        "bCore": 5,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "object",
+      "nearestPair": {
+        "a": "Iran's | launched | Islamic Revolutionary Guard Corps",
+        "b": "Iranian | launched | , Tehran responds US attacks ",
+        "roleA": "core",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0
+      },
+      "stageHistogram": {
+        "object": 1,
+        "subject_entity": 2,
+        "predicate": 2,
+        "role_direction": 2
+      },
+      "predicatesA": [
+        "launched"
+      ],
+      "predicatesB": [
+        "launched",
+        "confronted",
+        "warned"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Iran's",
+          "predicate": "launched",
+          "object": "Islamic Revolutionary Guard Corps",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "iran s",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Iran's",
+            "action": "launched",
+            "patient": "Islamic Revolutionary Guard Corps",
+            "target": null,
+            "recipient": null,
+            "modality": "reported",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Iran's said Islamic Revolutionary Guard Corps said it would target oil tankers off Kuwait and Bahrain in retaliation for US strikes on its vessels, according to the IRNA state news agency"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Iranian",
+          "predicate": "launched",
+          "object": ", Tehran responds US attacks ",
+          "date": null,
+          "location": null,
+          "nums": [
+            "11",
+            "5"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "iranian",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Iranian",
+            "action": "launched",
+            "patient": ", Tehran responds US attacks ",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Kuwait also reports confronting Iranian attacks, as Tehran responds to US attacks that killed 11 people, including 5 at a wedding party"
+        },
+        {
+          "role": "core",
+          "subject": "United States",
+          "predicate": "launched",
+          "object": "wave attacks southern Iran, prompting retaliatory",
+          "date": null,
+          "location": "Bahrain",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "united states",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "United States",
+            "action": "launched",
+            "patient": "wave attacks southern Iran, prompting retaliatory",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The United States has launched a new wave of attacks on southern Iran, prompting retaliatory Iranian strikes on US bases in Bahrain, Jordan and Iraq, amid an intensifying standoff over the Strait of Hormuz"
+        },
+        {
+          "role": "core",
+          "subject": "Kuwait",
+          "predicate": "confronted",
+          "object": "Iranian drones missiles",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "kuwait",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Kuwait",
+            "action": "confronted",
+            "patient": "Iranian drones missiles",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Kuwait also said its air defences confronted Iranian drones and missiles"
+        },
+        {
+          "role": "detail",
+          "subject": "Islamic Revolutionary Guard Corps",
+          "predicate": "launched",
+          "object": "“Iranian military sites” Islamic Revolutionary Guard",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "islamic revolutionary guard corps",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Islamic Revolutionary Guard Corps",
+            "action": "launched",
+            "patient": "“Iranian military sites” Islamic Revolutionary Guard",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "US Central Command (CENTCOM) said in a statement that it had struck “Iranian military sites” after the Islamic Revolutionary Guard Corps (IRGC) attempted to attack US troops and commercial shipping in the Strait of Hormuz"
+        },
+        {
+          "role": "core",
+          "subject": "The IRGC",
+          "predicate": "launched",
+          "object": "ballistic missile attack Camp Titin, US",
+          "date": null,
+          "location": "Jordan",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the irgc",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Kuhestak",
+            "action": "launched",
+            "patient": "ballistic missile attack Camp Titin, US",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The IRGC said it responded to the Kuhestak strike with a ballistic missile attack on Camp Titin, a US Marine Corps site near the Gulf of Aqaba in Jordan"
+        },
+        {
+          "role": "detail",
+          "subject": "In Bahrain",
+          "predicate": "launched",
+          "object": "drones radar installations parts country’s Sheikh",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "in bahrain",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "In Bahrain",
+            "action": "launched",
+            "patient": "drones radar installations parts country’s Sheikh",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "In Bahrain, Iran’s army said it launched drones at radar installations and parts of the country’s Sheikh Isa airbase, where Tehran says US forces are stationed"
+        },
+        {
+          "role": "core",
+          "subject": "Bahrain",
+          "predicate": "warned",
+          "object": "instructing residents take shelter",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "bahrain",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Bahrain",
+            "action": "warned",
+            "patient": "instructing residents take shelter",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Bahrain’s Ministry of Interior issued repeated alerts instructing residents to take shelter"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_52b0c0ba57ed5286",
+      "title": "Netanyahu will make a quick trip to speak at the UN after Mamdani urged his arrest, diplomat says - The Washington Post",
+      "classification": "MAX_COMMON_CLAIM_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.thestar.com/news/world/netanyahu-will-make-a-quick-trip-to-speak-at-the-un-after-mamdani-urged-his-arrest-diplomat-says/article_1398562f-60e9-5091-9f0f-6a62e169499f.html",
+          "family": "thestar.com",
+          "paras": 12
+        },
+        {
+          "url": "https://www.newyorker.com/news/the-lede/the-warning-benjamin-netanyahu-ignored",
+          "family": "newyorker.com",
+          "paras": 12
+        },
+        {
+          "url": "https://apnews.com/article/israel-netanyahu-hamas-war-gaza-warning-935c2cd82d3204d6dc859d296fc866e3",
+          "family": "ap",
+          "paras": 7
+        }
+      ],
+      "factCounts": {
+        "a": 5,
+        "b": 6,
+        "aCore": 2,
+        "bCore": 2,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "equivalent",
+      "nearestPair": {
+        "a": "Netanyahu | launched | civilians campaign Hamas — charges Israel",
+        "b": "Netanyahu | launched | Israel, Sheikh Mohamed bin Zayed, President",
+        "roleA": "detail",
+        "roleB": "detail",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.1
+      },
+      "stageHistogram": {
+        "equivalent": 1,
+        "predicate": 9,
+        "role_direction": 14
+      },
+      "predicatesA": [
+        "announced",
+        "launched",
+        "imposed",
+        "said"
+      ],
+      "predicatesB": [
+        "launched",
+        "told",
+        "announced",
+        "rejected",
+        "voted"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "uncertainty",
+          "subject": "Ambassador Danny Danon",
+          "predicate": "announced",
+          "object": "Mayor Zohran Mamdani of · Mayor Zohran Mamdani of",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "AMBIGUOUS",
+          "entityCanonical": "ambassador danny danon",
+          "entityAmbiguous": false,
+          "integrity": 0.10000000000000003,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Ambassador Danny Danon",
+            "action": "announced",
+            "patient": "Mayor Zohran Mamdani of",
+            "target": "Mayor Zohran Mamdani of",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "AMBIGUOUS",
+            "argumentDirectionValid": false
+          },
+          "passage": "Ambassador Danny Danon accused Mayor Zohran Mamdani of “doing politics” when he called the prime minister a “war criminal” and called for his arrest, which he had to withdraw because New York City does not have authority to take Netanyahu i"
+        },
+        {
+          "role": "detail",
+          "subject": "Netanyahu",
+          "predicate": "launched",
+          "object": "civilians campaign Hamas — charges Israel",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "netanyahu",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Netanyahu",
+            "action": "launched",
+            "patient": "civilians campaign Hamas — charges Israel",
+            "target": null,
+            "recipient": null,
+            "modality": "denied",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The International Criminal Court warrant said there was reason to believe Netanyahu used “starvation as a weapon of warfare” by restricting humanitarian aid and intentionally targeting civilians in the campaign against Hamas — charges Israe"
+        },
+        {
+          "role": "core",
+          "subject": "The US",
+          "predicate": "imposed",
+          "object": "series sanctions ICC staffers campaign dismantle",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the us",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "The US",
+            "action": "imposed",
+            "patient": "series sanctions ICC staffers campaign dismantle",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The US and Israel are not members of the court, and the Trump administration has imposed a series of sanctions on ICC staffers in a campaign to dismantle the tribunal"
+        },
+        {
+          "role": "core",
+          "subject": "Danon",
+          "predicate": "said",
+          "object": "protests Netanyahu “create chaos” York streets",
+          "date": "Sept 22",
+          "location": null,
+          "nums": [
+            "28"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "danon",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Danon",
+            "action": "said",
+            "patient": "protests Netanyahu “create chaos” York streets",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "Sept 22",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Danon said protests against Netanyahu would “create more chaos” on New York streets during the high-level meetings the week of Sept 22-28"
+        },
+        {
+          "role": "detail",
+          "subject": "Netanyahu",
+          "predicate": "said",
+          "object": "Netanyahu experienced, “and I’m sure deliver",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "netanyahu",
+          "entityAmbiguous": false,
+          "integrity": 0.4000000000000001,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Netanyahu",
+            "action": "said",
+            "patient": "Netanyahu experienced, “and I’m sure deliver",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "But the ambassador said Netanyahu is experienced, “and I’m sure he will deliver his speech despite those attempts"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Netanyahu",
+          "predicate": "launched",
+          "object": "Israel, Sheikh Mohamed bin Zayed, President",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "netanyahu",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Netanyahu",
+            "action": "launched",
+            "patient": "Israel, Sheikh Mohamed bin Zayed, President",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The article, drawn from a new book by the journalists Shlomi Eldar and Ruth Yuval, reveals that, a week and a half before Hamas led the October 7th attacks on Israel, Sheikh Mohamed bin Zayed, the President of the United Arab Emirates, call"
+        },
+        {
+          "role": "core",
+          "subject": "Netanyahu",
+          "predicate": "told",
+          "object": "journalists",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "netanyahu",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Netanyahu",
+            "action": "told",
+            "patient": "journalists",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Netanyahu seemed untroubled, a close adviser to the Emirati ruler told the journalists"
+        },
+        {
+          "role": "detail",
+          "subject": "Haaretz",
+          "predicate": "announced",
+          "object": "Eldar Yuval’s reporting, statement Haaretz two",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "haaretz",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Haaretz",
+            "action": "announced",
+            "patient": "Eldar Yuval’s reporting, statement Haaretz two",
+            "target": null,
+            "recipient": null,
+            "modality": "reported",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "’s foreign ministry appeared to confirm Eldar and Yuval’s reporting, saying in a statement reported by Haaretz that the two countries maintain “open and direct communication,” exchanging intelligence “when necessary"
+        },
+        {
+          "role": "detail",
+          "subject": "Eldar",
+          "predicate": "told",
+          "object": "Israel’s Channel 12 Yuval based story",
+          "date": null,
+          "location": null,
+          "nums": [
+            "12"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "eldar",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Eldar",
+            "action": "told",
+            "patient": "Israel’s Channel 12 Yuval based story",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "” Eldar told Israel’s Channel 12 that he and Yuval had based their story on talks with three independent sources and on “a recording and documents” of the conversation between Netanyahu and bin Zayed"
+        },
+        {
+          "role": "core",
+          "subject": "Netanyahu",
+          "predicate": "rejected",
+          "object": "take responsibility issue apology failures intelligence",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "netanyahu",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Netanyahu",
+            "action": "rejected",
+            "patient": "take responsibility issue apology failures intelligence",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Netanyahu has refused to take responsibility or issue an apology for the failures in intelligence and policy that led to the worst attacks to ever take place on Israeli soil"
+        },
+        {
+          "role": "detail",
+          "subject": "Prime Minister",
+          "predicate": "voted",
+          "object": ", lampooned idea ",
+          "date": null,
+          "location": "Gadi Eisenkot",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "prime minister",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Prime Minister",
+            "action": "voted",
+            "patient": ", lampooned idea ",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "A recent campaign video from Gadi Eisenkot, a former head of the military who is Netanyahu’s main challenger in the upcoming election, lampooned the idea that the Prime Minister hadn’t received an alert"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_d50a1d588f0ba658",
+      "title": "Canada joining ban on Israeli settlement goods",
+      "classification": "PASSAGE_RECALL_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/8/uk-bans-goods-from-israeli-west-bank-settlements-what-that-really-means",
+          "family": "aljazeera.com",
+          "paras": 14
+        },
+        {
+          "url": "https://apnews.com/article/uk-west-bank-israel-settlement-sanctions-b4d7354221bfe0c48e4bfce7a3b7624b",
+          "family": "ap",
+          "paras": 10
+        },
+        {
+          "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-israel-uk-sanctions-ed-miliband-trump-latest-news-b3046338.html",
+          "family": "co.uk",
+          "paras": 8
+        }
+      ],
+      "factCounts": {
+        "a": 10,
+        "b": 7,
+        "aCore": 5,
+        "bCore": 2,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "projected",
+      "nearestPair": {
+        "a": "Israeli | banned | goods illegal settlements comes intensifying wave",
+        "b": "United Kingdom | banned | trade Israeli settlements occupied West Bank,",
+        "roleA": "detail",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.09
+      },
+      "stageHistogram": {
+        "role_direction": 51,
+        "predicate": 14,
+        "subject_entity": 4,
+        "projected": 1
+      },
+      "predicatesA": [
+        "announced",
+        "accused",
+        "banned",
+        "suspended"
+      ],
+      "predicatesB": [
+        "said",
+        "sanctioned",
+        "banned",
+        "announced",
+        "settled",
+        "signed"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "He said he did not believe “the British people want us supporting the occupation by accepting products from settlements in our shops”.",
+        "b": "“I do not believe the British people want us supporting the occupation by accepting products from settlements in our shops and supermarkets,” Miliband said.",
+        "jac": 0.8333333333333334
+      },
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "United Kingdom",
+          "predicate": "announced",
+          "object": "ban import goods produced illegal Israeli",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "united kingdom",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "United Kingdom",
+            "action": "announced",
+            "patient": "ban import goods produced illegal Israeli",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The United Kingdom has announced a ban on the import of all goods produced by illegal Israeli settlements in the occupied West Bank, in the country’s most significant policy since London’s historic recognition of Palestinian statehood last "
+        },
+        {
+          "role": "detail",
+          "subject": "Foreign Secretary Ed Miliband",
+          "predicate": "accused",
+          "object": "Israel of carrying out · Israel of carrying out",
+          "date": null,
+          "location": "Palestine",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "foreign secretary ed miliband",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Foreign Secretary Ed Miliband",
+            "action": "accused",
+            "patient": "Israel of carrying out",
+            "target": "Israel of carrying out",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In a speech to Parliament, UK Foreign Secretary Ed Miliband accused Israel of carrying out “ethnic cleansing” in Palestine and affirmed that it is official UK policy that the Israeli settlements rapidly expanding across the occupied West Ba"
+        },
+        {
+          "role": "core",
+          "subject": "Miliband",
+          "predicate": "announced",
+          "object": "tougher restrictions arms sales Israel",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "miliband",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Miliband",
+            "action": "announced",
+            "patient": "tougher restrictions arms sales Israel",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Miliband also announced tougher new restrictions on arms sales to Israel"
+        },
+        {
+          "role": "core",
+          "subject": "Israel",
+          "predicate": "announced",
+          "object": "four “counter measures”, including banning 12",
+          "date": null,
+          "location": "Jerusalem",
+          "nums": [
+            "12"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israel",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Israel",
+            "action": "announced",
+            "patient": "four “counter measures”, including banning 12",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Israel announced four “counter measures”, including banning 12 British MPs from entering Israel and closing the British consulate in Jerusalem, following his speech"
+        },
+        {
+          "role": "detail",
+          "subject": "Israeli",
+          "predicate": "banned",
+          "object": "goods illegal settlements comes intensifying wave",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israeli",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Israeli",
+            "action": "banned",
+            "patient": "goods illegal settlements comes intensifying wave",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The UK’s trade ban on goods from illegal settlements comes amid an intensifying wave of Israeli settler pogroms on Palestinian communities in the occupied West Bank and controversial settlement expansions that have prompted a UK-led debate "
+        },
+        {
+          "role": "detail",
+          "subject": "Israeli",
+          "predicate": "announced",
+          "object": "own intentions impose restrictions trade illegal",
+          "date": null,
+          "location": null,
+          "nums": [
+            "12"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israeli",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Israeli",
+            "action": "announced",
+            "patient": "own intentions impose restrictions trade illegal",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "After Miliband’s speech, 12 countries shared a joint statement supporting the two-state solution and announcing their own intentions to impose restrictions on trade with illegal Israeli settlements"
+        },
+        {
+          "role": "core",
+          "subject": "Israeli",
+          "predicate": "suspended",
+          "object": "expansion settlements",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israeli",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Israeli",
+            "action": "suspended",
+            "patient": "expansion settlements",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "France, the UK, Canada, Denmark, Spain, Finland, Ireland, Iceland, Norway, Poland, Portugal and Sweden called on the Israeli government to immediately halt the expansion of settlements"
+        },
+        {
+          "role": "detail",
+          "subject": "Palestine",
+          "predicate": "banned",
+          "object": "sanctions represent “comprehensive reset” UK’s policy",
+          "date": null,
+          "location": "Palestine",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "palestine",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Palestine",
+            "action": "banned",
+            "patient": "sanctions represent “comprehensive reset” UK’s policy",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Ahead of Tuesday’s announcement, Miliband said new trading bans and sanctions would represent a “comprehensive reset” of the UK’s policy on Israel, amounting to an approach that “not only calls out the injustice [in Palestine], but acts”"
+        },
+        {
+          "role": "core",
+          "subject": "Miliband",
+          "predicate": "announced",
+          "object": "sanctions financing arm Lebanese group Hezbollah",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "miliband",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Miliband",
+            "action": "announced",
+            "patient": "sanctions financing arm Lebanese group Hezbollah",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In support of Israel, Miliband also announced new sanctions against the financing arm of the Lebanese group Hezbollah – Al-Qard al-Hasan – and said the UK will reimpose sanctions on Iran, in line with those imposed by the European Union and"
+        },
+        {
+          "role": "detail",
+          "subject": "He",
+          "predicate": "accused",
+          "object": "the Israeli government of · the Israeli government of",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "he",
+          "entityAmbiguous": true,
+          "integrity": 5.551115123125783e-17,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "He",
+            "action": "accused",
+            "patient": "the Israeli government of",
+            "target": "the Israeli government of",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "AMBIGUOUS",
+            "argumentDirectionValid": false
+          },
+          "passage": "He accused the Israeli government of turning a blind eye to the violence and intimidation of Palestinians"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Jerusalem",
+          "predicate": "said",
+          "object": "close British consulate Jerusalem",
+          "date": null,
+          "location": "Jerusalem",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "jerusalem",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Jerusalem",
+            "action": "said",
+            "patient": "close British consulate Jerusalem",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Israel responded angrily and said it would close the British consulate in Jerusalem"
+        },
+        {
+          "role": "detail",
+          "subject": "Israeli",
+          "predicate": "sanctioned",
+          "object": "Israeli settlements West Bank, Tuesday, Sept",
+          "date": "Tuesday, Sept 8, 2026",
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israeli",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Israeli",
+            "action": "sanctioned",
+            "patient": "Israeli settlements West Bank, Tuesday, Sept",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "Tuesday, Sept 8, 2026",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "K sanctions on Israeli settlements in the West Bank, Tuesday, Sept 8, 2026"
+        },
+        {
+          "role": "core",
+          "subject": "United Kingdom",
+          "predicate": "banned",
+          "object": "trade Israeli settlements occupied West Bank,",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "united kingdom",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "United Kingdom",
+            "action": "banned",
+            "patient": "trade Israeli settlements occupied West Bank,",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "LONDON (AP) — The United Kingdom on Tuesday banned trade with Israeli settlements in the occupied West Bank, where it says “settler terrorists” are carrying out “ethnic cleansing” of Palestinians, in a significant toughening of Britain’s st"
+        },
+        {
+          "role": "core",
+          "subject": "France and Canada",
+          "predicate": "announced",
+          "object": "take similar action attempt prevent expanding",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "france and canada",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "France and Canada",
+            "action": "announced",
+            "patient": "take similar action attempt prevent expanding",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "France and Canada announced they would take similar action in an attempt to prevent expanding settlements and growing violence from making it impossible to establish a future Palestinian state"
+        },
+        {
+          "role": "detail",
+          "subject": "Jerusalem",
+          "predicate": "said",
+          "object": "close British consulate Jerusalem",
+          "date": null,
+          "location": "Jerusalem",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "jerusalem",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Jerusalem",
+            "action": "said",
+            "patient": "close British consulate Jerusalem",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Israel responded angrily and said it would close the British consulate in Jerusalem"
+        },
+        {
+          "role": "detail",
+          "subject": "Canadian Prime Minister Mark Carney",
+          "predicate": "settled",
+          "object": "expansion settler violence West Bank “pose",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian prime minister mark carney",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canadian Prime Minister Mark Carney",
+            "action": "settled",
+            "patient": "expansion settler violence West Bank “pose",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In a joint statement, British Prime Minister Andy Burnham, French President Emmanuel Macron and Canadian Prime Minister Mark Carney said settlement expansion and settler violence in the West Bank “pose a direct and urgent threat” to the two"
+        },
+        {
+          "role": "detail",
+          "subject": "Israeli",
+          "predicate": "signed",
+          "object": "Israeli government’s growing isolation result Gaza",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "israeli",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Israeli",
+            "action": "signed",
+            "patient": "Israeli government’s growing isolation result Gaza",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "But the move is a symbolic expression of displeasure with Israel by some of its closest allies, and it offers a new sign of the Israeli government’s growing isolation as a result of the Gaza war"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_2eba15c42ae7e98c",
+      "title": "US Open 2026 results: Francis Tiafoe beats Alex Michelsen after trailing by two sets and break",
+      "classification": "ENTITY_NORMALIZATION_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.bbc.com/sport/tennis/articles/c33k6zl5m87o",
+          "family": "bbc",
+          "paras": 14
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/sep/08/us-open-tennis-2026-quarter-finals-sabalenka-noskova-tiafoe-michelsen-live",
+          "family": "guardian",
+          "paras": 13
+        }
+      ],
+      "factCounts": {
+        "a": 7,
+        "b": 9,
+        "aCore": 3,
+        "bCore": 7,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "subject_entity",
+      "nearestPair": {
+        "a": "Tiafoe | won | 10-point tie-break win 5-7 3-6 7-5",
+        "b": "Michelsen | won | fortnight, opens set hold 15, applying",
+        "roleA": "core",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0
+      },
+      "stageHistogram": {
+        "role_direction": 35,
+        "subject_entity": 9,
+        "predicate": 19
+      },
+      "predicatesA": [
+        "scored_or_defeated",
+        "won",
+        "fell",
+        "fir"
+      ],
+      "predicatesB": [
+        "scored_or_defeated",
+        "won",
+        "lost",
+        "cut",
+        "awarded",
+        "warned",
+        "received",
+        "launched",
+        "re-signed"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "detail",
+          "subject": "American Alex Michelsen",
+          "predicate": "scored_or_defeated",
+          "object": "fellow American Alex Michelsen thrilling comeback",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "american alex michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "American Alex Michelsen",
+            "action": "scored_or_defeated",
+            "patient": "fellow American Alex Michelsen thrilling comeback",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Frances Tiafoe came from two sets and a break down to beat fellow American Alex Michelsen in a thrilling comeback to reach the US Open semi-finals"
+        },
+        {
+          "role": "core",
+          "subject": "Tiafoe",
+          "predicate": "won",
+          "object": "10-point tie-break win 5-7 3-6 7-5",
+          "date": null,
+          "location": null,
+          "nums": [
+            "10",
+            "5",
+            "7",
+            "3",
+            "6"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "tiafoe",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Tiafoe",
+            "action": "won",
+            "patient": "10-point tie-break win 5-7 3-6 7-5",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In a final set of multiple breaks and swings of momentum, Tiafoe triumphed in the 10-point tie-break to win 5-7 3-6 7-5 6-3 7-6 (10-6)"
+        },
+        {
+          "role": "detail",
+          "subject": "US Open",
+          "predicate": "won",
+          "object": "means 28-year-old Tiafoe reaches third US",
+          "date": null,
+          "location": null,
+          "nums": [
+            "28"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "us open",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "US Open",
+            "action": "won",
+            "patient": "means 28-year-old Tiafoe reaches third US",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Victory means 28-year-old Tiafoe reaches his third US Open semi-final in five years, where he will play defending champion Carlos Alcaraz or American eighth seed Ben Shelton"
+        },
+        {
+          "role": "core",
+          "subject": "Unseeded Michelsen",
+          "predicate": "fell",
+          "object": "set tournament prior facing Tiafoe, grasped",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "unseeded michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Unseeded Michelsen",
+            "action": "fell",
+            "patient": "set tournament prior facing Tiafoe, grasped",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Unseeded Michelsen came into the match in fine form, having not dropped a set at the tournament prior to facing Tiafoe, and grasped the momentum in the first set"
+        },
+        {
+          "role": "detail",
+          "subject": "Michelsen",
+          "predicate": "fir",
+          "object": "15 winners Tiafoe's four",
+          "date": null,
+          "location": null,
+          "nums": [
+            "6",
+            "5",
+            "15"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Michelsen",
+            "action": "fir",
+            "patient": "15 winners Tiafoe's four",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "After the pair traded breaks of serve early in the match, Michelsen got the deciding break at 6-5 in a set where he fired 15 winners to Tiafoe's four"
+        },
+        {
+          "role": "core",
+          "subject": "Tiafoe",
+          "predicate": "won",
+          "object": "set took opening three games fourth",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "tiafoe",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Tiafoe",
+            "action": "won",
+            "patient": "set took opening three games fourth",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "He served two double faults and Tiafoe broke to level, won the set and took the opening three games of the fourth set"
+        },
+        {
+          "role": "detail",
+          "subject": "New York",
+          "predicate": "won",
+          "object": "major 2026",
+          "date": null,
+          "location": null,
+          "nums": [
+            "2026"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "new york",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "New York",
+            "action": "won",
+            "patient": "major 2026",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "A fan favourite, Tiafoe thrived off the energy of the New York crowd as he then got the better of the tie-break to seal his fourth five-set victory at a major in 2026"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "status",
+          "subject": "Jessica Pegula",
+          "predicate": "scored_or_defeated",
+          "object": "Tiafoe’s win – ",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "jessica pegula",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Jessica Pegula",
+            "action": "scored_or_defeated",
+            "patient": "Tiafoe’s win – ",
+            "target": null,
+            "recipient": null,
+            "modality": "expected",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "So Tiafoe awaits the winner of Alcaraz v Shelton – which was expected to be the match of day 10, but will now be going some to beat Tiafoe’s win – but before that we’ve got another all-American battle, between Jessica Pegula and Emma Navarr"
+        },
+        {
+          "role": "core",
+          "subject": "Michelsen",
+          "predicate": "won",
+          "object": "fortnight, opens set hold 15, applying",
+          "date": null,
+          "location": null,
+          "nums": [
+            "5",
+            "7",
+            "1",
+            "13",
+            "0",
+            "15"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Michelsen",
+            "action": "won",
+            "patient": "fortnight, opens set hold 15, applying",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Second set: Tiafoe 5-7, 1-1 Michelsen* (*denotes next server) Michelsen, now 13-0 for sets won this fortnight, opens the second set with a hold to 15, before applying more pressure on the Tiafoe serve at deuce"
+        },
+        {
+          "role": "core",
+          "subject": "But Michelsen",
+          "predicate": "lost",
+          "object": ", promptly falls break point down",
+          "date": null,
+          "location": null,
+          "nums": [
+            "5",
+            "7",
+            "2",
+            "3",
+            "30",
+            "40"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "but michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "But Michelsen",
+            "action": "lost",
+            "patient": ", promptly falls break point down",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Tiafoe breaks: Tiafoe* 5-7, 2-3 Michelsen (*denotes next server) But Michelsen, perhaps suddenly playing like a man who knows he has something to lose, promptly falls break point down at 30-40"
+        },
+        {
+          "role": "detail",
+          "subject": "Michelsen",
+          "predicate": "cut",
+          "object": "Tiafoe down slice",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Michelsen",
+            "action": "cut",
+            "patient": "Tiafoe down slice",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Michelsen rams down a first serve to save it, but is soon facing a second BP … and this time he cuts Tiafoe down with a slice"
+        },
+        {
+          "role": "core",
+          "subject": "And Michelsen",
+          "predicate": "awarded",
+          "object": "break back double fault netted forehand",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "and michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "And Michelsen",
+            "action": "awarded",
+            "patient": "break back double fault netted forehand",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "And Michelsen rather hands the break back with a double fault and netted forehand"
+        },
+        {
+          "role": "core",
+          "subject": "And Tiafoe",
+          "predicate": "warned",
+          "object": "add time violation few games ago",
+          "date": null,
+          "location": null,
+          "nums": [
+            "30",
+            "0"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "and tiafoe",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "And Tiafoe",
+            "action": "warned",
+            "patient": "add time violation few games ago",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "And Tiafoe has got a ball abuse warning to add to his time violation from a few games ago when he whacks a ball in anger halfway to Manhattan after sliding 30-0 down"
+        },
+        {
+          "role": "core",
+          "subject": "Michelsen",
+          "predicate": "received",
+          "object": "– so again here, it’s 15-40",
+          "date": null,
+          "location": null,
+          "nums": [
+            "15",
+            "40"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Michelsen",
+            "action": "received",
+            "patient": "– so again here, it’s 15-40",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "He also knows he can play much better than he has so far – but he can’t afford to keep giving Michelsen a head start when his opponent is receiving – but he does so again here, and it’s 15-40"
+        },
+        {
+          "role": "core",
+          "subject": "Michelsen",
+          "predicate": "launched",
+          "object": "break point, extend Tiafoe’s misery –",
+          "date": null,
+          "location": null,
+          "nums": [
+            "30",
+            "40"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "michelsen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Michelsen",
+            "action": "launched",
+            "patient": "break point, extend Tiafoe’s misery –",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "He pulls off the pass for 30-40 … but Michelsen strikes on the second break point, to extend Tiafoe’s misery – and his own lead to two sets and a break"
+        },
+        {
+          "role": "core",
+          "subject": "Tiafoe",
+          "predicate": "re-signed",
+          "object": "defeat",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "tiafoe",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Tiafoe",
+            "action": "re-signed",
+            "patient": "defeat",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Tiafoe right now looks like a man resigned to defeat"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_20d36c3b8eead572",
+      "title": "Trump administration to ban some Canadian motorcycles, dairy, alcohol",
+      "classification": "MAX_COMMON_CLAIM_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/trump-administration-ban-canada-motorcycles-dairy-alcohol-trade-war/",
+          "family": "cbs",
+          "paras": 12
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c99dm1000p7o",
+          "family": "bbc",
+          "paras": 14
+        },
+        {
+          "url": "https://nbcnews.com/business/economy/trump-escalates-trade-war-canada-moving-ban-import-autos-dairy-alcohol-rcna596666",
+          "family": "nbc",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 7,
+        "b": 4,
+        "aCore": 2,
+        "bCore": 2,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "equivalent",
+      "nearestPair": {
+        "a": "Canadian | banned | majority Canadian alcohol coming US starting",
+        "b": "Canadian | banned | slew Canadian products, including alcoholic spirits,",
+        "roleA": "status",
+        "roleB": "detail",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.1
+      },
+      "stageHistogram": {
+        "projected": 4,
+        "role_direction": 17,
+        "predicate": 6,
+        "equivalent": 1
+      },
+      "predicatesA": [
+        "banned",
+        "accused",
+        "announced"
+      ],
+      "predicatesB": [
+        "banned",
+        "ordered",
+        "launched",
+        "imposed"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "The Trump",
+          "predicate": "banned",
+          "object": "imports Canadian motorcycles, dairy products types",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the trump",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "The Trump",
+            "action": "banned",
+            "patient": "imports Canadian motorcycles, dairy products types",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The Trump administration moved Tuesday to ban imports of Canadian motorcycles, some dairy products and most types of alcohol starting later this month, intensifying the trade war between the two countries"
+        },
+        {
+          "role": "detail",
+          "subject": "The Trump administration has",
+          "predicate": "accused",
+          "object": "Canada of unfair trade · Canada of unfair trade",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the trump administration has",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "The Trump administration has",
+            "action": "accused",
+            "patient": "Canada of unfair trade",
+            "target": "Canada of unfair trade",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The Trump administration has accused Canada of unfair trade practices, but Canadian officials have accused the US of making unreasonable demands"
+        },
+        {
+          "role": "status",
+          "subject": "Canadian",
+          "predicate": "banned",
+          "object": "majority Canadian alcohol coming US starting",
+          "date": "Sept 29",
+          "location": null,
+          "nums": [
+            "12",
+            "01"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "banned",
+            "patient": "majority Canadian alcohol coming US starting",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "Sept 29",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Senior administration officials told reporters Tuesday night there will be an outright ban on a majority of Canadian alcohol coming into the US starting at 12:01 am on Sept 29"
+        },
+        {
+          "role": "detail",
+          "subject": "President Trump",
+          "predicate": "banned",
+          "object": "Canadian motorcycles, whey, molasses nonalcoholic beer",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "trump",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "President Trump",
+            "action": "banned",
+            "patient": "Canadian motorcycles, whey, molasses nonalcoholic beer",
+            "target": null,
+            "recipient": null,
+            "modality": "reported",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Bans on Canadian motorcycles, whey, molasses and nonalcoholic beer are set to take effect on the same day, according to a set of proclamations signed by President Trump"
+        },
+        {
+          "role": "core",
+          "subject": "White House",
+          "predicate": "announced",
+          "object": "hope off-ramp",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "white house",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "White House",
+            "action": "announced",
+            "patient": "hope off-ramp",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Despite the deepening economic fallout between the two close trading partners and allies, the White House insists that conversations with Canadian trade leadership are ongoing and there remains hope for an off-ramp"
+        },
+        {
+          "role": "detail",
+          "subject": "The president",
+          "predicate": "banned",
+          "object": "Canadian-made products federal government contracts unle",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the president",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "The president",
+            "action": "banned",
+            "patient": "Canadian-made products federal government contracts unle",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The president said Tuesday he would ban Canadian-made products from federal government contracts unless the Canadian government opens up to US imports"
+        },
+        {
+          "role": "detail",
+          "subject": "Canadian",
+          "predicate": "banned",
+          "object": "sale Bombardier, Canadian airplane maker, post",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "banned",
+            "patient": "sale Bombardier, Canadian airplane maker, post",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "He also threatened to ban the sale of Bombardier, a Canadian airplane maker, in a post Monday on his social media platform Truth Social"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Canadian",
+          "predicate": "banned",
+          "object": "slew Canadian products, including alcoholic spirits,",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "banned",
+            "patient": "slew Canadian products, including alcoholic spirits,",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The US is banning a slew of Canadian products, including alcoholic spirits, dairy goods and motor vehicles, as Canadian retaliatory tariffs on American goods come into force"
+        },
+        {
+          "role": "detail",
+          "subject": "US President Donald Trump",
+          "predicate": "ordered",
+          "object": "Tuesday, US President Donald Trump Canada",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "us president donald trump",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "US President Donald Trump",
+            "action": "ordered",
+            "patient": "Tuesday, US President Donald Trump Canada",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "In a series of executive orders on Tuesday, US President Donald Trump said that Canada is \"discriminating\" against the United States and outlined the import ban, to begin 29 September"
+        },
+        {
+          "role": "core",
+          "subject": "Canadian",
+          "predicate": "launched",
+          "object": "trade deal, talks scheduled since negotiations",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "launched",
+            "patient": "trade deal, talks scheduled since negotiations",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Both US and Canadian officials have said they would like to strike a trade deal, but no new talks have been scheduled since negotiations collapsed in late August"
+        },
+        {
+          "role": "core",
+          "subject": "White House",
+          "predicate": "imposed",
+          "object": "50% tariffs around $20bn (£14.8bn) Canadian",
+          "date": null,
+          "location": null,
+          "nums": [
+            "50",
+            "20bn",
+            "14.8bn"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "white house",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "White House",
+            "action": "imposed",
+            "patient": "50% tariffs around $20bn (£14.8bn) Canadian",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Last month, the White House had imposed 50% tariffs on around $20bn (£14.8bn) of Canadian goods after several rounds of talks had broken down"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_1fc585e12d40a8de",
+      "title": "Trent Alexander-Arnold: Real Madrid right-back returns to midfield",
+      "classification": "ROLE_NORMALIZATION_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.bbc.com/sport/football/articles/c980lgdrlzno",
+          "family": "bbc",
+          "paras": 14
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/sep/08/real-madrid-inter-champions-league-match-report",
+          "family": "guardian",
+          "paras": 9
+        },
+        {
+          "url": "https://nytimes.com/athletic/7570227/2026/09/08/real-madrid-2-inter-1-mbappe-trent-briefing",
+          "family": "nyt",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 2,
+        "b": 4,
+        "aCore": 2,
+        "bCore": 0,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "role_direction",
+      "nearestPair": {
+        "a": "Real Madrid's Champions League | won | Inter Milan Tuesday",
+        "b": "Champions League | scored_or_defeated | team Inter Champions League return Real",
+        "roleA": "core",
+        "roleB": "detail",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.13
+      },
+      "stageHistogram": {
+        "role_direction": 4
+      },
+      "predicatesA": [
+        "won"
+      ],
+      "predicatesB": [
+        "scored_or_defeated",
+        "passe",
+        "died_or_killed"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Real Madrid's Champions League",
+          "predicate": "won",
+          "object": "Inter Milan Tuesday",
+          "date": null,
+          "location": null,
+          "nums": [
+            "27"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "real madrid s champions league",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Real Madrid's Champions League",
+            "action": "won",
+            "patient": "Inter Milan Tuesday",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "And now Jose Mourinho has become the latest manager to dabble, picking the 27-year-old in midfield for Real Madrid's Champions League win over Inter Milan on Tuesday"
+        },
+        {
+          "role": "core",
+          "subject": "Federico Valverde",
+          "predicate": "won",
+          "object": "tackle",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "federico valverde",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Federico Valverde",
+            "action": "won",
+            "patient": "tackle",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Alexander-Arnold lined up alongside Federico Valverde but had a mixed evening, creating two chances and attempting more crosses than any other Real player - but failing to win a tackle"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Champions League",
+          "predicate": "scored_or_defeated",
+          "object": "team Inter Champions League return Real",
+          "date": null,
+          "location": null,
+          "nums": [
+            "37",
+            "13"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "champions league",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Champions League",
+            "action": "scored_or_defeated",
+            "patient": "team Inter Champions League return Real",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "On a night when there were 37 shots and the goalkeepers shared 13 occasionally absurd saves between them, José Mourinho’s current side beat his former team Inter on his Champions League return to Real Madrid"
+        },
+        {
+          "role": "uncertainty",
+          "subject": "When Madrid",
+          "predicate": "scored_or_defeated",
+          "object": "first, placed cheered laughed too",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "when madrid",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "When Madrid",
+            "action": "scored_or_defeated",
+            "patient": "first, placed cheered laughed too",
+            "target": null,
+            "recipient": null,
+            "modality": "possible",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "When Madrid scored the first, this placed cheered but they might have laughed too"
+        },
+        {
+          "role": "detail",
+          "subject": "Madrid",
+          "predicate": "passe",
+          "object": "Madrid’s 13",
+          "date": null,
+          "location": null,
+          "nums": [
+            "12",
+            "3",
+            "70",
+            "125",
+            "13"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "madrid",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Madrid",
+            "action": "passe",
+            "patient": "Madrid’s 13",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Inter led 12-3 in shots, boasted 70% possession and had completed 125 final third passes to Madrid’s 13"
+        },
+        {
+          "role": "uncertainty",
+          "subject": "Madrid",
+          "predicate": "died_or_killed",
+          "object": "this, many times",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "madrid",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Madrid",
+            "action": "died_or_killed",
+            "patient": "this, many times",
+            "target": null,
+            "recipient": null,
+            "modality": "possible",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Madrid could have killed this, many times"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_b5b9fb1090b1ddb0",
+      "title": "Trump transport chief blasts Ford’s business deals with Chinese firms - South China Morning Post",
+      "classification": "PASSAGE_RECALL_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3366839/trump-transport-chief-blasts-fords-business-deals-chinese-firms",
+          "family": "scmp.com",
+          "paras": 6
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/9/8/us-warns-ford-over-ties-with-chinese-firms-amid-tensions",
+          "family": "aljazeera.com",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 2,
+        "b": 3,
+        "aCore": 0,
+        "bCore": 1,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "projected",
+      "nearestPair": {
+        "a": "Chinese | said | carmaker’s dealings Chinese battery maker CATL",
+        "b": "US Transportation Secretary Sean Duffy | said | Ford’s partnerships Chinese battery-maker CATL car",
+        "roleA": "detail",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.2
+      },
+      "stageHistogram": {
+        "projected": 1,
+        "role_direction": 2
+      },
+      "predicatesA": [
+        "said"
+      ],
+      "predicatesB": [
+        "said",
+        "banned",
+        "denied"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "US Transportation Secretary Sean Duffy in a letter ‌to Ford CEO Jim Farley sent on Tuesday said the carmaker’s dealings with Chinese battery maker CATL and Chinese carmakers Geely and BYD raised “profound concern”.",
+        "b": "In the letter to Ford CEO Jim Farley, US Transportation Secretary Sean Duffy said that Ford’s partnerships with the Chinese battery-maker CATL and the car companies Geely and BYD pose national security concerns.",
+        "jac": 0.37037037037037035
+      },
+      "factsA": [
+        {
+          "role": "detail",
+          "subject": "Chinese",
+          "predicate": "said",
+          "object": "carmaker’s dealings Chinese battery maker CATL",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "chinese",
+          "entityAmbiguous": false,
+          "integrity": 0.4000000000000001,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Chinese",
+            "action": "said",
+            "patient": "carmaker’s dealings Chinese battery maker CATL",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "US Transportation Secretary Sean Duffy in a letter ‌to Ford CEO Jim Farley sent on Tuesday said the carmaker’s dealings with Chinese battery maker CATL and Chinese carmakers Geely and BYD raised “profound concern”"
+        },
+        {
+          "role": "uncertainty",
+          "subject": "Duffy",
+          "predicate": "said",
+          "object": "of · of",
+          "date": null,
+          "location": "Chinese",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "duffy",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "list of companies",
+            "action": "said",
+            "patient": "of",
+            "target": "of",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Duffy said USDOT was “deeply alarmed” by Ford’s reliance on licensed technology from Chinese battery manufacturer CATL at its plant in Marshall, Michigan, and noted that CATL is on the Pentagon’s list of companies accused of ⁠ties to China’"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "US Transportation Secretary Sean Duffy",
+          "predicate": "said",
+          "object": "Ford’s partnerships Chinese battery-maker CATL car",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "us transportation secretary sean duffy",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "US Transportation Secretary Sean Duffy",
+            "action": "said",
+            "patient": "Ford’s partnerships Chinese battery-maker CATL car",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In the letter to Ford CEO Jim Farley, US Transportation Secretary Sean Duffy said that Ford’s partnerships with the Chinese battery-maker CATL and the car companies Geely and BYD pose national security concerns"
+        },
+        {
+          "role": "detail",
+          "subject": "US Department of Defense",
+          "predicate": "banned",
+          "object": "January 2025, President Donald Trump took",
+          "date": "January 2025",
+          "location": "January",
+          "nums": [
+            "2025"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "us department of defense",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "US Department of Defense",
+            "action": "banned",
+            "patient": "January 2025, President Donald Trump took",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "January 2025",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "CATL is one of the companies the US Department of Defense banned in January 2025, before President Donald Trump took office"
+        },
+        {
+          "role": "detail",
+          "subject": "Ford",
+          "predicate": "denied",
+          "object": "many Trump administration’s claims, emphasising working",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "ford",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Ford",
+            "action": "denied",
+            "patient": "many Trump administration’s claims, emphasising working",
+            "target": null,
+            "recipient": null,
+            "modality": "claimed",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In a statement to Al Jazeera, Ford refuted many of the Trump administration’s claims, emphasising that it working with American workers on American soil to produce its automobile parts"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_adfbed348e842112",
+      "title": "Returning Rams superstar to miss MCG NFL clash with 49ers",
+      "classification": "CLAIM_EXTRACTION_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-09-09/la-rams-star-aaron-donald-to-miss-nfl-melbourne-game/107131774",
+          "family": "net.au",
+          "paras": 3
+        },
+        {
+          "url": "https://www.sandiegouniontribune.com/2026/09/05/nick-canepa-aaron-donalds-return-makes-rams-the-nfls-best-team-on-paper/",
+          "family": "sandiegouniontribune.com",
+          "paras": 14
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/aaron-donald-rams-opener-49ers-australia/",
+          "family": "cbssports.com",
+          "paras": 6
+        }
+      ],
+      "factCounts": {
+        "a": 0,
+        "b": 1,
+        "aCore": 0,
+        "bCore": 1,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "other",
+      "stageHistogram": {},
+      "predicatesA": [],
+      "predicatesB": [
+        "signed"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Rams",
+          "predicate": "signed",
+          "object": "him $20-million, one-year deal",
+          "date": null,
+          "location": null,
+          "nums": [
+            "20"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "rams",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Rams",
+            "action": "signed",
+            "patient": "him $20-million, one-year deal",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "He no doubt has kept in shape, or the Rams wouldn’t have signed him to a $20-million, one-year deal"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_82f7a4d53561825c",
+      "title": "Dodgers sit Shohei Ohtani to 'build him up slowly' after 2-strikeout return",
+      "classification": "PREDICATE_EQUIVALENCE_FAILURE",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/shohei-ohtani-dodgers-be8f510316eb83be2d408c1af96bba73",
+          "family": "ap",
+          "paras": 9
+        },
+        {
+          "url": "https://www.marca.com/en/mlb/los-angeles-dodgers/2026/09/07/dodgers-vs-reds-where-to-watch-the-series-and-what-time-is-today-s-game-starting.html",
+          "family": "marca.com",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 3,
+        "b": 2,
+        "aCore": 3,
+        "bCore": 1,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "predicate",
+      "nearestPair": {
+        "a": "Los Angeles Dodgers | launched | out Cincinnati Reds catcher Tyler Stephenson",
+        "b": "Dodgers | won | 57 losses, behind league-leading Milwaukee Brewers",
+        "roleA": "core",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0
+      },
+      "stageHistogram": {
+        "predicate": 3,
+        "role_direction": 3
+      },
+      "predicatesA": [
+        "launched",
+        "said"
+      ],
+      "predicatesB": [
+        "won",
+        "cut"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Los Angeles Dodgers",
+          "predicate": "launched",
+          "object": "out Cincinnati Reds catcher Tyler Stephenson",
+          "date": "Monday, Sept 7, 2026",
+          "location": "Los Angeles",
+          "nums": [
+            "1",
+            "2"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "los angeles dodgers",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Los Angeles Dodgers",
+            "action": "launched",
+            "patient": "out Cincinnati Reds catcher Tyler Stephenson",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "Monday, Sept 7, 2026",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "1 of 2 | Los Angeles Dodgers’ Shohei Ohtani, right, walks back to the dugout after striking out as Cincinnati Reds catcher Tyler Stephenson throws the ball back during the third inning of a baseball game Monday, Sept 7, 2026, in Los Angeles"
+        },
+        {
+          "role": "core",
+          "subject": "Ohtani",
+          "predicate": "launched",
+          "object": "out twice walk designated hitter 6-3",
+          "date": null,
+          "location": null,
+          "nums": [
+            "6",
+            "3"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "ohtani",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Ohtani",
+            "action": "launched",
+            "patient": "out twice walk designated hitter 6-3",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Ohtani struck out twice and had a walk as the designated hitter in a 6-3 win over the Cincinnati Reds on Monday night"
+        },
+        {
+          "role": "core",
+          "subject": "Manager Dave Roberts",
+          "predicate": "said",
+          "object": "Ohtani came out game well, talking",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "manager dave roberts",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Manager Dave Roberts",
+            "action": "said",
+            "patient": "Ohtani came out game well, talking",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Manager Dave Roberts said Ohtani came out of the game well, but after talking to the training staff the decision was made to build him up slowly"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Dodgers",
+          "predicate": "won",
+          "object": "57 losses, behind league-leading Milwaukee Brewers",
+          "date": null,
+          "location": null,
+          "nums": [
+            "85",
+            "57",
+            "88",
+            "56"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "dodgers",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Dodgers",
+            "action": "won",
+            "patient": "57 losses, behind league-leading Milwaukee Brewers",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The Dodgers are in second place in the National League with a record of 85 wins and 57 losses, just behind the league-leading Milwaukee Brewers (88-56)"
+        },
+        {
+          "role": "detail",
+          "subject": "Dodger",
+          "predicate": "cut",
+          "object": "zero",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "dodger",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Dodger",
+            "action": "cut",
+            "patient": "zero",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "In a stadium like Dodger, against a deep offense, the margin for error is reduced to zero"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_fa5c11d253db6cbc",
+      "title": "New Hampshire picks Pappas and Sununu in primary for key open Senate seat",
+      "classification": "PREDICATE_EQUIVALENCE_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/new-hampshire-senate-primary-results-chris-pappas-john-sununu/",
+          "family": "cbs",
+          "paras": 6
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-election/live-blog/trump-2026-midterm-election-new-hampshire-congress-iran-live-updates-rcna596406",
+          "family": "nbc",
+          "paras": 11
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/sep/08/new-hampshire-primary-democrats-republicans",
+          "family": "guardian",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 2,
+        "b": 1,
+        "aCore": 1,
+        "bCore": 0,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "predicate",
+      "nearestPair": {
+        "a": "Shaheen | fired | Shaheen",
+        "b": "Sununu | lost | Shaheen back 2008",
+        "roleA": "core",
+        "roleB": "detail",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.33
+      },
+      "stageHistogram": {
+        "predicate": 1
+      },
+      "predicatesA": [
+        "fired",
+        "voted"
+      ],
+      "predicatesB": [
+        "lost"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "Scott Brown, who represented Massachusetts in the Senate from 2010 to 2013.",
+        "b": "Sununu — whose family is well known in New Hampshire politics — enjoys a commanding polling lead over Scott Brown, who represented Massachusetts in the Senate from 2010 to 2012 before moving to New Hampshire and unsucces",
+        "jac": 0.2608695652173913
+      },
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Shaheen",
+          "predicate": "fired",
+          "object": "Shaheen",
+          "date": null,
+          "location": null,
+          "nums": [
+            "61"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "shaheen",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Shaheen",
+            "action": "fired",
+            "patient": "Shaheen",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Sununu, 61, represented New Hampshire in the House and Senate for more than a decade, before he was ousted by Shaheen"
+        },
+        {
+          "role": "context",
+          "subject": "New Hampshire",
+          "predicate": "voted",
+          "object": "Republican Senate since 2010, Republican hasn't",
+          "date": null,
+          "location": null,
+          "nums": [
+            "2017",
+            "2010",
+            "2000"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "new hampshire",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "New Hampshire",
+            "action": "voted",
+            "patient": "Republican Senate since 2010, Republican hasn't",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Although Republicans have controlled New Hampshire's governor's mansion since 2017, the state hasn't elected a Republican to the Senate since 2010, and a Republican hasn't won in the state at the presidential level since 2000"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Sununu",
+          "predicate": "lost",
+          "object": "Shaheen back 2008",
+          "date": null,
+          "location": null,
+          "nums": [
+            "2008"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "sununu",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Sununu",
+            "action": "lost",
+            "patient": "Shaheen back 2008",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Sununu, who held the seat for a term before losing to Shaheen back in 2008"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_3e06546b48dc7595",
+      "title": "Hawaiian homes devastated by Hurricane Lowell",
+      "classification": "ROLE_NORMALIZATION_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/sep/08/hawaii-hurricane-lowell",
+          "family": "guardian",
+          "paras": 14
+        },
+        {
+          "url": "https://ca.news.yahoo.com/water-submerges-oahu-highway-hurricane-163309880.html",
+          "family": "yahoo",
+          "paras": 4
+        },
+        {
+          "url": "https://www.nbcnews.com/weather/hurricanes/hurricane-lowell-forecast-hawaii-warnings-rcna596485",
+          "family": "nbc",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 2,
+        "b": 1,
+        "aCore": 0,
+        "bCore": 0,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "role_direction",
+      "nearestPair": {
+        "a": "National Hurricane Center | said | west islands early Tuesday moving away,",
+        "b": "Hurricane Lowell | pass | islands overnight category 2 storm wind",
+        "roleA": "detail",
+        "roleB": "detail",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.1
+      },
+      "stageHistogram": {
+        "role_direction": 2
+      },
+      "predicatesA": [
+        "said"
+      ],
+      "predicatesB": [
+        "pass"
+      ],
+      "unextractedOverlapSentencePair": null,
+      "factsA": [
+        {
+          "role": "detail",
+          "subject": "National Hurricane Center",
+          "predicate": "said",
+          "object": "west islands early Tuesday moving away,",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "national hurricane center",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "National Hurricane Center",
+            "action": "said",
+            "patient": "west islands early Tuesday moving away,",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The center of the storm passed west of the islands early Tuesday and was moving away, but tropical storm-force winds extended well beyond, the National Hurricane Center said"
+        },
+        {
+          "role": "detail",
+          "subject": "National Hurricane Center",
+          "predicate": "said",
+          "object": "Eric Blake, National Hurricane Center",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "national hurricane center",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "National Hurricane Center",
+            "action": "said",
+            "patient": "Eric Blake, National Hurricane Center",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "But flooding and mudslides will continue to be a risk through the day, said Eric Blake, of the National Hurricane Center"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "detail",
+          "subject": "Hurricane Lowell",
+          "predicate": "pass",
+          "object": "islands overnight category 2 storm wind",
+          "date": "September 8",
+          "location": null,
+          "nums": [
+            "2",
+            "110"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "hurricane lowell",
+          "entityAmbiguous": false,
+          "integrity": 0.55,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "Hurricane Lowell",
+            "action": "pass",
+            "patient": "islands overnight category 2 storm wind",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "September 8",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Hurricane Lowell brought flash flooding to several parts of Hawaii on Tuesday, September 8, as it passed by the islands overnight as a category 2 storm with wind speeds of 110 mph"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_29b3601e749fde95",
+      "title": "U.S. consumers to face higher prices on milk, cheese amid Canada's retaliatory tariffs",
+      "classification": "MAX_COMMON_CLAIM_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/sep/07/canada-tariffs-us-trump",
+          "family": "guardian",
+          "paras": 14
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c8jdev0422jo",
+          "family": "bbc",
+          "paras": 14
+        }
+      ],
+      "factCounts": {
+        "a": 8,
+        "b": 6,
+        "aCore": 6,
+        "bCore": 5,
+        "mergedMultiAny": 0,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "projected",
+      "nearestPair": {
+        "a": "Canada | imposed | counter tariffs",
+        "b": "Washington | imposed | tit-for-tat tariffs Canada early Tuesday",
+        "roleA": "core",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0.17
+      },
+      "stageHistogram": {
+        "predicate": 31,
+        "object": 1,
+        "projected": 1,
+        "subject_entity": 3,
+        "role_direction": 6
+      },
+      "predicatesA": [
+        "imposed",
+        "launched",
+        "cut",
+        "announced",
+        "accused",
+        "called_for",
+        "said"
+      ],
+      "predicatesB": [
+        "retaliated",
+        "imposed",
+        "launched",
+        "said",
+        "suspended"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "On Monday, Trump threatened to block sales of Canada’s Bombardier Aviation in the US, unless the Quebec-based plane maker moves manufacturing to the US.",
+        "b": "President Donald Trump threatened on Monday to halt all US business with Canada-based airplane maker Bombardier unless it moved its manufacturing south.",
+        "jac": 0.3181818181818182
+      },
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "Canada",
+          "predicate": "imposed",
+          "object": "counter tariffs",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada",
+            "action": "imposed",
+            "patient": "counter tariffs",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Canada’s retaliatory tariffs on billions of dollars’ worth of American imports have come into effect, escalating a trade fight that has been marked by intensifying tensions between the US president, Donald Trump, and the Canadian prime mini"
+        },
+        {
+          "role": "core",
+          "subject": "The measures target sectors",
+          "predicate": "launched",
+          "object": "sectors including steel, dairy, appliances, agricultural",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "the measures target sectors",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "The measures target sectors",
+            "action": "launched",
+            "patient": "sectors including steel, dairy, appliances, agricultural",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "The measures target sectors including steel, dairy, appliances, agricultural equipment, pulp and paper, and electronics – industries that have been most affected by US tariffs"
+        },
+        {
+          "role": "core",
+          "subject": "Carney",
+          "predicate": "cut",
+          "object": "economic reliance United States",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "carney",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Tuesday",
+            "action": "cut",
+            "patient": "economic reliance United States",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States"
+        },
+        {
+          "role": "core",
+          "subject": "Trump",
+          "predicate": "announced",
+          "object": "50% tariff cars raw materials Canada",
+          "date": null,
+          "location": "Canada",
+          "nums": [
+            "50"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "trump",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Trump",
+            "action": "announced",
+            "patient": "50% tariff cars raw materials Canada",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Last month, Trump announced a new 50% tariff on cars and raw materials from Canada"
+        },
+        {
+          "role": "context",
+          "subject": "He",
+          "predicate": "accused",
+          "object": "the country of · the country of",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "he",
+          "entityAmbiguous": true,
+          "integrity": 5.551115123125783e-17,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "He",
+            "action": "accused",
+            "patient": "the country of",
+            "target": "the country of",
+            "recipient": null,
+            "modality": "accused",
+            "temporal": null,
+            "roleEntailment": "AMBIGUOUS",
+            "argumentDirectionValid": false
+          },
+          "passage": "He accused the country of “ripping off” the US “for years”"
+        },
+        {
+          "role": "core",
+          "subject": "Carney",
+          "predicate": "called_for",
+          "object": "Trump administration “start serious” trade dispute",
+          "date": "last week",
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "carney",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Carney",
+            "action": "called_for",
+            "patient": "Trump administration “start serious” trade dispute",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "last week",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Since then, tensions between Canada and the US have intensified, with Carney last week urging the Trump administration to “start being serious” as the trade dispute has increasingly spilled into broader diplomatic tensions"
+        },
+        {
+          "role": "detail",
+          "subject": "American",
+          "predicate": "said",
+          "object": "supply chain “made up approximately 2,800",
+          "date": null,
+          "location": null,
+          "nums": [
+            "2.5bn",
+            "2,800",
+            "47"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "american",
+          "entityAmbiguous": false,
+          "integrity": 0.7000000000000002,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "American",
+            "action": "said",
+            "patient": "supply chain “made up approximately 2,800",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "The company also noted that it spent more than $2.5bn annually with suppliers, and said its supply chain was “made up of approximately 2,800 American companies across 47 states”"
+        },
+        {
+          "role": "core",
+          "subject": "Negotiations",
+          "predicate": "imposed",
+          "object": "Canadian trade deals countries 11th hour",
+          "date": null,
+          "location": "Washington",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "negotiations",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Negotiations",
+            "action": "imposed",
+            "patient": "Canadian trade deals countries 11th hour",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Negotiations between both sides broke down on 21 August after days of meetings in Washington, with Carney saying at the time that the Trump administration’s terms were ultimately unacceptable and that US negotiators had introduced restricti"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Canadian",
+          "predicate": "retaliated",
+          "object": "tariffs American goods come force",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "retaliated",
+            "patient": "tariffs American goods come force",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Prime Minister Mark Carney has said that Canada's pivot away from the US as its largest trading partner \"will come at a cost\", as a wave of Canadian retaliatory tariffs on American goods come into force"
+        },
+        {
+          "role": "status",
+          "subject": "Canada's",
+          "predicate": "imposed",
+          "object": "apply nearly C$28bn ($20bn; £15bn) American",
+          "date": null,
+          "location": null,
+          "nums": [
+            "$28bn",
+            "20bn",
+            "15bn",
+            "50"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canada s",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canada's",
+            "action": "imposed",
+            "patient": "apply nearly C$28bn ($20bn; £15bn) American",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Canada's levies will apply to nearly C$28bn ($20bn; £15bn) of American products, from steel to furniture to cotton T-shirts, and will be as high as 50%"
+        },
+        {
+          "role": "core",
+          "subject": "Canadian",
+          "predicate": "launched",
+          "object": "deal, talks scheduled since negotiations collapsed",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "canadian",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Canadian",
+            "action": "launched",
+            "patient": "deal, talks scheduled since negotiations collapsed",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Both US and Canadian officials have said they would like to strike a deal, but no new talks have been scheduled since negotiations collapsed in late August"
+        },
+        {
+          "role": "core",
+          "subject": "Carney",
+          "predicate": "said",
+          "object": "country's main focus diversify trade relationships",
+          "date": null,
+          "location": null,
+          "nums": [
+            "15"
+          ],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "carney",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Carney",
+            "action": "said",
+            "patient": "country's main focus diversify trade relationships",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In Tuesday morning's 15-minute video address, Carney said his country's main focus was to diversify its trade relationships and build its economy"
+        },
+        {
+          "role": "core",
+          "subject": "Washington",
+          "predicate": "imposed",
+          "object": "tit-for-tat tariffs Canada early Tuesday",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "washington",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Washington",
+            "action": "imposed",
+            "patient": "tit-for-tat tariffs Canada early Tuesday",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "said that Washington would consider imposing tit-for-tat tariffs on Canada as early as Tuesday"
+        },
+        {
+          "role": "core",
+          "subject": "President Donald Trump",
+          "predicate": "suspended",
+          "object": "US business Canada-based airplane maker Bombardier",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "donald trump",
+          "entityAmbiguous": false,
+          "integrity": 0.99,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "President Donald Trump",
+            "action": "suspended",
+            "patient": "US business Canada-based airplane maker Bombardier",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "President Donald Trump threatened on Monday to halt all US business with Canada-based airplane maker Bombardier unless it moved its manufacturing south"
+        }
+      ]
+    },
+    {
+      "clusterId": "c_e2605fbbd50b9cb3",
+      "title": "South Korea says Hormuz talks with France concern contribution options, not troop deployment",
+      "classification": "PASSAGE_RECALL_FAILURE",
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/09/south-korea-says-hormuz-talks-france-concern-contribution-options-not-troop",
+          "family": "al-monitor.com",
+          "paras": 13
+        },
+        {
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/south-korea-says-hormuz-talks-france-concern-contribution-options-not",
+          "family": "middleeasteye.net",
+          "paras": 2
+        }
+      ],
+      "factCounts": {
+        "a": 7,
+        "b": 1,
+        "aCore": 4,
+        "bCore": 1,
+        "mergedMultiAny": 1,
+        "mergedMultiCore": 0
+      },
+      "nearestStage": "projected",
+      "nearestPair": {
+        "a": "South Korean | said | Iran expressed interest sought explanations through",
+        "b": "Wi Sung-lac | said | review South Korea's potential role linked",
+        "roleA": "detail",
+        "roleB": "core",
+        "entailA": "SUPPORTED",
+        "entailB": "SUPPORTED",
+        "objectJaccard": 0
+      },
+      "stageHistogram": {
+        "subject_entity": 3,
+        "projected": 1,
+        "predicate": 1,
+        "role_direction": 1
+      },
+      "predicatesA": [
+        "said",
+        "rejected",
+        "warned"
+      ],
+      "predicatesB": [
+        "said"
+      ],
+      "unextractedOverlapSentencePair": {
+        "a": "SEOUL, Sept 9 (Reuters) - South Korean President Lee Jae Myung and French President Emmanuel Macron discussed cooperation on security and freedom of navigation in the Strait of Hormuz during a summit in Paris on Tuesday,",
+        "b": "South Korean President Lee Jae Myung discussed the Strait of Hormuz with French President Emmanuel Macron on Tuesday, but the talks concerned possible contributions to international efforts to ensure security and freedom",
+        "jac": 0.6060606060606061
+      },
+      "factsA": [
+        {
+          "role": "core",
+          "subject": "France",
+          "predicate": "said",
+          "object": "joint press conference discussed Strait Hormuz",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "france",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "France",
+            "action": "said",
+            "patient": "joint press conference discussed Strait Hormuz",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Lee, on a state visit to France, said at a joint press conference that he had discussed the Strait of Hormuz with Macron as part of wider talks on international security issues"
+        },
+        {
+          "role": "uncertainty",
+          "subject": "National Security Adviser Wi Sung-lac",
+          "predicate": "said",
+          "object": "discussions focused how South Korea contribute",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "national security adviser wi sung-lac",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "National Security Adviser Wi Sung-lac",
+            "action": "said",
+            "patient": "discussions focused how South Korea contribute",
+            "target": null,
+            "recipient": null,
+            "modality": "possible",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "In a briefing after the summit, South Korean National Security Adviser Wi Sung-lac said discussions focused on how South Korea could contribute to international efforts concerning maritime security in the strait rather than on troop deploym"
+        },
+        {
+          "role": "detail",
+          "subject": "South Korean",
+          "predicate": "said",
+          "object": "Iran expressed interest sought explanations through",
+          "date": null,
+          "location": "Hormuz",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "south korean",
+          "entityAmbiguous": false,
+          "integrity": 0.4000000000000001,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "South Korean",
+            "action": "said",
+            "patient": "Iran expressed interest sought explanations through",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Wi also said Iran had expressed interest and sought explanations through diplomatic channels following media reports about a possible South Korean role in Hormuz security efforts"
+        },
+        {
+          "role": "core",
+          "subject": "Seoul's",
+          "predicate": "rejected",
+          "object": "suggestions two issues linked",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "seoul s",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Seoul's",
+            "action": "rejected",
+            "patient": "suggestions two issues linked",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "He added that Seoul's review of Hormuz contribution options was unrelated to US investment discussions, rejecting suggestions the two issues were linked"
+        },
+        {
+          "role": "core",
+          "subject": "South Korea",
+          "predicate": "said",
+          "object": "earlier Tuesday sent inspection team United",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "south korea",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "South Korea",
+            "action": "said",
+            "patient": "earlier Tuesday sent inspection team United",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "South Korea's defence ministry said earlier on Tuesday it had sent an inspection team to the United Arab Emirates to assess security conditions in the region, but stressed that the mission was intended to gather information and did not pres"
+        },
+        {
+          "role": "core",
+          "subject": "Seoul",
+          "predicate": "said",
+          "object": "week reviewing various options, including military",
+          "date": "last week",
+          "location": "Hormuz",
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "seoul",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Seoul",
+            "action": "said",
+            "patient": "week reviewing various options, including military",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "last week",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "Seoul said last week it was reviewing various options, including military measures, to contribute to freedom of navigation in Hormuz,"
+        },
+        {
+          "role": "detail",
+          "subject": "South Korean",
+          "predicate": "warned",
+          "object": "week South Korean military participation operations",
+          "date": "this week",
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "south korean",
+          "entityAmbiguous": false,
+          "integrity": 0.4000000000000001,
+          "argumentDirectionValid": false,
+          "semanticRoles": {
+            "actor": "South Korean",
+            "action": "warned",
+            "patient": "week South Korean military participation operations",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": "this week",
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": false
+          },
+          "passage": "Iran's foreign ministry spokesperson warned this week that any South Korean military participation in operations in the Gulf or Strait of Hormuz would be regarded as support for US \"aggression\" and would carry serious consequences"
+        }
+      ],
+      "factsB": [
+        {
+          "role": "core",
+          "subject": "Wi Sung-lac",
+          "predicate": "said",
+          "object": "review South Korea's potential role linked",
+          "date": null,
+          "location": null,
+          "nums": [],
+          "entailment": "SUPPORTED",
+          "entityCanonical": "wi sung-lac",
+          "entityAmbiguous": false,
+          "integrity": 0.93,
+          "argumentDirectionValid": true,
+          "semanticRoles": {
+            "actor": "Wi Sung-lac",
+            "action": "said",
+            "patient": "review South Korea's potential role linked",
+            "target": null,
+            "recipient": null,
+            "modality": "factual",
+            "temporal": null,
+            "roleEntailment": "SUPPORTED",
+            "argumentDirectionValid": true
+          },
+          "passage": "National security adviser Wi Sung-lac also said a review of South Korea's potential role was not linked to US investment talks and that Iran had sought explanations over reports on a possible South Korean role"
+        }
+      ]
+    }
+  ]
+}

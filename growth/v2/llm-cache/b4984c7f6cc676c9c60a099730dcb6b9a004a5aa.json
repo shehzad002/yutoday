@@ -1,0 +1,38 @@
+{
+ "text": "Moscow has ordered the closure of the German consulate in St Petersburg.\n\nRussia’s Ministry of Foreign Affairs announced on Monday that the consulate in the second city must cease operations by September 18.\n\nAs it revealed the accusations, Germany ordered the closure of Russia’s consulate general in Bonn.",
+ "facts": [
+  {
+   "subject": "Moscow",
+   "predicate": "has ordered",
+   "object": "the closure of the German consulate in St Petersburg",
+   "evidence": "Moscow has ordered the closure of the German consulate in St Petersburg.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Russia’s Ministry of Foreign Affairs",
+   "predicate": "announced",
+   "object": "that the consulate in the second city must cease operations by September 18",
+   "evidence": "Russia’s Ministry of Foreign Affairs announced on Monday that the consulate in the second city must cease operations by September 18.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Germany",
+   "predicate": "ordered",
+   "object": "the closure of Russia’s consulate general in Bonn",
+   "evidence": "Germany ordered the closure of Russia’s consulate general in Bonn.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

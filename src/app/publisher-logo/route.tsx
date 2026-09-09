@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { OgBrandMark } from "@/lib/logo-og";
 
 export const runtime = "nodejs";
 
@@ -10,46 +11,20 @@ export async function GET() {
         style={{
           width: "100%",
           height: "100%",
-          background: "#111111",
+          background: "#ffffff",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
         }}
       >
-        <div
-          style={{
-            width: 380,
-            height: 380,
-            background: "#c8102e",
-            borderRadius: 999,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
-            color: "white",
-            fontSize: 210,
-            fontWeight: 800,
-            border: "14px solid #ffffff",
-          }}
-        >
-          Y
-          <div
-            style={{
-              width: 160,
-              height: 16,
-              background: "#f4d35e",
-              borderRadius: 8,
-              marginTop: 8,
-            }}
-          />
-        </div>
+        <OgBrandMark size={380} />
       </div>
     ),
     {
       width: 512,
       height: 512,
       headers: {
-        "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800",
       },
     },
   );

@@ -1,0 +1,27 @@
+{
+ "text": "Green Party leadership hopeful Zack Polanski faces a rival from within his own party for Keir Starmer’s former seat.\n\nThe contest comes a week before conference in Brighton.",
+ "facts": [
+  {
+   "subject": "Zack Polanski",
+   "predicate": "faces",
+   "object": "a rival from within his own party for Keir Starmer’s former seat",
+   "evidence": "Green Party leadership hopeful Zack Polanski faces a rival from within his own party for Keir Starmer’s former seat.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The contest",
+   "predicate": "comes",
+   "object": "a week before conference in Brighton",
+   "evidence": "The contest comes a week before conference in Brighton.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

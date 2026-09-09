@@ -1,0 +1,38 @@
+[live] discovering…
+[live] researching 16 events (from 318 clusters)
+OK Harry and Meghan remain ‘private citizens,’ King Charles says National Post+CBS News
+NO Big Time Storage Savings: Labor Day SSD Deals From Samsung, SanDisk, a RESEARCH_MORE:same_event
+OK Kushner attributes the lack of progress on Gaza to upcoming Israeli el CBS News+Al Jazeera
+NO The Guardian view on skin cancer: fear the heat of the sun RESEARCH_MORE:same_event
+NO Witkoff touts 'substantive progress' after peace talks with Ukraine, R RESEARCH_MORE:same_event
+NO Policing minister makes statement on ‘intimidating and thuggish’ anti- RESEARCH_MORE:same_event
+NO Iran threatens retaliation against U.S. tanker strikes HOLD_NEED_MORE_SOURCES:no_publisher_page
+OK Trump: US may strike Pickaxe Mountain; Iran aims to halt all Hormuz sh CBS News+abc.net.au
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Behind Perth"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Behind Perth"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Behind Perth site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+NO Behind the $10m project poised to transform Perth’s forgotten late-nig HOLD_NEED_MORE_SOURCES:off_topic
+OK Joey Barton: Former footballer to stay in custody ahead of assault tri Press Association+uk.news.yahoo.com
+NO The war happening while the world watches Iran HOLD_NEED_MORE_SOURCES:off_topic
+OK Alleged killers of Australian, U.S. surfers go on trial in Mexico - CT Agence France Press in Ensenada+nzherald.co.nz
+OK Hurricane warning issued for western Hawaii as Lowell approaches CBS News+apnews.com
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="ABC News headlines"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="ABC News Headlines"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="ABC News Headlines site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+NO Bond market rout puts global economy on financial crisis 'trajectory' CONFLICTING_FACTS
+OK Man United strike agreement to sign Liverpool youngster as deal 'compl James Benge+Yahoo Sports
+OK ‘Safety, security and service’: behind the scenes with police at Arsen Sam Dalling+Voice of Nigeria
+
+[live] summary {
+  researched: 16,
+  twoSourcePackets: 8,
+  sameEventToTwoSourceRate: 0.5,
+  searchAttempts: 768,
+  eventsWithPublisherRecovery: 8,
+  publisherRecoveries: 14,
+  alternateRecoveries: 0,
+  extractionAtLeastOne: 15,
+  targetRate: 0.5,
+  pass: true
+}
+[live] wrote growth/v2/SOURCE-RETRIEVAL-LIVE.{json,md}

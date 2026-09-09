@@ -3,7 +3,10 @@ import { fetchRssItems, mapLimit } from "./rss";
 import type { DiscoveredNewsItem } from "./types";
 
 function feedsForThisRun() {
-  if (!process.env.VERCEL) return PUBLISHER_FEEDS;
+  // Local / V2 dry-runs need the full publisher set; Vercel cron may shard.
+  if (!process.env.VERCEL || process.env.V2_DRY_RUN === "true" || process.env.V2_FULL_PUBLISHER_FEEDS === "true") {
+    return PUBLISHER_FEEDS;
+  }
   const size = 20;
   const start = (Math.floor(Date.now() / 600_000) % Math.ceil(PUBLISHER_FEEDS.length / size)) * size;
   return PUBLISHER_FEEDS.slice(start, start + size);

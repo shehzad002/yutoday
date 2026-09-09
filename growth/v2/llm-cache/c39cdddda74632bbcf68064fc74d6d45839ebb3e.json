@@ -1,0 +1,105 @@
+{
+ "text": "It was standing room only at Fremantle Cemetery this morning as hundreds of people attended the funeral service of Paul “Rabs” Dougan, the Perth man killed in Bali last month after being set upon by a group of fellow Australians at a bar.\n\nDougan, 55, was attacked on August 5 while at the One Tribe One Life Lounge and Cafe in Kuta after allegedly reprimanding a man for hitting a woman. He was hospitalised three days later and, after undergoing three surgeries, passed away on August 20.\n\nDuring his funeral service, it was mentioned that Dougan had his life cut short in unimaginably tragic circumstances, and that he “loved his time in Bali, loved his family and his mates”.\n\nHis wife described Bali as Dougan’s second home: “He loved the lifestyle and the people.”\n\n“But this time, you aren’t coming home. It wasn’t supposed to be like this”.",
+ "facts": [
+  {
+   "subject": "hundreds of people",
+   "predicate": "attended",
+   "object": "the funeral service of Paul “Rabs” Dougan",
+   "evidence": "It was standing room only at Fremantle Cemetery this morning as hundreds of people attended the funeral service of Paul “Rabs” Dougan, the Perth man killed in Bali last month after being set upon by a group of fellow Australians at a bar.",
+   "date": null,
+   "location": "Fremantle Cemetery",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "a group of fellow Australians",
+   "predicate": "set upon",
+   "family": "injured",
+   "object": "Paul “Rabs” Dougan",
+   "evidence": "It was standing room only at Fremantle Cemetery this morning as hundreds of people attended the funeral service of Paul “Rabs” Dougan, the Perth man killed in Bali last month after being set upon by a group of fellow Australians at a bar.",
+   "date": null,
+   "location": "a bar",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Dougan",
+   "predicate": "was attacked",
+   "family": "injured",
+   "object": "on August 5 while at the One Tribe One Life Lounge and Cafe in Kuta",
+   "evidence": "Dougan, 55, was attacked on August 5 while at the One Tribe One Life Lounge and Cafe in Kuta after allegedly reprimanding a man for hitting a woman.",
+   "date": "August 5",
+   "location": "One Tribe One Life Lounge and Cafe in Kuta",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Dougan",
+   "predicate": "reprimanded",
+   "object": "a man for hitting a woman",
+   "evidence": "Dougan, 55, was attacked on August 5 while at the One Tribe One Life Lounge and Cafe in Kuta after allegedly reprimanding a man for hitting a woman.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Dougan",
+   "predicate": "was hospitalised",
+   "family": "injured",
+   "object": "three days later",
+   "evidence": "He was hospitalised three days later and, after undergoing three surgeries, passed away on August 20.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Dougan",
+   "predicate": "underwent",
+   "object": "three surgeries",
+   "evidence": "He was hospitalised three days later and, after undergoing three surgeries, passed away on August 20.",
+   "date": null,
+   "location": null,
+   "quantity": "three",
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Dougan",
+   "predicate": "passed away",
+   "family": "died_or_killed",
+   "object": "on August 20",
+   "evidence": "He was hospitalised three days later and, after undergoing three surgeries, passed away on August 20.",
+   "date": "August 20",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "His wife",
+   "predicate": "described",
+   "object": "Bali as Dougan’s second home",
+   "evidence": "His wife described Bali as Dougan’s second home: “He loved the lifestyle and the people.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "text": "One of Hawaii’s westernmost main islands was hit with damaging surf of 30 feet and offshore winds of over 100 mph as Category 2 Hurricane Lowell approached Monday, officials said.\n\nThe hurricane, with maximum sustained winds of 110 mph, posed a risk to all the major islands due to the possibility of heavy rains and landslides, forecasters warned.\n\nHawaii Gov. Josh Green said in a 5 p.m. local time update that there have been winds of around 100 mph and greater offshore of Kauai.\n\n“They’re having a huge impact, 20- to 30-foot surf, damaging a lot of the area right around the shoreline,” he said in a video posted to social media.\n\nKauai County, which includes the islands of Kauai, Niʻihau, Lehua, and Kaʻula, was under a hurricane warning, the National Hurricane Center said.\n\nLowell is expected to pass to the west of Kauai and Niʻihau late Monday and early Tuesday morning, the agency said. Oahu was under a tropical storm warning.\n\nKauai County Mayor Derek Kawakami urged residents to be off the roads by midday on Monday. He credited the Kauai emergency management team whose preparations put the county “in a good position to be able to weather this storm as one community.”\n\n“Hurricane Lowell is going to come a little closer than anticipated, and what that really means to everybody is that we are asking everyone to start sheltering in place,” Kawakami said.\n\nResidents who live in flood zones were advised to call friends and family members in safer areas to see if they would be able to house them. Officials referred people to refuge centers as a last resort.\n\n“I have to say, what I’ve observed over the last few days is nothing less than phenomenal,” Kawakami said. “I’ve seen people getting out there, getting prepared.”\n\nThe island of Niʻihau, located less than 20 miles southwest of Kauai, does not have a mayor and is technically part of Kauai County.\n\nThe worst of the storm is expected to occur overnight, but that could change, according to Kauai Emergency Management Admin",
+ "facts": [
+  {
+   "subject": "Hawaii",
+   "predicate": "was hit with",
+   "object": "damaging surf of 30 feet and offshore winds of over 100 mph",
+   "evidence": "One of Hawaii’s westernmost main islands was hit with damaging surf of 30 feet and offshore winds of over 100 mph as Category 2 Hurricane Lowell approached Monday, officials said.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "officials"
+  },
+  {
+   "subject": "Category 2 Hurricane Lowell",
+   "predicate": "approached",
+   "object": "Monday",
+   "evidence": "One of Hawaii’s westernmost main islands was hit with damaging surf of 30 feet and offshore winds of over 100 mph as Category 2 Hurricane Lowell approached Monday, officials said.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "officials"
+  },
+  {
+   "subject": "the hurricane",
+   "predicate": "posed",
+   "object": "a risk to all the major islands due to the possibility of heavy rains and landslides",
+   "evidence": "The hurricane, with maximum sustained winds of 110 mph, posed a risk to all the major islands due to the possibility of heavy rains and landslides, forecasters warned.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "forecasters"
+  },
+  {
+   "subject": "Hawaii Gov. Josh Green",
+   "predicate": "said",
+   "object": "there have been winds of around 100 mph and greater offshore of Kauai",
+   "evidence": "Hawaii Gov. Josh Green said in a 5 p.m. local time update that there have been winds of around 100 mph and greater offshore of Kauai.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Hawaii Gov. Josh Green"
+  },
+  {
+   "subject": "Kauai County",
+   "predicate": "was under",
+   "object": "a hurricane warning",
+   "evidence": "Kauai County, which includes the islands of Kauai, Niʻihau, Lehua, and Kaʻula, was under a hurricane warning, the National Hurricane Center said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the National Hurricane Center"
+  },
+  {
+   "subject": "Lowell",
+   "predicate": "is expected to pass",
+   "object": "to the west of Kauai and Niʻihau late Monday and early Tuesday morning",
+   "evidence": "Lowell is expected to pass to the west of Kauai and Niʻihau late Monday and early Tuesday morning, the agency said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": "the agency"
+  },
+  {
+   "subject": "Oahu",
+   "predicate": "was under",
+   "object": "a tropical storm warning",
+   "evidence": "Oahu was under a tropical storm warning.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kauai County Mayor Derek Kawakami",
+   "predicate": "urged",
+   "object": "residents to be off the roads by midday on Monday",
+   "evidence": "Kauai County Mayor Derek Kawakami urged residents to be off the roads by midday on Monday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai County Mayor Derek Kawakami"
+  },
+  {
+   "subject": "Kauai County Mayor Derek Kawakami",
+   "predicate": "credited",
+   "object": "the Kauai emergency management team",
+   "evidence": "He credited the Kauai emergency management team whose preparations put the county “in a good position to be able to weather this storm as one community.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Kauai County Mayor Derek Kawakami"
+  },
+  {
+   "subject": "Kauai County Mayor Derek Kawakami",
+   "predicate": "said",
+   "object": "Hurricane Lowell is going to come a little closer than anticipated, and what that really means to everybody is that we are asking everyone to start sheltering in place",
+   "evidence": "“Hurricane Lowell is going to come a little closer than anticipated, and what that really means to everybody is that we are asking everyone to start sheltering in place,” Kawakami said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai County Mayor Derek Kawakami"
+  },
+  {
+   "subject": "Residents",
+   "predicate": "were advised",
+   "object": "to call friends and family members in safer areas to see if they would be able to house them",
+   "evidence": "Residents who live in flood zones were advised to call friends and family members in safer areas to see if they would be able to house them.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Officials"
+  },
+  {
+   "subject": "Officials",
+   "predicate": "referred",
+   "object": "people to refuge centers as a last resort",
+   "evidence": "Officials referred people to refuge centers as a last resort.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Officials"
+  },
+  {
+   "subject": "Kauai County Mayor Derek Kawakami",
+   "predicate": "said",
+   "object": "what I’ve observed over the last few days is nothing less than phenomenal",
+   "evidence": "“I have to say, what I’ve observed over the last few days is nothing less than phenomenal,” Kawakami said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai County Mayor Derek Kawakami"
+  },
+  {
+   "subject": "Kauai County Mayor Derek Kawakami",
+   "predicate": "said",
+   "object": "I’ve seen people getting out there, getting prepared",
+   "evidence": "“I’ve seen people getting out there, getting prepared.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai County Mayor Derek Kawakami"
+  },
+  {
+   "subject": "Kauai Emergency Management Administrator Elton Ushio",
+   "predicate": "warned",
+   "object": "of a threat of wind, water, flooding and storm surge",
+   "evidence": "He warned of a threat of wind, water, flooding and storm surge.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai Emergency Management Administrator Elton Ushio"
+  },
+  {
+   "subject": "Kauai Emergency Management Administrator Elton Ushio",
+   "predicate": "said",
+   "object": "Conditions are rapidly deteriorating",
+   "evidence": "“Conditions are rapidly deteriorating,” Ushio said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai Emergency Management Administrator Elton Ushio"
+  },
+  {
+   "subject": "Kauai Emergency Management Administrator Elton Ushio",
+   "predicate": "said",
+   "object": "You know we’re having multiple rivers reaching flood stage",
+   "evidence": "“You know we’re having multiple rivers reaching flood stage....",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kauai Emergency Management Administrator Elton Ushio"
+  },
+  {
+   "subject": "Kauai Emergency Management Administrator Elton Ushio",
+   "predicate": "said",
+   "object": "We could have a prolonged closure out there of the Kuhio Highway, but other areas island-wide could be affected",
+   "evidence": "We could have a prolonged closure out there of the Kuhio Highway, but other areas island-wide could be affected.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": "Kauai Emergency Management Administrator Elton Ushio"
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "had",
+   "object": "maximum sustained winds of 110 mph at around 5 p.m. local time Monday",
+   "evidence": "Hurricane Lowell’s maximum sustained winds were 110 mph at around 5 p.m. local time Monday (10 p.m. ET), the National Hurricane Center said.",
+   "date": "Monday",
+   "location": null,
+   "quantity": "110 mph",
+   "modality": "completed",
+   "attributedTo": "the National Hurricane Center"
+  }
+ ]
+}

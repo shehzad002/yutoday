@@ -1,0 +1,33 @@
+{
+  "clusterId": "c_6225a89410957630",
+  "title": "Ellen Burstyn Talks Future Direction Of U.S. As She Receives Venice Career Award: “I Pray My Country Finds Its White Line”",
+  "humanGold": true,
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCoreCount": 1,
+  "multiCore": [
+    {
+      "claim": "Ellen Burstyn | awarded | Oscar-winning actress Golden Lion Lifetime Achievement | dateType:eventDate",
+      "subject": "Ellen Burstyn",
+      "predicate": "awarded",
+      "object": "Oscar-winning actress Golden Lion Lifetime Achievement",
+      "evidence": [
+        {
+          "url": "https://deadline.com/2026/09/ellen-burstyn-venice-lifetime-award-future-us-1237070152/",
+          "text": "Jury President Maggie Gyllenhaal paid tribute to the “brilliant and brave” Ellen Burstyn as she presented the Oscar-winning actress with a Golden Lion for Lifetime Achievement at the Venice Film Festival on Monday"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/ellen-burstyn-talks-future-direction-194518473.html",
+          "text": "Jury President Maggie Gyllenhaal paid tribute to the \"brilliant and brave\" Ellen Burstyn as she presented the Oscar-winning actress with a Golden Lion for Lifetime Achievement at the Venice Film Festival on Monday"
+        }
+      ]
+    }
+  ],
+  "allCore": [
+    {
+      "claim": "Ellen Burstyn | awarded | Oscar-winning actress Golden Lion Lifetime Achievement | dateType:eventDate",
+      "sources": 2
+    }
+  ],
+  "recovered": true
+}

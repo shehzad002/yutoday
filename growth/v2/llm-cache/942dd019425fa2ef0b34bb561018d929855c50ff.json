@@ -1,0 +1,16 @@
+{
+ "text": "Canada introduced counter-tariffs on American goods on Tuesday in response to the US measures.",
+ "facts": [
+  {
+   "subject": "Canada",
+   "predicate": "introduced",
+   "object": "counter-tariffs on American goods",
+   "evidence": "Canada introduced counter-tariffs on American goods on Tuesday in response to the US measures.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

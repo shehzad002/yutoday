@@ -1,0 +1,16 @@
+{
+ "text": "Ed Miliband announced sweeping sanctions on trade with illegal Israeli settlements in the West Bank.",
+ "facts": [
+  {
+   "subject": "Ed Miliband",
+   "predicate": "announced",
+   "object": "sweeping sanctions on trade with illegal Israeli settlements in the West Bank",
+   "evidence": "Ed Miliband announced sweeping sanctions on trade with illegal Israeli settlements in the West Bank.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

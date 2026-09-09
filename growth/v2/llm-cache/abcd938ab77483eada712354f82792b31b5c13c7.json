@@ -1,0 +1,291 @@
+{
+ "text": "SEOUL, Sept 9 (Reuters) - South Korean President Lee Jae Myung and French President Emmanuel Macron discussed cooperation on security and freedom of navigation in the Strait of Hormuz during a summit in Paris on Tuesday, but the talks did not concern troop deployment, Seoul's presidential office said.\n\nLee, who is on a state visit to France, said at a joint press conference that he had discussed the Strait of Hormuz with Macron as part of wider talks on international security issues.\n\n\"South Korea and France agreed to continue close coordination so that freedom of navigation in the Strait of Hormuz and the stability of global supply chains can be restored swiftly,\" Lee said.\n\nThe Strait of Hormuz is a critical energy transit route for South Korea, which relied on the waterway for 61% of its crude oil imports and 54% of its naphtha imports last year.\n\nIn a briefing after the summit, South Korean National Security Adviser Wi Sung-lac said discussions focused on how South Korea could contribute to international maritime security efforts in the strait rather than on troop deployment.\n\n\"We are still in the review stage,\" Wi said, regarding Seoul's contribution options. \"No decision has been made.\"\n\nWi said Iran had sought explanations through diplomatic channels following media reports about a possible South Korean role in Hormuz security efforts.\n\nHe dismissed suggestions that Seoul's review of Hormuz contribution options was linked to U.S. investment discussions.\n\nSouth Korea's Defence Ministry said on Tuesday it had sent an inspection team to the United Arab Emirates to assess security conditions in the region, stressing that the mission was intended to gather information and did not presuppose a troop deployment.\n\nYonhap News Agency reported on Tuesday that the team was examining conditions for potential P-8 maritime patrol aircraft operations at Al Dhafra Air Base in the UAE, although the defence ministry said it could not confirm matters related to force deployment",
+ "facts": [
+  {
+   "subject": "South Korean President Lee Jae Myung",
+   "predicate": "discussed",
+   "object": "cooperation on security and freedom of navigation in the Strait of Hormuz",
+   "evidence": "South Korean President Lee Jae Myung and French President Emmanuel Macron discussed cooperation on security and freedom of navigation in the Strait of Hormuz during a summit in Paris on Tuesday, but the talks did not concern troop deployment, Seoul's presidential office said.",
+   "date": "2019-09-09",
+   "location": "Paris",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "French President Emmanuel Macron",
+   "predicate": "discussed",
+   "object": "cooperation on security and freedom of navigation in the Strait of Hormuz",
+   "evidence": "South Korean President Lee Jae Myung and French President Emmanuel Macron discussed cooperation on security and freedom of navigation in the Strait of Hormuz during a summit in Paris on Tuesday, but the talks did not concern troop deployment, Seoul's presidential office said.",
+   "date": "2019-09-09",
+   "location": "Paris",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Seoul's presidential office",
+   "predicate": "said",
+   "object": "the talks did not concern troop deployment",
+   "evidence": "South Korean President Lee Jae Myung and French President Emmanuel Macron discussed cooperation on security and freedom of navigation in the Strait of Hormuz during a summit in Paris on Tuesday, but the talks did not concern troop deployment, Seoul's presidential office said.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lee",
+   "predicate": "said",
+   "object": "he had discussed the Strait of Hormuz with Macron as part of wider talks on international security issues",
+   "evidence": "Lee, who is on a state visit to France, said at a joint press conference that he had discussed the Strait of Hormuz with Macron as part of wider talks on international security issues.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Lee"
+  },
+  {
+   "subject": "South Korea",
+   "predicate": "agreed",
+   "object": "to continue close coordination so that freedom of navigation in the Strait of Hormuz and the stability of global supply chains can be restored swiftly",
+   "evidence": "\"South Korea and France agreed to continue close coordination so that freedom of navigation in the Strait of Hormuz and the stability of global supply chains can be restored swiftly,\" Lee said.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Lee"
+  },
+  {
+   "subject": "France",
+   "predicate": "agreed",
+   "object": "to continue close coordination so that freedom of navigation in the Strait of Hormuz and the stability of global supply chains can be restored swiftly",
+   "evidence": "\"South Korea and France agreed to continue close coordination so that freedom of navigation in the Strait of Hormuz and the stability of global supply chains can be restored swiftly,\" Lee said.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Lee"
+  },
+  {
+   "subject": "South Korea",
+   "predicate": "relied",
+   "object": "on the waterway for 61% of its crude oil imports and 54% of its naphtha imports last year",
+   "evidence": "The Strait of Hormuz is a critical energy transit route for South Korea, which relied on the waterway for 61% of its crude oil imports and 54% of its naphtha imports last year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korean National Security Adviser Wi Sung-lac",
+   "predicate": "said",
+   "object": "discussions focused on how South Korea could contribute to international maritime security efforts in the strait rather than on troop deployment",
+   "evidence": "In a briefing after the summit, South Korean National Security Adviser Wi Sung-lac said discussions focused on how South Korea could contribute to international maritime security efforts in the strait rather than on troop deployment.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi Sung-lac"
+  },
+  {
+   "subject": "Wi",
+   "predicate": "said",
+   "object": "\"We are still in the review stage\"",
+   "evidence": "\"We are still in the review stage,\" Wi said, regarding Seoul's contribution options.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "Wi",
+   "predicate": "said",
+   "object": "\"No decision has been made\"",
+   "evidence": "\"No decision has been made.\"",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "Wi",
+   "predicate": "said",
+   "object": "Iran had sought explanations through diplomatic channels following media reports about a possible South Korean role in Hormuz security efforts",
+   "evidence": "Wi said Iran had sought explanations through diplomatic channels following media reports about a possible South Korean role in Hormuz security efforts.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "Iran",
+   "predicate": "sought",
+   "object": "explanations through diplomatic channels",
+   "evidence": "Wi said Iran had sought explanations through diplomatic channels following media reports about a possible South Korean role in Hormuz security efforts.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "Wi",
+   "predicate": "dismissed",
+   "object": "suggestions that Seoul's review of Hormuz contribution options was linked to U.S. investment discussions",
+   "evidence": "He dismissed suggestions that Seoul's review of Hormuz contribution options was linked to U.S. investment discussions.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "South Korea's Defence Ministry",
+   "predicate": "said",
+   "object": "it had sent an inspection team to the United Arab Emirates to assess security conditions in the region",
+   "evidence": "South Korea's Defence Ministry said on Tuesday it had sent an inspection team to the United Arab Emirates to assess security conditions in the region, stressing that the mission was intended to gather information and did not presuppose a troop deployment.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "South Korea's Defence Ministry"
+  },
+  {
+   "subject": "South Korea's Defence Ministry",
+   "predicate": "sent",
+   "object": "an inspection team to the United Arab Emirates to assess security conditions in the region",
+   "evidence": "South Korea's Defence Ministry said on Tuesday it had sent an inspection team to the United Arab Emirates to assess security conditions in the region, stressing that the mission was intended to gather information and did not presuppose a troop deployment.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korea's Defence Ministry",
+   "predicate": "stressed",
+   "object": "the mission was intended to gather information and did not presuppose a troop deployment",
+   "evidence": "South Korea's Defence Ministry said on Tuesday it had sent an inspection team to the United Arab Emirates to assess security conditions in the region, stressing that the mission was intended to gather information and did not presuppose a troop deployment.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "South Korea's Defence Ministry"
+  },
+  {
+   "subject": "Yonhap News Agency",
+   "predicate": "reported",
+   "object": "the team was examining conditions for potential P-8 maritime patrol aircraft operations at Al Dhafra Air Base in the UAE",
+   "evidence": "Yonhap News Agency reported on Tuesday that the team was examining conditions for potential P-8 maritime patrol aircraft operations at Al Dhafra Air Base in the UAE, although the defence ministry said it could not confirm matters related to force deployment and operations.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Yonhap News Agency"
+  },
+  {
+   "subject": "the defence ministry",
+   "predicate": "said",
+   "object": "it could not confirm matters related to force deployment and operations",
+   "evidence": "Yonhap News Agency reported on Tuesday that the team was examining conditions for potential P-8 maritime patrol aircraft operations at Al Dhafra Air Base in the UAE, although the defence ministry said it could not confirm matters related to force deployment and operations.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the defence ministry"
+  },
+  {
+   "subject": "South Korea's parliament",
+   "predicate": "would require",
+   "object": "approval for any military deployment",
+   "evidence": "Any military deployment would require approval by South Korea's parliament.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korean media",
+   "predicate": "have reported",
+   "object": "the issue could be discussed at a National Security Council meeting on September 17",
+   "evidence": "South Korean media have reported that the issue could be discussed at a National Security Council meeting on September 17, although Wi said no specific course of action had been decided.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "South Korean media"
+  },
+  {
+   "subject": "Wi",
+   "predicate": "said",
+   "object": "no specific course of action had been decided",
+   "evidence": "South Korean media have reported that the issue could be discussed at a National Security Council meeting on September 17, although Wi said no specific course of action had been decided.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wi"
+  },
+  {
+   "subject": "the presidential office",
+   "predicate": "denied",
+   "object": "reports that the U.S. had set a deadline for Seoul to dispatch assets to Hormuz",
+   "evidence": "The presidential office separately denied reports that the U.S. had set a deadline for Seoul to dispatch assets to Hormuz.",
+   "date": "2019-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Seoul",
+   "predicate": "said",
+   "object": "it was reviewing various options, including military measures, to contribute to freedom of navigation in Hormuz",
+   "evidence": "Seoul said last week it was reviewing various options, including military measures, to contribute to freedom of navigation in Hormuz, while denying reports a deployment decision had already been made.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Seoul"
+  },
+  {
+   "subject": "Seoul",
+   "predicate": "denied",
+   "object": "reports a deployment decision had already been made",
+   "evidence": "Seoul said last week it was reviewing various options, including military measures, to contribute to freedom of navigation in Hormuz, while denying reports a deployment decision had already been made.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Seoul"
+  },
+  {
+   "subject": "U.S. President Donald Trump",
+   "predicate": "decided",
+   "object": "to scale back U.S.-South Korea joint military exercises",
+   "evidence": "The announcement followed U.S. President Donald Trump's decision in August to scale back U.S.-South Korea joint military exercises, which he said was partly because South Korea had declined to assist Washington in the U.S.-Iran conflict.",
+   "date": "2019-08",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. President Donald Trump",
+   "predicate": "said",
+   "object": "it was partly because South Korea had declined to assist Washington in the U.S.-Iran conflict",
+   "evidence": "The announcement followed U.S. President Donald Trump's decision in August to scale back U.S.-South Korea joint military exercises, which he said was partly because South Korea had declined to assist Washington in the U.S.-Iran conflict.",
+   "date": "2019-08",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "U.S. President Donald Trump"
+  }
+ ]
+}

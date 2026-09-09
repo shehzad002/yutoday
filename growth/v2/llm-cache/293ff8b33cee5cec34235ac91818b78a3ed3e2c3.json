@@ -1,0 +1,17 @@
+{
+ "text": "Israel announced a joint ban on British officials after the import row over Israeli settlements.",
+ "facts": [
+  {
+   "subject": "Israel",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "a joint ban on British officials",
+   "evidence": "Israel announced a joint ban on British officials after the import row over Israeli settlements.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

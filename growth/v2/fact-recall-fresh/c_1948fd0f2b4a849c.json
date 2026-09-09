@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_1948fd0f2b4a849c",
+  "title": "Trump’s “economic D-Day” against Iran: Can Washington force China to choose?",
+  "sources": [
+    "https://dailytimes.com.pk/1549128/trumps-economic-blitz-on-iran/",
+    "https://www.bostonherald.com/2026/08/24/ontario-premier-canada-tariffs-electricity-critical-minerals/"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://dailytimes.com.pk/1549128/trumps-economic-blitz-on-iran/",
+      "sample": [
+        "President Donald Trump’s administration unleashes a sweeping sanctions campaign against Iran that is termed an “economic D-Day.” This marks an ambitious attempt to isolate Tehran economically after months of military confrontation. Following the US military campaign against Iran ",
+        "Despite overwhelming military superiority, US military actions against Iran have not achieved decisive strategic success because military force alone cannot overcome political, geographical, and asymmetrical realities. Iran has adopted an asymmetric strategy, relying on low-cost ",
+        "Its decentralised and underground military infrastructure enables it to survive airstrikes and quickly rebuild damaged capabilities. Moreover, US bases and naval assets in the region remain vulnerable to retaliatory attacks, making prolonged military operations costly and risky. "
+      ]
+    },
+    {
+      "url": "https://www.bostonherald.com/2026/08/24/ontario-premier-canada-tariffs-electricity-critical-minerals/",
+      "sample": [
+        "The fiery words from both sides show how U.S.-Canada relations have deteriorated since Carney walked away from trade negotiations with the Trump administration late Friday.",
+        "TORONTO (AP) — Canada will announce retaliatory tariffs against the United States on Tuesday after relations deteriorated sharply Monday, with President Donald Trump telling Canadian leaders to “fall in line” or face consequences “far WORSE” than existing tariffs and Prime Minist",
+        "Trump also threatened new 50% tariffs on Canadian vehicles, auto parts and steel, while Carney said U.S. trade demands showed Washington wanted to “destroy our major industries,” including autos, steel and aluminum."
+      ]
+    }
+  ]
+}

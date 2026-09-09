@@ -1,0 +1,17 @@
+{
+ "text": "LIV Golf filed a Chapter 11 petition in the United States, court documents showed.",
+ "facts": [
+  {
+   "subject": "LIV Golf",
+   "predicate": "filed",
+   "object": "a Chapter 11 petition in the United States",
+   "evidence": "LIV Golf filed a Chapter 11 petition in the United States, court documents showed.",
+   "date": null,
+   "location": "United States",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

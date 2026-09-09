@@ -1,0 +1,29 @@
+{
+ "text": "LIV Golf has filed for bankruptcy protection in the United States with at least $45m owed to players.",
+ "facts": [
+  {
+   "subject": "LIV Golf",
+   "predicate": "filed for",
+   "object": "bankruptcy protection in the United States",
+   "evidence": "LIV Golf has filed for bankruptcy protection in the United States with at least $45m owed to players.",
+   "date": null,
+   "location": "United States",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "$45m",
+   "predicate": "owed to",
+   "object": "players",
+   "evidence": "LIV Golf has filed for bankruptcy protection in the United States with at least $45m owed to players.",
+   "date": null,
+   "location": null,
+   "quantity": "at least $45m",
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

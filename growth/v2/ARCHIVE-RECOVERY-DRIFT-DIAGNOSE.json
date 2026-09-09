@@ -1,0 +1,377 @@
+[
+  {
+    "id": "settlement",
+    "title": "Canada, France, UK to ban imports from Israeli settlements",
+    "frozenOnPriorLedes": {
+      "sourcesUsed": 2,
+      "verifiedMulti": 1,
+      "dominantSourceRatio": 0,
+      "multiCore": [
+        {
+          "spo": "UK France Canada | announced | settlement import ban",
+          "entailment": "SUPPORTED",
+          "sources": 2,
+          "span": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the e"
+        }
+      ],
+      "allCore": [
+        {
+          "spo": "UK France Canada | announced | settlement import ban",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ]
+    },
+    "live": {
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/international/6077070-canada-france-uk-to-ban-imports-from-israeli-settlements/",
+          "priorHtml": 400420,
+          "priorClean": 14,
+          "htmlLen": 400762,
+          "htmlOk": true,
+          "allowed": 14,
+          "clean": 14,
+          "zones": {
+            "ARTICLE_BODY": 14
+          },
+          "sample": [
+            "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+            "“One year ago, we recognized the State of Palestine,” the nations wrote in a statement. “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up ",
+            "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controver",
+            "The E1 section is a 4.5-square-mile area that lies to the east of Jerusalem. The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe."
+          ],
+          "priorLedeStillInClean": true
+        },
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/09/uk-france-canada-ban-imports-israeli-settlements",
+          "priorHtml": 82785,
+          "priorClean": 14,
+          "htmlLen": 82785,
+          "htmlOk": true,
+          "allowed": 14,
+          "clean": 14,
+          "zones": {
+            "ARTICLE_BODY": 14
+          },
+          "sample": [
+            "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+            "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+            "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+            "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament."
+          ],
+          "priorLedeStillInClean": true
+        }
+      ],
+      "extract": {
+        "sourcesUsed": 2,
+        "verifiedMulti": 1,
+        "dominantSourceRatio": 1,
+        "multiCore": [
+          {
+            "spo": "UK France Canada | announced | settlement import ban",
+            "entailment": "SUPPORTED",
+            "sources": 2,
+            "span": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the e"
+          }
+        ],
+        "allCore": [
+          {
+            "spo": "UK France Canada | announced | settlement import ban",
+            "sources": 2,
+            "entailment": "SUPPORTED"
+          },
+          {
+            "spo": "Britain's | announced | angry response, ordering closure Britain's consulate",
+            "sources": 1,
+            "entailment": "SUPPORTED"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "carney",
+    "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+    "frozenOnPriorLedes": {
+      "sourcesUsed": 2,
+      "verifiedMulti": 1,
+      "dominantSourceRatio": 0,
+      "multiCore": [
+        {
+          "spo": "Mark Carney | said | economic ties",
+          "entailment": "SUPPORTED",
+          "sources": 2,
+          "span": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the US, a take he shared as his retaliatory tariffs on Am"
+        }
+      ],
+      "allCore": [
+        {
+          "spo": "Mark Carney | said | economic ties",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ]
+    },
+    "live": {
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6077085-mark-carney-canada-u-s-easy-ties/",
+          "priorHtml": 386742,
+          "priorClean": 9,
+          "htmlLen": 387778,
+          "htmlOk": true,
+          "allowed": 10,
+          "clean": 9,
+          "zones": {
+            "ARTICLE_BODY": 10
+          },
+          "sample": [
+            "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+            "“The past 40 years has been a period of deeper economic integration with the United States. Truth is, it was easy business, but it meant we relied too much on one economic partner. It’s clear that time is over,” Carney s",
+            "The prime minister continued, “This is why our plan, since I came into office, has been development and diversification, not denial, waiting to go back to some good old days, and not continued dependence.”",
+            "Trade tensions between the U.S. and Canada have flared over the past few weeks after negotiations between the two countries broke down. A trade war ensued, with Washington and Ottawa slapping tariffs on each other’s good"
+          ],
+          "priorLedeStillInClean": true
+        },
+        {
+          "name": "News.com.au",
+          "url": "https://www.news.com.au/breaking-news/canadas-countertariffs-take-effect-on-various-us-goods/news-story/dcc612dd87812d8561dfd133208a112b",
+          "priorHtml": 210886,
+          "priorClean": 6,
+          "htmlLen": 210886,
+          "htmlOk": true,
+          "allowed": 6,
+          "clean": 6,
+          "zones": {
+            "ARTICLE_BODY": 6
+          },
+          "sample": [
+            "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+            "With the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.",
+            "\"We have everything we need to pivot and prosper,\" Carney said. \"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+            "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries."
+          ],
+          "priorLedeStillInClean": true
+        }
+      ],
+      "extract": {
+        "sourcesUsed": 2,
+        "verifiedMulti": 1,
+        "dominantSourceRatio": 1,
+        "multiCore": [
+          {
+            "spo": "Mark Carney | said | economic ties",
+            "entailment": "SUPPORTED",
+            "sources": 2,
+            "span": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the US, a take he shared as his retaliatory tariffs on Am"
+          }
+        ],
+        "allCore": [
+          {
+            "spo": "Mark Carney | said | economic ties",
+            "sources": 2,
+            "entailment": "SUPPORTED"
+          },
+          {
+            "spo": "President Trump | signed | executive order renaming Lake Ontario —",
+            "sources": 1,
+            "entailment": "SUPPORTED"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "southpark",
+    "title": "South Park changing name to South America",
+    "frozenOnPriorLedes": {
+      "sourcesUsed": 2,
+      "verifiedMulti": 1,
+      "dominantSourceRatio": 0,
+      "multiCore": [
+        {
+          "spo": "South Park | announced | name change",
+          "entailment": "SUPPORTED",
+          "sources": 2,
+          "span": "South Park says its “changing its name” ahead of the show’s 29th season"
+        }
+      ],
+      "allCore": [
+        {
+          "spo": "South Park | announced | name change",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ]
+    },
+    "live": {
+      "sources": [
+        {
+          "name": "Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-changing-name-season-29-premiere-1236694350/",
+          "priorHtml": 624047,
+          "priorClean": 8,
+          "htmlLen": 624043,
+          "htmlOk": true,
+          "allowed": 8,
+          "clean": 8,
+          "zones": {
+            "ARTICLE_BODY": 8
+          },
+          "sample": [
+            "South Park says its “changing its name” ahead of the show’s 29th season.",
+            "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+            "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of South Park to SOUTH AMERICA,” the duo wrote in a press release. “We especially want to thank our parent company Paramount — a Skyda",
+            "South Park released some season 29 art showing the change (below). It wasn’t immediately clear if the change was just a one-day gag or if the production plans to continue the joke into the new season. One thing seems cer"
+          ],
+          "priorLedeStillInClean": true
+        },
+        {
+          "name": "variety.com",
+          "url": "https://variety.com/2026/tv/news/south-park-south-america-trump-lake-america-1236854908/",
+          "priorHtml": 0,
+          "priorClean": 0,
+          "htmlLen": 578374,
+          "htmlOk": true,
+          "allowed": 2,
+          "clean": 2,
+          "zones": {
+            "ARTICLE_BODY": 2
+          },
+          "sample": [
+            "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+            "“South Park” is no more. Long live “South America.” Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series. “Inspired by the bravery a"
+          ],
+          "priorLedeStillInClean": true
+        }
+      ],
+      "extract": {
+        "sourcesUsed": 2,
+        "verifiedMulti": 1,
+        "dominantSourceRatio": 0,
+        "multiCore": [
+          {
+            "spo": "South Park | announced | name change",
+            "entailment": "SUPPORTED",
+            "sources": 2,
+            "span": "South Park says its “changing its name” ahead of the show’s 29th season"
+          }
+        ],
+        "allCore": [
+          {
+            "spo": "South Park | announced | name change",
+            "sources": 2,
+            "entailment": "SUPPORTED"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "canada_tariffs",
+    "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+    "frozenOnPriorLedes": {
+      "sourcesUsed": 2,
+      "verifiedMulti": 1,
+      "dominantSourceRatio": 0,
+      "multiCore": [
+        {
+          "spo": "Canada | imposed | counter tariffs",
+          "entailment": "SUPPORTED",
+          "sources": 2,
+          "span": "Canadian consumers are likely to face higher prices as a result of new counter-tariffs of up to 50 per cent on hundreds of US goods worth about $28 billion"
+        }
+      ],
+      "allCore": [
+        {
+          "spo": "Canada | imposed | counter tariffs",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ]
+    },
+    "live": {
+      "sources": [
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12050985/donald-trump-tariffs-retaliation-consumer-impact/",
+          "priorHtml": 0,
+          "priorClean": 0,
+          "htmlLen": 368513,
+          "htmlOk": true,
+          "allowed": 13,
+          "clean": 13,
+          "zones": {
+            "ARTICLE_BODY": 13
+          },
+          "sample": [
+            "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.",
+            "Tariffs are taxes or duties applied for importing certain goods, and as businesses generally face heightened costs, including from these new counter-tariff measures, experts say they may choose to pass them along to cons",
+            "These latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive s",
+            "Although the U.S. tariffs are mainly felt by American businesses and consumers, at least in the near term, some experts say Canada’s counter-tariff measures in response could soon lead to higher prices for Canadian consu"
+          ],
+          "priorLedeStillInClean": true
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/sep/07/canada-tariffs-us-trump",
+          "priorHtml": 0,
+          "priorClean": 0,
+          "htmlLen": 313545,
+          "htmlOk": true,
+          "allowed": 14,
+          "clean": 14,
+          "zones": {
+            "ARTICLE_BODY": 14
+          },
+          "sample": [
+            "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+            "Canada’s retaliatory tariffs on billions of dollars’ worth of American imports have come into effect, escalating a trade fight that has been marked by intensifying tensions between the US president, Donald Trump, and the",
+            "The tariffs took effect at 12.01am on Tuesday, and range from 15% to 50% and apply to products covering $20bn in imports from the US. The measures target sectors including steel, dairy, appliances, agricultural equipment",
+            "The retaliatory tariffs come “as a result of the United States’ decision to impose a 50% tariff on $20bn of Canadian goods effective August 22”, the Canadian government said."
+          ],
+          "priorLedeStillInClean": true
+        }
+      ],
+      "extract": {
+        "sourcesUsed": 2,
+        "verifiedMulti": 1,
+        "dominantSourceRatio": 0.667,
+        "multiCore": [
+          {
+            "spo": "Canada | imposed | counter tariffs",
+            "entailment": "SUPPORTED",
+            "sources": 2,
+            "span": "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of US "
+          }
+        ],
+        "allCore": [
+          {
+            "spo": "Canada | imposed | counter tariffs",
+            "sources": 2,
+            "entailment": "SUPPORTED"
+          },
+          {
+            "spo": "Canada | launched | trade war world year, especially Trump’s",
+            "sources": 1,
+            "entailment": "SUPPORTED"
+          },
+          {
+            "spo": "Canadian | announced | 50% tariffs Canadian goods",
+            "sources": 1,
+            "entailment": "SUPPORTED"
+          },
+          {
+            "spo": "Canadian | rejected | s taken series symbolic digs Canada",
+            "sources": 1,
+            "entailment": "SUPPORTED"
+          }
+        ]
+      }
+    }
+  }
+]

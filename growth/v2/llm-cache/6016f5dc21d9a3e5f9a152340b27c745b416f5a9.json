@@ -1,0 +1,60 @@
+{
+ "text": "British TV sector revenues hit £3.81 billion ($5.1 billion) last year, largely driven by U.S. streamers.\n\nThe results were published by Pact, the U.K. producers trade group, who noted the figure represented a £149 million (4.1%) increase on 2024 revenues. They say it is driven primarily by streaming investment into the U.K.",
+ "facts": [
+  {
+   "subject": "British TV sector revenues",
+   "predicate": "hit",
+   "object": "£3.81 billion ($5.1 billion) last year",
+   "evidence": "British TV sector revenues hit £3.81 billion ($5.1 billion) last year, largely driven by U.S. streamers.",
+   "date": null,
+   "location": null,
+   "quantity": "£3.81 billion ($5.1 billion)",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. streamers",
+   "predicate": "drove",
+   "object": "British TV sector revenues",
+   "evidence": "British TV sector revenues hit £3.81 billion ($5.1 billion) last year, largely driven by U.S. streamers.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Pact",
+   "predicate": "published",
+   "object": "the results",
+   "evidence": "The results were published by Pact, the U.K. producers trade group, who noted the figure represented a £149 million (4.1%) increase on 2024 revenues.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Pact",
+   "predicate": "noted",
+   "object": "the figure represented a £149 million (4.1%) increase on 2024 revenues",
+   "evidence": "The results were published by Pact, the U.K. producers trade group, who noted the figure represented a £149 million (4.1%) increase on 2024 revenues.",
+   "date": null,
+   "location": null,
+   "quantity": "£149 million (4.1%)",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "They",
+   "predicate": "say",
+   "object": "it is driven primarily by streaming investment into the U.K.",
+   "evidence": "They say it is driven primarily by streaming investment into the U.K.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Pact"
+  }
+ ]
+}

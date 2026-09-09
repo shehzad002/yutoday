@@ -1,0 +1,27 @@
+{
+ "text": "Smithsonian Secretary Lonnie Bunch is stepping down from his position, the institution said Tuesday, after seven years of leading the world's largest museum complex.",
+ "facts": [
+  {
+   "subject": "Smithsonian",
+   "predicate": "said",
+   "object": "Lonnie Bunch is stepping down from his position",
+   "evidence": "Smithsonian Secretary Lonnie Bunch is stepping down from his position, the institution said Tuesday, after seven years of leading the world's largest museum complex.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lonnie Bunch",
+   "predicate": "is stepping down",
+   "object": "from his position",
+   "evidence": "Smithsonian Secretary Lonnie Bunch is stepping down from his position, the institution said Tuesday, after seven years of leading the world's largest museum complex.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

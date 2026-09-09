@@ -1,0 +1,49 @@
+{
+ "text": "Aaron Donald will miss the Los Angeles Rams' NFL season opener against the San Francisco 49ers at the MCG on Friday morning.\n\nDonald is coming out of retirement in 2026 after leaving the game back in 2024.\n\nABC Sport will have live blog coverage of the Rams-49ers game from 10:30am AEST.",
+ "facts": [
+  {
+   "subject": "Aaron Donald",
+   "predicate": "will miss",
+   "object": "the Los Angeles Rams' NFL season opener against the San Francisco 49ers at the MCG on Friday morning",
+   "evidence": "Aaron Donald will miss the Los Angeles Rams' NFL season opener against the San Francisco 49ers at the MCG on Friday morning.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "is coming out of retirement",
+   "object": "in 2026",
+   "evidence": "Donald is coming out of retirement in 2026 after leaving the game back in 2024.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "left",
+   "object": "the game back in 2024",
+   "evidence": "Donald is coming out of retirement in 2026 after leaving the game back in 2024.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "ABC Sport",
+   "predicate": "will have",
+   "object": "live blog coverage of the Rams-49ers game from 10:30am AEST",
+   "evidence": "ABC Sport will have live blog coverage of the Rams-49ers game from 10:30am AEST.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

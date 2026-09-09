@@ -1,0 +1,38 @@
+{
+ "text": "Britain, France and Canada announced Tuesday that they would ban imports of goods from Israeli settlements.",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "announced",
+   "object": "that they would ban imports of goods from Israeli settlements",
+   "evidence": "Britain, France and Canada announced Tuesday that they would ban imports of goods from Israeli settlements.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "France",
+   "predicate": "announced",
+   "object": "that they would ban imports of goods from Israeli settlements",
+   "evidence": "Britain, France and Canada announced Tuesday that they would ban imports of goods from Israeli settlements.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Canada",
+   "predicate": "announced",
+   "object": "that they would ban imports of goods from Israeli settlements",
+   "evidence": "Britain, France and Canada announced Tuesday that they would ban imports of goods from Israeli settlements.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

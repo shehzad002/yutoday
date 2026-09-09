@@ -1,0 +1,27 @@
+{
+ "text": "City council discussed a minor zoning tweak on Maple Street after a neighborhood petition gathered signatures last spring without a final vote.",
+ "facts": [
+  {
+   "subject": "neighborhood petition",
+   "predicate": "gathered",
+   "object": "signatures",
+   "evidence": "a neighborhood petition gathered signatures last spring",
+   "date": "last spring",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "City council",
+   "predicate": "discussed",
+   "object": "a minor zoning tweak on Maple Street",
+   "evidence": "City council discussed a minor zoning tweak on Maple Street after a neighborhood petition gathered signatures last spring without a final vote.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

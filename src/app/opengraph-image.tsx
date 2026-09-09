@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { OgBrandMark } from "@/lib/logo-og";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 export const runtime = "nodejs";
@@ -23,23 +24,8 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 72,
-              height: 72,
-              background: "#c8102e",
-              borderRadius: 999,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 40,
-              fontWeight: 800,
-              border: "3px solid #ffffff",
-            }}
-          >
-            Y
-          </div>
-          <div style={{ fontSize: 42, fontWeight: 800, letterSpacing: 1 }}>{SITE_NAME}</div>
+          <OgBrandMark size={72} />
+          <div style={{ fontSize: 42, fontWeight: 800, letterSpacing: -1 }}>{SITE_NAME}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ fontSize: 64, fontWeight: 900, lineHeight: 1.1, maxWidth: 980 }}>

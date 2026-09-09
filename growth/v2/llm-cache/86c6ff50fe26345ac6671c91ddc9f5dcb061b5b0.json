@@ -1,0 +1,27 @@
+{
+ "text": "Opal readers on Sydney Ferries will be turned off from Friday, September 11 for four weeks as part of industrial action, according to the Maritime Union of Australia.\n\nTransport for NSW says regular fares will still apply, and turning off the readers falls outside the notified industrial action.\n\nThe action will take place from Friday, September 11 until midnight on Tuesday, October 6.",
+ "facts": [
+  {
+   "subject": "Maritime Union of Australia",
+   "predicate": "said",
+   "object": "Opal readers on Sydney Ferries will be turned off from Friday, September 11 for four weeks as part of industrial action",
+   "evidence": "Opal readers on Sydney Ferries will be turned off from Friday, September 11 for four weeks as part of industrial action, according to the Maritime Union of Australia.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Maritime Union of Australia"
+  },
+  {
+   "subject": "Transport for NSW",
+   "predicate": "says",
+   "object": "regular fares will still apply, and turning off the readers falls outside the notified industrial action",
+   "evidence": "Transport for NSW says regular fares will still apply, and turning off the readers falls outside the notified industrial action.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Transport for NSW"
+  }
+ ]
+}

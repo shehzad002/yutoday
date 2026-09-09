@@ -1,0 +1,28 @@
+{
+ "text": "Maryam Moshiri, a BBC News presenter, announced she has incurable blood cancer and will continue working during treatment.",
+ "facts": [
+  {
+   "subject": "Maryam Moshiri",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "she has incurable blood cancer",
+   "evidence": "Maryam Moshiri, a BBC News presenter, announced she has incurable blood cancer and will continue working during treatment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Maryam Moshiri",
+   "predicate": "will continue working",
+   "object": "during treatment",
+   "evidence": "Maryam Moshiri, a BBC News presenter, announced she has incurable blood cancer and will continue working during treatment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

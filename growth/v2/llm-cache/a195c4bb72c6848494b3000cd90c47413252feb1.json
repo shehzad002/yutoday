@@ -1,0 +1,17 @@
+{
+ "text": "Radiohead announced 16 Australian shows for 2027, the band's first tour of the country since 2012.",
+ "facts": [
+  {
+   "subject": "Radiohead",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "16 Australian shows for 2027",
+   "evidence": "Radiohead announced 16 Australian shows for 2027, the band's first tour of the country since 2012.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

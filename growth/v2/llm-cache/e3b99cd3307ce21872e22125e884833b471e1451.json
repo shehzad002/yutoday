@@ -1,0 +1,16 @@
+{
+ "text": "The Energy Department last year announced a $1 billion loan to Constellation to restart a different plant.",
+ "facts": [
+  {
+   "subject": "The Energy Department",
+   "predicate": "announced",
+   "object": "a $1 billion loan to Constellation to restart a different plant",
+   "evidence": "The Energy Department last year announced a $1 billion loan to Constellation to restart a different plant.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

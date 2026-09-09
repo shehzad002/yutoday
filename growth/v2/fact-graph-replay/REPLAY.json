@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-09-08T01:20:43.459Z",
+  "fixtureCount": 2,
+  "writeAllowed": 0,
+  "heldOrResearchMore": 2,
+  "falseCoreSuspectCount": 0,
+  "precisionNote": "Diagnostic uses stored claims as passages — not live HTML. Live audit follows.",
+  "target": "ZERO known false multi-supported CORE facts",
+  "pass": true,
+  "rows": [
+    {
+      "id": "c_97ca6a4092af5002",
+      "title": "Russia Rejects German Allegations Over Leipzig Drone Incident",
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "factGraphValid": false,
+      "multiCore": 0,
+      "coreFacts": [
+        {
+          "claim": "German | ordered | closure German consulate St Petersburg | type:ANNOUNCED_ACTION | loc:St Petersburg",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "nums": []
+        },
+        {
+          "claim": "Russia | ordered | closure Goethe-Institut branches Russian territory, Goet | type:ANNOUNCED_ACTION | date:September 13 | dateType:effectiveDate",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "nums": []
+        }
+      ],
+      "falseCoreSuspect": false,
+      "notes": []
+    },
+    {
+      "id": "c_e9258da4d56ccefa",
+      "title": "Green Party Gains in Brighton Conference Vote",
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "factGraphValid": false,
+      "multiCore": 0,
+      "coreFacts": [
+        {
+          "claim": "Camden Green | received | nominations six Camden Green councillors, meaning | dateType:announcementDate | nums:10",
+          "sources": 1,
+          "entailment": "SUPPORTED",
+          "nums": [
+            "10"
+          ]
+        }
+      ],
+      "falseCoreSuspect": false,
+      "notes": []
+    }
+  ]
+}

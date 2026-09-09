@@ -1,0 +1,17 @@
+{
+ "text": "Forecasters expect Hurricane Lowell to reach Hawaii with heavy rain.",
+ "facts": [
+  {
+   "subject": "Forecasters",
+   "predicate": "expect",
+   "family": "forecast",
+   "object": "Hurricane Lowell to reach Hawaii with heavy rain",
+   "evidence": "Forecasters expect Hurricane Lowell to reach Hawaii with heavy rain.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  }
+ ]
+}

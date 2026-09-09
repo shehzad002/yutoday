@@ -1,0 +1,33 @@
+{
+  "clusterId": "c_370b1b3cad997297",
+  "title": "Charles confirms Harry and Meghan to remain non-working royals after their return to U.K. - CBC",
+  "humanGold": true,
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCoreCount": 1,
+  "multiCore": [
+    {
+      "claim": "King Charles | announced | Duchess Sussex working royals allowed carry | type:ANNOUNCED_ACTION",
+      "subject": "King Charles",
+      "predicate": "announced",
+      "object": "Duchess Sussex working royals allowed carry",
+      "evidence": [
+        {
+          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-harry-meghan-working-royals-uk-return-california-rcna596470",
+          "text": "LONDON — Prince Harry and Meghan, the Duchess of Sussex, will remain nonworking members of Britain’s royal family after their return to the UK, a letter sent on behalf of King Charles III said Monday"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c20lpevv7jlo",
+          "text": "The Duke and Duchess of Sussex will not be working royals allowed to carry out official engagements now they have returned to the UK, a letter sent on behalf of King Charles spells out"
+        }
+      ]
+    }
+  ],
+  "allCore": [
+    {
+      "claim": "King Charles | announced | Duchess Sussex working royals allowed carry | type:ANNOUNCED_ACTION",
+      "sources": 2
+    }
+  ],
+  "recovered": true
+}

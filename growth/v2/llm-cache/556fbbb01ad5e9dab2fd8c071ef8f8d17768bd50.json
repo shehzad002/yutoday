@@ -1,0 +1,27 @@
+{
+ "text": "Heavy rain and howling winds pounded Kauai as the outer bands of Hurricane Lowell spread over the state.",
+ "facts": [
+  {
+   "subject": "Heavy rain and howling winds",
+   "predicate": "pounded",
+   "object": "Kauai",
+   "evidence": "Heavy rain and howling winds pounded Kauai as the outer bands of Hurricane Lowell spread over the state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the outer bands of Hurricane Lowell",
+   "predicate": "spread",
+   "object": "over the state",
+   "evidence": "Heavy rain and howling winds pounded Kauai as the outer bands of Hurricane Lowell spread over the state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

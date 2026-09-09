@@ -1,0 +1,137 @@
+{
+ "text": "A steel beam recovered from the South Tower of the World Trade Center will arrive at the Cincinnati Fire Museum on Aug. 22 as part of the Tunnel to Towers Foundation’s nationwide “Steel Across America” tour commemorating the 25th anniversary of the Sept. 11 terrorist attacks.\n\nThe stop will include a ceremony at 11 a.m. featuring FDNY firefighters who responded to Ground Zero, Cincinnati Fire Department personnel and representatives of the Tunnel to Towers Foundation, according to a community announcement.\n\nThe event will take place at the Cincinnati Fire Museum, 315 W. Court St. in downtown Cincinnati. Organizers said the public will have an opportunity to honor the memory of those lost on Sept. 11 and recognize first responders who continue to serve their communities.\n\nThe tour is transporting a 21-foot, 16,900-pound steel beam recovered from the World Trade Center’s South Tower to communities across the country ahead of the Sept. 11 anniversary.\n\nCincinnati was chosen as a stop because of its role in fire service history. The city established the nation’s first paid professional fire department in 1853. The museum, which is listed on the National Register of Historic Places, preserves that history through firefighting artifacts and exhibits.\n\n“Steel Across America” will travel more than 10,500 miles with stops in 35 cities across 21 states and Washington, D.C., before returning to Ground Zero on Sept. 11, according to the announcement.\n\nThis story was created with the assistance of Artificial Intelligence (AI). Journalists were involved in every step of the information gathering, review, editing and publishing process. Learn more at cm.usatoday.com/ethical-conduct.",
+ "facts": [
+  {
+   "subject": "a steel beam",
+   "predicate": "will arrive",
+   "object": "at the Cincinnati Fire Museum on Aug. 22",
+   "evidence": "A steel beam recovered from the South Tower of the World Trade Center will arrive at the Cincinnati Fire Museum on Aug. 22 as part of the Tunnel to Towers Foundation’s nationwide “Steel Across America” tour commemorating the 25th anniversary of the Sept. 11 terrorist attacks.",
+   "date": "2024-08-22",
+   "location": "Cincinnati Fire Museum",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tunnel to Towers Foundation",
+   "predicate": "is commemorating",
+   "object": "the 25th anniversary of the Sept. 11 terrorist attacks",
+   "evidence": "A steel beam recovered from the South Tower of the World Trade Center will arrive at the Cincinnati Fire Museum on Aug. 22 as part of the Tunnel to Towers Foundation’s nationwide “Steel Across America” tour commemorating the 25th anniversary of the Sept. 11 terrorist attacks.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The stop",
+   "predicate": "will include",
+   "object": "a ceremony at 11 a.m.",
+   "evidence": "The stop will include a ceremony at 11 a.m. featuring FDNY firefighters who responded to Ground Zero, Cincinnati Fire Department personnel and representatives of the Tunnel to Towers Foundation, according to a community announcement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": "a community announcement"
+  },
+  {
+   "subject": "FDNY firefighters",
+   "predicate": "responded",
+   "object": "to Ground Zero",
+   "evidence": "The stop will include a ceremony at 11 a.m. featuring FDNY firefighters who responded to Ground Zero, Cincinnati Fire Department personnel and representatives of the Tunnel to Towers Foundation, according to a community announcement.",
+   "date": null,
+   "location": "Ground Zero",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The event",
+   "predicate": "will take place",
+   "object": "at the Cincinnati Fire Museum, 315 W. Court St. in downtown Cincinnati",
+   "evidence": "The event will take place at the Cincinnati Fire Museum, 315 W. Court St. in downtown Cincinnati.",
+   "date": null,
+   "location": "Cincinnati Fire Museum, 315 W. Court St. in downtown Cincinnati",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Organizers",
+   "predicate": "said",
+   "object": "the public will have an opportunity to honor the memory of those lost on Sept. 11 and recognize first responders who continue to serve their communities",
+   "evidence": "Organizers said the public will have an opportunity to honor the memory of those lost on Sept. 11 and recognize first responders who continue to serve their communities.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Organizers"
+  },
+  {
+   "subject": "The tour",
+   "predicate": "is transporting",
+   "object": "a 21-foot, 16,900-pound steel beam recovered from the World Trade Center’s South Tower to communities across the country",
+   "evidence": "The tour is transporting a 21-foot, 16,900-pound steel beam recovered from the World Trade Center’s South Tower to communities across the country ahead of the Sept. 11 anniversary.",
+   "date": null,
+   "location": null,
+   "quantity": "21-foot, 16,900-pound",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cincinnati",
+   "predicate": "was chosen",
+   "object": "as a stop because of its role in fire service history",
+   "evidence": "Cincinnati was chosen as a stop because of its role in fire service history.",
+   "date": null,
+   "location": "Cincinnati",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The city",
+   "predicate": "established",
+   "object": "the nation’s first paid professional fire department in 1853",
+   "evidence": "The city established the nation’s first paid professional fire department in 1853.",
+   "date": "1853",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The museum",
+   "predicate": "preserves",
+   "object": "that history through firefighting artifacts and exhibits",
+   "evidence": "The museum, which is listed on the National Register of Historic Places, preserves that history through firefighting artifacts and exhibits.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The museum",
+   "predicate": "is listed",
+   "object": "on the National Register of Historic Places",
+   "evidence": "The museum, which is listed on the National Register of Historic Places, preserves that history through firefighting artifacts and exhibits.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "\"Steel Across America\"",
+   "predicate": "will travel",
+   "object": "more than 10,500 miles with stops in 35 cities across 21 states and Washington, D.C., before returning to Ground Zero on Sept. 11",
+   "evidence": "\"Steel Across America\" will travel more than 10,500 miles with stops in 35 cities across 21 states and Washington, D.C., before returning to Ground Zero on Sept. 11, according to the announcement.",
+   "date": "2024-09-11",
+   "location": null,
+   "quantity": "more than 10,500 miles",
+   "modality": "planned",
+   "attributedTo": "the announcement"
+  }
+ ]
+}

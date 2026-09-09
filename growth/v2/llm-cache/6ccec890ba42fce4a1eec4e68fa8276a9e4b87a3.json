@@ -1,0 +1,38 @@
+{
+ "text": "Today in Focus heads to the embattled 2026 Reform UK Conference to find out where the party may head next\n\nFor months, Reform UK’s momentum has stalled – beset by financial scandals, falling poll numbers and, for the first time, the signs of splits within its leadership.\n\nSo the party’s conference this weekend was meant for a reset. Yet, on the eve of the gathering in Birmingham, more scandal: this time an investigative documentary broadcast by Channel 4 about Reform UK’s apparent willingness to accept illegal, foreign donations – claims the party denies.\n\nToday in Focus host Helen Pidd heads to the conference, hearing from Farage loyalists and critics – as well as the party rank-and-file – to see where Reform may head next … and whether Farage will hang around to be its leader at all.",
+ "facts": [
+  {
+   "subject": "Channel 4",
+   "predicate": "broadcast",
+   "object": "an investigative documentary about Reform UK’s apparent willingness to accept illegal, foreign donations",
+   "evidence": "this time an investigative documentary broadcast by Channel 4 about Reform UK’s apparent willingness to accept illegal, foreign donations – claims the party denies.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Reform UK",
+   "predicate": "denies",
+   "object": "claims",
+   "evidence": "this time an investigative documentary broadcast by Channel 4 about Reform UK’s apparent willingness to accept illegal, foreign donations – claims the party denies.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Helen Pidd",
+   "predicate": "heads",
+   "object": "to the conference",
+   "evidence": "Today in Focus host Helen Pidd heads to the conference, hearing from Farage loyalists and critics – as well as the party rank-and-file – to see where Reform may head next … and whether Farage will hang around to be its leader at all.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

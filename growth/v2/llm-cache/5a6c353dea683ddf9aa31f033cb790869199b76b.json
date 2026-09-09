@@ -1,0 +1,16 @@
+{
+ "text": "The Central Bank lowered rates by a quarter point on Tuesday.",
+ "facts": [
+  {
+   "subject": "The Central Bank",
+   "predicate": "lowered",
+   "object": "rates by a quarter point",
+   "evidence": "The Central Bank lowered rates by a quarter point on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": "a quarter point",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

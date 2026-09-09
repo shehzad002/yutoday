@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_06987b58217d3653",
+  "title": "Alcohol-Attributable Cancer Mortality Has Doubled in the US Since 1990",
+  "sources": [
+    "https://www.hollywoodreporter.com/news/general-news/bruce-campbell-five-years-live-cancer-diagnosis-1236693322/",
+    "https://variety.com/2026/film/news/bruce-campbell-cancer-5-years-live-1236852722/"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0;contaminants=-years-live-cancer-diagnosis-1236693322/:Bruce Campbell is speaking out further after revealing his c|-years-live-cancer-diagnosis-1236693322/:During a Sept. 2 appearance on The Adam Carolla Show, the Ev",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.hollywoodreporter.com/news/general-news/bruce-campbell-five-years-live-cancer-diagnosis-1236693322/",
+      "sample": [
+        "Bruce Campbell is speaking out further after revealing his cancer diagnosis.",
+        "During a Sept. 2 appearance on The Adam Carolla Show, the Evil Dead actor said that he was given five years to live, “give or take,” after being diagnosed with cancer. He did not reveal which cancer he has been diagnosed with.",
+        "'Evil Dead Burn' Review: New Entry Ramps Up the Deadite Savagery, Giving Gorehounds What They Want While Sticking to the Formula"
+      ]
+    },
+    {
+      "url": "https://variety.com/2026/film/news/bruce-campbell-cancer-5-years-live-1236852722/",
+      "sample": [
+        "“Evil Dead” star Bruce Campbell is opening up about his battle with cancer, revealing that he’s been given about five years to live.",
+        "Back in March, Campbell revealed he had been diagnosed with a cancer that was “treatable but not curable.”",
+        "Mark Ruffalo Fires Back After Paramount Slammed His Merger Attack as 'Antisemitic': 'Appalling and Fundamentally Dishonest'"
+      ]
+    }
+  ]
+}

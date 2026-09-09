@@ -1,4 +1,5 @@
 import { articleImageUrl } from "@/lib/brand-images";
+import { isKeptNewsSlug, keepModeEnabled } from "@/lib/keep-pages";
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
 import { ensureArticles, listPublicArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
@@ -16,10 +17,13 @@ function escapeXml(value: string) {
 export async function GET() {
   await ensureArticles();
   const site = getSiteUrl();
-  // Google News sitemap window: keep the freshest two days, newest first.
+  // Keep-mode: list keeper stories for Google. Otherwise: freshest two days.
   const cutoff = Date.now() - 48 * 60 * 60 * 1000;
   const items = [...listPublicArticles()]
-    .filter((article) => new Date(postedAt(article)).getTime() >= cutoff)
+    .filter((article) => {
+      if (keepModeEnabled()) return isKeptNewsSlug(article.slug);
+      return new Date(postedAt(article)).getTime() >= cutoff;
+    })
     .sort((a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime())
     .map((article) => {
       const lastmod = article.updatedAt || postedAt(article);

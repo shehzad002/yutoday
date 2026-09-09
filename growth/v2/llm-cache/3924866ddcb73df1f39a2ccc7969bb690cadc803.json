@@ -1,0 +1,17 @@
+{
+ "text": "Acme Corp settled SEC disclosure charges for $12 million announced Tuesday, with payment due in New York.",
+ "facts": [
+  {
+   "subject": "Acme Corp",
+   "predicate": "settled",
+   "family": "settled",
+   "object": "SEC disclosure charges for $12 million",
+   "evidence": "Acme Corp settled SEC disclosure charges for $12 million announced Tuesday, with payment due in New York.",
+   "date": "Tuesday",
+   "location": "New York",
+   "quantity": "$12 million",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

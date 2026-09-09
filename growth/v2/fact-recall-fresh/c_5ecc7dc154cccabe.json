@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_5ecc7dc154cccabe",
+  "title": "Swimmer missing at Falls Lake on Labor Day; part of Sandling Beach closed - WRAL",
+  "sources": [
+    "https://www.cbsnews.com/news/labor-day-gas-prices-record-high/",
+    "https://www.aljazeera.com/news/2026/9/7/iran-war-how-us-consumers-spent-an-additional-100bn-on-fuel"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0.25;contaminants=m/news/labor-day-gas-prices-record-high/:At the same time, diesel hit a national average of $5.85 a g|m/news/labor-day-gas-prices-record-high/:Trucks and other freight delivery systems use a lot of diese",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.cbsnews.com/news/labor-day-gas-prices-record-high/",
+      "sample": [
+        "It's never been more expensive in the U.S. to fill up the tank and take one last summer trip over the Labor Day weekend.",
+        "The average price of regular gas was $4.14 a gallon heading into the holiday and a penny higher on Labor Day itself, nearly a dollar higher than last year and well above the Labor Day weekend record of $3.82 from 2012, according to the AAA motor club.",
+        "Gas prices have never topped $4 per gallon on Labor Day, AAA noted. The national average for regular gas prices is still well below the record of $5.02 a gallon set in June 2022."
+      ]
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/9/7/iran-war-how-us-consumers-spent-an-additional-100bn-on-fuel",
+      "sample": [
+        "The average US household has spent $763 extra on fuel in six months, as the US-Israel war on Iran pushes up fuel costs across all 50 states.",
+        "US consumers have paid an additional $100bn for petrol and diesel in the six months since the US-Israel war on Iran began on February 28, according to a tracker from Brown University’s Watson Institute for International and Public Affairs.",
+        "Across the country, the added cost works out to roughly $763 per household, based on an estimated 131 million households nationwide."
+      ]
+    }
+  ]
+}

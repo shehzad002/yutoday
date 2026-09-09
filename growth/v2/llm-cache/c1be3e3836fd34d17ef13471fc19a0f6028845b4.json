@@ -1,0 +1,236 @@
+{
+ "text": "Bruce Davis, who served as chief executive of the Academy of Motion Picture Arts And Sciences for more than 20 years, died Saturday, Sept. 5 surrounded by family at his home in Los Angeles. He was 83.\n\nDavis joined the Academy in 1981, following a position as chair of the theater department at Pennsylvania's Juniata College. He was named executive director in 1989, a role in which he remained until his retirement in 2011.\n\n\"I don't think I've been bored for a minute in 30 years here,\" Davis told The Associated Press upon his retirement. \"I feel like such a rube sometimes. To this day, when I get out of the car on Oscar night and step up there onto that carpet, you get that rush of energy. The lights are popping — not that anybody's aiming at me — but still I think it's one of the great rushes, emotionally speaking, that a person can have. I have never gotten tired of that.\"\n\nBorn March 10, 1943, in Washington, D.C., Davis received an undergraduate degree in English at Juniata College, followed by a masters degree in Medieval Literature from the University of Maryland.\n\nUnder his leadership at the Academy, the organization expanded, thanks in large part to two major achievements in film preservation. Davis worked with Beverly Hills officials and Academy president Robert Wise to acquire the rights to the city's 1928 Waterworks building, transforming it into the home of the Margaret Herrick Library. He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood. He was one of the earliest proponents of the Academy museum, which finally was realized when the Academy Museum of Motion Pictures opened on Wilshire Boulevard in 2021.\n\nDavis was beloved at the Academy for his sharp wit, his engaging writing, and for establishing a tradition called",
+ "facts": [
+  {
+   "subject": "Bruce Davis",
+   "predicate": "died",
+   "object": "Saturday, Sept. 5 surrounded by family at his home in Los Angeles",
+   "evidence": "Bruce Davis, who served as chief executive of the Academy of Motion Picture Arts And Sciences for more than 20 years, died Saturday, Sept. 5 surrounded by family at his home in Los Angeles.",
+   "date": "2023-09-05",
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "joined",
+   "object": "the Academy",
+   "evidence": "Davis joined the Academy in 1981, following a position as chair of the theater department at Pennsylvania's Juniata College.",
+   "date": "1981",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "was named",
+   "object": "executive director",
+   "evidence": "He was named executive director in 1989, a role in which he remained until his retirement in 2011.",
+   "date": "1989",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "remained",
+   "object": "in the role until his retirement in 2011",
+   "evidence": "He was named executive director in 1989, a role in which he remained until his retirement in 2011.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "received",
+   "object": "an undergraduate degree in English at Juniata College",
+   "evidence": "Born March 10, 1943, in Washington, D.C., Davis received an undergraduate degree in English at Juniata College, followed by a masters degree in Medieval Literature from the University of Maryland.",
+   "date": null,
+   "location": "Juniata College",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "received",
+   "object": "a masters degree in Medieval Literature from the University of Maryland",
+   "evidence": "Born March 10, 1943, in Washington, D.C., Davis received an undergraduate degree in English at Juniata College, followed by a masters degree in Medieval Literature from the University of Maryland.",
+   "date": null,
+   "location": "University of Maryland",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "worked",
+   "object": "with Beverly Hills officials and Academy president Robert Wise to acquire the rights to the city's 1928 Waterworks building",
+   "evidence": "Davis worked with Beverly Hills officials and Academy president Robert Wise to acquire the rights to the city's 1928 Waterworks building, transforming it into the home of the Margaret Herrick Library.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "transformed",
+   "object": "the city's 1928 Waterworks building into the home of the Margaret Herrick Library",
+   "evidence": "Davis worked with Beverly Hills officials and Academy president Robert Wise to acquire the rights to the city's 1928 Waterworks building, transforming it into the home of the Margaret Herrick Library.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "oversaw",
+   "object": "the acquisition of a sprawling 1948 television studio complex in Hollywood",
+   "evidence": "He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood.",
+   "date": null,
+   "location": "Hollywood",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "oversaw",
+   "object": "its conversion into the Academy Film Archive",
+   "evidence": "He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "oversaw",
+   "object": "the development of the Nicholl fellowship",
+   "evidence": "He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "oversaw",
+   "object": "the revival of the Science and Technology Council",
+   "evidence": "He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "oversaw",
+   "object": "the return of the Academy Awards to Hollywood",
+   "evidence": "He also oversaw the acquisition of a sprawling 1948 television studio complex in Hollywood, and its conversion into the Academy Film Archive, along with the development of the Nicholl fellowship, the revival of the Science and Technology Council and the return of the Academy Awards to Hollywood.",
+   "date": null,
+   "location": "Hollywood",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "was",
+   "object": "one of the earliest proponents of the Academy museum",
+   "evidence": "He was one of the earliest proponents of the Academy museum, which finally was realized when the Academy Museum of Motion Pictures opened on Wilshire Boulevard in 2021.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Academy Museum of Motion Pictures",
+   "predicate": "opened",
+   "object": "on Wilshire Boulevard in 2021",
+   "evidence": "He was one of the earliest proponents of the Academy museum, which finally was realized when the Academy Museum of Motion Pictures opened on Wilshire Boulevard in 2021.",
+   "date": "2021",
+   "location": "Wilshire Boulevard",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "established",
+   "object": "a tradition called Friday Lunches",
+   "evidence": "Davis was beloved at the Academy for his sharp wit, his engaging writing, and for establishing a tradition called Friday Lunches, where he would invite staff members at all levels from different departments to join him for a casual meal and conversation.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "would invite",
+   "object": "staff members at all levels from different departments to join him for a casual meal and conversation",
+   "evidence": "Davis was beloved at the Academy for his sharp wit, his engaging writing, and for establishing a tradition called Friday Lunches, where he would invite staff members at all levels from different departments to join him for a casual meal and conversation.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "published",
+   "object": "his monumental history of Hollywood's film Academy",
+   "evidence": "In 2022, his monumental history of Hollywood's film Academy was published.",
+   "date": "2022",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "brought",
+   "object": "him to a small museum, in Green Valley, CA, named for and devoted to Eleanore's woodcarver and gemologist brother Einar",
+   "evidence": "His research brought him to a small museum, in Green Valley, CA, named for and devoted to Eleanore's woodcarver and gemologist brother Einar.",
+   "date": null,
+   "location": "Green Valley, CA",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "went on to find",
+   "object": "a 1944 newspaper interview with one colleague and another's oral history lending support to the Eleanore Lilleberg theory",
+   "evidence": "Davis went on to find a 1944 newspaper interview with one colleague and another's oral history lending support to the Eleanore Lilleberg theory.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "wrote",
+   "object": "\"Unsought though it was, the credit for originating one of the world's best-known nicknames should almost certainly belong to her\"",
+   "evidence": "\"Unsought though it was, the credit for originating one of the world's best-known nicknames should almost certainly belong to her,\" he wrote.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "text": "NSW emergency departments are treating more patients on time and ambulances are getting back on the road faster, despite growing pressure from patients who are medically ready to leave hospital but are waiting for aged care or NDIS support.\n\nThe latest Bureau of Health Information quarterly data shows 68.7 per cent of patients were treated on time in the April to June quarter, up from 62.8 per cent four years ago, while timely transfers from ambulances to emergency departments improved from 72.5 per cent to 80.3 per cent over the same period.\n\nBut those improvements are being made against a growing challenge inside NSW hospitals: more than 1,300 patients who no longer need hospital treatment cannot leave because they are waiting for Commonwealth funded aged care or NDIS support.\n\nThat number increased by almost 300 in the past year and NSW Health estimates it could reach almost 1,700 by June 2027 if current trends continue.\n\nFor patients, that can mean spending weeks or months in hospital when they would be better cared for at home, in aged care or appropriate disability accommodation. For hospitals, it means fewer beds available for people coming through emergency departments who need them.\n\nThe scale of the challenge means the equivalent of one in every eight beds accessible from NSW emergency departments is currently occupied by someone who is medically ready to leave hospital but cannot – up from around one in ten a year ago.\n\nOlder people waiting for aged care account for much of the increase, rising almost 40 per cent in a year from 761 to 1,063 patients.\n\nThe impact of Commonwealth aged care and NDIS delays is being felt in some of Sydney's busiest hospitals.\n\nThe number of patients waiting for aged care or NDIS support in South Eastern Sydney increased from 68 to 157 in the year to June 2026.\n\nAt St George Hospital, the number increased from 17 to 64 – the largest increase and highest number of any hospital in NSW – while Prince of Wales increased from 20 to 47.\n\nIn South Western Sydney, the number increased from 118 to 180, including:\n\nIn Sydney Local Health District, the number increased from 62 to 114, including:\n\nThe NSW Government is investing $35.7 million into an Aged Care Response Package, to deliver much-needed relief for older people experiencing discharge delays.\n\nThe NSW Government is also working with the Commonwealth to expand services helping older people remain well and safely at home, reducing avoidable hospital presentations and admissions. These initiatives include:",
+ "facts": [
+  {
+   "subject": "NSW emergency departments",
+   "predicate": "are treating",
+   "object": "more patients on time",
+   "evidence": "NSW emergency departments are treating more patients on time and ambulances are getting back on the road faster, despite growing pressure from patients who are medically ready to leave hospital but are waiting for aged care or NDIS support.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "ambulances",
+   "predicate": "are getting back on the road",
+   "object": "faster",
+   "evidence": "NSW emergency departments are treating more patients on time and ambulances are getting back on the road faster, despite growing pressure from patients who are medically ready to leave hospital but are waiting for aged care or NDIS support.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bureau of Health Information",
+   "predicate": "shows",
+   "family": "announced",
+   "object": "68.7 per cent of patients were treated on time in the April to June quarter",
+   "evidence": "The latest Bureau of Health Information quarterly data shows 68.7 per cent of patients were treated on time in the April to June quarter, up from 62.8 per cent four years ago, while timely transfers from ambulances to emergency departments improved from 72.5 per cent to 80.3 per cent over the same period.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "68.7 per cent of patients",
+   "predicate": "were treated",
+   "object": "on time in the April to June quarter",
+   "evidence": "The latest Bureau of Health Information quarterly data shows 68.7 per cent of patients were treated on time in the April to June quarter, up from 62.8 per cent four years ago, while timely transfers from ambulances to emergency departments improved from 72.5 per cent to 80.3 per cent over the same period.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "timely transfers from ambulances to emergency departments",
+   "predicate": "improved",
+   "object": "from 72.5 per cent to 80.3 per cent over the same period",
+   "evidence": "The latest Bureau of Health Information quarterly data shows 68.7 per cent of patients were treated on time in the April to June quarter, up from 62.8 per cent four years ago, while timely transfers from ambulances to emergency departments improved from 72.5 per cent to 80.3 per cent over the same period.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NSW hospitals",
+   "predicate": "are facing",
+   "object": "a growing challenge",
+   "evidence": "But those improvements are being made against a growing challenge inside NSW hospitals: more than 1,300 patients who no longer need hospital treatment cannot leave because they are waiting for Commonwealth funded aged care or NDIS support.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "more than 1,300 patients",
+   "predicate": "cannot leave",
+   "object": "because they are waiting for Commonwealth funded aged care or NDIS support",
+   "evidence": "But those improvements are being made against a growing challenge inside NSW hospitals: more than 1,300 patients who no longer need hospital treatment cannot leave because they are waiting for Commonwealth funded aged care or NDIS support.",
+   "date": null,
+   "location": null,
+   "quantity": "more than 1,300",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NSW Health",
+   "predicate": "estimates",
+   "family": "forecast",
+   "object": "it could reach almost 1,700 by June 2027 if current trends continue",
+   "evidence": "That number increased by almost 300 in the past year and NSW Health estimates it could reach almost 1,700 by June 2027 if current trends continue.",
+   "date": null,
+   "location": null,
+   "quantity": "almost 1,700",
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "That number",
+   "predicate": "increased",
+   "object": "by almost 300 in the past year",
+   "evidence": "That number increased by almost 300 in the past year and NSW Health estimates it could reach almost 1,700 by June 2027 if current trends continue.",
+   "date": null,
+   "location": null,
+   "quantity": "almost 300",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Older people waiting for aged care",
+   "predicate": "account for",
+   "object": "much of the increase",
+   "evidence": "Older people waiting for aged care account for much of the increase, rising almost 40 per cent in a year from 761 to 1,063 patients.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Older people waiting for aged care",
+   "predicate": "rising",
+   "object": "almost 40 per cent in a year from 761 to 1,063 patients",
+   "evidence": "Older people waiting for aged care account for much of the increase, rising almost 40 per cent in a year from 761 to 1,063 patients.",
+   "date": null,
+   "location": null,
+   "quantity": "almost 40 per cent",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Commonwealth aged care and NDIS delays",
+   "predicate": "is being felt",
+   "object": "in some of Sydney's busiest hospitals",
+   "evidence": "The impact of Commonwealth aged care and NDIS delays is being felt in some of Sydney's busiest hospitals.",
+   "date": null,
+   "location": "Sydney",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The number of patients waiting for aged care or NDIS support in South Eastern Sydney",
+   "predicate": "increased",
+   "object": "from 68 to 157 in the year to June 2026",
+   "evidence": "The number of patients waiting for aged care or NDIS support in South Eastern Sydney increased from 68 to 157 in the year to June 2026.",
+   "date": "June 2026",
+   "location": "South Eastern Sydney",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "St George Hospital",
+   "predicate": "increased",
+   "object": "from 17 to 64",
+   "evidence": "At St George Hospital, the number increased from 17 to 64 – the largest increase and highest number of any hospital in NSW – while Prince of Wales increased from 20 to 47.",
+   "date": null,
+   "location": "NSW",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Prince of Wales",
+   "predicate": "increased",
+   "object": "from 20 to 47",
+   "evidence": "At St George Hospital, the number increased from 17 to 64 – the largest increase and highest number of any hospital in NSW – while Prince of Wales increased from 20 to 47.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the number",
+   "predicate": "increased",
+   "object": "from 118 to 180",
+   "evidence": "In South Western Sydney, the number increased from 118 to 180, including:",
+   "date": null,
+   "location": "South Western Sydney",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the number",
+   "predicate": "increased",
+   "object": "from 62 to 114",
+   "evidence": "In Sydney Local Health District, the number increased from 62 to 114, including:",
+   "date": null,
+   "location": "Sydney Local Health District",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NSW Government",
+   "predicate": "is investing",
+   "family": "approved",
+   "object": "$35.7 million into an Aged Care Response Package",
+   "evidence": "The NSW Government is investing $35.7 million into an Aged Care Response Package, to deliver much-needed relief for older people experiencing discharge delays.",
+   "date": null,
+   "location": null,
+   "quantity": "$35.7 million",
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "NSW Government",
+   "predicate": "is working",
+   "object": "with the Commonwealth to expand services helping older people remain well and safely at home",
+   "evidence": "The NSW Government is also working with the Commonwealth to expand services helping older people remain well and safely at home, reducing avoidable hospital presentations and admissions.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

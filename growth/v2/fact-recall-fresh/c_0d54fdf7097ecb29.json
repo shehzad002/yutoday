@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_0d54fdf7097ecb29",
+  "title": "Family of 14-year-old found dead in singer D4vd’s Tesla seeks the death penalty - NBC News",
+  "sources": [
+    "https://www.nbcnews.com/news/us-news/d4vd-murder-trial-family-celeste-rivas-hernandez-calls-singer-face-dea-rcna596491",
+    "https://www.cbsnews.com/losangeles/news/family-of-celeste-rivas-hernandez-calls-for-death-penalty-for-d4vd-if-convicted/"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.nbcnews.com/news/us-news/d4vd-murder-trial-family-celeste-rivas-hernandez-calls-singer-face-dea-rcna596491",
+      "sample": [
+        "The family of Celeste Rivas Hernandez is calling for the singer D4vd to face the death penalty after a Los Angeles judge ordered him to stand trial in the killing of the 14-year-old, whose dismembered remains were found in the trunk of his Tesla last year.",
+        "“If the death penalty were activated, it would be perfect for this kind of human being, devoid of feelings and emptiness inside, and without conscience, who only caused pain to our daughter, our family, and the world that supports our precious daughter,” the teen’s parents said i",
+        "They released the statement on what would have been her 16th birthday. An attorney for the singer, whose real name is David Anthony Burke, did not immediately respond to a request for comment."
+      ]
+    },
+    {
+      "url": "https://www.cbsnews.com/losangeles/news/family-of-celeste-rivas-hernandez-calls-for-death-penalty-for-d4vd-if-convicted/",
+      "sample": [
+        "As Los Angeles District Attorney Nathan Hochman works to decide whether his office will pursue the death penalty for singer D4vd as his murder trial approaches, the family of his alleged victim has voiced their support for his execution if he is convicted.",
+        "Through their attorneys, the family of Celeste Rivas Hernandez called for the death penalty against the singer, whose real name is David Anthony Burke. The 21-year-old pleaded not guilty last month to charges including first-degree murder with special circumstances, lewd and lasc",
+        "\"If the death penalty were activated, it would be perfect for this kind of human being, devoid of feelings and emptiness inside, and without conscience, who only caused pain to our daughter, our family, and the world that supports our precious daughter,\" the statement said. \"But "
+      ]
+    }
+  ]
+}

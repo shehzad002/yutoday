@@ -1,0 +1,53 @@
+{
+ "text": "HONG KONG -- HONG KONG (AP) — Hong Kong ’s first post-handover leader, Tung Chee-hwa, who struggled to cope with an Asian financial crisis and growing protests for democracy in the early years under Chinese rule, has died at age 89.\n\nHis office said in a statement that Tung passed away peacefully in the presence of his family members on Tuesday.\n\nTung, a shipping tycoon, had little political experience before a panel of pro-Beijing elites picked him in 1997 to be the first leader of the southern Chinese territory after the end of British colonial rule.\n\nMany believe Beijing perceived Tung as a loyalist who would obey the Communist leadership’s edicts. He was also seen as beholden to Beijing because China’s state-run banks helped rescue his family’s ailing shipping company — Orient Overseas Container Line — during a global slump in the 1980s.\n\nThe early years after the handover were sensitive. The “one country, two systems” formula, in which Hong Kong was supposed to maintain civil liberties and other remnants of its British past while Beijing had the final say on issues such as political change, was still untested.",
+ "facts": [
+  {
+   "subject": "Tung Chee-hwa",
+   "predicate": "has died",
+   "family": "died_or_killed",
+   "object": "at age 89",
+   "evidence": "Hong Kong ’s first post-handover leader, Tung Chee-hwa, who struggled to cope with an Asian financial crisis and growing protests for democracy in the early years under Chinese rule, has died at age 89.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "His office",
+   "predicate": "said",
+   "family": "told",
+   "object": "in a statement that Tung passed away peacefully in the presence of his family members on Tuesday",
+   "evidence": "His office said in a statement that Tung passed away peacefully in the presence of his family members on Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tung",
+   "predicate": "passed away",
+   "family": "died_or_killed",
+   "object": "peacefully in the presence of his family members on Tuesday",
+   "evidence": "His office said in a statement that Tung passed away peacefully in the presence of his family members on Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "His office"
+  },
+  {
+   "subject": "a panel of pro-Beijing elites",
+   "predicate": "picked",
+   "family": "appointed",
+   "object": "him in 1997 to be the first leader of the southern Chinese territory after the end of British colonial rule",
+   "evidence": "Tung, a shipping tycoon, had little political experience before a panel of pro-Beijing elites picked him in 1997 to be the first leader of the southern Chinese territory after the end of British colonial rule.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

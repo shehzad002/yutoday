@@ -1,0 +1,17 @@
+{
+ "text": "Canadian Prime Minister Mark Carney said Tuesday that housing costs remain too high in several cities.",
+ "facts": [
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "family": "said",
+   "object": "that housing costs remain too high in several cities",
+   "evidence": "Canadian Prime Minister Mark Carney said Tuesday that housing costs remain too high in several cities.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

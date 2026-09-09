@@ -1,0 +1,16 @@
+{
+ "text": "The UK has announced sanctions on illegal Israeli settlements in the occupied West Bank, accusing Israel's government of turning a blind eye to the ethnic cleansing of Palestinians by settlers.",
+ "facts": [
+  {
+   "subject": "UK",
+   "predicate": "has announced",
+   "object": "sanctions on illegal Israeli settlements in the occupied West Bank",
+   "evidence": "The UK has announced sanctions on illegal Israeli settlements in the occupied West Bank, accusing Israel's government of turning a blind eye to the ethnic cleansing of Palestinians by settlers.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

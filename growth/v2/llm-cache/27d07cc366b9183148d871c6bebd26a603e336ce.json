@@ -1,0 +1,236 @@
+{
+ "text": "Four Florida family members were discovered dead after their plane went down in the ocean near the Bahamas, a relative confirmed on Tuesday.\n\nAuthorities, including the U.S. Coast Guard, searched for a plane they believe “crash-landed” off the coast after flying from Great Harbour Cay on Monday, Fox News reported.\n\nFamily were able to identify the deceased, including 80-year-old Pilot Mario Lamar, his wife Lili, 79, and their two grandchildren, 28-year-old Sofia Sosa and 22-year-old Christian Sosa. The family was traveling on a PA-34 Piper five-seater plane heading to Opa-locka, Florida.\n\n“It is with profound sadness that we confirm all four of our family members have been found deceased. The search and recovery mission was conducted alongside family members and civilians who answered our call for help,” Silvia Larrieu, Mario Lamar’s niece, said in a statement obtained by the outlet. “Our relatives ultimately located our loved ones and had to bring them aboard their own vessels.”\n\n“We are now in communication and working with the U.S. Coast Guard to bring our loved ones home safely and with dignity,” she continued. “We are deeply grateful to everyone who supported us, searched alongside us, and kept our family in their prayers. We respectfully ask for privacy as we mourn this unimaginable loss.”\n\nLarrieu told the Miami Herald the family was traveling home to Florida after visiting a vacation property over the holiday weekend. She said, “They’ve spent their whole life going there.”\n\n“Data from the website FlightAware showed the plane descended from 10,000 feet to 3,700 feet in about three minutes before vanishing from radar,” according to the report.\n\nShe also told the publication Lamar was a pilot with years of experience and always kept his plane in “pristine” condition.\n\nU.S. Coast Guard Southeast announced on Monday it was helping authorities in the Bahamas after reports of a downed aircraft “with four souls on board approx 15 mi off Andros Island.” The Coast Gua",
+ "facts": [
+  {
+   "subject": "a relative",
+   "predicate": "confirmed",
+   "object": "Four Florida family members were discovered dead after their plane went down in the ocean near the Bahamas",
+   "evidence": "Four Florida family members were discovered dead after their plane went down in the ocean near the Bahamas, a relative confirmed on Tuesday.",
+   "date": "Tuesday",
+   "location": "near the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Authorities",
+   "predicate": "searched for",
+   "object": "a plane they believe crash-landed off the coast",
+   "evidence": "Authorities, including the U.S. Coast Guard, searched for a plane they believe “crash-landed” off the coast after flying from Great Harbour Cay on Monday, Fox News reported.",
+   "date": "Monday",
+   "location": "off the coast",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Fox News"
+  },
+  {
+   "subject": "U.S. Coast Guard",
+   "predicate": "searched for",
+   "object": "a plane they believe crash-landed off the coast",
+   "evidence": "Authorities, including the U.S. Coast Guard, searched for a plane they believe “crash-landed” off the coast after flying from Great Harbour Cay on Monday, Fox News reported.",
+   "date": "Monday",
+   "location": "off the coast",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Fox News"
+  },
+  {
+   "subject": "Family",
+   "predicate": "were able to identify",
+   "object": "the deceased",
+   "evidence": "Family were able to identify the deceased, including 80-year-old Pilot Mario Lamar, his wife Lili, 79, and their two grandchildren, 28-year-old Sofia Sosa and 22-year-old Christian Sosa.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "said",
+   "object": "It is with profound sadness that we confirm all four of our family members have been found deceased. The search and recovery mission was conducted alongside family members and civilians who answered our call for help",
+   "evidence": "“It is with profound sadness that we confirm all four of our family members have been found deceased. The search and recovery mission was conducted alongside family members and civilians who answered our call for help,” Silvia Larrieu, Mario Lamar’s niece, said in a statement obtained by the outlet.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "said",
+   "object": "Our relatives ultimately located our loved ones and had to bring them aboard their own vessels",
+   "evidence": "“Our relatives ultimately located our loved ones and had to bring them aboard their own vessels.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "continued",
+   "object": "We are now in communication and working with the U.S. Coast Guard to bring our loved ones home safely and with dignity",
+   "evidence": "“We are now in communication and working with the U.S. Coast Guard to bring our loved ones home safely and with dignity,” she continued.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "continued",
+   "object": "We are deeply grateful to everyone who supported us, searched alongside us, and kept our family in their prayers. We respectfully ask for privacy as we mourn this unimaginable loss",
+   "evidence": "“We are deeply grateful to everyone who supported us, searched alongside us, and kept our family in their prayers. We respectfully ask for privacy as we mourn this unimaginable loss.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Larrieu",
+   "predicate": "told",
+   "object": "the family was traveling home to Florida after visiting a vacation property over the holiday weekend",
+   "evidence": "Larrieu told the Miami Herald the family was traveling home to Florida after visiting a vacation property over the holiday weekend.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Larrieu"
+  },
+  {
+   "subject": "Larrieu",
+   "predicate": "said",
+   "object": "They’ve spent their whole life going there",
+   "evidence": "She said, “They’ve spent their whole life going there.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Larrieu"
+  },
+  {
+   "subject": "Data from the website FlightAware",
+   "predicate": "showed",
+   "object": "the plane descended from 10,000 feet to 3,700 feet in about three minutes before vanishing from radar",
+   "evidence": "“Data from the website FlightAware showed the plane descended from 10,000 feet to 3,700 feet in about three minutes before vanishing from radar,” according to the report.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the report"
+  },
+  {
+   "subject": "Larrieu",
+   "predicate": "told",
+   "object": "Lamar was a pilot with years of experience and always kept his plane in pristine condition",
+   "evidence": "She also told the publication Lamar was a pilot with years of experience and always kept his plane in “pristine” condition.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Larrieu"
+  },
+  {
+   "subject": "U.S. Coast Guard Southeast",
+   "predicate": "announced",
+   "object": "it was helping authorities in the Bahamas after reports of a downed aircraft with four souls on board approx 15 mi off Andros Island",
+   "evidence": "U.S. Coast Guard Southeast announced on Monday it was helping authorities in the Bahamas after reports of a downed aircraft “with four souls on board approx 15 mi off Andros Island.”",
+   "date": "Monday",
+   "location": "approx 15 mi off Andros Island",
+   "quantity": "four souls",
+   "modality": "announced",
+   "attributedTo": "U.S. Coast Guard Southeast"
+  },
+  {
+   "subject": "U.S. Coast Guard",
+   "predicate": "sent",
+   "object": "a HC-144 Ocean Sentry plane to assist with the search",
+   "evidence": "The Coast Guard sent a HC-144 Ocean Sentry plane to assist with the search.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Royal Bahamas Police Force",
+   "predicate": "said",
+   "object": "it received a report around 2:20 p.m. that an aircraft may have gone down in the waters off Red Bays",
+   "evidence": "The Royal Bahamas Police Force said it received a report around 2:20 p.m. “that an aircraft may have gone down in the waters off Red Bays.”",
+   "date": null,
+   "location": "off Red Bays",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "The Royal Bahamas Police Force"
+  },
+  {
+   "subject": "Police",
+   "predicate": "said",
+   "object": "air traffic control confirmed that a PA-34 Piper five-seater aircraft, bearing tail number N212ML, departed Great Harbour Cay at approximately 11:12 a.m., en route to Opa-locka, Florida",
+   "evidence": "Police said air traffic control “confirmed that a PA-34 Piper five-seater aircraft, bearing tail number N212ML, departed Great Harbour Cay at approximately 11:12 a.m., en route to Opa-locka, Florida.”",
+   "date": "11:12 a.m.",
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Police"
+  },
+  {
+   "subject": "air traffic control",
+   "predicate": "confirmed",
+   "object": "a PA-34 Piper five-seater aircraft, bearing tail number N212ML, departed Great Harbour Cay at approximately 11:12 a.m., en route to Opa-locka, Florida",
+   "evidence": "Police said air traffic control “confirmed that a PA-34 Piper five-seater aircraft, bearing tail number N212ML, departed Great Harbour Cay at approximately 11:12 a.m., en route to Opa-locka, Florida.”",
+   "date": "11:12 a.m.",
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "air traffic control"
+  },
+  {
+   "subject": "Air traffic control",
+   "predicate": "subsequently lost contact with",
+   "object": "the aircraft approximately 13 miles west of Andros Island",
+   "evidence": "“Air traffic control subsequently lost contact with the aircraft approximately 13 miles west of Andros Island,” the Royal Bahamas Police Force said.",
+   "date": null,
+   "location": "13 miles west of Andros Island",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "The Royal Bahamas Police Force"
+  },
+  {
+   "subject": "The Bahamas Air Sea Rescue Association",
+   "predicate": "advised",
+   "object": "the United States Coast Guard had attempted to search the area for the missing aircraft",
+   "evidence": "“The Bahamas Air Sea Rescue Association (BASRA) advised that the United States Coast Guard had attempted to search the area for the missing aircraft,” police added.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "The Bahamas Air Sea Rescue Association"
+  },
+  {
+   "subject": "the United States Coast Guard",
+   "predicate": "had attempted to search",
+   "object": "the area for the missing aircraft",
+   "evidence": "“The Bahamas Air Sea Rescue Association (BASRA) advised that the United States Coast Guard had attempted to search the area for the missing aircraft,” police added.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "The Bahamas Air Sea Rescue Association"
+  },
+  {
+   "subject": "the search",
+   "predicate": "was postponed",
+   "object": "until conditions became favorable",
+   "evidence": "“However, due to inclement weather, the search was postponed until conditions became favorable.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

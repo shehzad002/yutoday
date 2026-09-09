@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_378905db1daf4fe5",
+  "title": "Armed Ohio man arrested after charging at Democratic candidate for governor, Amy Acton",
+  "factGraphValid": false,
+  "action": "HOLD_FACT_GRAPH",
+  "reason": "event_purity=0.438;contaminants=tack-ohio-vivek-ramaswamy-polls-12413129:Havas, a registered Republican and licensed nurse whose vote|tack-ohio-vivek-ramaswamy-polls-12413129:\"This kind of violence has no place in Ohio,\" Acton's campai",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 0.438,
+  "coreAudit": [
+    {
+      "claim": "Democratic Senator Sherrod Brown | lost | Ohio reelection bid recent national election",
+      "subject": "Democratic Senator Sherrod Brown",
+      "predicate": "lost",
+      "object": "Ohio reelection bid recent national election",
+      "sources": 1,
+      "entailment": "SUPPORTED",
+      "numericBinding": null,
+      "integrityConfidence": 0.99,
+      "eventMatchScore": 0.7999999999999999,
+      "evidence": [
+        {
+          "url": "https://www.newsweek.com/amy-acton-attack-ohio-vivek-ramaswamy-polls-12413129",
+          "text": "Democratic Senator Sherrod Brown also lost his Ohio reelection bid in the most recent national election"
+        }
+      ]
+    }
+  ],
+  "writerProvenanceStripped": true
+}

@@ -1,0 +1,27 @@
+{
+ "text": "Sept 8 (Reuters) - U.S. Central Command said on Tuesday that its forces destroyed five Iranian crude oil carriers on September 8 after attempted missile attacks on a U.S. Navy warship over the past two days.\n\n(Reporting by Jasper Ward and Christian Martinez; Editing by Chris Reese)",
+ "facts": [
+  {
+   "subject": "U.S. Central Command",
+   "predicate": "said",
+   "object": "its forces destroyed five Iranian crude oil carriers on September 8 after attempted missile attacks on a U.S. Navy warship over the past two days",
+   "evidence": "U.S. Central Command said on Tuesday that its forces destroyed five Iranian crude oil carriers on September 8 after attempted missile attacks on a U.S. Navy warship over the past two days.",
+   "date": "2024-09-08",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "its forces",
+   "predicate": "destroyed",
+   "object": "five Iranian crude oil carriers",
+   "evidence": "U.S. Central Command said on Tuesday that its forces destroyed five Iranian crude oil carriers on September 8 after attempted missile attacks on a U.S. Navy warship over the past two days.",
+   "date": "2024-09-08",
+   "location": null,
+   "quantity": "five",
+   "modality": "completed",
+   "attributedTo": "U.S. Central Command"
+  }
+ ]
+}

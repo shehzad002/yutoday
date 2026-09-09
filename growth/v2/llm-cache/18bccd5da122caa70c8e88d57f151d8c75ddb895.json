@@ -1,0 +1,64 @@
+{
+ "text": "Young Socceroos player Cristian Volpato has been handed a fine by NSW Police after a secondary test confirmed a positive roadside test for cocaine.\n\nVolpato has maintained his innocence over the failed drugs test when he spoke to Football Australia (FA) staff, insisting that he never knowingly ingested the substance.\n\nIt is unclear whether he will face any disciplinary action from the FA, with friendlies against Brazil and the Asian Cup being held over the next six months.",
+ "facts": [
+  {
+   "subject": "NSW Police",
+   "predicate": "handed",
+   "family": "fined",
+   "object": "a fine to Cristian Volpato",
+   "evidence": "Young Socceroos player Cristian Volpato has been handed a fine by NSW Police after a secondary test confirmed a positive roadside test for cocaine.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a secondary test",
+   "predicate": "confirmed",
+   "object": "a positive roadside test for cocaine",
+   "evidence": "Young Socceroos player Cristian Volpato has been handed a fine by NSW Police after a secondary test confirmed a positive roadside test for cocaine.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cristian Volpato",
+   "predicate": "maintained",
+   "family": "denied",
+   "object": "his innocence over the failed drugs test",
+   "evidence": "Volpato has maintained his innocence over the failed drugs test when he spoke to Football Australia (FA) staff, insisting that he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cristian Volpato",
+   "predicate": "spoke",
+   "family": "told",
+   "object": "to Football Australia (FA) staff",
+   "evidence": "Volpato has maintained his innocence over the failed drugs test when he spoke to Football Australia (FA) staff, insisting that he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cristian Volpato",
+   "predicate": "insisted",
+   "family": "denied",
+   "object": "that he never knowingly ingested the substance",
+   "evidence": "Volpato has maintained his innocence over the failed drugs test when he spoke to Football Australia (FA) staff, insisting that he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

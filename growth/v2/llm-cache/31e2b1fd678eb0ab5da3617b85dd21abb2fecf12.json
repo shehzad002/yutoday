@@ -1,0 +1,236 @@
+{
+ "text": "A 16,000-pound World Trade Center beam has already visited West Sayville as part of a 35-stop national tour ending on Sept. 11\n\nWith the 25th anniversary of the Sept. 11 attacks on the horizon, the Tunnel to Towers Foundation has embarked on a nationwide tour carrying a steel beam weighing 16,000 pounds that was salvaged from the World Trade Center site, bringing it to towns and cities throughout the United States — including a recent stop on Long Island.\n\nThe \"Steel Across America\" tour began in Lower Manhattan and is set to visit more than 35 locations in 21 states, logging over 10,500 miles before the beam is returned to Ground Zero on Sept. 11. On May 4, it arrived at the Lt. Michael P. Murphy Navy SEAL Museum in West Sayville, where community members gathered to hear accounts of the attacks and the military sacrifices that came in their aftermath.\n\nThe museum's executive director, Chris Wyllie — himself a retired Navy SEAL — spoke about how the events of Sept. 11 drove an entire generation to join the armed forces, among them Lt. Michael P. Murphy. Murphy flew a patch from FDNY Engine 53/Ladder 43 on his missions in Afghanistan as a tribute to the firefighters who perished that day. He was killed in action on June 28, 2005.\n\nSeparately, a retired FDNY battalion chief from Plainview, Nassau County, has devoted five years to building handmade memorials honoring colleagues from his years of service. John Ricketts, who spent weeks laboring over the still-smoldering debris at Ground Zero following the attacks, has constructed 78 scale models of the Twin Towers, each housing a small fragment of steel from the site. He has given 65 of those models to surviving firefighters, to the families of victims killed on Sept. 11, and to the families of those who have since died from related illnesses. He hopes to distribute the final 13 before Christmas.\n\nTunnel to Towers Foundation chairman Frank Siller said the tour is aimed squarely at the generations that were too young to ",
+ "facts": [
+  {
+   "subject": "World Trade Center beam",
+   "predicate": "has visited",
+   "object": "West Sayville",
+   "evidence": "A 16,000-pound World Trade Center beam has already visited West Sayville as part of a 35-stop national tour ending on Sept. 11",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tunnel to Towers Foundation",
+   "predicate": "has embarked on",
+   "object": "a nationwide tour",
+   "evidence": "With the 25th anniversary of the Sept. 11 attacks on the horizon, the Tunnel to Towers Foundation has embarked on a nationwide tour carrying a steel beam weighing 16,000 pounds that was salvaged from the World Trade Center site, bringing it to towns and cities throughout the United States — including a recent stop on Long Island.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tunnel to Towers Foundation",
+   "predicate": "carrying",
+   "object": "a steel beam weighing 16,000 pounds",
+   "evidence": "With the 25th anniversary of the Sept. 11 attacks on the horizon, the Tunnel to Towers Foundation has embarked on a nationwide tour carrying a steel beam weighing 16,000 pounds that was salvaged from the World Trade Center site, bringing it to towns and cities throughout the United States — including a recent stop on Long Island.",
+   "date": null,
+   "location": null,
+   "quantity": "16,000 pounds",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "steel beam",
+   "predicate": "was salvaged from",
+   "object": "the World Trade Center site",
+   "evidence": "With the 25th anniversary of the Sept. 11 attacks on the horizon, the Tunnel to Towers Foundation has embarked on a nationwide tour carrying a steel beam weighing 16,000 pounds that was salvaged from the World Trade Center site, bringing it to towns and cities throughout the United States — including a recent stop on Long Island.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tunnel to Towers Foundation",
+   "predicate": "bringing",
+   "object": "it to towns and cities throughout the United States",
+   "evidence": "With the 25th anniversary of the Sept. 11 attacks on the horizon, the Tunnel to Towers Foundation has embarked on a nationwide tour carrying a steel beam weighing 16,000 pounds that was salvaged from the World Trade Center site, bringing it to towns and cities throughout the United States — including a recent stop on Long Island.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Steel Across America tour",
+   "predicate": "began",
+   "object": "in Lower Manhattan",
+   "evidence": "The \"Steel Across America\" tour began in Lower Manhattan and is set to visit more than 35 locations in 21 states, logging over 10,500 miles before the beam is returned to Ground Zero on Sept. 11.",
+   "date": null,
+   "location": "Lower Manhattan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Steel Across America tour",
+   "predicate": "is set to visit",
+   "object": "more than 35 locations in 21 states",
+   "evidence": "The \"Steel Across America\" tour began in Lower Manhattan and is set to visit more than 35 locations in 21 states, logging over 10,500 miles before the beam is returned to Ground Zero on Sept. 11.",
+   "date": null,
+   "location": null,
+   "quantity": "more than 35 locations in 21 states",
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Steel Across America tour",
+   "predicate": "logging",
+   "object": "over 10,500 miles",
+   "evidence": "The \"Steel Across America\" tour began in Lower Manhattan and is set to visit more than 35 locations in 21 states, logging over 10,500 miles before the beam is returned to Ground Zero on Sept. 11.",
+   "date": null,
+   "location": null,
+   "quantity": "over 10,500 miles",
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "beam",
+   "predicate": "is returned to",
+   "object": "Ground Zero on Sept. 11",
+   "evidence": "The \"Steel Across America\" tour began in Lower Manhattan and is set to visit more than 35 locations in 21 states, logging over 10,500 miles before the beam is returned to Ground Zero on Sept. 11.",
+   "date": "Sept. 11",
+   "location": "Ground Zero",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "it",
+   "predicate": "arrived at",
+   "object": "the Lt. Michael P. Murphy Navy SEAL Museum in West Sayville",
+   "evidence": "On May 4, it arrived at the Lt. Michael P. Murphy Navy SEAL Museum in West Sayville, where community members gathered to hear accounts of the attacks and the military sacrifices that came in their aftermath.",
+   "date": "May 4",
+   "location": "West Sayville",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "community members",
+   "predicate": "gathered",
+   "object": "to hear accounts of the attacks and the military sacrifices that came in their aftermath",
+   "evidence": "On May 4, it arrived at the Lt. Michael P. Murphy Navy SEAL Museum in West Sayville, where community members gathered to hear accounts of the attacks and the military sacrifices that came in their aftermath.",
+   "date": "May 4",
+   "location": "West Sayville",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Chris Wyllie",
+   "predicate": "spoke about",
+   "object": "how the events of Sept. 11 drove an entire generation to join the armed forces",
+   "evidence": "The museum's executive director, Chris Wyllie — himself a retired Navy SEAL — spoke about how the events of Sept. 11 drove an entire generation to join the armed forces, among them Lt. Michael P. Murphy.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lt. Michael P. Murphy",
+   "predicate": "flew",
+   "object": "a patch from FDNY Engine 53/Ladder 43 on his missions in Afghanistan",
+   "evidence": "Murphy flew a patch from FDNY Engine 53/Ladder 43 on his missions in Afghanistan as a tribute to the firefighters who perished that day.",
+   "date": null,
+   "location": "Afghanistan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lt. Michael P. Murphy",
+   "predicate": "was killed in action",
+   "object": "on June 28, 2005",
+   "evidence": "He was killed in action on June 28, 2005.",
+   "date": "June 28, 2005",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ricketts",
+   "predicate": "has devoted",
+   "object": "five years to building handmade memorials honoring colleagues from his years of service",
+   "evidence": "Separately, a retired FDNY battalion chief from Plainview, Nassau County, has devoted five years to building handmade memorials honoring colleagues from his years of service.",
+   "date": null,
+   "location": "Plainview, Nassau County",
+   "quantity": "five years",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ricketts",
+   "predicate": "spent",
+   "object": "weeks laboring over the still-smoldering debris at Ground Zero following the attacks",
+   "evidence": "John Ricketts, who spent weeks laboring over the still-smoldering debris at Ground Zero following the attacks, has constructed 78 scale models of the Twin Towers, each housing a small fragment of steel from the site.",
+   "date": null,
+   "location": "Ground Zero",
+   "quantity": "weeks",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ricketts",
+   "predicate": "has constructed",
+   "object": "78 scale models of the Twin Towers",
+   "evidence": "John Ricketts, who spent weeks laboring over the still-smoldering debris at Ground Zero following the attacks, has constructed 78 scale models of the Twin Towers, each housing a small fragment of steel from the site.",
+   "date": null,
+   "location": null,
+   "quantity": "78",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ricketts",
+   "predicate": "has given",
+   "object": "65 of those models to surviving firefighters, to the families of victims killed on Sept. 11, and to the families of those who have since died from related illnesses",
+   "evidence": "He has given 65 of those models to surviving firefighters, to the families of victims killed on Sept. 11, and to the families of those who have since died from related illnesses.",
+   "date": null,
+   "location": null,
+   "quantity": "65",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ricketts",
+   "predicate": "hopes to distribute",
+   "object": "the final 13 before Christmas",
+   "evidence": "He hopes to distribute the final 13 before Christmas.",
+   "date": null,
+   "location": null,
+   "quantity": "13",
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tunnel to Towers Foundation chairman Frank Siller",
+   "predicate": "said",
+   "object": "the tour is aimed squarely at the generations that were too young to remember that morning",
+   "evidence": "Tunnel to Towers Foundation chairman Frank Siller said the tour is aimed squarely at the generations that were too young to remember that morning.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Frank Siller"
+  },
+  {
+   "subject": "foundation's annual Tunnel to Towers 5K Run & Walk NYC",
+   "predicate": "will serve as",
+   "object": "part of the anniversary commemoration",
+   "evidence": "The foundation's annual Tunnel to Towers 5K Run & Walk NYC, which retraces the path of firefighter Stephen Siller through what is now the Hugh L. Carey Tunnel toward the World Trade Center, will also serve as part of the anniversary commemoration.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "South Park announced a change of its name — to South America.",
+ "facts": [
+  {
+   "subject": "South Park",
+   "predicate": "announced",
+   "object": "a change of its name — to South America",
+   "evidence": "South Park announced a change of its name — to South America.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

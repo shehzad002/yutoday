@@ -1,0 +1,16 @@
+{
+  "clusterId": "c_cb290796d8625f18",
+  "title": "Polanski faces Green rival in his pursuit of Keir Starmer’s old seat",
+  "humanGold": false,
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCoreCount": 0,
+  "multiCore": [],
+  "allCore": [
+    {
+      "claim": "Camden Green | received | nominations six Camden Green councillors, meaning | dateType:announcementDate | nums:10",
+      "sources": 1
+    }
+  ],
+  "recovered": false
+}

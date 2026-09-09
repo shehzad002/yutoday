@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Roboto } from "next/font/google";
 import Script from "next/script";
 import { SiteShell } from "@/components/SiteShell";
-import { defaultOgImageUrl, publisherLogoUrl } from "@/lib/brand-images";
+import { defaultOgImageUrl, faviconUrl, publisherLogoUrl } from "@/lib/brand-images";
 import { JsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "@/lib/site";
 import "./globals.css";
@@ -51,11 +51,11 @@ export const metadata: Metadata = {
   category: "news",
   icons: {
     icon: [
-      { url: "/icon", type: "image/png", sizes: "48x48" },
-      { url: "/icons/icon-192", type: "image/png", sizes: "192x192" },
+      { url: faviconUrl("/icon"), type: "image/png", sizes: "48x48" },
+      { url: faviconUrl("/icons/icon-192"), type: "image/png", sizes: "192x192" },
     ],
-    apple: [{ url: "/apple-icon", type: "image/png", sizes: "180x180" }],
-    shortcut: ["/icon"],
+    apple: [{ url: faviconUrl("/apple-icon"), type: "image/png", sizes: "180x180" }],
+    shortcut: [faviconUrl("/icon")],
   },
   manifest: "/manifest.webmanifest",
   alternates: {

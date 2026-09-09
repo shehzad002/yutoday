@@ -1,0 +1,209 @@
+{
+ "text": "SYDNEY (AP) — Cristian Volpato, who switched his international soccer allegiance from Italy to Australia just before the World Cup, was fined about $520 on Wednesday after police said he failed testing for cocaine use.\n\nThe 22-year-old Volpato, who plays for Sassuolo in Italy’s Serie A, was pulled over by New South Wales state police on Sydney’s Anzac Bridge on July 24 and returned a positive roadside reading for cocaine. Police said analysis of a second sample taken at the time also tested positive.\n\nVolpato was handed a fine of 722 Australian dollars and will face no further action.\n\nThe Sydney-born midfielder maintained his innocence over the failed drug test when he spoke to Football Australia staff, saying he never knowingly ingested the substance. He also undertook a test when he returned to Italy which was negative, Sassuolo officials reported.\n\nVolpato has played three matches for Sassuolo this season, but failed to finish a game against Bologna on Monday because of a reported hamstring injury.\n\nHe was a late inclusion for the Socceroos’ World Cup campaign and had a notable early impact as the Australian team progressed to the knockout stages. Italy didn’t qualify for the third World Cup in a row.",
+ "facts": [
+  {
+   "subject": "Cristian Volpato",
+   "predicate": "was fined",
+   "family": "fined",
+   "object": "about $520",
+   "evidence": "Cristian Volpato, who switched his international soccer allegiance from Italy to Australia just before the World Cup, was fined about $520 on Wednesday after police said he failed testing for cocaine use.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "police",
+   "predicate": "said",
+   "family": "said",
+   "object": "he failed testing for cocaine use",
+   "evidence": "Cristian Volpato, who switched his international soccer allegiance from Italy to Australia just before the World Cup, was fined about $520 on Wednesday after police said he failed testing for cocaine use.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "New South Wales state police",
+   "predicate": "pulled over",
+   "object": "Cristian Volpato on Sydney’s Anzac Bridge",
+   "evidence": "The 22-year-old Volpato, who plays for Sassuolo in Italy’s Serie A, was pulled over by New South Wales state police on Sydney’s Anzac Bridge on July 24 and returned a positive roadside reading for cocaine.",
+   "date": "July 24",
+   "location": "Sydney’s Anzac Bridge",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cristian Volpato",
+   "predicate": "returned",
+   "object": "a positive roadside reading for cocaine",
+   "evidence": "The 22-year-old Volpato, who plays for Sassuolo in Italy’s Serie A, was pulled over by New South Wales state police on Sydney’s Anzac Bridge on July 24 and returned a positive roadside reading for cocaine.",
+   "date": "July 24",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Police",
+   "predicate": "said",
+   "family": "said",
+   "object": "analysis of a second sample taken at the time also tested positive",
+   "evidence": "Police said analysis of a second sample taken at the time also tested positive.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Volpato",
+   "predicate": "was handed",
+   "object": "a fine of 722 Australian dollars",
+   "evidence": "Volpato was handed a fine of 722 Australian dollars and will face no further action.",
+   "date": null,
+   "location": null,
+   "quantity": "722 Australian dollars",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Volpato",
+   "predicate": "will face",
+   "object": "no further action",
+   "evidence": "Volpato was handed a fine of 722 Australian dollars and will face no further action.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Sydney-born midfielder",
+   "predicate": "maintained",
+   "family": "denied",
+   "object": "his innocence over the failed drug test",
+   "evidence": "The Sydney-born midfielder maintained his innocence over the failed drug test when he spoke to Football Australia staff, saying he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "spoke",
+   "object": "to Football Australia staff",
+   "evidence": "The Sydney-born midfielder maintained his innocence over the failed drug test when he spoke to Football Australia staff, saying he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "said",
+   "family": "denied",
+   "object": "he never knowingly ingested the substance",
+   "evidence": "The Sydney-born midfielder maintained his innocence over the failed drug test when he spoke to Football Australia staff, saying he never knowingly ingested the substance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "also undertook",
+   "object": "a test when he returned to Italy",
+   "evidence": "He also undertook a test when he returned to Italy which was negative, Sassuolo officials reported.",
+   "date": null,
+   "location": "Italy",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sassuolo officials",
+   "predicate": "reported",
+   "family": "said",
+   "object": "which was negative",
+   "evidence": "He also undertook a test when he returned to Italy which was negative, Sassuolo officials reported.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Volpato",
+   "predicate": "has played",
+   "object": "three matches for Sassuolo this season",
+   "evidence": "Volpato has played three matches for Sassuolo this season, but failed to finish a game against Bologna on Monday because of a reported hamstring injury.",
+   "date": null,
+   "location": null,
+   "quantity": "three matches",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Volpato",
+   "predicate": "failed",
+   "object": "to finish a game against Bologna on Monday",
+   "evidence": "Volpato has played three matches for Sassuolo this season, but failed to finish a game against Bologna on Monday because of a reported hamstring injury.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "was",
+   "object": "a late inclusion for the Socceroos’ World Cup campaign",
+   "evidence": "He was a late inclusion for the Socceroos’ World Cup campaign and had a notable early impact as the Australian team progressed to the knockout stages.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "had",
+   "object": "a notable early impact as the Australian team progressed to the knockout stages",
+   "evidence": "He was a late inclusion for the Socceroos’ World Cup campaign and had a notable early impact as the Australian team progressed to the knockout stages.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Australian team",
+   "predicate": "progressed",
+   "object": "to the knockout stages",
+   "evidence": "He was a late inclusion for the Socceroos’ World Cup campaign and had a notable early impact as the Australian team progressed to the knockout stages.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Italy",
+   "predicate": "didn’t qualify",
+   "object": "for the third World Cup in a row",
+   "evidence": "Italy didn’t qualify for the third World Cup in a row.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

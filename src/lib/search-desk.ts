@@ -1,5 +1,6 @@
 import { inferCategoryFallback, writeArticleFromNews } from "./ai";
 import { discoverQueryNews } from "./google-news";
+import { keepModeEnabled } from "./keep-pages";
 import { notifySearchEngines } from "./notify-index";
 import { inferRegion, regionFromCountry } from "./regions";
 import {
@@ -12,6 +13,7 @@ import {
 } from "./store";
 import { enrichStories } from "./thumbnail";
 import { slugify } from "./utils";
+import { v2AutoPublishEnabled } from "./v2/config";
 
 const recentLookups = new Map<string, number>();
 const locks = new Map<string, Promise<{ published: number }>>();
@@ -25,6 +27,11 @@ export async function fulfillSearchQuery(query: string) {
   await ensureArticles();
   const existing = searchNews(cleaned);
   if (cleaned.length < 4) return { ...existing, published: 0, lookedUp: false };
+
+  // Keep-mode / V2: never publish via search desk until controlled publishing is authorized.
+  if (keepModeEnabled() || !v2AutoPublishEnabled()) {
+    return { ...existing, published: 0, lookedUp: false };
+  }
 
   if (existing.matches.length >= 2) {
     return { ...existing, published: 0, lookedUp: false };

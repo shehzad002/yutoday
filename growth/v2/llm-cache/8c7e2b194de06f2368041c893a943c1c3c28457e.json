@@ -1,0 +1,16 @@
+{
+ "text": "Jaguar Land Rover announced it will cut 4,000 jobs in the United Kingdom over two years as part of a restructuring plan.",
+ "facts": [
+  {
+   "subject": "Jaguar Land Rover",
+   "predicate": "announced",
+   "object": "it will cut 4,000 jobs in the United Kingdom over two years as part of a restructuring plan",
+   "evidence": "Jaguar Land Rover announced it will cut 4,000 jobs in the United Kingdom over two years as part of a restructuring plan.",
+   "date": null,
+   "location": null,
+   "quantity": "4,000 jobs",
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

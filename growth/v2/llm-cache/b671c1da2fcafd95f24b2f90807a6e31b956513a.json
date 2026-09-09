@@ -1,0 +1,49 @@
+{
+ "text": "The Russian Foreign Ministry announced on Monday that it is closing Germany's consulate in St. Petersburg.\n\nThe tit-for-tat reaction comes after Germany said it is shutting down Russia's consulate in Bonn and its cultural center in Berlin.\n\nGermany recently announced those measures after it said Russia was responsible for an attempted drone attack at Leipzig Airport.",
+ "facts": [
+  {
+   "subject": "The Russian Foreign Ministry",
+   "predicate": "announced",
+   "object": "it is closing Germany's consulate in St. Petersburg",
+   "evidence": "The Russian Foreign Ministry announced on Monday that it is closing Germany's consulate in St. Petersburg.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Germany",
+   "predicate": "said",
+   "object": "it is shutting down Russia's consulate in Bonn and its cultural center in Berlin",
+   "evidence": "Germany said it is shutting down Russia's consulate in Bonn and its cultural center in Berlin.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Germany",
+   "predicate": "announced",
+   "object": "those measures",
+   "evidence": "Germany recently announced those measures after it said Russia was responsible for an attempted drone attack at Leipzig Airport.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Germany",
+   "predicate": "said",
+   "object": "Russia was responsible for an attempted drone attack at Leipzig Airport",
+   "evidence": "Germany recently announced those measures after it said Russia was responsible for an attempted drone attack at Leipzig Airport.",
+   "date": null,
+   "location": "Leipzig Airport",
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  }
+ ]
+}

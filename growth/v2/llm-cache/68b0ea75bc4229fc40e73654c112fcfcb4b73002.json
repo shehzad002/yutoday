@@ -1,0 +1,16 @@
+{
+ "text": "Canada retaliated against US President Donald Trump on Tuesday with tariffs on American goods.",
+ "facts": [
+  {
+   "subject": "Canada",
+   "predicate": "retaliated against",
+   "object": "US President Donald Trump",
+   "evidence": "Canada retaliated against US President Donald Trump on Tuesday with tariffs on American goods.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

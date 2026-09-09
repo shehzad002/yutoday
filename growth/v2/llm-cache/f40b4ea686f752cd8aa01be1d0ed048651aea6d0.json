@@ -1,0 +1,17 @@
+{
+ "text": "The Regulator approved the merger on Tuesday after a lengthy review.",
+ "facts": [
+  {
+   "subject": "The Regulator",
+   "predicate": "approved",
+   "family": "approved",
+   "object": "the merger",
+   "evidence": "The Regulator approved the merger on Tuesday after a lengthy review.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 import { LiveHome } from "@/components/LiveHome";
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
+import { parsePage } from "@/lib/pagination";
 import { REGIONS, getRegion } from "@/lib/regions";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
-import { getArticlesByRegion, toFeedArticle, ensureArticles } from "@/lib/store";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import { getSiteUrl } from "@/lib/site";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-export const dynamic = "force-dynamic";
-export const dynamicParams = false;
+export const revalidate = 30;
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return REGIONS.map((region) => ({ slug: region.slug }));
@@ -43,14 +43,12 @@ export default async function RegionPage({
 }) {
   const { slug } = await params;
   const { page: pageParam } = await searchParams;
-  await ensureArticles();
   const region = getRegion(slug);
   if (!region) notFound();
-  const { items, page, totalPages, total } = paginateItems(
-    getArticlesByRegion(slug),
-    parsePage(pageParam),
-    PAGE_SIZE,
-  );
+  const { items, page, totalPages, total } = await getFeedPage({
+    page: parsePage(pageParam),
+    region: slug,
+  });
 
   return (
     <>

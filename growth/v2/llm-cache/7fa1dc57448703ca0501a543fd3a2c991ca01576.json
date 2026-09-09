@@ -1,0 +1,38 @@
+{
+ "text": "An Amazon cargo plane crashed off the runway at Miami International Airport on Sunday, ploughing through vehicles and erupting into flames.",
+ "facts": [
+  {
+   "subject": "An Amazon cargo plane",
+   "predicate": "crashed",
+   "object": "off the runway at Miami International Airport",
+   "evidence": "An Amazon cargo plane crashed off the runway at Miami International Airport on Sunday, ploughing through vehicles and erupting into flames.",
+   "date": "Sunday",
+   "location": "Miami International Airport",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "An Amazon cargo plane",
+   "predicate": "ploughed",
+   "object": "through vehicles",
+   "evidence": "An Amazon cargo plane crashed off the runway at Miami International Airport on Sunday, ploughing through vehicles and erupting into flames.",
+   "date": "Sunday",
+   "location": "Miami International Airport",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "An Amazon cargo plane",
+   "predicate": "erupted",
+   "object": "into flames",
+   "evidence": "An Amazon cargo plane crashed off the runway at Miami International Airport on Sunday, ploughing through vehicles and erupting into flames.",
+   "date": "Sunday",
+   "location": "Miami International Airport",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

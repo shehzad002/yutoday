@@ -1,0 +1,148 @@
+{
+ "text": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.\n\n“One year ago, we recognized the State of Palestine,” the nations wrote in a statement. “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up for our values, befo\n\nThe statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlem\n\nThe E1 section is a 4.5-square-mile area that lies to the east of Jerusalem. The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.\n\nThe Israeli government’s plan includes seven residential compounds with a total of 1,234 housing units, according to The Times of Israel. A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bi",
+ "facts": [
+  {
+   "subject": "Canada",
+   "predicate": "announced",
+   "object": "a joint ban on imported goods from Israeli settlements",
+   "evidence": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "France",
+   "predicate": "announced",
+   "object": "a joint ban on imported goods from Israeli settlements",
+   "evidence": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "United Kingdom",
+   "predicate": "announced",
+   "object": "a joint ban on imported goods from Israeli settlements",
+   "evidence": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Canadian Prime Minister Mark Carney",
+   "predicate": "wrote",
+   "object": "a statement",
+   "evidence": "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.K. Prime Minister Andy Burnham",
+   "predicate": "wrote",
+   "object": "a statement",
+   "evidence": "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "French President Emmanuel Macron",
+   "predicate": "wrote",
+   "object": "a statement",
+   "evidence": "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Israeli Prime Minister Benjamin Netanyahu",
+   "predicate": "decided",
+   "object": "to press forward with a controversial housing settlement",
+   "evidence": "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The E1 section",
+   "predicate": "lies",
+   "object": "to the east of Jerusalem",
+   "evidence": "The E1 section is a 4.5-square-mile area that lies to the east of Jerusalem.",
+   "date": null,
+   "location": null,
+   "quantity": "4.5-square-mile",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Israeli government",
+   "predicate": "has provoked",
+   "object": "fierce opposition from around the globe",
+   "evidence": "The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Israeli government",
+   "predicate": "planned",
+   "object": "development on this land",
+   "evidence": "The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Israeli government",
+   "predicate": "includes",
+   "object": "seven residential compounds with a total of 1,234 housing units",
+   "evidence": "The Israeli government’s plan includes seven residential compounds with a total of 1,234 housing units, according to The Times of Israel.",
+   "date": null,
+   "location": null,
+   "quantity": "1,234 housing units",
+   "modality": "completed",
+   "attributedTo": "The Times of Israel"
+  },
+  {
+   "subject": "Israel’s construction and housing ministry",
+   "predicate": "published",
+   "object": "a tender",
+   "evidence": "A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bid",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Israel’s construction and housing ministry",
+   "predicate": "gives",
+   "object": "contractors until Oct. 19 to bid",
+   "evidence": "A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bid",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

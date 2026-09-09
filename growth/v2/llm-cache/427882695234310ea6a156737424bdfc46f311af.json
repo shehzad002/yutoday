@@ -1,0 +1,16 @@
+{
+ "text": "Trump announced 50% tariffs on Canadian goods last month.",
+ "facts": [
+  {
+   "subject": "Trump",
+   "predicate": "announced",
+   "object": "50% tariffs on Canadian goods",
+   "evidence": "Trump announced 50% tariffs on Canadian goods last month.",
+   "date": "last month",
+   "location": null,
+   "quantity": "50%",
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

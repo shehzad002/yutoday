@@ -1,0 +1,17 @@
+{
+ "text": "Lonnie Bunch is stepping down from the leadership of the Smithsonian Institution.",
+ "facts": [
+  {
+   "subject": "Lonnie Bunch",
+   "predicate": "is stepping down",
+   "family": "stepping_down",
+   "object": "from the leadership of the Smithsonian Institution",
+   "evidence": "Lonnie Bunch is stepping down from the leadership of the Smithsonian Institution.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

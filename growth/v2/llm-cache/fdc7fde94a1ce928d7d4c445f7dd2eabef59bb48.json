@@ -1,0 +1,17 @@
+{
+ "text": "Jim Geoghan, who co-created and executive produced the Disney Channel's touchstone sitcom The Suite Life of Zack & Cody, died Sunday, September 7, in Los Angeles. He was 79.",
+ "facts": [
+  {
+   "subject": "Jim Geoghan",
+   "predicate": "died",
+   "family": "died_or_killed",
+   "object": "Sunday, September 7, in Los Angeles",
+   "evidence": "Jim Geoghan, who co-created and executive produced the Disney Channel's touchstone sitcom The Suite Life of Zack & Cody, died Sunday, September 7, in Los Angeles.",
+   "date": "2023-09-07",
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -2,11 +2,11 @@ import { LiveHome } from "@/components/LiveHome";
 import { defaultOgImageUrl } from "@/lib/brand-images";
 import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, getSiteUrl } from "@/lib/site";
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
-import { ensureArticles, listPublicArticles, toFeedArticle } from "@/lib/store";
+import { parsePage } from "@/lib/pagination";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import type { Metadata } from "next";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 30;
 
 export async function generateMetadata({
   searchParams,
@@ -22,7 +22,7 @@ export async function generateMetadata({
       ? `Latest news today · Page ${page} | ${SITE_NAME}`
       : `Latest news today | ${SITE_NAME}`;
   const description =
-    "Latest news today from the United States, Canada, Europe, Asia, Australia, and Africa. Breaking briefings update as stories develop.";
+    "Latest news today from the United States, Canada, the United Kingdom, Europe, the Middle East, Asia, Australia, and Africa. Breaking briefings update as stories develop.";
   return {
     title: { absolute: title },
     description,
@@ -62,16 +62,14 @@ export default async function HomePage({
   searchParams: Promise<{ page?: string }>;
 }) {
   const { page: pageParam } = await searchParams;
-  await ensureArticles();
-  const archive = listPublicArticles();
-  const { items, page, totalPages, total } = paginateItems(archive, parsePage(pageParam), PAGE_SIZE);
+  const { items, page, totalPages, total } = await getFeedPage({ page: parsePage(pageParam) });
 
   return (
     <>
       <JsonLd
         data={collectionPageJsonLd(
           "Latest news today",
-          "Latest news today from the United States, Canada, Europe, Asia, Australia, and Africa.",
+          "Latest news today from the United States, Canada, the United Kingdom, Europe, the Middle East, Asia, Australia, and Africa.",
           page > 1 ? `/?page=${page}` : "/",
         )}
       />

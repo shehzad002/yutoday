@@ -1,0 +1,27 @@
+{
+ "text": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft.",
+ "facts": [
+  {
+   "subject": "The newest sanctions",
+   "predicate": "target",
+   "object": "27 Iranian airlines and nine entities, cargo service providers and general sales agents",
+   "evidence": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Treasury Department",
+   "predicate": "said",
+   "object": "the IRGC has used to obtain American aircraft",
+   "evidence": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

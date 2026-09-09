@@ -1,0 +1,1270 @@
+{
+  "generatedAt": "2026-09-09T04:07:57.318Z",
+  "mode": "STOP_BEFORE_WRITING",
+  "safety": {
+    "V2_AUTO_PUBLISH": "false",
+    "V2_DRY_RUN": "true"
+  },
+  "discovered": 5269,
+  "clustered": 191,
+  "eventClusters": 191,
+  "countryRejected": 135,
+  "hardDisqualified": 175,
+  "rankableClusters": 16,
+  "verifiabilityQualified": 16,
+  "eligibleCandidates": 16,
+  "scoreRange": {
+    "min": 12,
+    "max": 70
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "clusterId": "c_b06f25047365685b",
+      "title": "‘Dire consequences’: BBL sell-off slammed amid fears for grassroots cricket",
+      "score": 70,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 1,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,two_reputable_candidates,headline_event_agreement,only_two_publisher_families,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 2,
+      "clusterId": "c_1fa296cbdf93aa1a",
+      "title": "Sarah, 7, was just recognised as student of the week. She died on the drive home from school",
+      "score": 70,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 1,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,two_reputable_candidates,headline_event_agreement,only_two_publisher_families,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 3,
+      "clusterId": "c_eea4d64cd30e9d51",
+      "title": "Elly De La Cruz's bullet nabs Dodgers' Teoscar Hernandez",
+      "score": 68,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.167,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,official_or_primary_source,medium_factual_overlap,only_two_publisher_families,medium_factual_overlap,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 4,
+      "clusterId": "c_d929c181ab83bfef",
+      "title": "Iran says it hit American vessels, oil tankers in Hormuz in retaliation for U.S. strikes",
+      "score": 62,
+      "sourceCandidateCount": 3,
+      "independentSourceFamilyCount": 3,
+      "sameEventConfidence": 0.135,
+      "hardOutcome": false,
+      "penalties": [
+        "no_official_source",
+        "weak_headline_agreement",
+        "weaker_hard_outcome_signal"
+      ],
+      "reasonSelected": "three_independent_families,one_reputable_candidate,third_source_fallback,no_official_source,weak_headline_agreement,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 5,
+      "clusterId": "c_0324ce0cba2fbba1",
+      "title": "Australian World Cup star Volpato fined over positive cocaine test - RFI",
+      "score": 58,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.231,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,one_reputable_candidate,medium_factual_overlap,only_two_publisher_families,no_official_source,medium_factual_overlap"
+    },
+    {
+      "rank": 6,
+      "clusterId": "c_50b2b0c474eddeaa",
+      "title": "49ers Down Under: ABC7 Eyewitness News in Melbourne for Niner's season opener against Rams",
+      "score": 56,
+      "sourceCandidateCount": 8,
+      "independentSourceFamilyCount": 6,
+      "sameEventConfidence": 0.112,
+      "hardOutcome": false,
+      "penalties": [
+        "no_official_source",
+        "weak_headline_agreement",
+        "weaker_hard_outcome_signal",
+        "soft_or_complex_framing"
+      ],
+      "reasonSelected": "three_independent_families,two_reputable_candidates,third_source_fallback,no_official_source,weak_headline_agreement,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 7,
+      "clusterId": "c_3e06546b48dc7595",
+      "title": "Hawaiian homes devastated by Hurricane Lowell",
+      "score": 56,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": true,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,explicit_hard_event,single_family_or_one_candidate,no_official_source"
+    },
+    {
+      "rank": 8,
+      "clusterId": "c_7d8e51b5c27693de",
+      "title": "Tung Chee-hwa, Who Led Hong Kong After Its Return to China, Dies at 89",
+      "score": 56,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": true,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,explicit_hard_event,single_family_or_one_candidate,no_official_source"
+    },
+    {
+      "rank": 9,
+      "clusterId": "c_ea3c70e4a9de94cb",
+      "title": "Hormuz Strait traffic stays below 10-day average",
+      "score": 52,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.667,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,headline_event_agreement,only_two_publisher_families,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 10,
+      "clusterId": "c_36f497af53ba4be3",
+      "title": "LSU roster finalized: Lane Kiffin doesn't add ex-NFL players Dae'Quan Wright, Zxavian Harris to team",
+      "score": 52,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.412,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,headline_event_agreement,only_two_publisher_families,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 11,
+      "clusterId": "c_f7143007a27c26c7",
+      "title": "UK air traffic control breakdown strands hundreds of thousands of passengers",
+      "score": 36,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 12,
+      "clusterId": "c_fb88d40f312c43ff",
+      "title": "Smart glasses banned from Melbourne council's pools, gyms and playgrounds",
+      "score": 36,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 13,
+      "clusterId": "c_85a67f1fe1062157",
+      "title": "FBI involved in locating bodies of Jake and Callum Robinson in Mexico, court hears",
+      "score": 36,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 14,
+      "clusterId": "c_0e76e67f21808725",
+      "title": "US Open 2026 quarter-final: Ben Shelton v Carlos Alcaraz – live updates",
+      "score": 26,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "soft_or_complex_framing",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 15,
+      "clusterId": "c_b7cfa14c4bf56a67",
+      "title": "IRGC claims attacks on oil tankers, ships and US vessels",
+      "score": 22,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,headline_event_agreement,single_family_or_one_candidate,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+    },
+    {
+      "rank": 16,
+      "clusterId": "c_500748a047d2f998",
+      "title": "Federal Film & TV Tax Credits Not A Done Deal, Adam Schiff Says; White House Involved: “Negotiations Are Ongoing”",
+      "score": 12,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weaker_hard_outcome_signal",
+        "soft_or_complex_framing",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,headline_event_agreement,single_family_or_one_candidate,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+    }
+  ],
+  "terminalCounts": {
+    "NO_SECOND_SOURCE": 1,
+    "SECOND_SOURCE_NOT_SAME_EVENT": 5,
+    "SOURCE_NOT_INDEPENDENT": 0,
+    "EXTRACTION_FAILED": 0,
+    "NO_SHARED_CORE": 6,
+    "CORE_ROLE_MISMATCH": 0,
+    "CORE_ENTAILMENT_FAILED": 0,
+    "FACT_GRAPH_INVALID": 1,
+    "INSUFFICIENT_VERIFIED_CORE": 0,
+    "SOURCE_DOMINANCE": 0,
+    "EVENT_PURITY_FAILED": 2,
+    "OTHER": 0,
+    "WRITE_ELIGIBLE": 1
+  },
+  "rows": [
+    {
+      "clusterId": "c_b06f25047365685b",
+      "title": "‘Dire consequences’: BBL sell-off slammed amid fears for grassroots cricket",
+      "importance": 59,
+      "verifiability": {
+        "rank": 1,
+        "clusterId": "c_b06f25047365685b",
+        "title": "‘Dire consequences’: BBL sell-off slammed amid fears for grassroots cricket",
+        "score": 70,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 1,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,two_reputable_candidates,headline_event_agreement,only_two_publisher_families,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "SECOND_SOURCE_NOT_SAME_EVENT",
+      "research": {
+        "ok": false,
+        "failure": "CONFLICTING_FACTS",
+        "dropReason": "CONFLICTING_FACTS",
+        "sources": [
+          {
+            "name": "Daniel Brettig",
+            "url": "https://www.smh.com.au/sport/cricket/dire-consequences-bbl-sell-off-slammed-amid-fears-for-grassroots-cricket-20260909-p60vt3.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 9,
+        "retrievalFailures": {
+          "chrome_or_thin": 6,
+          "html_empty": 1
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    },
+    {
+      "clusterId": "c_1fa296cbdf93aa1a",
+      "title": "Sarah, 7, was just recognised as student of the week. She died on the drive home from school",
+      "importance": 59,
+      "verifiability": {
+        "rank": 2,
+        "clusterId": "c_1fa296cbdf93aa1a",
+        "title": "Sarah, 7, was just recognised as student of the week. She died on the drive home from school",
+        "score": 70,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 1,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,two_reputable_candidates,headline_event_agreement,only_two_publisher_families,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "SECOND_SOURCE_NOT_SAME_EVENT",
+      "research": {
+        "ok": false,
+        "failure": "RESEARCH_MORE:same_event",
+        "dropReason": "SAME_EVENT_SECOND_REJECTED",
+        "sources": [
+          {
+            "name": "Eleanor Campbell, James Costa, Alexander Darling",
+            "url": "https://www.smh.com.au/national/victoria/two-children-die-six-injured-in-school-pick-up-tragedy-near-bacchus-marsh-20260909-p60vmm.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 2,
+        "retrievalFailures": {
+          "html_empty": 3,
+          "tier_low": 3
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    },
+    {
+      "clusterId": "c_eea4d64cd30e9d51",
+      "title": "Elly De La Cruz's bullet nabs Dodgers' Teoscar Hernandez",
+      "importance": 63,
+      "verifiability": {
+        "rank": 3,
+        "clusterId": "c_eea4d64cd30e9d51",
+        "title": "Elly De La Cruz's bullet nabs Dodgers' Teoscar Hernandez",
+        "score": 68,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 0.167,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "medium_factual_overlap",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,official_or_primary_source,medium_factual_overlap,only_two_publisher_families,medium_factual_overlap,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "cbssports.com",
+            "url": "https://www.cbssports.com/fantasy/baseball/news/dodgers-teoscar-hernandez-homer-steal-in-win/",
+            "tier": "C"
+          },
+          {
+            "name": "Los Angeles Times",
+            "url": "https://www.latimes.com/sports/dodgers/story/2026-09-07/shohei-ohtani-returns-pitching-dodgers-reds-mlb",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 4,
+        "retrievalFailures": {
+          "html_empty": 13,
+          "tier_low": 9,
+          "chrome_or_thin": 4
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 1,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_d929c181ab83bfef",
+      "title": "Iran says it hit American vessels, oil tankers in Hormuz in retaliation for U.S. strikes",
+      "importance": 63,
+      "verifiability": {
+        "rank": 4,
+        "clusterId": "c_d929c181ab83bfef",
+        "title": "Iran says it hit American vessels, oil tankers in Hormuz in retaliation for U.S. strikes",
+        "score": 62,
+        "sourceCandidateCount": 3,
+        "independentSourceFamilyCount": 3,
+        "sameEventConfidence": 0.135,
+        "hardOutcome": false,
+        "penalties": [
+          "no_official_source",
+          "weak_headline_agreement",
+          "weaker_hard_outcome_signal"
+        ],
+        "reasonSelected": "three_independent_families,one_reputable_candidate,third_source_fallback,no_official_source,weak_headline_agreement,weaker_hard_outcome_signal"
+      },
+      "terminal": "WRITE_ELIGIBLE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/iran-war-us-strait-of-hormuz-oil-gas-price-strikes/",
+            "tier": "B"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/09/iran-attacks-us-base-jordan-hormuz-impasse-deepens",
+            "tier": "C"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "html_empty": 1
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "WRITE",
+        "reason": "ok",
+        "health": {
+          "ok": true,
+          "factGraphValid": true,
+          "action": "WRITE",
+          "reason": "ok",
+          "multiSupportedCoreFacts": 1,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.938,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 1,
+        "verifiedCoreClaims": [
+          {
+            "claim": "Iran | announced | missiles toward U.S. targets",
+            "sources": [
+              "https://www.cbsnews.com/live-updates/iran-war-us-strait-of-hormuz-oil-gas-price-strikes/",
+              "https://www.al-monitor.com/originals/2026/09/iran-attacks-us-base-jordan-hormuz-impasse-deepens"
+            ],
+            "evidence": [
+              "Iran has launched missiles toward U.S. targets in Jordan, Iranian state-run media said, following the latest American strikes.",
+              "Iran has launched missiles toward U.S. targets in Jordan, Iranian state-run media said, following the latest American strikes.",
+              "Minutes later, Iran's Revolutionary Guards -- the most powerful arm of the Iranian military -- said they had struck the US air base of Al-Azraq in Jordan with missiles, state media reported."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "clusterId": "c_0324ce0cba2fbba1",
+      "title": "Australian World Cup star Volpato fined over positive cocaine test - RFI",
+      "importance": 67,
+      "verifiability": {
+        "rank": 5,
+        "clusterId": "c_0324ce0cba2fbba1",
+        "title": "Australian World Cup star Volpato fined over positive cocaine test - RFI",
+        "score": 58,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 0.231,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "no_official_source",
+          "medium_factual_overlap",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,one_reputable_candidate,medium_factual_overlap,only_two_publisher_families,no_official_source,medium_factual_overlap"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "apnews.com",
+            "url": "https://apnews.com/article/volpato-cocaine-australia-italy-soccer-world-cup-163ff271df536631e1521b4e9931fbe9",
+            "tier": "B"
+          },
+          {
+            "name": "ABC Australia",
+            "url": "https://www.abc.net.au/news/2026-09-09/socceroo-cristian-volpato-future-doubt-cocaine-test/107132924",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "chrome_or_thin": 1
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 1,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_50b2b0c474eddeaa",
+      "title": "49ers Down Under: ABC7 Eyewitness News in Melbourne for Niner's season opener against Rams",
+      "importance": 63,
+      "verifiability": {
+        "rank": 6,
+        "clusterId": "c_50b2b0c474eddeaa",
+        "title": "49ers Down Under: ABC7 Eyewitness News in Melbourne for Niner's season opener against Rams",
+        "score": 56,
+        "sourceCandidateCount": 8,
+        "independentSourceFamilyCount": 6,
+        "sameEventConfidence": 0.112,
+        "hardOutcome": false,
+        "penalties": [
+          "no_official_source",
+          "weak_headline_agreement",
+          "weaker_hard_outcome_signal",
+          "soft_or_complex_framing"
+        ],
+        "reasonSelected": "three_independent_families,two_reputable_candidates,third_source_fallback,no_official_source,weak_headline_agreement,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SECOND_SOURCE",
+      "research": {
+        "ok": false,
+        "failure": "HOLD_NEED_MORE_SOURCES:off_topic",
+        "dropReason": "NO_SECOND_CANDIDATE_REACHED_MERGE",
+        "sources": [
+          {
+            "name": "Emily Kaine",
+            "url": "https://www.smh.com.au/national/australia-news-live-right-wing-politicians-say-government-s-social-media-laws-are-politically-motivated-censorship-number-of-australians-missing-in-nepal-revised-down-to-35-says-dfat-20260909-p60vmh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "html_empty": 1,
+          "chrome_or_thin": 3,
+          "tier_low": 3
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    },
+    {
+      "clusterId": "c_3e06546b48dc7595",
+      "title": "Hawaiian homes devastated by Hurricane Lowell",
+      "importance": 60,
+      "verifiability": {
+        "rank": 7,
+        "clusterId": "c_3e06546b48dc7595",
+        "title": "Hawaiian homes devastated by Hurricane Lowell",
+        "score": 56,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": true,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,explicit_hard_event,single_family_or_one_candidate,no_official_source"
+      },
+      "terminal": "EVENT_PURITY_FAILED",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "theguardian.com",
+            "url": "https://www.theguardian.com/us-news/2026/sep/08/hawaii-hurricane-lowell",
+            "tier": "B"
+          },
+          {
+            "name": "nbcnews.com",
+            "url": "https://www.nbcnews.com/news/us-news/hurricane-lowell-expected-pass-one-hawaiian-island-major-rains-rcna596552",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "chrome_or_thin": 1
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "HOLD_FACT_GRAPH",
+        "reason": "event_purity=0.625;contaminants=news/2026/sep/08/hawaii-hurricane-lowell:Center of storm passed west of the islands and was moving aw|news/2026/sep/08/hawaii-hurricane-lowell:Emergency officials asked residents to stay off roads as dam",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "HOLD_FACT_GRAPH",
+          "reason": "event_purity=0.625;contaminants=news/2026/sep/08/hawaii-hurricane-lowell:Center of storm passed west of the islands and was moving aw|news/2026/sep/08/hawaii-hurricane-lowell:Emergency officials asked residents to stay off roads as dam",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.625,
+          "eventPurityPass": false,
+          "details": [
+            "news/2026/sep/08/hawaii-hurricane-lowell:Center of storm passed west of the islands and was moving aw",
+            "news/2026/sep/08/hawaii-hurricane-lowell:Emergency officials asked residents to stay off roads as dam",
+            "news/2026/sep/08/hawaii-hurricane-lowell:Waves that crashed onto Kauai’s southern coast tore apart a "
+          ]
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_7d8e51b5c27693de",
+      "title": "Tung Chee-hwa, Who Led Hong Kong After Its Return to China, Dies at 89",
+      "importance": 48,
+      "verifiability": {
+        "rank": 8,
+        "clusterId": "c_7d8e51b5c27693de",
+        "title": "Tung Chee-hwa, Who Led Hong Kong After Its Return to China, Dies at 89",
+        "score": 56,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": true,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,explicit_hard_event,single_family_or_one_candidate,no_official_source"
+      },
+      "terminal": "FACT_GRAPH_INVALID",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "ABC News - Breaking News, Latest News and Videos",
+            "url": "https://abcnews.com/International/wireStory/tung-chee-hwa-hong-kongs-post-colonial-leader-136279919",
+            "tier": "B"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cn457lq938jo",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "html_empty": 2
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "HOLD_SOURCE_DOMINANT",
+        "reason": "extreme_fact_dominance=1",
+        "health": {
+          "ok": true,
+          "factGraphValid": true,
+          "action": "WRITE",
+          "reason": "ok",
+          "multiSupportedCoreFacts": 1,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 1,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 1,
+        "verifiedCoreClaims": [
+          {
+            "claim": "Tung Chee-hwa | died_or_killed | age 89",
+            "sources": [
+              "https://abcnews.com/International/wireStory/tung-chee-hwa-hong-kongs-post-colonial-leader-136279919",
+              "https://www.bbc.com/news/articles/cn457lq938jo"
+            ],
+            "evidence": [
+              "Hong Kong 's first post-handover leader, Tung Chee-hwa, who struggled to cope with an Asian financial crisis and growing protests for democracy in the early years under Chinese rule, has died at age 89.",
+              "Tung Chee-hwa, Hong Kong's first leader after the city returned to Chinese rule, has died at the age of 89."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "clusterId": "c_ea3c70e4a9de94cb",
+      "title": "Hormuz Strait traffic stays below 10-day average",
+      "importance": 36,
+      "verifiability": {
+        "rank": 9,
+        "clusterId": "c_ea3c70e4a9de94cb",
+        "title": "Hormuz Strait traffic stays below 10-day average",
+        "score": 52,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 0.667,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "no_official_source",
+          "no_reputable_candidate",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,headline_event_agreement,only_two_publisher_families,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "Mera Aladam",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hormuz-strait-traffic-stays-below-10-day-average",
+            "tier": "C"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/09/shipping-traffic-strait-hormuz-stays-below-10-day-average-data-shows",
+            "tier": "C"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {},
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.778,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_36f497af53ba4be3",
+      "title": "LSU roster finalized: Lane Kiffin doesn't add ex-NFL players Dae'Quan Wright, Zxavian Harris to team",
+      "importance": 54,
+      "verifiability": {
+        "rank": 10,
+        "clusterId": "c_36f497af53ba4be3",
+        "title": "LSU roster finalized: Lane Kiffin doesn't add ex-NFL players Dae'Quan Wright, Zxavian Harris to team",
+        "score": 52,
+        "sourceCandidateCount": 2,
+        "independentSourceFamilyCount": 2,
+        "sameEventConfidence": 0.412,
+        "hardOutcome": false,
+        "penalties": [
+          "only_two_publisher_families",
+          "no_official_source",
+          "no_reputable_candidate",
+          "weaker_hard_outcome_signal",
+          "only_two_source_candidates"
+        ],
+        "reasonSelected": "two_independent_families,headline_event_agreement,only_two_publisher_families,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "cbssports.com",
+            "url": "https://www.cbssports.com/college-football/news/lsu-roster-ex-nfl-players-lane-kiffin-daequan-wright-zxavian-harris/",
+            "tier": "C"
+          },
+          {
+            "name": "Bleacher Report",
+            "url": "https://bleacherreport.com/articles/25497518-lane-kiffin-reportedly-makes-final-lsu-roster-decision-daequan-wright-zxavian-harris",
+            "tier": "C"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {
+          "chrome_or_thin": 3
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.875,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_f7143007a27c26c7",
+      "title": "UK air traffic control breakdown strands hundreds of thousands of passengers",
+      "importance": 48,
+      "verifiability": {
+        "rank": 11,
+        "clusterId": "c_f7143007a27c26c7",
+        "title": "UK air traffic control breakdown strands hundreds of thousands of passengers",
+        "score": 36,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "EVENT_PURITY_FAILED",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "Gwyn Topham Transport correspondent",
+            "url": "https://www.theguardian.com/business/2026/sep/08/uk-airport-disruption-rights-if-affected-london-gatwick-heathrow-manchester-birmingham",
+            "tier": "B"
+          },
+          {
+            "name": "aljazeera.com",
+            "url": "https://www.aljazeera.com/news/2026/9/8/hundreds-of-flights-delayed-cancelled-after-uk-air-traffic-control-glitch",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {},
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "HOLD_FACT_GRAPH",
+        "reason": "event_purity=0;contaminants=n-gatwick-heathrow-manchester-birmingham:Air traffic control issue affecting airports across UK on Tu|n-gatwick-heathrow-manchester-birmingham:Airports across the UK including Manchester, Birmingham and ",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "HOLD_FACT_GRAPH",
+          "reason": "event_purity=0;contaminants=n-gatwick-heathrow-manchester-birmingham:Air traffic control issue affecting airports across UK on Tu|n-gatwick-heathrow-manchester-birmingham:Airports across the UK including Manchester, Birmingham and ",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0,
+          "eventPurityPass": false,
+          "details": [
+            "n-gatwick-heathrow-manchester-birmingham:Air traffic control issue affecting airports across UK on Tu",
+            "n-gatwick-heathrow-manchester-birmingham:Airports across the UK including Manchester, Birmingham and ",
+            "n-gatwick-heathrow-manchester-birmingham:The technical issue was announced shortly before 2pm and was"
+          ]
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_fb88d40f312c43ff",
+      "title": "Smart glasses banned from Melbourne council's pools, gyms and playgrounds",
+      "importance": 48,
+      "verifiability": {
+        "rank": 12,
+        "clusterId": "c_fb88d40f312c43ff",
+        "title": "Smart glasses banned from Melbourne council's pools, gyms and playgrounds",
+        "score": 36,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "SECOND_SOURCE_NOT_SAME_EVENT",
+      "research": {
+        "ok": false,
+        "failure": "CONFLICTING_FACTS",
+        "dropReason": "CONFLICTING_FACTS",
+        "sources": [
+          {
+            "name": "Melissa Brown",
+            "url": "https://www.abc.net.au/news/2026-09-09/yarra-council-bans-smart-glasses-from-pools-playgrounds/107132706",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 1,
+        "sameEventReject": 4,
+        "retrievalFailures": {
+          "html_empty": 8,
+          "chrome_or_thin": 4,
+          "tier_low": 1
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    },
+    {
+      "clusterId": "c_85a67f1fe1062157",
+      "title": "FBI involved in locating bodies of Jake and Callum Robinson in Mexico, court hears",
+      "importance": 48,
+      "verifiability": {
+        "rank": 13,
+        "clusterId": "c_85a67f1fe1062157",
+        "title": "FBI involved in locating bodies of Jake and Callum Robinson in Mexico, court hears",
+        "score": 36,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "Carrington Clarke and Lucia Stein",
+            "url": "https://www.abc.net.au/news/2026-09-09/fbi-found-bodies-of-jake-and-callum-robinson/107129170",
+            "tier": "B"
+          },
+          {
+            "name": "theguardian.com",
+            "url": "https://www.theguardian.com/world/2026/sep/07/alleged-killers-of-australian-surfers-and-american-friend-go-on-trial-in-mexico",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 0,
+        "retrievalFailures": {},
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.9,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_0e76e67f21808725",
+      "title": "US Open 2026 quarter-final: Ben Shelton v Carlos Alcaraz – live updates",
+      "importance": 48,
+      "verifiability": {
+        "rank": 14,
+        "clusterId": "c_0e76e67f21808725",
+        "title": "US Open 2026 quarter-final: Ben Shelton v Carlos Alcaraz – live updates",
+        "score": 26,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "weaker_hard_outcome_signal",
+          "soft_or_complex_framing",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+      },
+      "terminal": "NO_SHARED_CORE",
+      "research": {
+        "ok": true,
+        "sources": [
+          {
+            "name": "Bryan Armen Graham at Flushing Meadows",
+            "url": "https://www.theguardian.com/sport/2026/sep/08/frances-tiafoe-alex-michelsen-us-open-quarter-final",
+            "tier": "B"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/us-open-carlos-alcaraz-feccb0ff7cd05ebb4dffb3913e90280d",
+            "tier": "B"
+          }
+        ],
+        "sameEventPass": 2,
+        "sameEventReject": 4,
+        "retrievalFailures": {
+          "html_empty": 7,
+          "tier_low": 8,
+          "chrome_or_thin": 5
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      },
+      "graph": {
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "health": {
+          "ok": false,
+          "factGraphValid": false,
+          "action": "RESEARCH_MORE",
+          "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+          "multiSupportedCoreFacts": 0,
+          "malformedCoreRejected": 0,
+          "unsupportedRejected": 0,
+          "roleDirectionRejected": 0,
+          "invalidPassageProvenance": 0,
+          "conflicts": [],
+          "eventPurity": 0.875,
+          "eventPurityPass": true,
+          "details": []
+        },
+        "multiSupportedCoreFacts": 0,
+        "verifiedCoreClaims": []
+      }
+    },
+    {
+      "clusterId": "c_b7cfa14c4bf56a67",
+      "title": "IRGC claims attacks on oil tankers, ships and US vessels",
+      "importance": 25,
+      "verifiability": {
+        "rank": 15,
+        "clusterId": "c_b7cfa14c4bf56a67",
+        "title": "IRGC claims attacks on oil tankers, ships and US vessels",
+        "score": 22,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "no_reputable_candidate",
+          "weaker_hard_outcome_signal",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,headline_event_agreement,single_family_or_one_candidate,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+      },
+      "terminal": "SECOND_SOURCE_NOT_SAME_EVENT",
+      "research": {
+        "ok": false,
+        "failure": "RESEARCH_MORE:same_event",
+        "dropReason": "SAME_EVENT_SECOND_REJECTED",
+        "sources": [
+          {
+            "name": "Mera Aladam",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-attacks-oil-tankers-ships-and-us-vessels",
+            "tier": "C"
+          }
+        ],
+        "sameEventPass": 1,
+        "sameEventReject": 1,
+        "retrievalFailures": {
+          "html_empty": 3,
+          "chrome_or_thin": 7
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    },
+    {
+      "clusterId": "c_500748a047d2f998",
+      "title": "Federal Film & TV Tax Credits Not A Done Deal, Adam Schiff Says; White House Involved: “Negotiations Are Ongoing”",
+      "importance": 65,
+      "verifiability": {
+        "rank": 16,
+        "clusterId": "c_500748a047d2f998",
+        "title": "Federal Film & TV Tax Credits Not A Done Deal, Adam Schiff Says; White House Involved: “Negotiations Are Ongoing”",
+        "score": 12,
+        "sourceCandidateCount": 1,
+        "independentSourceFamilyCount": 1,
+        "sameEventConfidence": 0.5,
+        "hardOutcome": false,
+        "penalties": [
+          "single_family_or_one_candidate",
+          "no_official_source",
+          "no_reputable_candidate",
+          "weaker_hard_outcome_signal",
+          "soft_or_complex_framing",
+          "fewer_than_two_source_candidates"
+        ],
+        "reasonSelected": "one_family_rankable,headline_event_agreement,single_family_or_one_candidate,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+      },
+      "terminal": "SECOND_SOURCE_NOT_SAME_EVENT",
+      "research": {
+        "ok": false,
+        "failure": "RESEARCH_MORE:same_event",
+        "dropReason": "SAME_EVENT_SECOND_REJECTED",
+        "sources": [
+          {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/09/federal-film-tv-tax-credits-latest-1237071772/",
+            "tier": "C"
+          }
+        ],
+        "sameEventPass": 1,
+        "sameEventReject": 6,
+        "retrievalFailures": {
+          "chrome_or_thin": 2,
+          "html_empty": 9
+        },
+        "publisherRecoveries": 0,
+        "alternateRecoveries": 0
+      }
+    }
+  ]
+}

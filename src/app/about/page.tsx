@@ -57,7 +57,7 @@ export default function AboutPage() {
 
       <h2 className="!mt-8 text-xl font-bold">Coverage</h2>
       <p>
-        We cover the United States, Canada, United Kingdom, Germany, France, India, Japan, South
+        We cover the United States, Canada, United Kingdom, Europe, the Middle East, India, Japan, South
         Korea, Indonesia, Hong Kong, Australia, New Zealand, South Africa, Nigeria, Kenya, and more.
         Stories are organized by category and region so you can find what matters to you.
       </p>

@@ -1,0 +1,52 @@
+{
+ "text": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+ "facts": [
+  {
+   "subject": "Danielle Deadwyler",
+   "predicate": "have joined",
+   "family": "joined",
+   "object": "Billie Eilish and Carey Mulligan in The Bell Jar",
+   "evidence": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ike Barinholtz",
+   "predicate": "have joined",
+   "family": "joined",
+   "object": "Billie Eilish and Carey Mulligan in The Bell Jar",
+   "evidence": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Connor Storrie",
+   "predicate": "have joined",
+   "family": "joined",
+   "object": "Billie Eilish and Carey Mulligan in The Bell Jar",
+   "evidence": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sarah Polley",
+   "predicate": "directed",
+   "object": "The Bell Jar",
+   "evidence": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

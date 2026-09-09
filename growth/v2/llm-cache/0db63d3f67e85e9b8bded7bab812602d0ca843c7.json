@@ -1,0 +1,29 @@
+{
+ "text": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+ "facts": [
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "family": "said",
+   "object": "reducing economic ties with the United States would come at a cost but the long-term benefits were clear",
+   "evidence": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "retaliatory tariffs",
+   "predicate": "took effect",
+   "family": "took_effect",
+   "object": "on US products",
+   "evidence": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

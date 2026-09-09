@@ -23,6 +23,7 @@ export function websiteJsonLd() {
     description: SITE_TAGLINE,
     inLanguage: "en",
     publisher: { "@id": `${url}/#organization` },
+    image: publisherLogoUrl(),
     potentialAction: {
       "@type": "SearchAction",
       target: `${url}/search?q={search_term_string}`,
@@ -105,12 +106,12 @@ export function articleJsonLd(article: Article) {
       isPartOf: { "@id": `${site}/#website` },
       url,
       articleSection: category?.label || article.category,
-      keywords: [...article.keywords, category?.label || "", "latest news"]
+      keywords: [...(article.keywords || []), category?.label || "", "latest news"]
         .filter(Boolean)
         .join(", "),
       wordCount: wordCount(body),
       articleBody: body.slice(0, 5000),
-      about: article.keywords.slice(0, 4).map((keyword) => ({
+      about: (article.keywords || []).slice(0, 4).map((keyword) => ({
         "@type": "Thing",
         name: keyword,
       })),
@@ -170,11 +171,11 @@ export function articleJsonLd(article: Article) {
         { "@type": "ListItem", position: 3, name: article.title, item: url },
       ],
     },
-    article.faq.length
+    (article.faq || []).length
       ? {
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: article.faq.map((item) => ({
+          mainEntity: (article.faq || []).map((item) => ({
             "@type": "Question",
             name: item.question,
             acceptedAnswer: {

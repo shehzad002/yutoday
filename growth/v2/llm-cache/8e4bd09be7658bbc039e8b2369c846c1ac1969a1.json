@@ -1,0 +1,29 @@
+{
+ "text": "The UK announced sanctions on Israeli settlements in the West Bank after accusing Israel of allowing ethnic cleansing of Palestinians.",
+ "facts": [
+  {
+   "subject": "The UK",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "sanctions on Israeli settlements in the West Bank",
+   "evidence": "The UK announced sanctions on Israeli settlements in the West Bank after accusing Israel of allowing ethnic cleansing of Palestinians.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The UK",
+   "predicate": "accusing",
+   "family": "accused",
+   "object": "Israel of allowing ethnic cleansing of Palestinians",
+   "evidence": "The UK announced sanctions on Israeli settlements in the West Bank after accusing Israel of allowing ethnic cleansing of Palestinians.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

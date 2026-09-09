@@ -1,0 +1,52 @@
+{
+ "text": "Zack Polanski is facing unexpected opposition from his own party in his attempt to fight the Holborn and St Pancras byelection for the Greens, with a local councillor saying he is also seeking the nomination.\n\nHamza Chowdhury says most of his fellow Green Camden councillors back him to contest 8 October byelection.\n\nSpeaking about the move to the area, he said he cycles from a flat in Hackney.",
+ "facts": [
+  {
+   "subject": "Zack Polanski",
+   "predicate": "is facing",
+   "object": "unexpected opposition from his own party in his attempt to fight the Holborn and St Pancras byelection for the Greens",
+   "evidence": "Zack Polanski is facing unexpected opposition from his own party in his attempt to fight the Holborn and St Pancras byelection for the Greens, with a local councillor saying he is also seeking the nomination.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a local councillor",
+   "predicate": "is saying",
+   "family": "told",
+   "object": "he is also seeking the nomination",
+   "evidence": "Zack Polanski is facing unexpected opposition from his own party in his attempt to fight the Holborn and St Pancras byelection for the Greens, with a local councillor saying he is also seeking the nomination.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hamza Chowdhury",
+   "predicate": "says",
+   "family": "told",
+   "object": "most of his fellow Green Camden councillors back him to contest 8 October byelection",
+   "evidence": "Hamza Chowdhury says most of his fellow Green Camden councillors back him to contest 8 October byelection.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "said",
+   "family": "told",
+   "object": "he cycles from a flat in Hackney",
+   "evidence": "Speaking about the move to the area, he said he cycles from a flat in Hackney.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Hamza Chowdhury"
+  }
+ ]
+}

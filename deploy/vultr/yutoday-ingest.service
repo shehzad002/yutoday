@@ -1,0 +1,12 @@
+[Unit]
+Description=YuToday news ingest
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/yutoday/app
+EnvironmentFile=/opt/yutoday/.env
+EnvironmentFile=-/opt/yutoday/ingest.env
+ExecStart=/usr/bin/npx tsx scripts/ingest.ts
+Nice=10

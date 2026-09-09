@@ -1,0 +1,16 @@
+{
+  "clusterId": "c_1790b41616e54d27",
+  "title": "Canada's retaliatory tariffs set to take effect at midnight",
+  "humanGold": false,
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCoreCount": 0,
+  "multiCore": [],
+  "allCore": [
+    {
+      "claim": "Ontario Premier Doug Ford | cut | off America's access electricity critical minerals | type:RESULT | dateType:effectiveDate | loc:Ontario Premier Doug Ford",
+      "sources": 1
+    }
+  ],
+  "recovered": false
+}

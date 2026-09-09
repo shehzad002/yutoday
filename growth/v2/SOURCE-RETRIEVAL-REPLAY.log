@@ -1,0 +1,227 @@
+[replay] loaded 10/10 diagnostic clusters
+
+=== Hurricane warning issued for western Hawaii as Lowell approaches
+  queries: [
+  'Hurricane Lowell Hawaii warning',
+  'Hurricane Lowell warning Hawaii',
+  'Hurricane Lowell hurricane hawaii lowell',
+  'Hurricane Lowell warning Hawaii site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: false importance: 60
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 0,
+  altRec: 0,
+  publishers: 'B:CBS News | B:apnews.com'
+}
+
+=== Caitlin Clark Posts Unwanted First in Team USA's Narrow Win Over Italy
+  queries: [
+  'Caitlin Clark win Team USA posts',
+  'Caitlin Clark Team USA win',
+  'Caitlin Clark caitlin clark posts',
+  'world cup Caitlin Clark Team USA',
+  'Caitlin Clark win Team USA site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: false importance: 61
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 1,
+  altRec: 0,
+  publishers: 'B:Newsweek | C:sportingnews.com'
+}
+
+=== This Is The Best Domestic Airline For Customer Satisfaction Among Economy Travelers In 202
+  queries: [
+  'CMAT Smash End Consequences domestic 2026',
+  'CMAT Smash End This Is Best domestic',
+  'CMAT Smash End domestic airline customer',
+  'CMAT Smash End This Is Best Consequences site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: true importance: 63
+  result: {
+  ok: false,
+  failure: 'HOLD_SOFT_STORY',
+  drop: 'SOFT_LOW_VALUE_STORY',
+  soft: true,
+  sources: 0,
+  pubRec: 0,
+  altRec: 0,
+  publishers: ''
+}
+
+=== Live Champions League table: 2026/27 season standings
+  queries: [
+  'Live Champions League Champions League sports 2026',
+  'Live Champions League Champions League champions',
+  'Live Champions League champions league sports',
+  'champions league Live Champions League',
+  'Live Champions League Champions League site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: true importance: 54
+  result: {
+  ok: false,
+  failure: 'HOLD_SOFT_STORY',
+  drop: 'SOFT_LOW_VALUE_STORY',
+  soft: true,
+  sources: 0,
+  pubRec: 0,
+  altRec: 0,
+  publishers: ''
+}
+
+=== Pakistan launch player conduct investigation during dysfunctional England tour
+  queries: [
+  'Pakistan investigation England Cricinfo Phones england',
+  'Pakistan England investigation',
+  'Pakistan england mobile',
+  'Pakistan investigation England Cricinfo Phones England',
+  'Pakistan investigation England Cricinfo Phones site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: false importance: 59
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 1,
+  altRec: 0,
+  publishers: 'B:Ali Martin | B:The Independent'
+}
+
+=== Tokyo Film Festival Adds New Initiatives, Kashiko Kawakita Award to Honor Women in Cinema
+  queries: [
+  'Tokyo Film Festival Nippon Cinema Now',
+  'Tokyo Film Festival Kashiko Kawakita Award',
+  'Tokyo Film Festival award Cinema Tokyo Film Festival initiatives',
+  'Tokyo Film Festival Kashiko Kawakita Award award',
+  'Tokyo Film Festival tokyo festival initiatives',
+  'Tokyo Film Festival award Cinema Tokyo Film Festival Kashiko Kawakita Award'
+]
+  rejected: []
+  soft: false importance: 54
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 2,
+  altRec: 0,
+  publishers: 'C:Hollywood Reporter | C:Screen Daily'
+}
+
+=== Trump’s Trade War Is Shaping the Fight for Congress
+  queries: [
+  'Congress trade war Canada trump',
+  'Congress Trump trade war',
+  'Congress trump trade shaping',
+  'congress Canada',
+  'Congress trade war Canada site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: false importance: 71
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 0,
+  altRec: 0,
+  publishers: 'B:Global News | B:theguardian.com'
+}
+
+=== Sightings of Meghan at star-studded retreat fuel Cotswolds rumours
+  queries: [
+  'Times Meghan Markle England sightings',
+  'Times Meghan Markle Guardian Meghan sightings',
+  'Times Meghan Markle sightings meghan cotswolds',
+  'Times Meghan Markle Guardian Meghan England site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: true importance: 59
+  result: {
+  ok: false,
+  failure: 'HOLD_SOFT_STORY',
+  drop: 'SOFT_LOW_VALUE_STORY',
+  soft: true,
+  sources: 0,
+  pubRec: 0,
+  altRec: 0,
+  publishers: ''
+}
+
+=== Piers Morgan Launches ‘Football Uncensored’ On YouTube After World Cup Series Scored 60M V
+  queries: [
+  'Piers Morgan YouTube football podcast',
+  'Piers Morgan Simon Jordan Football Uncensored',
+  'Piers Morgan Football Uncensored YouTube',
+  'Piers Morgan Uncensored launches',
+  'Piers Morgan Uncensored Piers Morgan launches',
+  'Piers Morgan Uncensored piers morgan launches'
+]
+  rejected: []
+  soft: false importance: 51
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 0,
+  altRec: 0,
+  publishers: 'C:Deadline | C:podcastingtoday.co.uk'
+}
+
+=== Israel Launches Deadly Strikes in Lebanon as Military Campaign Intensifies
+  queries: [
+  'Israel strikes Lebanon Hezbollah',
+  'Lebanon strikes israel',
+  'Lebanon Israel strikes',
+  'Lebanon israel launches deadly',
+  'Lebanon strikes Israel',
+  'Lebanon strikes site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca'
+]
+  rejected: []
+  soft: false importance: 59
+  result: {
+  ok: true,
+  failure: undefined,
+  drop: undefined,
+  soft: false,
+  sources: 2,
+  pubRec: 0,
+  altRec: 0,
+  publishers: 'C:Al-Monitor | C:saudigazette.com.sa'
+}
+
+[replay] summary {
+  total: 10,
+  twoSourcePackets: 7,
+  twoSourceRate: 0.7,
+  humanObvious: 6,
+  humanObviousTwoSource: 6,
+  humanObviousRate: 1,
+  softSkipped: 3,
+  publisherRecoveries: 4,
+  alternateRecoveries: 0,
+  extractionAtLeastOne: 7,
+  targetHumanObvious: '>=6/10 if human-obvious existed (diag said 6 YES)',
+  passBar: true
+}
+[replay] wrote growth/v2/SOURCE-RETRIEVAL-REPLAY.{json,md}

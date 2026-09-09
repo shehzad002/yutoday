@@ -1,0 +1,27 @@
+{
+ "text": "Six commodity vessels transited the Strait of Hormuz on Tuesday, according to preliminary shipping data from Kpler on Wednesday.\n\nThis shows a decrease from nine a day earlier, and remains below the 10-day average of about 12. However, figures are subject to change as some ships typically switch off their transponders during the voyage.",
+ "facts": [
+  {
+   "subject": "Six commodity vessels",
+   "predicate": "transited",
+   "object": "the Strait of Hormuz",
+   "evidence": "Six commodity vessels transited the Strait of Hormuz on Tuesday, according to preliminary shipping data from Kpler on Wednesday.",
+   "date": "Tuesday",
+   "location": "the Strait of Hormuz",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Kpler"
+  },
+  {
+   "subject": "figures",
+   "predicate": "are subject to change",
+   "object": "as some ships typically switch off their transponders during the voyage",
+   "evidence": "However, figures are subject to change as some ships typically switch off their transponders during the voyage.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

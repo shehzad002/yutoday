@@ -1,0 +1,192 @@
+{
+ "text": "New information about linked cold-case murders south of Brisbane has emerged, with police releasing images of men witnesses reported seeing more than two decades ago.\n\nIain Hogg was murdered at Tweed Heads in 2002, and his red Toyota Celica was used days later in the murder of Frederick Rosson – also known as Slim Johnson – at Mount Nathan in 2002.\n\nPolice do not believe the victims were involved in crime or knew each other.\n\nPolice said on Wednesday they received new information about the identities of two unknown men with a similar description to images created using Comfit technology from witness accounts in 2002.\n\nThey said they were releasing the images with the hopes more people would come forward.\n\n“We are asking the community to take a moment to look at these images,” Detective Sergeant Scott Chapman from the homicide investigation unit said.\n\n“Someone may recognise or know these men or remember something that seemed insignificant at the time but now could be important.\n\n“Twenty-four years have passed and relationships and loyalties change. People who may once have been afraid to speak may no longer feel that way. It is never too late to come forward.”\n\nHogg, 45 when he died, was reported missing on March 12, 2002, by his elderly mother after failing to turn up to work as a manager of a liquor store at Burleigh.\n\nHis red 1992 Toyota Celica coupe with Queensland registration 861 GBW was also reported missing.\n\nWitnesses told police the car was seen in a car park near the Volunteer Marine Rescue Boat pontoon on the northern bank of Tweed River on Coral Street at Tweed Heads between 1am and 3am on March 11.\n\nThey said they saw people around the car and a flash followed by a loud bang, with police believing he might have been shot and dumped in the nearby river.\n\nAbout four days later, 67-year-old Rosson was shot and murdered in his Pademelon Pass residence at Mount Nathan and his 9mm CZ handgun and ammunition was stolen.\n\nHe had been in the process of selling t",
+ "facts": [
+  {
+   "subject": "police",
+   "predicate": "released",
+   "object": "images of men witnesses reported seeing more than two decades ago",
+   "evidence": "New information about linked cold-case murders south of Brisbane has emerged, with police releasing images of men witnesses reported seeing more than two decades ago.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iain Hogg",
+   "predicate": "was murdered",
+   "object": "at Tweed Heads in 2002",
+   "evidence": "Iain Hogg was murdered at Tweed Heads in 2002, and his red Toyota Celica was used days later in the murder of Frederick Rosson – also known as Slim Johnson – at Mount Nathan in 2002.",
+   "date": "2002",
+   "location": "Tweed Heads",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "his red Toyota Celica",
+   "predicate": "was used",
+   "object": "days later in the murder of Frederick Rosson – also known as Slim Johnson – at Mount Nathan in 2002",
+   "evidence": "Iain Hogg was murdered at Tweed Heads in 2002, and his red Toyota Celica was used days later in the murder of Frederick Rosson – also known as Slim Johnson – at Mount Nathan in 2002.",
+   "date": "2002",
+   "location": "Mount Nathan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Frederick Rosson",
+   "predicate": "was murdered",
+   "object": "at Mount Nathan in 2002",
+   "evidence": "Iain Hogg was murdered at Tweed Heads in 2002, and his red Toyota Celica was used days later in the murder of Frederick Rosson – also known as Slim Johnson – at Mount Nathan in 2002.",
+   "date": "2002",
+   "location": "Mount Nathan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "police",
+   "predicate": "do not believe",
+   "object": "the victims were involved in crime or knew each other",
+   "evidence": "Police do not believe the victims were involved in crime or knew each other.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "police",
+   "predicate": "received",
+   "object": "new information about the identities of two unknown men with a similar description to images created using Comfit technology from witness accounts in 2002",
+   "evidence": "Police said on Wednesday they received new information about the identities of two unknown men with a similar description to images created using Comfit technology from witness accounts in 2002.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "police",
+   "predicate": "said",
+   "object": "they were releasing the images with the hopes more people would come forward",
+   "evidence": "They said they were releasing the images with the hopes more people would come forward.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "Detective Sergeant Scott Chapman",
+   "predicate": "said",
+   "object": "We are asking the community to take a moment to look at these images",
+   "evidence": "“We are asking the community to take a moment to look at these images,” Detective Sergeant Scott Chapman from the homicide investigation unit said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Detective Sergeant Scott Chapman"
+  },
+  {
+   "subject": "Hogg",
+   "predicate": "was reported missing",
+   "object": "on March 12, 2002, by his elderly mother after failing to turn up to work as a manager of a liquor store at Burleigh",
+   "evidence": "Hogg, 45 when he died, was reported missing on March 12, 2002, by his elderly mother after failing to turn up to work as a manager of a liquor store at Burleigh.",
+   "date": "2002-03-12",
+   "location": "Burleigh",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "his elderly mother",
+   "predicate": "reported",
+   "object": "Hogg missing on March 12, 2002, after failing to turn up to work as a manager of a liquor store at Burleigh",
+   "evidence": "Hogg, 45 when he died, was reported missing on March 12, 2002, by his elderly mother after failing to turn up to work as a manager of a liquor store at Burleigh.",
+   "date": "2002-03-12",
+   "location": "Burleigh",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Witnesses",
+   "predicate": "told",
+   "object": "police the car was seen in a car park near the Volunteer Marine Rescue Boat pontoon on the northern bank of Tweed River on Coral Street at Tweed Heads between 1am and 3am on March 11",
+   "evidence": "Witnesses told police the car was seen in a car park near the Volunteer Marine Rescue Boat pontoon on the northern bank of Tweed River on Coral Street at Tweed Heads between 1am and 3am on March 11.",
+   "date": "2002-03-11",
+   "location": "Tweed Heads",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Witnesses"
+  },
+  {
+   "subject": "Witnesses",
+   "predicate": "said",
+   "object": "they saw people around the car and a flash followed by a loud bang",
+   "evidence": "They said they saw people around the car and a flash followed by a loud bang, with police believing he might have been shot and dumped in the nearby river.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Witnesses"
+  },
+  {
+   "subject": "police",
+   "predicate": "believe",
+   "object": "he might have been shot and dumped in the nearby river",
+   "evidence": "They said they saw people around the car and a flash followed by a loud bang, with police believing he might have been shot and dumped in the nearby river.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "Frederick Rosson",
+   "predicate": "was shot and murdered",
+   "object": "in his Pademelon Pass residence at Mount Nathan",
+   "evidence": "About four days later, 67-year-old Rosson was shot and murdered in his Pademelon Pass residence at Mount Nathan and his 9mm CZ handgun and ammunition was stolen.",
+   "date": null,
+   "location": "Mount Nathan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "had been",
+   "object": "in the process of selling the firearm",
+   "evidence": "He had been in the process of selling the firearm, which had been advertised in The Trading Post, and was contacted by a man from the Coolangatta or Tweed Heads area by phone about its purchase.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the firearm",
+   "predicate": "had been advertised",
+   "object": "in The Trading Post",
+   "evidence": "He had been in the process of selling the firearm, which had been advertised in The Trading Post, and was contacted by a man from the Coolangatta or Tweed Heads area by phone about its purchase.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "was contacted",
+   "object": "by a man from the Coolangatta or Tweed Heads area by phone about its purchase",
+   "evidence": "He had been in the process of selling the firearm, which had been advertised in The Trading Post, and was contacted by a man from the Coolangatta or Tweed Heads area by phone about its purchase.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

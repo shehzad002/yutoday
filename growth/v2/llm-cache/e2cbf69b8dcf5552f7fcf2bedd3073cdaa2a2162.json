@@ -1,0 +1,95 @@
+{
+ "text": "LONDON -- The United Kingdom on Tuesday banned trade with Israeli settlements in the occupied West Bank, where it says “settler terrorists” are carrying out “ethnic cleansing” of Palestinians, in a significant toughening of Britain's stance toward a longtime ally.\n\nFrance and Canada announced they would take similar action in an attempt to prevent expanding settlements and growing violence from making it impossible to establish a future Palestinian state.\n\nIsrael responded angrily and said it would close the British consulate in Jerusalem.\n\nForeign Secretary Ed Miliband said the U.K. will ban imports of all goods from the settlements and bar companies from providing services for the settlements, including financing, construction, infrastructure, real estate and advertising.\n\n“I do not believe the British people want us supporting the occupation by accepting products from settlements in our shops and supermarkets,\" Miliband said.",
+ "facts": [
+  {
+   "subject": "The United Kingdom",
+   "predicate": "banned",
+   "family": "banned",
+   "object": "trade with Israeli settlements in the occupied West Bank",
+   "evidence": "The United Kingdom on Tuesday banned trade with Israeli settlements in the occupied West Bank, where it says “settler terrorists” are carrying out “ethnic cleansing” of Palestinians, in a significant toughening of Britain's stance toward a longtime ally.",
+   "date": "Tuesday",
+   "location": "the occupied West Bank",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "France",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "they would take similar action",
+   "evidence": "France and Canada announced they would take similar action in an attempt to prevent expanding settlements and growing violence from making it impossible to establish a future Palestinian state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Canada",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "they would take similar action",
+   "evidence": "France and Canada announced they would take similar action in an attempt to prevent expanding settlements and growing violence from making it impossible to establish a future Palestinian state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Israel",
+   "predicate": "responded",
+   "object": "angrily",
+   "evidence": "Israel responded angrily and said it would close the British consulate in Jerusalem.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Israel",
+   "predicate": "said",
+   "family": "told",
+   "object": "it would close the British consulate in Jerusalem",
+   "evidence": "Israel responded angrily and said it would close the British consulate in Jerusalem.",
+   "date": null,
+   "location": "Jerusalem",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Israel",
+   "confidence": 1
+  },
+  {
+   "subject": "Foreign Secretary Ed Miliband",
+   "predicate": "said",
+   "family": "told",
+   "object": "the U.K. will ban imports of all goods from the settlements and bar companies from providing services for the settlements, including financing, construction, infrastructure, real estate and advertising",
+   "evidence": "Foreign Secretary Ed Miliband said the U.K. will ban imports of all goods from the settlements and bar companies from providing services for the settlements, including financing, construction, infrastructure, real estate and advertising.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Foreign Secretary Ed Miliband",
+   "confidence": 1
+  },
+  {
+   "subject": "Ed Miliband",
+   "predicate": "said",
+   "family": "told",
+   "object": "I do not believe the British people want us supporting the occupation by accepting products from settlements in our shops and supermarkets",
+   "evidence": "“I do not believe the British people want us supporting the occupation by accepting products from settlements in our shops and supermarkets,\" Miliband said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Ed Miliband",
+   "confidence": 1
+  }
+ ]
+}

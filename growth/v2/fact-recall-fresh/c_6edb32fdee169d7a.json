@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_6edb32fdee169d7a",
+  "title": "Australia politics live: Howard warns about limiting immigration; Chaney condemns Labor ‘park barrelling’ allegations",
+  "sources": [
+    "https://www.theguardian.com/australia-news/live/2026/sep/08/barnaby-joyce-one-nation-superannuation-plan-john-howard-immigration-anthony-albanese-labor-angus-taylor-coalition-pauline-hanson-ntwnfb",
+    "https://www.abc.net.au/news/2026-09-07/one-nation-pauline-hanson-rent-mortgage-super-retirement/107122814"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0.286;contaminants=s-taylor-coalition-pauline-hanson-ntwnfb:Barnaby Joyce is using every which way he can to say that On|s-taylor-coalition-pauline-hanson-ntwnfb:After a pretty heated exchange on 7.30 last night, Joyce is ",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/australia-news/live/2026/sep/08/barnaby-joyce-one-nation-superannuation-plan-john-howard-immigration-anthony-albanese-labor-angus-taylor-coalition-pauline-hanson-ntwnfb",
+      "sample": [
+        "Barnaby Joyce is using every which way he can to say that One Nation shouldn’t have to model the impact of One Nation’s policy that would allow an individual to divert 3% of their superannuation to pay their rent or mortgage.",
+        "After a pretty heated exchange on 7.30 last night, Joyce is back on the ABC speaking to RN Breakfast, and there’s once again a lot of back and forth.",
+        "He says having to model what happens to someone getting access to their own money is “conceptualised by socialism”."
+      ]
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-09-07/one-nation-pauline-hanson-rent-mortgage-super-retirement/107122814",
+      "sample": [
+        "One Nation is proposing a radical change to the superannuation system that would allow Australians who rent or pay a mortgage to divert a portion of their super payments as salary for up to three years.",
+        "One Nation leader Pauline Hanson says the change will give Australians who opt in \"breathing room\" to deal with the cost-of-living crisis.",
+        "The peak super funds body says the plan is \"economically disastrous\" and will drive up inflation while making retirees poorer."
+      ]
+    }
+  ]
+}

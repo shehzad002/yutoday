@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_166e4c0eaf27ba5a",
+  "title": "‘Safety, security and service’: behind the scenes with police at Arsenal v Chelsea",
+  "sources": [
+    "https://www.theguardian.com/football/2026/sep/06/exceptional-arteta-arsenal-fightback-win-chelsea",
+    "https://www.aol.co.uk/articles/emi-martinez-escorted-emirates-stadium-082646000.html"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/football/2026/sep/06/exceptional-arteta-arsenal-fightback-win-chelsea",
+      "sample": [
+        "Mikel Arteta warned that Arsenal are capable of hitting even greater heights after the Premier League champions sent a statement to their title rivals by fighting back from a goal down to beat Chelsea on Sunday.",
+        "Arteta’s side were under pressure after conceding for the first time this season when Morgan Rogers struck early at the Emirates Stadium, but the response to the setback was outstanding. Kai Havertz equalised before conjuring a brilliant dummy for a rejuvenated Martin Ødegaard to",
+        "“It was an exceptional performance,” Arteta said. “I enjoyed every minute from beginning to end, and the beginning was tough. But the team responded in a spectacular way – the conviction, the determination, the quality. It was beautiful. It was a fascinating game."
+      ]
+    },
+    {
+      "url": "https://www.aol.co.uk/articles/emi-martinez-escorted-emirates-stadium-082646000.html",
+      "sample": [
+        "Chelsea goalkeeper Emi Martinez appeared to be escorted out of the Emirates Stadium by bodyguards after his side’s defeat to Arsenal. The Blues were on the receiving end of a 2-1 defeat to the Gunners in the Premier League clash on Sunday afternoon.",
+        "Summer signing Morgan Rogers gave Chelsea the lead in the first minute, but Arsenal responded with goals from Kai Havertz and Martin Odegaard to secure all three points in North London.",
+        "Riccardo Calafiori also had a goal disallowed for Arsenal for an offside just a few minutes after Rogers had opened the scoring for Chelsea."
+      ]
+    }
+  ]
+}

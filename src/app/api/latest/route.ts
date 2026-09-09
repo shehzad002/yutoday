@@ -1,26 +1,18 @@
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
-import {
-  ensureArticles,
-  getArticlesByCategory,
-  getArticlesByRegion,
-  listPublicArticles,
-  toFeedArticle,
-} from "@/lib/store";
+import { parsePage } from "@/lib/pagination";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import { NextRequest, NextResponse } from "next/server";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 30;
 
 export async function GET(request: NextRequest) {
-  await ensureArticles();
   const region = request.nextUrl.searchParams.get("region") || "";
   const category = request.nextUrl.searchParams.get("category") || "";
   const page = parsePage(request.nextUrl.searchParams.get("page") || "1");
-
-  let articles = listPublicArticles();
-  if (region) articles = getArticlesByRegion(region);
-  if (category) articles = getArticlesByCategory(category);
-
-  const result = paginateItems(articles, page, PAGE_SIZE);
+  const result = await getFeedPage({
+    page,
+    region: region || undefined,
+    category: category || undefined,
+  });
   return NextResponse.json(
     {
       updatedAt: Date.now(),

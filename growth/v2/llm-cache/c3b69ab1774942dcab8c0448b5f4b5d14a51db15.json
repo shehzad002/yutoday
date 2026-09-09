@@ -1,0 +1,38 @@
+{
+ "text": "Eleventh seed Frances Tiafoe has come back from a set and a break down to beat 22-year-old Alex Michelsen in their US Open quarterfinal.\n\nMichelsen, ranked 46th in the world, had never made it past the second round at his home slam before his run this year.\n\nTiafoe will play either Carlos Alcaraz or Ben Shelton in his third US Open semifinal.",
+ "facts": [
+  {
+   "subject": "Frances Tiafoe",
+   "predicate": "has come back from a set and a break down to beat",
+   "object": "Alex Michelsen",
+   "evidence": "Eleventh seed Frances Tiafoe has come back from a set and a break down to beat 22-year-old Alex Michelsen in their US Open quarterfinal.",
+   "date": null,
+   "location": "US Open",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Alex Michelsen",
+   "predicate": "had never made it past",
+   "object": "the second round at his home slam",
+   "evidence": "Michelsen, ranked 46th in the world, had never made it past the second round at his home slam before his run this year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Frances Tiafoe",
+   "predicate": "will play",
+   "object": "either Carlos Alcaraz or Ben Shelton",
+   "evidence": "Tiafoe will play either Carlos Alcaraz or Ben Shelton in his third US Open semifinal.",
+   "date": null,
+   "location": "US Open",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

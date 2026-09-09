@@ -1,0 +1,17 @@
+{
+ "text": "The state-run Saudi Press Agency said the attacks were carried out by the Houthis after energy assets temporarily paused operations.",
+ "facts": [
+  {
+   "subject": "Saudi Press Agency",
+   "predicate": "said",
+   "family": "told",
+   "object": "the attacks were carried out by the Houthis after energy assets temporarily paused operations",
+   "evidence": "The state-run Saudi Press Agency said the attacks were carried out by the Houthis after energy assets temporarily paused operations.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "Britain imposed sanctions on the Iranian airline on Tuesday, the foreign office said.",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "imposed",
+   "object": "sanctions on the Iranian airline",
+   "evidence": "Britain imposed sanctions on the Iranian airline on Tuesday, the foreign office said.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the foreign office"
+  }
+ ]
+}

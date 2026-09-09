@@ -1,0 +1,28 @@
+{
+  "clusterId": "c_f942985c48da96e8",
+  "title": "Courtney Lawes: England legend backs end to overseas player bar",
+  "humanGold": true,
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCoreCount": 0,
+  "multiCore": [],
+  "allCore": [
+    {
+      "claim": "England | won | biggest stage | type:RESULT",
+      "sources": 1
+    },
+    {
+      "claim": "England | won | three Six Nations titles England similarly | type:RESULT | nums:105",
+      "sources": 1
+    },
+    {
+      "claim": "England | signed | one-year deal Sale two seasons Brive | type:RESULT | loc:Brive | nums:37,105",
+      "sources": 1
+    },
+    {
+      "claim": "England | announced | across Channel out reach England head | type:ANNOUNCED_ACTION",
+      "sources": 1
+    }
+  ],
+  "recovered": false
+}

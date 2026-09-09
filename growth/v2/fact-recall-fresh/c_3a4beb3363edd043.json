@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_3a4beb3363edd043",
+  "title": "Ohio Democrat Amy Acton reflects on a ‘rough day’ as witnesses recall ‘frightening’ confrontation",
+  "sources": [
+    "https://www.nbcnews.com/politics/2026-election/ohio-democrat-amy-acton-reflects-rough-day-witnesses-recall-frightenin-rcna596492",
+    "https://www.bbc.co.uk/news/articles/czezyr81g23o"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.nbcnews.com/politics/2026-election/ohio-democrat-amy-acton-reflects-rough-day-witnesses-recall-frightenin-rcna596492",
+      "sample": [
+        "Democrat Amy Acton vowed to continue on as a “fierce warrior” in her campaign for Ohio governor Monday, a day after law enforcement officials said an armed man aggressively attempted to confront her at a county fair.",
+        "“Yes, we had a rough day yesterday,” Acton told the crowd at a Labor Day parade and festival in Cleveland, NBC affiliate WKYC reported. “I am a fierce warrior in this fight. That’s exactly why I’m running. I refuse to look the other way like people didn’t look the other way when ",
+        "Acton was not injured during the Sunday incident at Mahoning County’s Canfield Fair, near Youngstown, but several others in the crowd were, officials and witnesses said. A suspect, Patrick Havas, was arrested on charges of disorderly conduct and assault."
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/czezyr81g23o",
+      "sample": [
+        "An armed man has been arrested in the US after charging towards Amy Acton, the Democratic politician campaigning to be Ohio state governor, during an event on Sunday.",
+        "The Ohio State Highway Patrol, who were working to protect Acton, told the BBC in a statement that its team had stopped the suspect before he reached Acton at Ohio's annual Canfield Fair event.",
+        "The suspect, identified as 38-year-old Patrick Havas, was carrying two pistols at the time of his arrest."
+      ]
+    }
+  ]
+}

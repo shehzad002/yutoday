@@ -1,0 +1,104 @@
+{
+ "text": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.\n\n“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of ‘South Park’ to ‘South America,'” the pair shared in a statement. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”\n\nThe switch is “South Park’s” latest shot at President Donald Trump, whom the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration. That incl\n\nIt also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name. Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America follow\n\n“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia.",
+ "facts": [
+  {
+   "subject": "Trey Parker",
+   "predicate": "have announced",
+   "object": "they are changing the name of the series",
+   "evidence": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Matt Stone",
+   "predicate": "have announced",
+   "object": "they are changing the name of the series",
+   "evidence": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Park",
+   "predicate": "mocked",
+   "object": "President Donald Trump",
+   "evidence": "That includes the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Park",
+   "predicate": "won",
+   "object": "the Creative Arts Emmy award for Outstanding Animated Program",
+   "evidence": "That includes the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Park",
+   "predicate": "repeatedly skewered",
+   "object": "him and his administration",
+   "evidence": "That includes the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Donald Trump",
+   "predicate": "has repeatedly issued orders",
+   "object": "to change names of major geographic bodies to include America in the name",
+   "evidence": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Donald Trump",
+   "predicate": "announced",
+   "object": "that his administration would now be referring to Lake Ontario as Lake America",
+   "evidence": "Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America follow",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Park Season 29",
+   "predicate": "premieres",
+   "object": "on Sept. 16 at 10 p.m. ET/PT on Comedy Central",
+   "evidence": "“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia.",
+   "date": "Sept. 16",
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "new episodes",
+   "predicate": "are available to stream",
+   "object": "on Paramount+ the next day in the U.S., Canada and Australia",
+   "evidence": "“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia.",
+   "date": null,
+   "location": "the U.S., Canada and Australia",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

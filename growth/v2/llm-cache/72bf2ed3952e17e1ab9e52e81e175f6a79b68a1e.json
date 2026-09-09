@@ -1,0 +1,17 @@
+{
+ "text": "Britain announced on Tuesday that it would ban imports of goods from Israeli settlements.",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "announced",
+   "object": "it would ban imports of goods from Israeli settlements",
+   "evidence": "Britain announced on Tuesday that it would ban imports of goods from Israeli settlements.",
+   "date": "Tuesday",
+   "location": "Britain",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

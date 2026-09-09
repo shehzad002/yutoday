@@ -1,0 +1,16 @@
+{
+ "text": "The Alternative for Germany (AfD) won 43.8 percent of the vote in the Saxony-Anhalt state election on Sunday.",
+ "facts": [
+  {
+   "subject": "The Alternative for Germany (AfD)",
+   "predicate": "won",
+   "object": "43.8 percent of the vote in the Saxony-Anhalt state election",
+   "evidence": "The Alternative for Germany (AfD) won 43.8 percent of the vote in the Saxony-Anhalt state election on Sunday.",
+   "date": "Sunday",
+   "location": "Saxony-Anhalt",
+   "quantity": "43.8 percent",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

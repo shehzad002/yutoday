@@ -1,0 +1,225 @@
+{
+ "text": "This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility:\n\nThe UK has experienced several heat waves this summer—heat stress among workers is one of the biggest causes of weather-related sick leave. Very high temperatures can cause symptoms like heat rash and cramps, or even exhaustion and heatstroke.\n\nBut our recent survey of workers in seven climate-exposed sectors shows that extreme weather caused by climate change also affects their health, well-being and productivity in colder months.\n\nThe Climate Change Committee, which advises the UK government, recently assessed the risks and what is needed to mitigate our changing weather. But its report and the debate about climate adaptation have largely overlooked the plight of workers.\n\nIn the UK, as in many other parts of the world, workers are already suffering from—and adapting informally to—increasingly disruptive weather, often without adequate support.\n\nIn June, the Health and Safety Executive (HSE), the UK's workplace regulator, issued a heat health alert urging employers to make sure their workers are protected from heat—albeit without providing guidance on what \"too hot\" means.\n\nThere is currently no law setting a maximum permitted workplace temperature in the UK. Nor has there been a comprehensive analysis of the short- and long-term impacts of the 2022 heat waves on UK workers' health.\n\nThose effects result from the UK's climate having altered in several ways. The decade from 2015–2024 was 10% wetter and 1.24°C warmer than the 1961–1990 period. The past three years have all been among the five warmest on record, with the 40°C (104°F) threshold exceeded in July 2022 for the first time since the mid-19th century.\n\nThe economic impact of this climate change will be huge. While there is not yet a full estimate of the costs for the UK, estimates from climate-induced weather hazards more broadly",
+ "facts": [
+  {
+   "subject": "UK",
+   "predicate": "has experienced",
+   "object": "several heat waves this summer",
+   "evidence": "The UK has experienced several heat waves this summer—heat stress among workers is one of the biggest causes of weather-related sick leave.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "heat stress",
+   "predicate": "is",
+   "object": "one of the biggest causes of weather-related sick leave",
+   "evidence": "The UK has experienced several heat waves this summer—heat stress among workers is one of the biggest causes of weather-related sick leave.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Very high temperatures",
+   "predicate": "can cause",
+   "object": "symptoms like heat rash and cramps, or even exhaustion and heatstroke",
+   "evidence": "Very high temperatures can cause symptoms like heat rash and cramps, or even exhaustion and heatstroke.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "our recent survey",
+   "predicate": "shows",
+   "object": "that extreme weather caused by climate change also affects their health, well-being and productivity in colder months",
+   "evidence": "But our recent survey of workers in seven climate-exposed sectors shows that extreme weather caused by climate change also affects their health, well-being and productivity in colder months.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Climate Change Committee",
+   "predicate": "assessed",
+   "object": "the risks and what is needed to mitigate our changing weather",
+   "evidence": "The Climate Change Committee, which advises the UK government, recently assessed the risks and what is needed to mitigate our changing weather.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "its report",
+   "predicate": "has largely overlooked",
+   "object": "the plight of workers",
+   "evidence": "But its report and the debate about climate adaptation have largely overlooked the plight of workers.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the debate about climate adaptation",
+   "predicate": "has largely overlooked",
+   "object": "the plight of workers",
+   "evidence": "But its report and the debate about climate adaptation have largely overlooked the plight of workers.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "workers",
+   "predicate": "are already suffering from",
+   "object": "increasingly disruptive weather",
+   "evidence": "In the UK, as in many other parts of the world, workers are already suffering from—and adapting informally to—increasingly disruptive weather, often without adequate support.",
+   "date": null,
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "workers",
+   "predicate": "are adapting informally to",
+   "object": "increasingly disruptive weather",
+   "evidence": "In the UK, as in many other parts of the world, workers are already suffering from—and adapting informally to—increasingly disruptive weather, often without adequate support.",
+   "date": null,
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Health and Safety Executive",
+   "predicate": "issued",
+   "object": "a heat health alert",
+   "evidence": "In June, the Health and Safety Executive (HSE), the UK's workplace regulator, issued a heat health alert urging employers to make sure their workers are protected from heat—albeit without providing guidance on what \"too hot\" means.",
+   "date": "June",
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Health and Safety Executive",
+   "predicate": "urged",
+   "object": "employers to make sure their workers are protected from heat",
+   "evidence": "In June, the Health and Safety Executive (HSE), the UK's workplace regulator, issued a heat health alert urging employers to make sure their workers are protected from heat—albeit without providing guidance on what \"too hot\" means.",
+   "date": "June",
+   "location": "UK",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The decade from 2015–2024",
+   "predicate": "was",
+   "object": "10% wetter and 1.24°C warmer than the 1961–1990 period",
+   "evidence": "The decade from 2015–2024 was 10% wetter and 1.24°C warmer than the 1961–1990 period.",
+   "date": null,
+   "location": null,
+   "quantity": "10% wetter and 1.24°C warmer",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The past three years",
+   "predicate": "have all been",
+   "object": "among the five warmest on record",
+   "evidence": "The past three years have all been among the five warmest on record, with the 40°C (104°F) threshold exceeded in July 2022 for the first time since the mid-19th century.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the 40°C (104°F) threshold",
+   "predicate": "was exceeded",
+   "object": "in July 2022 for the first time since the mid-19th century",
+   "evidence": "The past three years have all been among the five warmest on record, with the 40°C (104°F) threshold exceeded in July 2022 for the first time since the mid-19th century.",
+   "date": "July 2022",
+   "location": null,
+   "quantity": "40°C (104°F)",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "estimates from climate-induced weather hazards",
+   "predicate": "predict",
+   "object": "a decline in the value of GDP of between 3% and 7%",
+   "evidence": "While there is not yet a full estimate of the costs for the UK, estimates from climate-induced weather hazards more broadly—of flood damage, failed infrastructure and falling productivity—predict a decline in the value of GDP (gross domestic product) of between 3% and 7%.",
+   "date": null,
+   "location": null,
+   "quantity": "between 3% and 7%",
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Our survey",
+   "predicate": "reveals",
+   "object": "that heat stress is now one of the leading causes of weather-related sick leave",
+   "evidence": "Our survey of 1,288 workers across the seven climate-exposed sectors reveals that heat stress is now one of the leading causes of weather-related sick leave—40% of workers who had taken sick leave due to weather factors said heat was a factor.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "40% of workers",
+   "predicate": "said",
+   "object": "heat was a factor",
+   "evidence": "Our survey of 1,288 workers across the seven climate-exposed sectors reveals that heat stress is now one of the leading causes of weather-related sick leave—40% of workers who had taken sick leave due to weather factors said heat was a factor.",
+   "date": null,
+   "location": null,
+   "quantity": "40%",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The rapidly changing climate in the UK",
+   "predicate": "is affecting",
+   "object": "workers across a range of hazards, including flooding, drought, storms, snow and ice, and conditions related to air pollution",
+   "evidence": "But heat is only part of the problem. The rapidly changing climate in the UK is affecting workers across a range of hazards, including flooding, drought, storms, snow and ice, and conditions related to air pollution.",
+   "date": null,
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Our survey",
+   "predicate": "provides",
+   "object": "the first UK evidence base beyond heat alone on how workers are affected by climate change—and how they are adapting to these changes",
+   "evidence": "Our survey provides the first UK evidence base beyond heat alone on how workers are affected by climate change—and how they are adapting to these changes.",
+   "date": null,
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "more than half (56%)",
+   "predicate": "reported",
+   "object": "being affected by at least one extreme weather event at work in the past 12 months",
+   "evidence": "Of workers in agriculture, construction, education, the emergency services, entertainment and sports, transport, and health and social care, more than half (56%) reported being affected by at least one extreme weather event at work in the past 12 months.",
+   "date": null,
+   "location": null,
+   "quantity": "56%",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

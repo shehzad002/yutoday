@@ -1,0 +1,60 @@
+{
+ "text": "'It would be inappropriate and ill-advised for the court to issue the declaratory reliefs (Léon) Mugesera is seeking,' said the judge\n\nA Quebec judge has dismissed the case of a former senior Rwandan politician who was deported from Canada and ended up in prison for his role in the central African country’s genocide more than three decades ago.\n\nLéon Mugesera, 74, is serving a life sentence in Rwanda for hate speech aimed at stirring up killings of minority Tutsis in the early 1990s. Canada deported him to Rwanda in January 2012.\n\nHe took Attorney General Sean Fraser to Federal Court claiming that his “fundamental rights are being violated in his homeland, and that Canada has the duty to intervene with the Rwandan government in light of the diplomatic assurances received prior to his removal from Canada.”",
+ "facts": [
+  {
+   "subject": "the judge",
+   "predicate": "said",
+   "object": "'It would be inappropriate and ill-advised for the court to issue the declaratory reliefs (Léon) Mugesera is seeking'",
+   "evidence": "'It would be inappropriate and ill-advised for the court to issue the declaratory reliefs (Léon) Mugesera is seeking,' said the judge",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the judge"
+  },
+  {
+   "subject": "A Quebec judge",
+   "predicate": "has dismissed",
+   "object": "the case of a former senior Rwandan politician",
+   "evidence": "A Quebec judge has dismissed the case of a former senior Rwandan politician who was deported from Canada and ended up in prison for his role in the central African country’s genocide more than three decades ago.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Léon Mugesera",
+   "predicate": "is serving",
+   "object": "a life sentence in Rwanda for hate speech aimed at stirring up killings of minority Tutsis in the early 1990s",
+   "evidence": "Léon Mugesera, 74, is serving a life sentence in Rwanda for hate speech aimed at stirring up killings of minority Tutsis in the early 1990s.",
+   "date": null,
+   "location": "Rwanda",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Canada",
+   "predicate": "deported",
+   "object": "him to Rwanda in January 2012",
+   "evidence": "Canada deported him to Rwanda in January 2012.",
+   "date": "January 2012",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "took",
+   "object": "Attorney General Sean Fraser to Federal Court",
+   "evidence": "He took Attorney General Sean Fraser to Federal Court claiming that his “fundamental rights are being violated in his homeland, and that Canada has the duty to intervene with the Rwandan government in light of the diplomatic assurances received prior to his removal from Canada.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

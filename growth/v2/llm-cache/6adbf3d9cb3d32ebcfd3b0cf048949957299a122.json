@@ -1,0 +1,221 @@
+{
+ "text": "Updated September 9, 2026 — 3:14pm, first published September 9, 2026 — 7:47am\n\nSarah El Hawli had just won the student of the week award. Hours later, the handwriting star of her year 1 class died in a car accident near a quiet country road.\n\nThe young girl – described as the “smartest kid in her school” – was picked up along with six other children from Melton South’s Al Iman College on Tuesday afternoon.\n\nAmong them was her 11-year-old cousin Ossama, who also died after the crash.\n\nPolice are not sure exactly what caused the four-wheel-drive carrying the children to veer off a road near Parwan and roll onto a steep, dirt nature strip.\n\nDetective Sergeant Tony Gentile described the events that followed as “hectic”.\n\n“People [were] everywhere. Witnesses who witnessed it, they stopped and rendered assistance,” he said.\n\n“Obviously, with seven children, they were distressed, and they were cared for by paramedics, members of the public and police.”\n\nTwo air ambulances and nine emergency crews were sent to help, while witnesses rushed to assist paramedics.\n\nSarah was pronounced dead on the scene. Not much is known yet about the young girl’s family, but a close relative said it was difficult to believe she was gone.\n\nOn Wednesday morning, shards of windscreen glass from the car remained sprawled across the roadside. A single black sneaker, belonging to a child, lay nearby.\n\nLocal farmer John Bibby picked at his wire fence after it was cut by emergency services during the rescue.\n\nHe got a late night call from the local fire commander about the crash that happened a few metres from his paddock.\n\n“It’s just horrible – especially when kids are involved,” he said, glancing down at the dirt.",
+ "facts": [
+  {
+   "subject": "Sarah El Hawli",
+   "predicate": "won",
+   "family": "won",
+   "object": "the student of the week award",
+   "evidence": "Sarah El Hawli had just won the student of the week award.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sarah El Hawli",
+   "predicate": "died",
+   "family": "died_or_killed",
+   "object": "in a car accident near a quiet country road",
+   "evidence": "Hours later, the handwriting star of her year 1 class died in a car accident near a quiet country road.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ossama",
+   "predicate": "died",
+   "family": "died_or_killed",
+   "object": "after the crash",
+   "evidence": "Among them was her 11-year-old cousin Ossama, who also died after the crash.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Police",
+   "predicate": "are not sure",
+   "object": "exactly what caused the four-wheel-drive carrying the children to veer off a road near Parwan and roll onto a steep, dirt nature strip",
+   "evidence": "Police are not sure exactly what caused the four-wheel-drive carrying the children to veer off a road near Parwan and roll onto a steep, dirt nature strip.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Detective Sergeant Tony Gentile",
+   "predicate": "described",
+   "object": "the events that followed as 'hectic'",
+   "evidence": "Detective Sergeant Tony Gentile described the events that followed as “hectic”.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "witnesses",
+   "predicate": "stopped",
+   "object": "and rendered assistance",
+   "evidence": "People [were] everywhere. Witnesses who witnessed it, they stopped and rendered assistance,",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "children",
+   "predicate": "were cared for",
+   "object": "by paramedics, members of the public and police",
+   "evidence": "Obviously, with seven children, they were distressed, and they were cared for by paramedics, members of the public and police.",
+   "date": null,
+   "location": null,
+   "quantity": "seven",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Two air ambulances",
+   "predicate": "were sent",
+   "object": "to help",
+   "evidence": "Two air ambulances and nine emergency crews were sent to help,",
+   "date": null,
+   "location": null,
+   "quantity": "Two",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "nine emergency crews",
+   "predicate": "were sent",
+   "object": "to help",
+   "evidence": "Two air ambulances and nine emergency crews were sent to help,",
+   "date": null,
+   "location": null,
+   "quantity": "nine",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "witnesses",
+   "predicate": "rushed",
+   "object": "to assist paramedics",
+   "evidence": "while witnesses rushed to assist paramedics.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sarah",
+   "predicate": "was pronounced dead",
+   "family": "died_or_killed",
+   "object": "on the scene",
+   "evidence": "Sarah was pronounced dead on the scene.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a close relative",
+   "predicate": "said",
+   "family": "told",
+   "object": "it was difficult to believe she was gone",
+   "evidence": "Not much is known yet about the young girl’s family, but a close relative said it was difficult to believe she was gone.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "shards of windscreen glass from the car",
+   "predicate": "remained",
+   "object": "sprawled across the roadside",
+   "evidence": "On Wednesday morning, shards of windscreen glass from the car remained sprawled across the roadside.",
+   "date": "Wednesday morning",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A single black sneaker",
+   "predicate": "lay",
+   "object": "nearby",
+   "evidence": "A single black sneaker, belonging to a child, lay nearby.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Local farmer John Bibby",
+   "predicate": "picked at",
+   "object": "his wire fence",
+   "evidence": "Local farmer John Bibby picked at his wire fence after it was cut by emergency services during the rescue.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "emergency services",
+   "predicate": "cut",
+   "family": "cut",
+   "object": "his wire fence during the rescue",
+   "evidence": "Local farmer John Bibby picked at his wire fence after it was cut by emergency services during the rescue.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Bibby",
+   "predicate": "got",
+   "object": "a late night call from the local fire commander about the crash",
+   "evidence": "He got a late night call from the local fire commander about the crash that happened a few metres from his paddock.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the local fire commander",
+   "predicate": "called",
+   "family": "told",
+   "object": "John Bibby about the crash",
+   "evidence": "He got a late night call from the local fire commander about the crash that happened a few metres from his paddock.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the crash",
+   "predicate": "happened",
+   "object": "a few metres from his paddock",
+   "evidence": "He got a late night call from the local fire commander about the crash that happened a few metres from his paddock.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

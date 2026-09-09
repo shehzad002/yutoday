@@ -1,0 +1,28 @@
+{
+ "text": "Bruce Campbell revealed his cancer diagnosis and discussed his five-year prognosis.",
+ "facts": [
+  {
+   "subject": "Bruce Campbell",
+   "predicate": "revealed",
+   "family": "announced",
+   "object": "his cancer diagnosis",
+   "evidence": "Bruce Campbell revealed his cancer diagnosis and discussed his five-year prognosis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Campbell",
+   "predicate": "discussed",
+   "object": "his five-year prognosis",
+   "evidence": "Bruce Campbell revealed his cancer diagnosis and discussed his five-year prognosis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

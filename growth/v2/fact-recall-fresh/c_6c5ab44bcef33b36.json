@@ -1,0 +1,62 @@
+{
+  "clusterId": "c_6c5ab44bcef33b36",
+  "title": "Russia shutters German consulate as diplomatic freeze deepens",
+  "sources": [
+    "https://www.aljazeera.com/news/2026/9/7/russia-shutters-german-consulate-as-diplomatic-freeze-deepens",
+    "https://www.dw.com/en/russia-announces-it-is-closing-germanys-consulate-in-st-petersburg/a-79149908"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "FACT_CONFLICT:FACT_CONFLICT:numeric jobs 18 vs 13 entity=Russia",
+  "multiCore": [
+    {
+      "claim": "Russia | announced | Monday  | date:September 18 | nums:18",
+      "subject": "Russia",
+      "predicate": "announced",
+      "object": "Monday ",
+      "evidence": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/7/russia-shutters-german-consulate-as-diplomatic-freeze-deepens",
+          "text": "Russia’s Ministry of Foreign Affairs announced on Monday that the consulate in the second city must cease operations by September 18"
+        },
+        {
+          "url": "https://www.dw.com/en/russia-announces-it-is-closing-germanys-consulate-in-st-petersburg/a-79149908",
+          "text": "The Russian Foreign Ministry announced on Monday that it is closing Germany's consulate in St"
+        }
+      ]
+    },
+    {
+      "claim": "Russia | announced | measures Russia responsible attempted drone attack | loc:Leipzig Airport",
+      "subject": "Russia",
+      "predicate": "announced",
+      "object": "measures Russia responsible attempted drone attack",
+      "evidence": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/7/russia-shutters-german-consulate-as-diplomatic-freeze-deepens",
+          "text": "As it revealed the accusations, Germany ordered the closure of Russia’s consulate general in Bonn and the Russian House cultural centre in Berlin"
+        },
+        {
+          "url": "https://www.dw.com/en/russia-announces-it-is-closing-germanys-consulate-in-st-petersburg/a-79149908",
+          "text": "Germany recently announced those measures after it said Russia was responsible for an attempted drone attack at Leipzig Airport"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "url": "https://www.aljazeera.com/news/2026/9/7/russia-shutters-german-consulate-as-diplomatic-freeze-deepens",
+      "sample": [
+        "Moscow retaliates after similar move from Berlin last week citing failed drone attack on airport.",
+        "Moscow has ordered the closure of the German consulate in St Petersburg.",
+        "Russia’s Ministry of Foreign Affairs announced on Monday that the consulate in the second city must cease operations by September 18."
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/russia-announces-it-is-closing-germanys-consulate-in-st-petersburg/a-79149908",
+      "sample": [
+        "The tit-for-tat reaction comes after Germany said it is shutting down Russia's consulate in Bonn and its cultural center in Berlin.",
+        "The Russian Foreign Ministry announced on Monday that it is closing Germany's consulate in St. Petersburg.",
+        "The German consulate in St. Petersburg must cease its operations by September 18 at the latest, according to the Foreign Ministry."
+      ]
+    }
+  ]
+}

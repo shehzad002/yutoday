@@ -1,0 +1,16 @@
+{
+ "text": "Forecasters warned Hurricane Lowell could approach Hawaii Tuesday.",
+ "facts": [
+  {
+   "subject": "Forecasters",
+   "predicate": "warned",
+   "object": "Hurricane Lowell could approach Hawaii Tuesday",
+   "evidence": "Forecasters warned Hurricane Lowell could approach Hawaii Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "Canada imposed retaliatory tariffs on a range of American goods on Tuesday, the finance ministry said.",
+ "facts": [
+  {
+   "subject": "Canada",
+   "predicate": "imposed",
+   "object": "retaliatory tariffs on a range of American goods",
+   "evidence": "Canada imposed retaliatory tariffs on a range of American goods on Tuesday, the finance ministry said.",
+   "date": "Tuesday",
+   "location": "Canada",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the finance ministry"
+  }
+ ]
+}

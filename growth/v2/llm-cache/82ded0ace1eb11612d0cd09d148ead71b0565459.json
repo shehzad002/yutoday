@@ -1,0 +1,49 @@
+{
+ "text": "1 of 4 | Aryna Sabalenka, of Belarus, celebrates winning a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP\n\n2 of 4 | Linda Noskova, of the Czech Republic, reacts during a match against Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot\n\n3 of 4 | Aryna Sabalenka, of Belarus, reacts during a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Phot\n\n4 of 4 | Linda Noskova, of the Czech Republic, returns the ball to Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York. (AP Photo/Kirsty W",
+ "facts": [
+  {
+   "subject": "Aryna Sabalenka",
+   "predicate": "celebrates",
+   "object": "winning a match against Linda Noskova",
+   "evidence": "Aryna Sabalenka, of Belarus, celebrates winning a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York.",
+   "date": "2026-09-08",
+   "location": "New York",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Linda Noskova",
+   "predicate": "reacts",
+   "object": "during a match against Aryna Sabalenka",
+   "evidence": "Linda Noskova, of the Czech Republic, reacts during a match against Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York.",
+   "date": "2026-09-08",
+   "location": "New York",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aryna Sabalenka",
+   "predicate": "reacts",
+   "object": "during a match against Linda Noskova",
+   "evidence": "Aryna Sabalenka, of Belarus, reacts during a match against Linda Noskova, of the Czech Republic, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York.",
+   "date": "2026-09-08",
+   "location": "New York",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Linda Noskova",
+   "predicate": "returns",
+   "object": "the ball to Aryna Sabalenka",
+   "evidence": "Linda Noskova, of the Czech Republic, returns the ball to Aryna Sabalenka, of Belarus, during the quarterfinal round of the U.S. Open tennis championships, Tuesday, Sept. 8, 2026, in New York.",
+   "date": "2026-09-08",
+   "location": "New York",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

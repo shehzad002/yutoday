@@ -1,0 +1,16 @@
+{
+ "text": "Hurricane Lowell reached 115 mph sustained winds west of Kauai and Niihau.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "reached",
+   "object": "115 mph sustained winds west of Kauai and Niihau",
+   "evidence": "Hurricane Lowell reached 115 mph sustained winds west of Kauai and Niihau.",
+   "date": null,
+   "location": null,
+   "quantity": "115 mph",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

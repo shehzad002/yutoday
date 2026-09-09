@@ -1,0 +1,16 @@
+{
+ "text": "Courtney Lawes retired from international rugby at the end of the 2023 World Cup in France.",
+ "facts": [
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "retired from",
+   "object": "international rugby",
+   "evidence": "Courtney Lawes retired from international rugby at the end of the 2023 World Cup in France.",
+   "date": "2023",
+   "location": "France",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

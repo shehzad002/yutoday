@@ -1,0 +1,247 @@
+{
+ "text": "The United States Supreme Court building is seen on June 18. Chip Somodevilla/Getty Images North America/Getty Images Supreme Court Congressional news House election Primary elections See all topics Facebook Tweet Email Link Threads Link Copied! Follow Back-to-back court orders on Tuesday injected chaos into Missouri’s plans for this year’s midterms, with state officials and a group opposed to a GOP-friendly congressional map racing into multiple courts with less than two months before Election Day.\n\nA federal district court ordered Missouri to proceed with a congressional map for the November midterm elections that would benefit the Republican Party by giving it a chance to flip an additional seat, stepping into the case shortly after the US Supreme Court shot down an emergency appeal from GOP officials in the state.\n\nThe unusual legal machinations left uncertain whether Missouri would head into the upcoming elections with a map that gives Republicans another seat favor as the party has attempted to retain its narrow grip on the House of Representatives.\n\nUS District Judge Stephen Clark handed down a temporary order late Tuesday that would require the state to proceed under a map created last year that targets a Democratic district based in Kansas City. That decision came minutes after Supreme Court Justice Brett Kavanaugh denied a request from Missouri Republicans to use that same map.\n\n“Using a different map for the general election would wreak havoc on the fairness and orderliness of Missouri’s congressional elections, calling into question the candidacy of those nominated in the primaries and the votes of those who voted in the primaries,” wrote Clark, who was nominated to the bench by President Donald Trump. “Widespread voter confusion would inevitably follow.”\n\nEarlier Tuesday, the Supreme Court denied Missouri’s request to use that same map.\n\nThe decision was issued by Kavanaugh, a conservative, who handles emergency cases rising from parts of the Midwest. K",
+ "facts": [
+  {
+   "subject": "federal district court",
+   "predicate": "ordered",
+   "object": "Missouri to proceed with a congressional map for the November midterm elections that would benefit the Republican Party by giving it a chance to flip an additional seat",
+   "evidence": "A federal district court ordered Missouri to proceed with a congressional map for the November midterm elections that would benefit the Republican Party by giving it a chance to flip an additional seat, stepping into the case shortly after the US Supreme Court shot down an emergency appeal from GOP officials in the state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "US Supreme Court",
+   "predicate": "shot down",
+   "object": "an emergency appeal from GOP officials in the state",
+   "evidence": "A federal district court ordered Missouri to proceed with a congressional map for the November midterm elections that would benefit the Republican Party by giving it a chance to flip an additional seat, stepping into the case shortly after the US Supreme Court shot down an emergency appeal from GOP officials in the state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "US District Judge Stephen Clark",
+   "predicate": "handed down",
+   "object": "a temporary order late Tuesday that would require the state to proceed under a map created last year that targets a Democratic district based in Kansas City",
+   "evidence": "US District Judge Stephen Clark handed down a temporary order late Tuesday that would require the state to proceed under a map created last year that targets a Democratic district based in Kansas City.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Supreme Court Justice Brett Kavanaugh",
+   "predicate": "denied",
+   "object": "a request from Missouri Republicans to use that same map",
+   "evidence": "That decision came minutes after Supreme Court Justice Brett Kavanaugh denied a request from Missouri Republicans to use that same map.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Clark",
+   "predicate": "wrote",
+   "object": "\"Using a different map for the general election would wreak havoc on the fairness and orderliness of Missouri’s congressional elections, calling into question the candidacy of those nominated in the primaries and the votes of those who voted in the primaries. Widespread voter confusion would inevitably follow.\"",
+   "evidence": "“Using a different map for the general election would wreak havoc on the fairness and orderliness of Missouri’s congressional elections, calling into question the candidacy of those nominated in the primaries and the votes of those who voted in the primaries,” wrote Clark, who was nominated to the bench by President Donald Trump. “Widespread voter confusion would inevitably follow.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "nominated",
+   "object": "Clark to the bench",
+   "evidence": "“Using a different map for the general election would wreak havoc on the fairness and orderliness of Missouri’s congressional elections, calling into question the candidacy of those nominated in the primaries and the votes of those who voted in the primaries,” wrote Clark, who was nominated to the bench by President Donald Trump. “Widespread voter confusion would inevitably follow.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Supreme Court",
+   "predicate": "denied",
+   "object": "Missouri’s request to use that same map",
+   "evidence": "Earlier Tuesday, the Supreme Court denied Missouri’s request to use that same map.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kavanaugh",
+   "predicate": "issued",
+   "object": "the decision",
+   "evidence": "The decision was issued by Kavanaugh, a conservative, who handles emergency cases rising from parts of the Midwest.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kavanaugh",
+   "predicate": "did not refer",
+   "object": "the case to the full court",
+   "evidence": "Kavanaugh did not refer the case to the full court, a signal that he didn’t think the emergency appeal was significant enough to do so.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kavanaugh",
+   "predicate": "did not explain",
+   "object": "his reasoning",
+   "evidence": "He also did not explain his reasoning, and there were no dissents.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Clark’s decision",
+   "predicate": "said",
+   "object": "that the plaintiffs in the separate case — led by Republican Rep. Bob Onder — had sufficiently argued that switching the maps between the primary and the general could represent an equal protection problem",
+   "evidence": "Clark’s decision said that the plaintiffs in the separate case — led by Republican Rep. Bob Onder — had sufficiently argued that switching the maps between the primary and the general could represent an equal protection problem.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "groups",
+   "predicate": "challenged",
+   "object": "Missouri maps",
+   "evidence": "The groups challenging Missouri maps have quickly appealed and began filing a series of emergency motions in an effort to pause Clark’s order.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "groups",
+   "predicate": "appealed",
+   "object": "quickly",
+   "evidence": "The groups challenging Missouri maps have quickly appealed and began filing a series of emergency motions in an effort to pause Clark’s order.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "groups",
+   "predicate": "began filing",
+   "object": "a series of emergency motions in an effort to pause Clark’s order",
+   "evidence": "The groups challenging Missouri maps have quickly appealed and began filing a series of emergency motions in an effort to pause Clark’s order.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Missouri Attorney General Catherine Hanaway",
+   "predicate": "said",
+   "object": "that the state was “prepared to follow and comply” the newer, lower court decision",
+   "evidence": "Missouri Attorney General Catherine Hanaway, a Republican, said that the state was “prepared to follow and comply” the newer, lower court decision.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Missouri Attorney General Catherine Hanaway"
+  },
+  {
+   "subject": "state",
+   "predicate": "was set to finalize",
+   "object": "its ballots for the November election on Tuesday evening",
+   "evidence": "Time is of the essence because the state was set to finalize its ballots for the November election on Tuesday evening.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Missouri Attorney General Catherine Hanaway",
+   "predicate": "maintained",
+   "object": "that changing the congressional map in between the primary and general elections is simply not feasible and profoundly unjust to Missouri voters",
+   "evidence": "“We maintain that changing the congressional map in between the primary and general elections is simply not feasible and profoundly unjust to Missouri voters,” she said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Missouri Attorney General Catherine Hanaway"
+  },
+  {
+   "subject": "Supreme Court",
+   "predicate": "ruled",
+   "object": "the first of several quick-turn election cases the court is expected to decide in the coming days just weeks before the midterms",
+   "evidence": "The Supreme Court’s ruling was the first of several quick-turn election cases the court is expected to decide in the coming days just weeks before the midterms.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "justices",
+   "predicate": "are mulling",
+   "object": "a far more significant case dealing with President Donald Trump’s effort to change how mail ballots are sent to voters",
+   "evidence": "The justices are mulling a far more significant case dealing with President Donald Trump’s effort to change how mail ballots are sent to voters.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump administration",
+   "predicate": "asked",
+   "object": "the high court to reinstate a controversial citizenship records system his administration has sought to wield for sweeping reviews of state voter rolls",
+   "evidence": "And earlier Tuesday, the Trump administration asked the high court to reinstate a controversial citizenship records system his administration has sought to wield for sweeping reviews of state voter rolls.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Missouri",
+   "predicate": "moved",
+   "object": "to the 7-1 Republican map under pressure from Trump",
+   "evidence": "Missouri moved to the 7-1 Republican map under pressure from Trump, who has inspired an unusual mid-decade redistricting war in Republican and Democratic states.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump",
+   "predicate": "has inspired",
+   "object": "an unusual mid-decade redistricting war in Republican and Democratic states",
+   "evidence": "Missouri moved to the 7-1 Republican map under pressure from Trump, who has inspired an unusual mid-decade redistricting war in Republican and Democratic states.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

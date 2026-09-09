@@ -1,0 +1,38 @@
+{
+ "text": "A palace letter discussed working royal appearances but did not identify King Charles or state Harry and Meghan's status.",
+ "facts": [
+  {
+   "subject": "A palace letter",
+   "predicate": "discussed",
+   "object": "working royal appearances",
+   "evidence": "A palace letter discussed working royal appearances but did not identify King Charles or state Harry and Meghan's status.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A palace letter",
+   "predicate": "did not identify",
+   "object": "King Charles",
+   "evidence": "A palace letter discussed working royal appearances but did not identify King Charles or state Harry and Meghan's status.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A palace letter",
+   "predicate": "did not state",
+   "object": "Harry and Meghan's status",
+   "evidence": "A palace letter discussed working royal appearances but did not identify King Charles or state Harry and Meghan's status.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "text": "ARL Commission chair Peter V’landys says players are “not telling the truth” amid a renewed spate of criticism for the NRL’s expanded set restart rules, with Roosters skipper James Tedesco warning that contentious ruck interpretations could decide a club’s season.\n\nTedesco and Cowboys counterpart Tom Dearden were among the finals captains to most strongly echo Harry Grant’s criticism after Melbourne’s win over Cronulla on Saturday night.\n\nThat match featured 24 infringements and 26 errors. Grant, the Storm, Maroons and Kangaroos hooker, then said the NRL needs to work out “do we want to play touch football or rugby league?”\n\nThe governing body’s widened six-again remit – which sees a new set called for ruck infringements or offsides beyond the 20-metre line – has been a talking point all year.\n\nThe RLPA has been especially vocal regarding fluctuations in the rules’ enforcement. Data collated by independent statistician The Rugby League Eye Test indicates that set restarts in the final four rounds have increased to an average of 8.4 per game. That is a rise of almost 30 per cent from the 6.5 set restarts averaged per game between rounds 14-23.\n\nV’landys came out swinging in response to critiques from the players at the NRL’s finals launch on Monday morning, all but declaring the rules will remain as they are for 2027 despite the game’s long-held policy of reviewing all on-field matters at the end of each season.\n\nAs Tedesco reiterated the concerns of numerous players, coaches and fans that set-restarts are awarded on the run and ruck infringements are not properly explained by officials, V’landys offered a blunt dismissal.\n\n“I don’t buy that,” he said. “The two six-again [infringements] are 10-metre compliance, and this year we have 98 per cent compliance on the 10-metre [zone]. So it’s proven that if you have a deterrent there on a six-again, players will abide by the rule … And the fans did not like wrestling. The players know when they’re trying to control the ruc",
+ "facts": [
+  {
+   "subject": "Peter V’landys",
+   "predicate": "says",
+   "object": "players are “not telling the truth”",
+   "evidence": "ARL Commission chair Peter V’landys says players are “not telling the truth” amid a renewed spate of criticism for the NRL’s expanded set restart rules, with Roosters skipper James Tedesco warning that contentious ruck interpretations could decide a club’s season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "warning",
+   "object": "that contentious ruck interpretations could decide a club’s season",
+   "evidence": "ARL Commission chair Peter V’landys says players are “not telling the truth” amid a renewed spate of criticism for the NRL’s expanded set restart rules, with Roosters skipper James Tedesco warning that contentious ruck interpretations could decide a club’s season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "echoed",
+   "object": "Harry Grant’s criticism",
+   "evidence": "Tedesco and Cowboys counterpart Tom Dearden were among the finals captains to most strongly echo Harry Grant’s criticism after Melbourne’s win over Cronulla on Saturday night.",
+   "date": "Saturday night",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tom Dearden",
+   "predicate": "echoed",
+   "object": "Harry Grant’s criticism",
+   "evidence": "Tedesco and Cowboys counterpart Tom Dearden were among the finals captains to most strongly echo Harry Grant’s criticism after Melbourne’s win over Cronulla on Saturday night.",
+   "date": "Saturday night",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Melbourne",
+   "predicate": "won",
+   "object": "over Cronulla",
+   "evidence": "Tedesco and Cowboys counterpart Tom Dearden were among the finals captains to most strongly echo Harry Grant’s criticism after Melbourne’s win over Cronulla on Saturday night.",
+   "date": "Saturday night",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "That match",
+   "predicate": "featured",
+   "object": "24 infringements and 26 errors",
+   "evidence": "That match featured 24 infringements and 26 errors.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Harry Grant",
+   "predicate": "said",
+   "object": "the NRL needs to work out “do we want to play touch football or rugby league?”",
+   "evidence": "Grant, the Storm, Maroons and Kangaroos hooker, then said the NRL needs to work out “do we want to play touch football or rugby league?”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The RLPA",
+   "predicate": "has been",
+   "object": "especially vocal regarding fluctuations in the rules’ enforcement",
+   "evidence": "The RLPA has been especially vocal regarding fluctuations in the rules’ enforcement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Rugby League Eye Test",
+   "predicate": "indicates",
+   "object": "that set restarts in the final four rounds have increased to an average of 8.4 per game",
+   "evidence": "Data collated by independent statistician The Rugby League Eye Test indicates that set restarts in the final four rounds have increased to an average of 8.4 per game.",
+   "date": null,
+   "location": null,
+   "quantity": "8.4 per game",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "set restarts in the final four rounds",
+   "predicate": "have increased",
+   "object": "to an average of 8.4 per game",
+   "evidence": "Data collated by independent statistician The Rugby League Eye Test indicates that set restarts in the final four rounds have increased to an average of 8.4 per game.",
+   "date": null,
+   "location": null,
+   "quantity": "8.4 per game",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "set restarts",
+   "predicate": "averaged",
+   "object": "6.5 per game between rounds 14-23",
+   "evidence": "That is a rise of almost 30 per cent from the 6.5 set restarts averaged per game between rounds 14-23.",
+   "date": null,
+   "location": null,
+   "quantity": "6.5 per game",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "V’landys",
+   "predicate": "came out swinging",
+   "object": "in response to critiques from the players at the NRL’s finals launch on Monday morning",
+   "evidence": "V’landys came out swinging in response to critiques from the players at the NRL’s finals launch on Monday morning, all but declaring the rules will remain as they are for 2027 despite the game’s long-held policy of reviewing all on-field matters at the end of each season.",
+   "date": "Monday morning",
+   "location": "NRL’s finals launch",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "V’landys",
+   "predicate": "declaring",
+   "object": "the rules will remain as they are for 2027",
+   "evidence": "V’landys came out swinging in response to critiques from the players at the NRL’s finals launch on Monday morning, all but declaring the rules will remain as they are for 2027 despite the game’s long-held policy of reviewing all on-field matters at the end of each season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "reiterated",
+   "object": "the concerns of numerous players, coaches and fans that set-restarts are awarded on the run and ruck infringements are not properly explained by officials",
+   "evidence": "As Tedesco reiterated the concerns of numerous players, coaches and fans that set-restarts are awarded on the run and ruck infringements are not properly explained by officials, V’landys offered a blunt dismissal.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "V’landys",
+   "predicate": "offered",
+   "object": "a blunt dismissal",
+   "evidence": "As Tedesco reiterated the concerns of numerous players, coaches and fans that set-restarts are awarded on the run and ruck infringements are not properly explained by officials, V’landys offered a blunt dismissal.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Peter V’landys",
+   "predicate": "said",
+   "object": "“I don’t buy that”",
+   "evidence": "“I don’t buy that,” he said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Peter V’landys"
+  },
+  {
+   "subject": "Peter V’landys",
+   "predicate": "said",
+   "object": "“The two six-again [infringements] are 10-metre compliance, and this year we have 98 per cent compliance on the 10-metre [zone]. So it’s proven that if you have a deterrent there on a six-again, players will abide by the rule … And the fans did not like wrestling. The players know when they’re trying to control the ruck speed.”",
+   "evidence": "“The two six-again [infringements] are 10-metre compliance, and this year we have 98 per cent compliance on the 10-metre [zone]. So it’s proven that if you have a deterrent there on a six-again, players will abide by the rule … And the fans did not like wrestling. The players know when they’re trying to control the ruck speed.",
+   "date": null,
+   "location": null,
+   "quantity": "98 per cent",
+   "modality": "announced",
+   "attributedTo": "Peter V’landys"
+  },
+  {
+   "subject": "Peter V’landys",
+   "predicate": "said",
+   "object": "“I think that they’re not telling the truth if they believe (that) when they’re given a six again, they didn’t know what it was for. I mean, I think it’s pretty obvious.”",
+   "evidence": "“I think that they’re not telling the truth if they believe (that) when they’re given a six again, they didn’t know what it was for. I mean, I think it’s pretty obvious.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Peter V’landys"
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "said",
+   "object": "he was less certain than ever on why some set restarts were awarded while he has been out injured and watching Roosters games from the sidelines",
+   "evidence": "Tedesco said he was less certain than ever on why some set restarts were awarded while he has been out injured and watching Roosters games from the sidelines.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "James Tedesco"
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "said",
+   "object": "“And I understand the referees are working hard, but when I’m on the field it’s hard to get a clarification of why we’re getting pinged at the ruck, so we don’t know what we need to clean up”",
+   "evidence": "“And I understand the referees are working hard, but when I’m on the field it’s hard to get a clarification of why we’re getting pinged at the ruck, so we don’t know what we need to clean up,” he said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "James Tedesco"
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "said",
+   "object": "“I understand Peter is very focused on getting the ruck speed right, but personally, there’s a lot of times I’m not sure why a six-again is called.”",
+   "evidence": "“I understand Peter is very focused on getting the ruck speed right, but personally, there’s a lot of times I’m not sure why a six-again is called.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "James Tedesco"
+  },
+  {
+   "subject": "James Tedesco",
+   "predicate": "said",
+   "object": "“I don’t really know how we get things more consistent either, but it probably is something we need to be aware of in the final series. You can’t let the games be decided by like six-again or set restarts, but you worry that could happen.”",
+   "evidence": "“I don’t really know how we get things more consistent either, but it probably is something we need to be aware of in the final series. You can’t let the games be decided by like six-again or set restarts, but you worry that could happen.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "James Tedesco"
+  },
+  {
+   "subject": "Tom Dearden’s Cowboys side",
+   "predicate": "have been involved",
+   "object": "in as many wild, high-scoring shoot-outs as any side this season",
+   "evidence": "Dearden’s Cowboys side have been involved in as many wild, high-scoring shoot-outs as any side this season, with the Queensland and Australian Test player pointing to the new six-again rules as a key influence.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tom Dearden",
+   "predicate": "pointing",
+   "object": "to the new six-again rules as a key influence",
+   "evidence": "Dearden’s Cowboys side have been involved in as many wild, high-scoring shoot-outs as any side this season, with the Queensland and Australian Test player pointing to the new six-again rules as a key influence.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

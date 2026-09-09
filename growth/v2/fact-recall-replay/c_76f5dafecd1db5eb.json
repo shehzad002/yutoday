@@ -1,0 +1,37 @@
+{
+  "clusterId": "c_76f5dafecd1db5eb",
+  "title": "USMNT's Mauricio Pochettino says rising talents are in mix for first post-World Cup games: 'It's a new start'",
+  "humanGold": true,
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCoreCount": 1,
+  "multiCore": [
+    {
+      "claim": "Pochettino | signed | deal month runs through 2030 tournament, | type:RESULT | nums:2030,100,26",
+      "subject": "Pochettino",
+      "predicate": "signed",
+      "object": "deal month runs through 2030 tournament,",
+      "evidence": [
+        {
+          "url": "https://www.cbssports.com/soccer/news/usmnts-mauricio-pochettino-says-rising-talents-are-in-mix-for-first-post-world-cup-games-its-a-new-start/",
+          "text": "Pochettino, who signed a new deal last month that runs through the 2030 tournament, said he is working with a pool of around 100 players before he whittles the list down to 26 for four friendlies this fall"
+        },
+        {
+          "url": "https://www.latimes.com/sports/soccer/story/2026-08-03/mauricio-pochettino-agrees-to-4-year-extension-through-2030-world-cup",
+          "text": "BARCELONA, Spain — Mauricio Pochettino is staying with the US soccer team, agreeing Monday to a four-year contract to coach the Americans through the 2030 World Cup"
+        }
+      ]
+    }
+  ],
+  "allCore": [
+    {
+      "claim": "Pochettino | signed | deal month runs through 2030 tournament, | type:RESULT | nums:2030,100,26",
+      "sources": 2
+    },
+    {
+      "claim": "World Cup | cut | 4-1 loss Belgium | type:RESULT | date:October 2024 | loc:October | nums:54,2024,16,4,1",
+      "sources": 1
+    }
+  ],
+  "recovered": true
+}

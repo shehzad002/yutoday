@@ -1,0 +1,20 @@
+[diagnostic] discovering up to 300 items; writer and publishing disabled
+[diagnostic] clustered=56 hardDisqualified=40 rankable=16 selected=16
+[diagnostic] top score range 12–70
+SECOND_SOURCE_NOT_SAME_EVENT ‘Dire consequences’: BBL sell-off slammed amid fears for grassroots cricket
+SECOND_SOURCE_NOT_SAME_EVENT Sarah, 7, was just recognised as student of the week. She died on the drive home from school
+NO_SHARED_CORE               Elly De La Cruz's bullet nabs Dodgers' Teoscar Hernandez
+WRITE_ELIGIBLE               Iran says it hit American vessels, oil tankers in Hormuz in retaliation for U.S. strikes
+NO_SHARED_CORE               Australian World Cup star Volpato fined over positive cocaine test - RFI
+NO_SECOND_SOURCE             49ers Down Under: ABC7 Eyewitness News in Melbourne for Niner's season opener against Rams
+EVENT_PURITY_FAILED          Hawaiian homes devastated by Hurricane Lowell
+FACT_GRAPH_INVALID           Tung Chee-hwa, Who Led Hong Kong After Its Return to China, Dies at 89
+NO_SHARED_CORE               Hormuz Strait traffic stays below 10-day average
+NO_SHARED_CORE               LSU roster finalized: Lane Kiffin doesn't add ex-NFL players Dae'Quan Wright, Zxavian Harris
+EVENT_PURITY_FAILED          UK air traffic control breakdown strands hundreds of thousands of passengers
+SECOND_SOURCE_NOT_SAME_EVENT Smart glasses banned from Melbourne council's pools, gyms and playgrounds
+NO_SHARED_CORE               FBI involved in locating bodies of Jake and Callum Robinson in Mexico, court hears
+NO_SHARED_CORE               US Open 2026 quarter-final: Ben Shelton v Carlos Alcaraz – live updates
+SECOND_SOURCE_NOT_SAME_EVENT IRGC claims attacks on oil tankers, ships and US vessels
+SECOND_SOURCE_NOT_SAME_EVENT Federal Film & TV Tax Credits Not A Done Deal, Adam Schiff Says; White House Involved: “Nego
+[diagnostic] wrote growth/v2/WRITE-ELIGIBLE-DIAGNOSTIC.{json,md}

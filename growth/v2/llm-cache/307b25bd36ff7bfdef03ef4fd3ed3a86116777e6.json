@@ -1,0 +1,17 @@
+{
+ "text": "The Securities and Exchange Commission announced Tuesday that the agency had reached a settlement with Acme Corp totaling $12 million over disclosure failures in New York City markets.",
+ "facts": [
+  {
+   "subject": "The Securities and Exchange Commission",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "that the agency had reached a settlement with Acme Corp totaling $12 million over disclosure failures in New York City markets",
+   "evidence": "The Securities and Exchange Commission announced Tuesday that the agency had reached a settlement with Acme Corp totaling $12 million over disclosure failures in New York City markets.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

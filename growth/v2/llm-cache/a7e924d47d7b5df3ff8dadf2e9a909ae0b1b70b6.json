@@ -1,0 +1,192 @@
+{
+ "text": "Draft legislation enforces digital duty of care including limiting children’s exposure to misogynistic and eating disorder content\n\nAustralia will allow social media account holders to opt out of the powerful algorithms pushing dangerous and divisive content into users’ feeds, part of new laws designed to boost online safety.\n\nUsers over 16 years of age will be given new tools to turn off algorithm-driven content, with platforms facing fines of more than A$100m for non-compliance.\n\nUnder the plan – dubbed “my feed, my way” – users opting out of the algorithm will see content only from individuals and groups they have actively chosen to follow.\n\nUsers would be asked what they want their default feed to be through a pop-up message provided on their platform of choice.\n\nNew laws designed to provide a digital duty of care for social media users under 18 will also require services such as online games, apps and AI chatbots to protect children from specific harms.\n\nThe regulator, the eSafety commissioner, will have the power to issue removal notices to social media companies, with platform operators required to document measures taken to address online harms.\n\nThe prime minister, Anthony Albanese, is expected to highlight the plans at the United Nations general assembly in New York later this month.\n\n“This is not about giving government control, it is about giving people control,” he said.\n\nAlbanese dismissed concerns of possible retaliation by big tech platforms, and their owners, many of whom have close relationships with the US president, Donald Trump.\n\nThe Labor government will require the support of the Greens to advance the laws through parliament. The opposition Liberals and Nationals have flagged opposition, warning the government against efforts to censor the internet.\n\n“Of course there will be opponents, because what this is about is changing the power relationship,” Albanese said.\n\n“We’re taking power from big global tech companies and giving it to ordinary Aus",
+ "facts": [
+  {
+   "subject": "Australia",
+   "predicate": "will allow",
+   "object": "social media account holders to opt out of the powerful algorithms pushing dangerous and divisive content into users’ feeds",
+   "evidence": "Australia will allow social media account holders to opt out of the powerful algorithms pushing dangerous and divisive content into users’ feeds, part of new laws designed to boost online safety.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Australia",
+   "predicate": "will allow",
+   "object": "users over 16 years of age to be given new tools to turn off algorithm-driven content",
+   "evidence": "Users over 16 years of age will be given new tools to turn off algorithm-driven content, with platforms facing fines of more than A$100m for non-compliance.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "platforms",
+   "predicate": "facing",
+   "object": "fines of more than A$100m for non-compliance",
+   "evidence": "Users over 16 years of age will be given new tools to turn off algorithm-driven content, with platforms facing fines of more than A$100m for non-compliance.",
+   "date": null,
+   "location": null,
+   "quantity": "more than A$100m",
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "users",
+   "predicate": "opt out",
+   "object": "of the algorithm",
+   "evidence": "Under the plan – dubbed “my feed, my way” – users opting out of the algorithm will see content only from individuals and groups they have actively chosen to follow.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "users",
+   "predicate": "will see",
+   "object": "content only from individuals and groups they have actively chosen to follow",
+   "evidence": "Under the plan – dubbed “my feed, my way” – users opting out of the algorithm will see content only from individuals and groups they have actively chosen to follow.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "users",
+   "predicate": "would be asked",
+   "object": "what they want their default feed to be through a pop-up message provided on their platform of choice",
+   "evidence": "Users would be asked what they want their default feed to be through a pop-up message provided on their platform of choice.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "New laws",
+   "predicate": "will require",
+   "object": "services such as online games, apps and AI chatbots to protect children from specific harms",
+   "evidence": "New laws designed to provide a digital duty of care for social media users under 18 will also require services such as online games, apps and AI chatbots to protect children from specific harms.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "the eSafety commissioner",
+   "predicate": "will have",
+   "object": "the power to issue removal notices to social media companies",
+   "evidence": "The regulator, the eSafety commissioner, will have the power to issue removal notices to social media companies, with platform operators required to document measures taken to address online harms.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "platform operators",
+   "predicate": "required",
+   "object": "to document measures taken to address online harms",
+   "evidence": "The regulator, the eSafety commissioner, will have the power to issue removal notices to social media companies, with platform operators required to document measures taken to address online harms.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "is expected to highlight",
+   "object": "the plans at the United Nations general assembly in New York later this month",
+   "evidence": "The prime minister, Anthony Albanese, is expected to highlight the plans at the United Nations general assembly in New York later this month.",
+   "date": null,
+   "location": "New York",
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "said",
+   "object": "\"This is not about giving government control, it is about giving people control\"",
+   "evidence": "\"This is not about giving government control, it is about giving people control,\" he said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Anthony Albanese"
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "dismissed",
+   "object": "concerns of possible retaliation by big tech platforms, and their owners",
+   "evidence": "Albanese dismissed concerns of possible retaliation by big tech platforms, and their owners, many of whom have close relationships with the US president, Donald Trump.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Labor government",
+   "predicate": "will require",
+   "object": "the support of the Greens to advance the laws through parliament",
+   "evidence": "The Labor government will require the support of the Greens to advance the laws through parliament.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The opposition Liberals and Nationals",
+   "predicate": "have flagged",
+   "object": "opposition, warning the government against efforts to censor the internet",
+   "evidence": "The opposition Liberals and Nationals have flagged opposition, warning the government against efforts to censor the internet.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "said",
+   "object": "\"Of course there will be opponents, because what this is about is changing the power relationship\"",
+   "evidence": "\"Of course there will be opponents, because what this is about is changing the power relationship,\" Albanese said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Anthony Albanese"
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "said",
+   "object": "\"We’re taking power from big global tech companies and giving it to ordinary Australians. That is what we are doing. It’s the right thing to do.\"",
+   "evidence": "\"We’re taking power from big global tech companies and giving it to ordinary Australians. That is what we are doing. It’s the right thing to do.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Anthony Albanese"
+  },
+  {
+   "subject": "Anika Wells",
+   "predicate": "said",
+   "object": "tech companies had for too long been allowed to run real-time, unregulated product testing on Australian users",
+   "evidence": "The communications minister, Anika Wells, said tech companies had for too long been allowed to run real-time, unregulated product testing on Australian users.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Anika Wells"
+  }
+ ]
+}

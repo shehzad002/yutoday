@@ -1,0 +1,16 @@
+{
+ "text": "BBC News presenter Maryam Moshiri has revealed she has been diagnosed with an incurable blood cancer.",
+ "facts": [
+  {
+   "subject": "Maryam Moshiri",
+   "predicate": "has revealed",
+   "object": "she has been diagnosed with an incurable blood cancer",
+   "evidence": "BBC News presenter Maryam Moshiri has revealed she has been diagnosed with an incurable blood cancer.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_038b5d4ae5c46c3b",
+  "title": "Final Fantasy 7 Revelation DLC May Finally Confirm The Original Game's Oldest Fan Theory - Comic Book Resources",
+  "sources": [
+    "https://www.cbr.com/final-fantasy-7-revelation-dlc-oldest-fan-theory/",
+    "https://kotaku.com/airships-fresh-fits-and-queens-blood-7-things-we-learned-about-final-fantasy-vii-revelation-2000707110"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.cbr.com/final-fantasy-7-revelation-dlc-oldest-fan-theory/",
+      "sample": [
+        "Final Fantasy 7 Rebirth had no DLC at all. The developers explained this was due to not wanting to divert attention from the third game's production, though the director said that the door was open for additional content further down the line.",
+        "The official Steam page for Final Fantasy 7 Revelation has confirmed that the game has a Story Expansion Pass, with two chapters that will launch between 2027 and 2028. According to the Steam Page, the first DLC is named Sephiroth, and the second is Vincent & The Turks.",
+        "Sephiroth has already been playable in the Final Fantasy 7 Remake series, as he was a party member during the Nibelheim flashback in the second game, so it's unsurprising that he's appearing again. What's notable is that the other DLC focuses on Vincent and the Turks, suggesting "
+      ]
+    },
+    {
+      "url": "https://kotaku.com/airships-fresh-fits-and-queens-blood-7-things-we-learned-about-final-fantasy-vii-revelation-2000707110",
+      "sample": [
+        "Final Fantasy VII Revelation is the culmination of Square Enix’s ambitious remake project. The game will conclude the story of Cloud, Sephiroth, and the gang while introducing players to a world bigger than they’ve ever seen before. While there’s still some time before we’ll get ",
+        "Final Fantasy VII Rebirth expanded the world introduced in Remake. Players went beyond the confines of Midgard into a vast continent and were able to explore the locales immediately surrounding the city and beyond. Revelation expands upon that further, offering players a true ope",
+        "While a truly open world may be exciting to some players, it might give others pause. Too big a world with too much to do can get overwhelming. For Revelation, Hamaguchi has said the development team has streamlined the game into a tighter experience to combat some of the complai"
+      ]
+    }
+  ]
+}

@@ -8,17 +8,21 @@
     "start": "next start",
     "lint": "eslint",
     "ingest": "npx tsx scripts/ingest.ts",
-    "ingest:loop": "npx tsx scripts/ingest-loop.ts"
+    "ingest:loop": "npx tsx scripts/ingest-loop.ts",
+    "growth": "npx tsx growth/scripts/audit.ts",
+    "db:import": "npx tsx scripts/import-to-pg.ts"
   },
   "dependencies": {
     "@vercel/blob": "^2.8.0",
     "next": "16.3.4",
+    "pg": "^8.23.0",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",

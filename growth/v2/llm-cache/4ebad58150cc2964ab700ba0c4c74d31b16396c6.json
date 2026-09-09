@@ -1,0 +1,258 @@
+{
+ "text": "Max Iheanachor was selected in the first round of the NFL Draft in April. Charles LeClaire / Imagn Images\n\nSteelers rookie first-round pick Max Iheanachor’s home in Pittsburgh was burglarized on Aug. 26, a team source confirmed to The Athletic on Tuesday. The source spoke on the condition of anonymity because they didn’t have permission to comment publicly.\n\nThe incident occurred the day before the team’s final preseason game in Buffalo. According to a Pittsburgh police spokesperson, the two occupants of the home reported that approximately $150,000 to $200,000 worth of jewelry and designer bags were missing.\n\nWhen officers arrived at the scene in Pittsburgh’s Mount Washington neighborhood, they were met by two occupants who reported that they were away from the home from approximately 10:30 a.m. to 1:30 p.m. They told the police that they had locked the doors and the garage. When they returned, the garage door was open and a window had been broken by a rock.\n\nThe Steelers had no additional comment. Iheanachor’s agent, Ryan Williams, did not immediately respond to a message seeking comment.\n\nThe apparent theft is the latest in an unfortunate trend in recent years of targeting professional athletes. Kansas City Chiefs quarterback Patrick Mahomes, Chiefs tight end Travis Kelce and Cincinnati Bengals quarterback Joe Burrow have also been the victims of similar crimes.\n\nThe Steelers selected Iheanachor with the 21st pick in this year’s NFL Draft. The former Arizona State offensive tackle impressed in training camp but was sidelined for several weeks with an undisclosed upper-body injury. He is listed as the second-team right tackle ahead of Sunday’s season opener in Pittsburgh against the Atlanta Falcons.",
+ "facts": [
+  {
+   "subject": "Max Iheanachor",
+   "predicate": "was selected",
+   "object": "in the first round of the NFL Draft in April",
+   "evidence": "Max Iheanachor was selected in the first round of the NFL Draft in April.",
+   "date": "April",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Max Iheanachor’s home",
+   "predicate": "was burglarized",
+   "object": "on Aug. 26",
+   "evidence": "Steelers rookie first-round pick Max Iheanachor’s home in Pittsburgh was burglarized on Aug. 26, a team source confirmed to The Athletic on Tuesday.",
+   "date": "Aug. 26",
+   "location": "Pittsburgh",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "a team source"
+  },
+  {
+   "subject": "a team source",
+   "predicate": "confirmed",
+   "object": "to The Athletic on Tuesday",
+   "evidence": "Steelers rookie first-round pick Max Iheanachor’s home in Pittsburgh was burglarized on Aug. 26, a team source confirmed to The Athletic on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the source",
+   "predicate": "spoke",
+   "object": "on the condition of anonymity",
+   "evidence": "The source spoke on the condition of anonymity because they didn’t have permission to comment publicly.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the incident",
+   "predicate": "occurred",
+   "object": "the day before the team’s final preseason game in Buffalo",
+   "evidence": "The incident occurred the day before the team’s final preseason game in Buffalo.",
+   "date": null,
+   "location": "Buffalo",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a Pittsburgh police spokesperson",
+   "predicate": "stated",
+   "object": "that approximately $150,000 to $200,000 worth of jewelry and designer bags were missing",
+   "evidence": "According to a Pittsburgh police spokesperson, the two occupants of the home reported that approximately $150,000 to $200,000 worth of jewelry and designer bags were missing.",
+   "date": null,
+   "location": null,
+   "quantity": "$150,000 to $200,000",
+   "modality": "completed",
+   "attributedTo": "a Pittsburgh police spokesperson"
+  },
+  {
+   "subject": "the two occupants",
+   "predicate": "reported",
+   "object": "that approximately $150,000 to $200,000 worth of jewelry and designer bags were missing",
+   "evidence": "According to a Pittsburgh police spokesperson, the two occupants of the home reported that approximately $150,000 to $200,000 worth of jewelry and designer bags were missing.",
+   "date": null,
+   "location": null,
+   "quantity": "$150,000 to $200,000",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "officers",
+   "predicate": "arrived",
+   "object": "at the scene in Pittsburgh’s Mount Washington neighborhood",
+   "evidence": "When officers arrived at the scene in Pittsburgh’s Mount Washington neighborhood, they were met by two occupants who reported that they were away from the home from approximately 10:30 a.m. to 1:30 p.m.",
+   "date": null,
+   "location": "Pittsburgh’s Mount Washington neighborhood",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "officers",
+   "predicate": "were met",
+   "object": "by two occupants",
+   "evidence": "When officers arrived at the scene in Pittsburgh’s Mount Washington neighborhood, they were met by two occupants who reported that they were away from the home from approximately 10:30 a.m. to 1:30 p.m.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the two occupants",
+   "predicate": "reported",
+   "object": "that they were away from the home from approximately 10:30 a.m. to 1:30 p.m.",
+   "evidence": "When officers arrived at the scene in Pittsburgh’s Mount Washington neighborhood, they were met by two occupants who reported that they were away from the home from approximately 10:30 a.m. to 1:30 p.m.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "they",
+   "predicate": "told",
+   "object": "the police that they had locked the doors and the garage",
+   "evidence": "They told the police that they had locked the doors and the garage.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "they",
+   "predicate": "had locked",
+   "object": "the doors and the garage",
+   "evidence": "They told the police that they had locked the doors and the garage.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "they",
+   "predicate": "returned",
+   "object": "and the garage door was open and a window had been broken by a rock",
+   "evidence": "When they returned, the garage door was open and a window had been broken by a rock.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a window",
+   "predicate": "had been broken",
+   "object": "by a rock",
+   "evidence": "When they returned, the garage door was open and a window had been broken by a rock.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Steelers",
+   "predicate": "had",
+   "object": "no additional comment",
+   "evidence": "The Steelers had no additional comment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iheanachor’s agent Ryan Williams",
+   "predicate": "did not immediately respond",
+   "object": "to a message seeking comment",
+   "evidence": "Iheanachor’s agent, Ryan Williams, did not immediately respond to a message seeking comment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Patrick Mahomes",
+   "predicate": "have been",
+   "object": "the victims of similar crimes",
+   "evidence": "Kansas City Chiefs quarterback Patrick Mahomes, Chiefs tight end Travis Kelce and Cincinnati Bengals quarterback Joe Burrow have also been the victims of similar crimes.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Travis Kelce",
+   "predicate": "have been",
+   "object": "the victims of similar crimes",
+   "evidence": "Kansas City Chiefs quarterback Patrick Mahomes, Chiefs tight end Travis Kelce and Cincinnati Bengals quarterback Joe Burrow have also been the victims of similar crimes.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Joe Burrow",
+   "predicate": "have been",
+   "object": "the victims of similar crimes",
+   "evidence": "Kansas City Chiefs quarterback Patrick Mahomes, Chiefs tight end Travis Kelce and Cincinnati Bengals quarterback Joe Burrow have also been the victims of similar crimes.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Steelers",
+   "predicate": "selected",
+   "object": "Iheanachor with the 21st pick in this year’s NFL Draft",
+   "evidence": "The Steelers selected Iheanachor with the 21st pick in this year’s NFL Draft.",
+   "date": null,
+   "location": null,
+   "quantity": "21st pick",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The former Arizona State offensive tackle",
+   "predicate": "impressed",
+   "object": "in training camp",
+   "evidence": "The former Arizona State offensive tackle impressed in training camp but was sidelined for several weeks with an undisclosed upper-body injury.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The former Arizona State offensive tackle",
+   "predicate": "was sidelined",
+   "object": "for several weeks with an undisclosed upper-body injury",
+   "evidence": "The former Arizona State offensive tackle impressed in training camp but was sidelined for several weeks with an undisclosed upper-body injury.",
+   "date": null,
+   "location": null,
+   "quantity": "several weeks",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "He",
+   "predicate": "is listed",
+   "object": "as the second-team right tackle ahead of Sunday’s season opener in Pittsburgh against the Atlanta Falcons",
+   "evidence": "He is listed as the second-team right tackle ahead of Sunday’s season opener in Pittsburgh against the Atlanta Falcons.",
+   "date": "Sunday",
+   "location": "Pittsburgh",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "text": "Britain said goods from Israeli settlements would no longer be allowed into the country, the foreign office confirmed.",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "said",
+   "object": "goods from Israeli settlements would no longer be allowed into the country",
+   "evidence": "Britain said goods from Israeli settlements would no longer be allowed into the country, the foreign office confirmed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "the foreign office",
+   "predicate": "confirmed",
+   "object": "Britain said goods from Israeli settlements would no longer be allowed into the country",
+   "evidence": "Britain said goods from Israeli settlements would no longer be allowed into the country, the foreign office confirmed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

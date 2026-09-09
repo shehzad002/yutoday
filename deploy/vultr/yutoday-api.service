@@ -1,0 +1,15 @@
+[Unit]
+Description=YuToday news API
+After=docker.service
+Requires=docker.service
+
+[Service]
+WorkingDirectory=/opt/yutoday/app
+EnvironmentFile=/opt/yutoday/.env
+EnvironmentFile=-/opt/yutoday/api.env
+ExecStart=/usr/bin/npx tsx scripts/news-api-server.ts
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

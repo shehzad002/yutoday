@@ -1,0 +1,17 @@
+{
+ "text": "On Tuesday, authorities warned residents in Hawaii.",
+ "facts": [
+  {
+   "subject": "authorities",
+   "predicate": "warned",
+   "family": "warned",
+   "object": "residents in Hawaii",
+   "evidence": "On Tuesday, authorities warned residents in Hawaii.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "Iran's said Islamic Revolutionary Guard Corps said it would target oil tankers off Kuwait and Bahrain in retaliation for US strikes on its vessels, according to the IRNA state news agency.\n\n\"We warn all oil tankers in the Kuwaiti and Bahraini ports, which host these terrorists and are partners in their evils, whether they are anchored or docked... we warn them to leave their vessels because they will be targeted,\" the statement read.",
+ "facts": [
+  {
+   "subject": "Iran's Islamic Revolutionary Guard Corps",
+   "predicate": "said",
+   "object": "it would target oil tankers off Kuwait and Bahrain in retaliation for US strikes on its vessels",
+   "evidence": "Iran's said Islamic Revolutionary Guard Corps said it would target oil tankers off Kuwait and Bahrain in retaliation for US strikes on its vessels, according to the IRNA state news agency.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "IRNA state news agency"
+  }
+ ]
+}

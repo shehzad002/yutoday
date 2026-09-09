@@ -1,0 +1,27 @@
+{
+ "text": "Hurricane Lowell moved north of Hawaii on Wednesday while agencies maintained coastal rip-current alerts.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "moved",
+   "object": "north of Hawaii",
+   "evidence": "Hurricane Lowell moved north of Hawaii on Wednesday while agencies maintained coastal rip-current alerts.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "agencies",
+   "predicate": "maintained",
+   "object": "coastal rip-current alerts",
+   "evidence": "Hurricane Lowell moved north of Hawaii on Wednesday while agencies maintained coastal rip-current alerts.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

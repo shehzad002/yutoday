@@ -1,0 +1,152 @@
+{
+  "packetsReplayed": 16,
+  "factGraphValid": 5,
+  "humanGoldTotal": 6,
+  "humanGoldRecovered": 5,
+  "goldRecall": 0.8333333333333334,
+  "multiCoreFactsAudited": 5,
+  "suspectFalseHeuristic": 0,
+  "precisionProxy": 1,
+  "rows": [
+    {
+      "id": "c_0e34c20daf456854",
+      "gold": true,
+      "valid": true,
+      "recovered": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_1790b41616e54d27",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_1c8f56b3bf344911",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.083;contaminants=ign-f0cfd189-9d45-4b8e-b3b6-2968afd8838b:Manchester City start their 2026/27 UEFA Champions League ca|ign-f0cfd189-9d45-4b8e-b3b6-2968afd8838b:City maintained their 100% Premier League record so far this"
+    },
+    {
+      "id": "c_2819080e2fcb3ce0",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_370b1b3cad997297",
+      "gold": true,
+      "valid": true,
+      "recovered": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_45727b9a5ed386a3",
+      "gold": true,
+      "valid": true,
+      "recovered": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_45d6d90a8c2ef557",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_6225a89410957630",
+      "gold": true,
+      "valid": true,
+      "recovered": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_76f5dafecd1db5eb",
+      "gold": true,
+      "valid": true,
+      "recovered": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_786da153649a69dd",
+      "gold": false
+    },
+    {
+      "id": "c_847141a525bfb108",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_c55e5982ccbbdfeb",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.083;contaminants=-strait-of-hormuz-oil-gas-price-strikes/:CENTCOM says it's redirected 94 ships accused of violating I|-strait-of-hormuz-oil-gas-price-strikes/:The U.S. military's Central Command said Monday it has redir"
+    },
+    {
+      "id": "c_c646e8f9571f565b",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.333;contaminants=romises-reset-of-uk-policy-toward-israel:Foreign secretary tells MPs he will try to stop illegal sett|romises-reset-of-uk-policy-toward-israel:Speaking to the Commons for the first time as foreign secret"
+    },
+    {
+      "id": "c_cb290796d8625f18",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_d44f9c4b48c02092",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_dd57dc73dfa7ac6d",
+      "gold": false
+    },
+    {
+      "id": "c_dfe98e1b7593ba46",
+      "gold": false
+    },
+    {
+      "id": "c_e3272aa5419a98b8",
+      "gold": false,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.25;contaminants=s-than-other-first-nations-people-ntwnfb:Indigenous Australians forcibly removed under government pol|s-than-other-first-nations-people-ntwnfb:The tens of thousands of Indigenous Australians and their de"
+    },
+    {
+      "id": "c_f942985c48da96e8",
+      "gold": true,
+      "valid": false,
+      "recovered": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "text": "The Arizona Diamondbacks scratched All-Star outfielder Corbin Carrol ahead of their game against the Kansas City Royals on Tuesday.\n\nTo replace Carroll in the lineup, the Diamondbacks moved Tim Tawa to right field from first base and brought Ildemaro Vargas off the bench to fill in.\n\nCarroll didn't start for the Diamondbacks in Monday's series opener against the Royals either, though he came into the game as a pinch hitter in the ninth inning and logged two at-bats, striking out twice.",
+ "facts": [
+  {
+   "subject": "Arizona Diamondbacks",
+   "predicate": "scratched",
+   "object": "All-Star outfielder Corbin Carroll",
+   "evidence": "The Arizona Diamondbacks scratched All-Star outfielder Corbin Carrol ahead of their game against the Kansas City Royals on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Diamondbacks",
+   "predicate": "moved",
+   "object": "Tim Tawa to right field from first base",
+   "evidence": "To replace Carroll in the lineup, the Diamondbacks moved Tim Tawa to right field from first base and brought Ildemaro Vargas off the bench to fill in.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Diamondbacks",
+   "predicate": "brought",
+   "object": "Ildemaro Vargas off the bench to fill in",
+   "evidence": "To replace Carroll in the lineup, the Diamondbacks moved Tim Tawa to right field from first base and brought Ildemaro Vargas off the bench to fill in.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carroll",
+   "predicate": "didn't start",
+   "object": "for the Diamondbacks in Monday's series opener against the Royals",
+   "evidence": "Carroll didn't start for the Diamondbacks in Monday's series opener against the Royals either, though he came into the game as a pinch hitter in the ninth inning and logged two at-bats, striking out twice.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "came into",
+   "object": "the game as a pinch hitter in the ninth inning",
+   "evidence": "Carroll didn't start for the Diamondbacks in Monday's series opener against the Royals either, though he came into the game as a pinch hitter in the ninth inning and logged two at-bats, striking out twice.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "logged",
+   "object": "two at-bats",
+   "evidence": "Carroll didn't start for the Diamondbacks in Monday's series opener against the Royals either, though he came into the game as a pinch hitter in the ninth inning and logged two at-bats, striking out twice.",
+   "date": "Monday",
+   "location": null,
+   "quantity": "two",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "struck out",
+   "object": "twice",
+   "evidence": "Carroll didn't start for the Diamondbacks in Monday's series opener against the Royals either, though he came into the game as a pinch hitter in the ninth inning and logged two at-bats, striking out twice.",
+   "date": "Monday",
+   "location": null,
+   "quantity": "twice",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

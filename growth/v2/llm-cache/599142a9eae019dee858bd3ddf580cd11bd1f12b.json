@@ -1,0 +1,313 @@
+{
+ "text": "MEXICO CITY — The U.S. government on Wednesday offered a $25 million reward for information leading to the capture of Juan Carlos González, or “Pelón,” scaling up pressure on a U.S. citizen who has emerged as the figurehead of Mexico’s most powerful cartel.\n\nThe reward was bumped up from $5 million. The Trump administration offered a total of $100 million in rewards for various leaders of the Jalisco New Generation Cartel, or CJNG, and restricted the visas of family members and business associates of cartel members.\n\nU.S. officials said the rewards, along with newly unsealed charges against five other high-ranking leaders, were aimed at crippling the organization’s leadership while President Donald Trump has ramped up pressure on Mexico and other Latin American nations to carry out his security agenda.\n\n“These sophisticated organizations use violence and fear to maintain control over the importation of deadly narcotics in the United States, including fentanyl, cocaine, meth and other illegal drugs. Their actions spread violence and death to our communities,” acting Attorney General Todd Blanche told reporters in Washington.\n\nCJNG is among eight Mexican cartels designated as a foreign terrorist organization. The group was dealt a blow in February when leader Nemesio Rubén Oseguera Cervantes, or “El Mencho,” was killed by the Mexican military. The U.S. provided intelligence for the operation, which resulted in a burst in violence in the state of Jalisco.\n\nGonzález, Oseguera Cervantes’ stepson and a dual Mexican and U.S. citizen, is reported to have taken control of the cartel, which is involved in everything from avocado production to drug smuggling.\n\nWednesday’s move comes a few weeks after the United States imposed sanctions against 50 people and companies linked with the cartel, including González. The sanctions froze assets and blocked U.S. financial transactions with those cited.\n\nThe cartel is considered the largest in Mexico, with a presence in 21 of its 32 sta",
+ "facts": [
+  {
+   "subject": "U.S. government",
+   "predicate": "offered",
+   "object": "a $25 million reward for information leading to the capture of Juan Carlos González, or “Pelón”",
+   "evidence": "The U.S. government on Wednesday offered a $25 million reward for information leading to the capture of Juan Carlos González, or “Pelón,” scaling up pressure on a U.S. citizen who has emerged as the figurehead of Mexico’s most powerful cartel.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": "$25 million",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. government",
+   "predicate": "scaled up",
+   "object": "pressure on Juan Carlos González",
+   "evidence": "The U.S. government on Wednesday offered a $25 million reward for information leading to the capture of Juan Carlos González, or “Pelón,” scaling up pressure on a U.S. citizen who has emerged as the figurehead of Mexico’s most powerful cartel.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Juan Carlos González",
+   "predicate": "emerged as",
+   "object": "the figurehead of Mexico’s most powerful cartel",
+   "evidence": "The U.S. government on Wednesday offered a $25 million reward for information leading to the capture of Juan Carlos González, or “Pelón,” scaling up pressure on a U.S. citizen who has emerged as the figurehead of Mexico’s most powerful cartel.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The reward",
+   "predicate": "was bumped up",
+   "object": "from $5 million",
+   "evidence": "The reward was bumped up from $5 million.",
+   "date": null,
+   "location": null,
+   "quantity": "$5 million",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Trump administration",
+   "predicate": "offered",
+   "object": "a total of $100 million in rewards for various leaders of the Jalisco New Generation Cartel, or CJNG",
+   "evidence": "The Trump administration offered a total of $100 million in rewards for various leaders of the Jalisco New Generation Cartel, or CJNG, and restricted the visas of family members and business associates of cartel members.",
+   "date": null,
+   "location": null,
+   "quantity": "$100 million",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Trump administration",
+   "predicate": "restricted",
+   "object": "the visas of family members and business associates of cartel members",
+   "evidence": "The Trump administration offered a total of $100 million in rewards for various leaders of the Jalisco New Generation Cartel, or CJNG, and restricted the visas of family members and business associates of cartel members.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. officials",
+   "predicate": "said",
+   "object": "the rewards, along with newly unsealed charges against five other high-ranking leaders, were aimed at crippling the organization’s leadership",
+   "evidence": "U.S. officials said the rewards, along with newly unsealed charges against five other high-ranking leaders, were aimed at crippling the organization’s leadership while President Donald Trump has ramped up pressure on Mexico and other Latin American nations to carry out his security agenda.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "U.S. officials"
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "has ramped up",
+   "object": "pressure on Mexico and other Latin American nations to carry out his security agenda",
+   "evidence": "U.S. officials said the rewards, along with newly unsealed charges against five other high-ranking leaders, were aimed at crippling the organization’s leadership while President Donald Trump has ramped up pressure on Mexico and other Latin American nations to carry out his security agenda.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "acting Attorney General Todd Blanche",
+   "predicate": "told",
+   "object": "reporters in Washington",
+   "evidence": "\"These sophisticated organizations use violence and fear to maintain control over the importation of deadly narcotics in the United States, including fentanyl, cocaine, meth and other illegal drugs. Their actions spread violence and death to our communities,\" acting Attorney General Todd Blanche told reporters in Washington.",
+   "date": null,
+   "location": "Washington",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "CJNG",
+   "predicate": "is designated as",
+   "object": "a foreign terrorist organization",
+   "evidence": "CJNG is among eight Mexican cartels designated as a foreign terrorist organization.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "CJNG",
+   "predicate": "was dealt",
+   "object": "a blow in February",
+   "evidence": "The group was dealt a blow in February when leader Nemesio Rubén Oseguera Cervantes, or “El Mencho,” was killed by the Mexican military.",
+   "date": "February",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Nemesio Rubén Oseguera Cervantes",
+   "predicate": "was killed",
+   "object": "by the Mexican military",
+   "evidence": "The group was dealt a blow in February when leader Nemesio Rubén Oseguera Cervantes, or “El Mencho,” was killed by the Mexican military.",
+   "date": "February",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The U.S.",
+   "predicate": "provided",
+   "object": "intelligence for the operation",
+   "evidence": "The U.S. provided intelligence for the operation, which resulted in a burst in violence in the state of Jalisco.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the operation",
+   "predicate": "resulted in",
+   "object": "a burst in violence in the state of Jalisco",
+   "evidence": "The U.S. provided intelligence for the operation, which resulted in a burst in violence in the state of Jalisco.",
+   "date": null,
+   "location": "Jalisco",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "González",
+   "predicate": "is reported to have taken",
+   "object": "control of the cartel",
+   "evidence": "González, Oseguera Cervantes’ stepson and a dual Mexican and U.S. citizen, is reported to have taken control of the cartel, which is involved in everything from avocado production to drug smuggling.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  },
+  {
+   "subject": "the cartel",
+   "predicate": "is involved in",
+   "object": "everything from avocado production to drug smuggling",
+   "evidence": "González, Oseguera Cervantes’ stepson and a dual Mexican and U.S. citizen, is reported to have taken control of the cartel, which is involved in everything from avocado production to drug smuggling.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The United States",
+   "predicate": "imposed",
+   "object": "sanctions against 50 people and companies linked with the cartel, including González",
+   "evidence": "Wednesday’s move comes a few weeks after the United States imposed sanctions against 50 people and companies linked with the cartel, including González.",
+   "date": null,
+   "location": null,
+   "quantity": "50",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The sanctions",
+   "predicate": "froze",
+   "object": "assets",
+   "evidence": "The sanctions froze assets and blocked U.S. financial transactions with those cited.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The sanctions",
+   "predicate": "blocked",
+   "object": "U.S. financial transactions with those cited",
+   "evidence": "The sanctions froze assets and blocked U.S. financial transactions with those cited.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The cartel",
+   "predicate": "is considered",
+   "object": "the largest in Mexico",
+   "evidence": "The cartel is considered the largest in Mexico, with a presence in 21 of its 32 states.",
+   "date": null,
+   "location": "Mexico",
+   "quantity": "21 of its 32 states",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The cartel",
+   "predicate": "has a presence in",
+   "object": "21 of its 32 states",
+   "evidence": "The cartel is considered the largest in Mexico, with a presence in 21 of its 32 states.",
+   "date": null,
+   "location": "Mexico",
+   "quantity": "21",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Its operations",
+   "predicate": "have extended to",
+   "object": "several countries, including the United States",
+   "evidence": "Its operations have extended to several countries, including the United States.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump’s administration",
+   "predicate": "has ramped up",
+   "object": "pressure on the government of Mexican President Claudia Sheinbaum to crack down more heavily on cartels",
+   "evidence": "Trump’s administration has ramped up pressure on the government of Mexican President Claudia Sheinbaum to crack down more heavily on cartels, even threatening military action against the groups.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump’s administration",
+   "predicate": "threatened",
+   "object": "military action against the groups",
+   "evidence": "Trump’s administration has ramped up pressure on the government of Mexican President Claudia Sheinbaum to crack down more heavily on cartels, even threatening military action against the groups.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "officials",
+   "predicate": "charged",
+   "object": "Oseguera Cervantes’ former son-in-law, Julio Alberto Castillo Rodriguez, and Hugo Gonzalo Mendoza Gaytan with drug trafficking and firearms offenses",
+   "evidence": "Among those charged in the newly unsealed indictments are Oseguera Cervantes’ former son-in-law, Julio Alberto Castillo Rodriguez, and Hugo Gonzalo Mendoza Gaytan, whom authorities described as the former leader’s godson. All of the defendants are charged with drug trafficking and firearms offenses, officials said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "officials"
+  },
+  {
+   "subject": "authorities",
+   "predicate": "described",
+   "object": "Hugo Gonzalo Mendoza Gaytan as the former leader’s godson",
+   "evidence": "Among those charged in the newly unsealed indictments are Oseguera Cervantes’ former son-in-law, Julio Alberto Castillo Rodriguez, and Hugo Gonzalo Mendoza Gaytan, whom authorities described as the former leader’s godson.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "All of the defendants",
+   "predicate": "are charged with",
+   "object": "drug trafficking and firearms offenses",
+   "evidence": "All of the defendants are charged with drug trafficking and firearms offenses, officials said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "officials"
+  },
+  {
+   "subject": "Terrance Cole",
+   "predicate": "told",
+   "object": "reporters",
+   "evidence": "\"This is a fight against CJNG that we are just beginning, and we will not back down,\" Terrance Cole, head of the U.S. Drug Enforcement Administration, told reporters.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

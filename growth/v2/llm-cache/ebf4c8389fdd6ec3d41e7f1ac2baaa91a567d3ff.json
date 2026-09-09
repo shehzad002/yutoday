@@ -1,0 +1,40 @@
+{
+ "text": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to move weapons.",
+ "facts": [
+  {
+   "subject": "The Treasury Department",
+   "predicate": "slammed",
+   "object": "Iran Tuesday by sanctioning 36 targets linked to its aviation sector",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to move weapons.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Treasury Department",
+   "predicate": "sanctioning",
+   "family": "sanctioned",
+   "object": "36 targets linked to its aviation sector",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to move weapons.",
+   "date": null,
+   "location": null,
+   "quantity": "36",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "officials",
+   "predicate": "said",
+   "family": "told",
+   "object": "the regime uses to move weapons",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to move weapons.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

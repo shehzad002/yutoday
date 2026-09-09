@@ -1,0 +1,96 @@
+{
+ "text": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "said",
+   "family": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "France",
+   "predicate": "said",
+   "family": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Canada",
+   "predicate": "said",
+   "family": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Britain",
+   "predicate": "will ban",
+   "family": "banned",
+   "object": "imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "France",
+   "predicate": "will ban",
+   "family": "banned",
+   "object": "imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Canada",
+   "predicate": "will ban",
+   "family": "banned",
+   "object": "imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "a UK minister",
+   "predicate": "accusing",
+   "family": "accused",
+   "object": "Israel of turning a blind eye",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "1788309657405-1496110194",
+  "slug": "anthropic-claude-fable-5-1-anti-distillation-launch",
+  "title": "Anthropic ships Claude Fable 5.1 with anti-distillation API changes",
+  "seoTitle": "Claude Fable 5.1: preserved thinking blocks fight distillation",
+  "metaDescription": "On 1 September 2026 Anthropic released Claude Fable 5.1 and Mythos 5.1, tightening how the Messages API handles thinking blocks so new accounts cannot harvest reasoning for model distillation.",
+  "excerpt": "Anthropic released Claude Fable 5.1 and limited-access Mythos 5.1 on 1 September 2026, pairing capability upgrades with API rules that bind thinking blocks to the prompts that produced them \u2014 a direct counter to industrial-scale distillation.",
+  "lead": "Anthropic launched Claude Fable 5.1 and invitation-only Claude Mythos 5.1 on 1 September 2026 \u2014 point upgrades to the wide-release and Project Glasswing versions of the same Claude stack \u2014 and used the release to close a documented API loophole distillers used to harvest Claude\u2019s internal reasoning.",
+  "sections": [
+    {
+      "heading": "What changed for developers",
+      "body": "Anthropic\u2019s support article on \u201cpreserved thinking\u201d says the Messages API now verifies that a thinking block is returned with the same system prompt, tools and messages that produced it, and errors if they do not match. For Fable 5.1 the hard enforcement applies to new API accounts created on or after 31 August 2026 00:00 UTC (Claude Platform orgs, Bedrock accounts, Vertex projects and Azure Foundry projects). Existing accounts stay temporarily unaffected so teams can update harnesses; Anthropic says future models will apply the rule to everyone. Developers who need to edit history can opt into dropping thinking blocks instead of failing the request."
+    },
+    {
+      "heading": "Why Anthropic calls it anti-distillation",
+      "body": "Distillers had edited earlier turns of multi-turn chats while keeping prior thinking transcripts intact, prompting Claude to decrypt and expose reasoning that could train cheaper copies without Anthropic\u2019s safeguards. The company says industrial attacks often use thousands of fake accounts. Encrypting thinking blocks alone was not enough once history-editing forced decryption. The same release window also tied into EU AI Act transparency work such as statistical output watermarks on post\u20132 August 2026 models, with a private-preview detection API for regulators and obligated enterprises."
+    },
+    {
+      "heading": "Product positioning",
+      "body": "Official docs describe Fable 5.1 as stronger on long-running agentic coding, multistep research and document work at the same input/output prices as Fable 5, with cheaper cache reads. Mythos 5.1 offers the same capabilities only to Project Glasswing participants. Anthropic still steers most workloads toward Opus 5 unless evals demand Fable-class reasoning."
+    },
+    {
+      "heading": "Sources",
+      "body": "Anthropic Help Center preserved-thinking article; Claude Platform Fable 5.1 overview; contemporaneous coverage of the 1 September 2026 launch."
+    }
+  ],
+  "keyTakeaways": [
+    "Fable 5.1 / Mythos 5.1 launched 1 Sept 2026.",
+    "API binds thinking blocks to original prompt context.",
+    "Hard rule for new accounts from 31 Aug 2026 UTC.",
+    "Aimed at stopping reasoning-harvest distillation."
+  ],
+  "faq": [
+    {
+      "question": "Do existing Claude API customers break overnight?",
+      "answer": "Not on Fable 5.1 \u2014 Anthropic phased enforcement to new accounts first."
+    },
+    {
+      "question": "What is Mythos 5.1?",
+      "answer": "The same capability set as Fable 5.1, limited to Project Glasswing invitees."
+    }
+  ],
+  "whatNext": "Teams should test multi-turn agent harnesses against the new binding rules before future models enforce them for all accounts.",
+  "category": "technology",
+  "region": "united-states",
+  "tags": [
+    "anthropic",
+    "claude",
+    "ai"
+  ],
+  "keywords": [
+    "claude fable 5.1",
+    "anthropic anti-distillation",
+    "preserved thinking"
+  ],
+  "thumbnail": "https://assets.beincrypto.com/img/wkwjJNa6wrNT0D9wOzpaEC0mNAQ=/1200x630/smart/filters:format(jpeg):quality(82)/7e9762b06307417e9bb3e15b7f6d9209",
+  "images": [],
+  "sourceUrl": "https://beincrypto.com/claude-fable-5-1-launch-anti-distillation",
+  "sourceName": "Anthropic",
+  "publishedAt": "2026-09-01T13:24:03.000Z",
+  "updatedAt": "2026-09-06T22:47:49.000Z",
+  "readTimeMinutes": 0.7818182,
+  "views": 0,
+  "onDemand": false,
+  "writtenBy": "desk"
+}

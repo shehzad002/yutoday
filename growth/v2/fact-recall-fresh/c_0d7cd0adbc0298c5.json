@@ -1,0 +1,28 @@
+{
+  "clusterId": "c_0d7cd0adbc0298c5",
+  "title": "NT deputy chief minister's family link to $40b data centre company plans",
+  "sources": [
+    "https://www.abc.net.au/news/2026-09-08/nt-gerard-maley-conflict-of-interest-sister-in-law-beetaloo/107116362",
+    "https://www.afr.com/companies/energy/beetaloo-gas-powered-data-centre-project-could-pull-in-40b-says-nt-20260722-p60hmk"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0;contaminants=nterest-sister-in-law-beetaloo/107116362:NT Deputy Chief Minister has spruiked Beetaloo Digital's pla|nterest-sister-in-law-beetaloo/107116362:Mr Maley and his sister-in-law, Bethaney Maley, say they hav",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.abc.net.au/news/2026-09-08/nt-gerard-maley-conflict-of-interest-sister-in-law-beetaloo/107116362",
+      "sample": [
+        "NT Deputy Chief Minister has spruiked Beetaloo Digital's plans for a hyperscale data centre to be built near Darwin, despite his sister-in-law working for the firm.",
+        "Mr Maley and his sister-in-law, Bethaney Maley, say they have made all the required disclosures to the NT government and Beetaloo Digital.",
+        "The Centre for Public Integrity is calling for more transparency in how NT ministerial code of conduct declarations are made."
+      ]
+    },
+    {
+      "url": "https://www.afr.com/companies/energy/beetaloo-gas-powered-data-centre-project-could-pull-in-40b-says-nt-20260722-p60hmk",
+      "sample": [
+        "Gas from the vast Beetaloo Basin resource would be harnessed to support a giant data centre complex near Darwin under an ambitious project the Northern Territory government says could attract up to $40 billion in private investment.",
+        "The data centre venture is being proposed by Beetaloo Digital, an offshoot of ASX-listed Beetaloo Energy, which has secured exclusive rights over a site at Weddell, 30 kilometres south of Darwin’s CBD."
+      ]
+    }
+  ]
+}

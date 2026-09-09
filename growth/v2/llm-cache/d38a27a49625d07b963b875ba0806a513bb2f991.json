@@ -1,0 +1,38 @@
+{
+ "text": "One day after an Amazon cargo plane overran the runway at Miami International Airport, crashing into vehicles and killing at least five people, it is too soon to know what went wrong.",
+ "facts": [
+  {
+   "subject": "Amazon cargo plane",
+   "predicate": "overran",
+   "object": "the runway at Miami International Airport",
+   "evidence": "One day after an Amazon cargo plane overran the runway at Miami International Airport, crashing into vehicles and killing at least five people, it is too soon to know what went wrong.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Amazon cargo plane",
+   "predicate": "crashed into",
+   "object": "vehicles",
+   "evidence": "One day after an Amazon cargo plane overran the runway at Miami International Airport, crashing into vehicles and killing at least five people, it is too soon to know what went wrong.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Amazon cargo plane",
+   "predicate": "killed",
+   "object": "at least five people",
+   "evidence": "One day after an Amazon cargo plane overran the runway at Miami International Airport, crashing into vehicles and killing at least five people, it is too soon to know what went wrong.",
+   "date": null,
+   "location": null,
+   "quantity": "at least five",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

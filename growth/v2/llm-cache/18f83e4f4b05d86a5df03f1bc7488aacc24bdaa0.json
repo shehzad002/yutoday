@@ -1,0 +1,16 @@
+{
+ "text": "Prince Harry and Meghan were taken aback by a letter issued by King Charles reiterating that they are not returning as working royals.",
+ "facts": [
+  {
+   "subject": "King Charles",
+   "predicate": "issued",
+   "object": "a letter reiterating that they are not returning as working royals",
+   "evidence": "Prince Harry and Meghan were taken aback by a letter issued by King Charles reiterating that they are not returning as working royals.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

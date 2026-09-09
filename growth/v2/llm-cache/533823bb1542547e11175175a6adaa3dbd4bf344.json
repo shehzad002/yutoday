@@ -1,0 +1,29 @@
+{
+ "text": "A hurricane warning was in effect for Oahu as Hurricane Lowell passed west of the islands.",
+ "facts": [
+  {
+   "subject": "A hurricane warning",
+   "predicate": "was in effect",
+   "family": "took_effect",
+   "object": "for Oahu",
+   "evidence": "A hurricane warning was in effect for Oahu as Hurricane Lowell passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "passed",
+   "family": "passed_legislation",
+   "object": "west of the islands",
+   "evidence": "A hurricane warning was in effect for Oahu as Hurricane Lowell passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

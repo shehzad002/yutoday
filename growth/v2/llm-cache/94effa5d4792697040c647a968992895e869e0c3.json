@@ -1,0 +1,16 @@
+{
+ "text": "A hurricane warning was in effect for Hawaii Tuesday.",
+ "facts": [
+  {
+   "subject": "A hurricane warning",
+   "predicate": "was in effect",
+   "object": "for Hawaii",
+   "evidence": "A hurricane warning was in effect for Hawaii Tuesday.",
+   "date": "Tuesday",
+   "location": "Hawaii",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

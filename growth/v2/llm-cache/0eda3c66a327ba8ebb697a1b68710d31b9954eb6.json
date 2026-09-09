@@ -1,0 +1,16 @@
+{
+ "text": "British rock band Radiohead will return to Australia in 2027 for a series of arena shows after a 15-year absence.",
+ "facts": [
+  {
+   "subject": "Radiohead",
+   "predicate": "will return",
+   "object": "to Australia in 2027 for a series of arena shows",
+   "evidence": "British rock band Radiohead will return to Australia in 2027 for a series of arena shows after a 15-year absence.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

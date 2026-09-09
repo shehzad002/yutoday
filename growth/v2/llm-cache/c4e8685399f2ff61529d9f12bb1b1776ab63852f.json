@@ -1,0 +1,27 @@
+{
+ "text": "Israeli military launched strikes against Hezbollah infrastructure sites in southern Lebanon on Monday.\n\nSeparately, Iran threatened shipping through the Strait of Hormuz as oil prices jumped.",
+ "facts": [
+  {
+   "subject": "Israeli military",
+   "predicate": "launched",
+   "object": "strikes against Hezbollah infrastructure sites in southern Lebanon",
+   "evidence": "Israeli military launched strikes against Hezbollah infrastructure sites in southern Lebanon on Monday.",
+   "date": "Monday",
+   "location": "southern Lebanon",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iran",
+   "predicate": "threatened",
+   "object": "shipping through the Strait of Hormuz",
+   "evidence": "Iran threatened shipping through the Strait of Hormuz as oil prices jumped.",
+   "date": null,
+   "location": "Strait of Hormuz",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

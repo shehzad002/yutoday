@@ -1,15 +1,15 @@
 import { LiveHome } from "@/components/LiveHome";
 import { defaultOgImageUrl } from "@/lib/brand-images";
 import { CATEGORIES, getCategory } from "@/lib/categories";
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
+import { parsePage } from "@/lib/pagination";
 import { JsonLd, categoryUrl, itemListJsonLd } from "@/lib/seo";
 import { SITE_NAME } from "@/lib/site";
-import { getArticlesByCategory, toFeedArticle, ensureArticles } from "@/lib/store";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-export const dynamic = "force-dynamic";
-export const dynamicParams = false;
+export const revalidate = 30;
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return CATEGORIES.map((category) => ({ slug: category.slug }));
@@ -61,14 +61,12 @@ export default async function CategoryPage({
 }) {
   const { slug } = await params;
   const { page: pageParam } = await searchParams;
-  await ensureArticles();
   const category = getCategory(slug);
   if (!category) notFound();
-  const { items, page, totalPages, total } = paginateItems(
-    getArticlesByCategory(slug),
-    parsePage(pageParam),
-    PAGE_SIZE,
-  );
+  const { items, page, totalPages, total } = await getFeedPage({
+    page: parsePage(pageParam),
+    category: slug,
+  });
 
   return (
     <>

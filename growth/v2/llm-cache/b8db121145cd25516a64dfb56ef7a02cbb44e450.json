@@ -1,0 +1,27 @@
+{
+ "text": "The White House has taken down its racist Tetris ripoff days after launching a website dedicated to arcade games.",
+ "facts": [
+  {
+   "subject": "The White House",
+   "predicate": "has taken down",
+   "object": "its racist Tetris ripoff",
+   "evidence": "The White House has taken down its racist Tetris ripoff days after launching a website dedicated to arcade games.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The White House",
+   "predicate": "launched",
+   "object": "a website dedicated to arcade games",
+   "evidence": "The White House has taken down its racist Tetris ripoff days after launching a website dedicated to arcade games.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

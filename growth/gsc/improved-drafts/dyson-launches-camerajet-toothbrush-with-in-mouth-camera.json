@@ -1,0 +1,62 @@
+{
+  "id": "1788335937435-4046930",
+  "slug": "dyson-launches-camerajet-toothbrush-with-in-mouth-camera",
+  "title": "Dyson CameraJet toothbrush uses in-mouth camera to aim rinse jets",
+  "seoTitle": "Dyson CameraJet $499 \u2014 Gap Optical Targeting explained",
+  "metaDescription": "Dyson\u2019s first toothbrush, the $499 CameraJet, pairs a 100k-pixel macro camera with Gap Optical Targeting to blast mouthrinse into tooth gaps while you brush.",
+  "excerpt": "On 1 September 2026 Dyson launched the CameraJet, a $499 electric toothbrush with a built-in camera and jet that detects interdental gaps and flosses with mouthrinse in real time.",
+  "lead": "Dyson entered oral care on 1 September 2026 with the CameraJet \u2014 a $499 electric toothbrush that mounts a macro camera under the head and uses on-device machine learning to fire conical mouthrinse bursts into tooth gaps while you brush.",
+  "sections": [
+    {
+      "heading": "How Gap Optical Targeting works",
+      "body": "Dyson\u2019s PR and Verge/WIRED coverage say the 100,000-pixel camera analyses about 28 live images per second. Within roughly 100 milliseconds of spotting a gap, a jet releases a wider, lower-pressure cone of rinse than typical water flossers. The company says images are processed on-device for targeting and are not stored or uploaded to the cloud; optional live view in the MyDyson app uses Wi-Fi/Bluetooth when the user opens it."
+    },
+    {
+      "heading": "Price and pack",
+      "body": "Launch price is $499 in Ceramic Ultra Blue or Ceramic Pink, including refill dock, two brush heads and charging cable (UK pricing around \u00a3420 in some retail copy). Dyson recommends SLS-free, low-foam toothpaste and rinse so foam does not blind the camera, and sells its own consumables. Development spanned about six years with a model trained on hundreds of thousands of dental images, per company claims."
+    },
+    {
+      "heading": "Sources",
+      "body": "Dyson PR Newswire (1 Sept 2026); The Verge, WIRED and Engadget hands-on explainers. Related YuToday briefing: CameraJet privacy and pricing notes (https://yutoday.com/news/dyson-camerajet-toothbrush-privacy-features-price)."
+    }
+  ],
+  "keyTakeaways": [
+    "CameraJet launched 1 Sept 2026 at $499.",
+    "Camera + jet flosses gaps while brushing.",
+    "On-device targeting; optional app live view.",
+    "Works best with low-foam paste/rinse."
+  ],
+  "faq": [
+    {
+      "question": "Does it replace floss completely?",
+      "answer": "Dyson positions it as precision-flossing while brushing; dentists may still advise traditional floss depending on the patient."
+    },
+    {
+      "question": "Are mouth photos uploaded?",
+      "answer": "Dyson says targeting images are not cloud-stored; live view is user-initiated via the app."
+    }
+  ],
+  "whatNext": "Independent long-term plaque studies will matter more than launch demos.",
+  "category": "technology",
+  "region": "united-states",
+  "tags": [
+    "dyson",
+    "gadgets",
+    "oral-care"
+  ],
+  "keywords": [
+    "dyson camerajet",
+    "dyson toothbrush",
+    "gap optical targeting"
+  ],
+  "thumbnail": "https://i.pcmag.com/imagery/articles/03w61R689dl4dpdU2U7rksD-1.fit_lim.size_1200x630.v1788259353.jpg",
+  "images": [],
+  "sourceUrl": "https://pcmag.com/news/dysons-first-toothbrush-puts-a-camera-in-your-mouth-flosses-for-you",
+  "sourceName": "Dyson",
+  "publishedAt": "2026-09-02T07:58:57.410Z",
+  "updatedAt": "2026-09-06T22:56:07.000Z",
+  "readTimeMinutes": 1.5636364,
+  "views": 0,
+  "onDemand": false,
+  "writtenBy": "desk"
+}

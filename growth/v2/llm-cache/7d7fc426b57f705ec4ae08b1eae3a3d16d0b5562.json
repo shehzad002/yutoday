@@ -1,0 +1,302 @@
+{
+ "text": "Dae'Quan Wright, who spent time in training camp with the Cleveland Browns during the preseason, is not on LSU's roster for Saturday. Mark J.\n\nTight end Dae’Quan Wright and defensive lineman Zxavian Harris, two players cut by NFL teams during training camp, were not on the roster LSU coach Lane Kiffin submitted to the NCAA on Friday ahead of the 11th-ranked Tigers’ opening game against Clemson, a team source confirmed to The Athletic. The source spoke on condition of anonymity because they were not authorized to speak publicly.\n\nThe news came hours after Clemson notified LSU that if the LSU football team chose to play former professional players in Saturday night’s game in Baton Rouge, it could be in breach of the game contract between the two schools.\n\nWright and Harris are among about 20 former college athletes granted a temporary injunction by a Louisiana judge Thursday night. The ruling opened a path for them to return to college football, despite NCAA and SEC rules that prohibit pros from bouncing back to play in college.\n\nBoth Wright and Harris said Thursday that they are enrolled in school, which allows them to be added to an open roster spot later in the season. Wright has been practicing with the team, and Kiffin indicated that he would use these players if he can.\n\n“LSU has made a measured decision to keep these two young men off the roster for now while preserving a path for them to be added later. Everyone should use that space to lower the temperature and look at the facts,” said plaintiff lawyer Ryan Downton in a statement. “Neither player was drafted, made an NFL roster or practice squad, or even played a pre-season game. One received just $190 in gas money, and one never participated in a single practice because of college injury.\n\n“Commissioner Sankey repeatedly testified that individual circumstances matter and acknowledged he was not familiar with the specific circumstances of these two players. We agree. Before this escalates any further, examine",
+ "facts": [
+  {
+   "subject": "Dae'Quan Wright",
+   "predicate": "is not on",
+   "object": "LSU's roster for Saturday",
+   "evidence": "Dae'Quan Wright, who spent time in training camp with the Cleveland Browns during the preseason, is not on LSU's roster for Saturday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lane Kiffin",
+   "predicate": "submitted",
+   "object": "the roster to the NCAA on Friday",
+   "evidence": "Tight end Dae’Quan Wright and defensive lineman Zxavian Harris, two players cut by NFL teams during training camp, were not on the roster LSU coach Lane Kiffin submitted to the NCAA on Friday ahead of the 11th-ranked Tigers’ opening game against Clemson, a team source confirmed to The Athletic.",
+   "date": "Friday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Clemson",
+   "predicate": "notified",
+   "object": "LSU that if the LSU football team chose to play former professional players in Saturday night’s game in Baton Rouge, it could be in breach of the game contract between the two schools",
+   "evidence": "The news came hours after Clemson notified LSU that if the LSU football team chose to play former professional players in Saturday night’s game in Baton Rouge, it could be in breach of the game contract between the two schools.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a Louisiana judge",
+   "predicate": "granted",
+   "object": "a temporary injunction",
+   "evidence": "Wright and Harris are among about 20 former college athletes granted a temporary injunction by a Louisiana judge Thursday night.",
+   "date": "Thursday night",
+   "location": "Louisiana",
+   "quantity": "about 20",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the ruling",
+   "predicate": "opened",
+   "object": "a path for them to return to college football",
+   "evidence": "The ruling opened a path for them to return to college football, despite NCAA and SEC rules that prohibit pros from bouncing back to play in college.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Wright",
+   "predicate": "said",
+   "object": "that he is enrolled in school",
+   "evidence": "Both Wright and Harris said Thursday that they are enrolled in school, which allows them to be added to an open roster spot later in the season.",
+   "date": "Thursday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wright"
+  },
+  {
+   "subject": "Harris",
+   "predicate": "said",
+   "object": "that he is enrolled in school",
+   "evidence": "Both Wright and Harris said Thursday that they are enrolled in school, which allows them to be added to an open roster spot later in the season.",
+   "date": "Thursday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Harris"
+  },
+  {
+   "subject": "Wright",
+   "predicate": "has been practicing",
+   "object": "with the team",
+   "evidence": "Wright has been practicing with the team, and Kiffin indicated that he would use these players if he can.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lane Kiffin",
+   "predicate": "indicated",
+   "object": "that he would use these players if he can",
+   "evidence": "Wright has been practicing with the team, and Kiffin indicated that he would use these players if he can.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ryan Downton",
+   "predicate": "said",
+   "object": "\"LSU has made a measured decision to keep these two young men off the roster for now while preserving a path for them to be added later. Everyone should use that space to lower the temperature and look at the facts\"",
+   "evidence": "“LSU has made a measured decision to keep these two young men off the roster for now while preserving a path for them to be added later. Everyone should use that space to lower the temperature and look at the facts,” said plaintiff lawyer Ryan Downton in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Ryan Downton"
+  },
+  {
+   "subject": "Commissioner Sankey",
+   "predicate": "testified",
+   "object": "that individual circumstances matter",
+   "evidence": "“Commissioner Sankey repeatedly testified that individual circumstances matter and acknowledged he was not familiar with the specific circumstances of these two players.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Ryan Downton"
+  },
+  {
+   "subject": "Commissioner Sankey",
+   "predicate": "acknowledged",
+   "object": "he was not familiar with the specific circumstances of these two players",
+   "evidence": "“Commissioner Sankey repeatedly testified that individual circumstances matter and acknowledged he was not familiar with the specific circumstances of these two players.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Ryan Downton"
+  },
+  {
+   "subject": "the SEC",
+   "predicate": "filed",
+   "object": "a federal lawsuit against LSU in Alabama",
+   "evidence": "The legal fight over eligibility rules that has engulfed college sports escalated Thursday when the SEC filed a federal lawsuit against LSU in Alabama to counter the anticipated ruling for the players in Louisiana.",
+   "date": "Thursday",
+   "location": "Alabama",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the NCAA",
+   "predicate": "has said",
+   "object": "it will appeal the Louisiana decision",
+   "evidence": "The NCAA has said it will appeal the Louisiana decision.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC schools",
+   "predicate": "approved",
+   "object": "a policy last week",
+   "evidence": "SEC schools approved a policy last week, plus penalties for violators that include potential multimillion-dollar fines and suspension of a head coach for up to half a season.",
+   "date": "last week",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC schools",
+   "predicate": "approved",
+   "object": "penalties for violators that include potential multimillion-dollar fines and suspension of a head coach for up to half a season",
+   "evidence": "SEC schools approved a policy last week, plus penalties for violators that include potential multimillion-dollar fines and suspension of a head coach for up to half a season.",
+   "date": "last week",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Louisiana ruling",
+   "predicate": "prevents",
+   "object": "the SEC from imposing its rules",
+   "evidence": "The Louisiana ruling prevents the SEC from imposing its rules — and LSU from keeping those players off the team — but the conference is ready to take that question to court in Alabama, where the league office is located.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Louisiana ruling",
+   "predicate": "prevents",
+   "object": "LSU from keeping those players off the team",
+   "evidence": "The Louisiana ruling prevents the SEC from imposing its rules — and LSU from keeping those players off the team — but the conference is ready to take that question to court in Alabama, where the league office is located.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the conference",
+   "predicate": "is ready to take",
+   "object": "that question to court in Alabama",
+   "evidence": "The Louisiana ruling prevents the SEC from imposing its rules — and LSU from keeping those players off the team — but the conference is ready to take that question to court in Alabama, where the league office is located.",
+   "date": null,
+   "location": "Alabama",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Wade Rousse",
+   "predicate": "released",
+   "object": "a statement earlier Friday",
+   "evidence": "LSU president Wade Rousse released a statement earlier Friday saying university leadership was reviewing the pertinent judicial decisions, laws and policies, but did not commit to the players being added to the roster.",
+   "date": "Friday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "university leadership",
+   "predicate": "was reviewing",
+   "object": "the pertinent judicial decisions, laws and policies",
+   "evidence": "LSU president Wade Rousse released a statement earlier Friday saying university leadership was reviewing the pertinent judicial decisions, laws and policies, but did not commit to the players being added to the roster.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Wade Rousse"
+  },
+  {
+   "subject": "Wright",
+   "predicate": "played",
+   "object": "for Kiffin at Ole Miss",
+   "evidence": "Wright and Harris played for Kiffin at Ole Miss and started all 15 games for the Rebels last season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Harris",
+   "predicate": "played",
+   "object": "for Kiffin at Ole Miss",
+   "evidence": "Wright and Harris played for Kiffin at Ole Miss and started all 15 games for the Rebels last season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Wright",
+   "predicate": "started",
+   "object": "all 15 games for the Rebels last season",
+   "evidence": "Wright and Harris played for Kiffin at Ole Miss and started all 15 games for the Rebels last season.",
+   "date": "last season",
+   "location": null,
+   "quantity": "15",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Harris",
+   "predicate": "started",
+   "object": "all 15 games for the Rebels last season",
+   "evidence": "Wright and Harris played for Kiffin at Ole Miss and started all 15 games for the Rebels last season.",
+   "date": "last season",
+   "location": null,
+   "quantity": "15",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lane Kiffin",
+   "predicate": "took",
+   "object": "the LSU job",
+   "evidence": "Kiffin took the LSU job after the regular season ended and with Ole Miss in the College Football Playoff.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ole Miss",
+   "predicate": "did not allow",
+   "object": "Kiffin to continue coaching the Rebels while also working for their SEC rivals",
+   "evidence": "Ole Miss did not allow Kiffin to continue coaching the Rebels while also working for their SEC rivals.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

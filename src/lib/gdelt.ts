@@ -33,6 +33,10 @@ function gdeltCountryName(code: string) {
     NZ: "New Zealand",
     AU: "Australia",
     ZA: "South Africa",
+    AE: "United Arab Emirates",
+    SA: "Saudi Arabia",
+    IL: "Israel",
+    EG: "Egypt",
   };
   return names[code] || code;
 }

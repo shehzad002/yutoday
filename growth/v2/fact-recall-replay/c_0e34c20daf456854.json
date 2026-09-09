@@ -1,0 +1,45 @@
+{
+  "clusterId": "c_0e34c20daf456854",
+  "title": "Hurricane warning issued for western Hawaii as Lowell approaches",
+  "humanGold": true,
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCoreCount": 1,
+  "multiCore": [
+    {
+      "claim": "Hurricane | warned | issued both islands, tropical storm effect",
+      "subject": "Hurricane",
+      "predicate": "warned",
+      "object": "issued both islands, tropical storm effect",
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/hurricane-lowell-western-hawaii/",
+          "text": "Hurricane Lowell, now a Category 2 storm, battered western Hawaii on Monday with powerful winds, triggering a hurricane warning for the islands of Kauai and Niihau"
+        },
+        {
+          "url": "https://www.nbcnews.com/weather/hurricanes/hurricane-lowell-forecast-hawaii-warnings-rcna596485",
+          "text": "A hurricane warning has been issued for both islands, with a tropical storm warning in effect for Oahu"
+        }
+      ]
+    }
+  ],
+  "allCore": [
+    {
+      "claim": "Hurricane | warned | issued both islands, tropical storm effect",
+      "sources": 2
+    },
+    {
+      "claim": "The National Hurricane Center | warned | island Oahu Lowell approached close land",
+      "sources": 1
+    },
+    {
+      "claim": "Hurricane | warned | extends parts vast Papahanaumokuakea Marine National | nums:583,000,10",
+      "sources": 1
+    },
+    {
+      "claim": "Hawaiian Islands | announced | hurricane passes near Hawaiian Islands,\" center | type:ANNOUNCED_ACTION",
+      "sources": 1
+    }
+  ],
+  "recovered": true
+}

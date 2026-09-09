@@ -1,0 +1,126 @@
+{
+ "text": "The NFL will have to wait at least another week to see Aaron Donald return to game action for the first time since the 2023 season. Donald will not play for the Los Angeles Rams in their 2026 opener on Thursday against the San Francisco 49ers, coach Sean McVay announced Tuesday.\n\nSince he announced his return to football on Aug. 30, Donald has been in the midst of a ramp-up period that will now extend into at least Week 2. He was a regular at the Rams' facility even before he officially halted his retirement, as he conducted multiple workouts to determine his ability to step back into action after two years away from the game.\n\nThe longer Donald waits to make his season debut, the more likely it becomes that he is available deep into what could be a Super Bowl season. The Rams would clearly prefer their prized late-summer addition to be in the lineup during their postseason push if it means sacrificing a game or multiple at the start of the year.\n\nWhen he does suit up for the first time this year, Donald figures to be an impactful cog in the defensive lineup. While it would be unfair to demand a return to All-Pro production, Donald played at that level up until his retirement at the end of the 2023 campaign, and considering he is widely regarded as one of the greatest defenders in NFL history, it would be no surprise if he immediately offered a difference-making impact in the trenches.\n\nIn the final season of his decade-long first run with the Rams, Donald racked up eight sacks and 16 tackles for loss en route to his eighth career first-team All-Pro selection. His statistics represented modest production in comparison to the gaudy numbers he logged at his peak, but they remained as stellar as the league had to offer at the defensive tackle position. How close he comes to replicating that caliber of play in his return will determine whether he takes an already loaded defense to an otherworldly level.\n\nWith Week 1 off the table, the next opportunity for Donald to step",
+ "facts": [
+  {
+   "subject": "NFL",
+   "predicate": "will have to wait",
+   "object": "at least another week to see Aaron Donald return to game action for the first time since the 2023 season",
+   "evidence": "The NFL will have to wait at least another week to see Aaron Donald return to game action for the first time since the 2023 season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "will not play",
+   "object": "for the Los Angeles Rams in their 2026 opener on Thursday against the San Francisco 49ers",
+   "evidence": "Donald will not play for the Los Angeles Rams in their 2026 opener on Thursday against the San Francisco 49ers, coach Sean McVay announced Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "coach Sean McVay"
+  },
+  {
+   "subject": "coach Sean McVay",
+   "predicate": "announced",
+   "object": "Donald will not play for the Los Angeles Rams in their 2026 opener on Thursday against the San Francisco 49ers",
+   "evidence": "Donald will not play for the Los Angeles Rams in their 2026 opener on Thursday against the San Francisco 49ers, coach Sean McVay announced Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "announced",
+   "object": "his return to football",
+   "evidence": "Since he announced his return to football on Aug. 30, Donald has been in the midst of a ramp-up period that will now extend into at least Week 2.",
+   "date": "Aug. 30",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "has been",
+   "object": "in the midst of a ramp-up period that will now extend into at least Week 2",
+   "evidence": "Since he announced his return to football on Aug. 30, Donald has been in the midst of a ramp-up period that will now extend into at least Week 2.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "was",
+   "object": "a regular at the Rams' facility",
+   "evidence": "He was a regular at the Rams' facility even before he officially halted his retirement, as he conducted multiple workouts to determine his ability to step back into action after two years away from the game.",
+   "date": null,
+   "location": "Rams' facility",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "conducted",
+   "object": "multiple workouts to determine his ability to step back into action after two years away from the game",
+   "evidence": "He was a regular at the Rams' facility even before he officially halted his retirement, as he conducted multiple workouts to determine his ability to step back into action after two years away from the game.",
+   "date": null,
+   "location": null,
+   "quantity": "multiple",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "halted",
+   "object": "his retirement",
+   "evidence": "He was a regular at the Rams' facility even before he officially halted his retirement, as he conducted multiple workouts to determine his ability to step back into action after two years away from the game.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "racked up",
+   "object": "eight sacks and 16 tackles for loss",
+   "evidence": "In the final season of his decade-long first run with the Rams, Donald racked up eight sacks and 16 tackles for loss en route to his eighth career first-team All-Pro selection.",
+   "date": null,
+   "location": null,
+   "quantity": "eight sacks and 16 tackles for loss",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "logged",
+   "object": "gaudy numbers at his peak",
+   "evidence": "His statistics represented modest production in comparison to the gaudy numbers he logged at his peak, but they remained as stellar as the league had to offer at the defensive tackle position.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Los Angeles",
+   "predicate": "hits the field",
+   "object": "at SoFi Stadium for its home opener on 'Monday Night Football' against the New York Giants",
+   "evidence": "That is when Los Angeles hits the field at SoFi Stadium for its home opener on \"Monday Night Football\" against the New York Giants.",
+   "date": "Monday, Sept. 21",
+   "location": "SoFi Stadium",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

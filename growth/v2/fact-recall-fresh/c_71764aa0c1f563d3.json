@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_71764aa0c1f563d3",
+  "title": "Bathla suspensions point to 'larger storm' coming in construction industry",
+  "sources": [
+    "https://www.abc.net.au/news/2026-09-08/bathla-contruction-suspensions-consumer-rights-what-happens-next/107126390",
+    "https://www.smh.com.au/national/nsw/literally-no-cash-failed-developer-bathla-owes-3-4bn-as-debts-continue-to-rise-20260904-p60ue4.html"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.abc.net.au/news/2026-09-08/bathla-contruction-suspensions-consumer-rights-what-happens-next/107126390",
+      "sample": [
+        "Under voluntary administration and having stood down two-thirds its staff, embattled property developer Bathla Group has left dozens of customers in limbo, with many wondering: What happens next?",
+        "Out of the company's 45 active projects, it is not yet clear how many will continue construction under the short-term funding lifeline announced on Monday.",
+        "However the property developer's administrator, Teneo, did confirm that construction would continue for projects commissioned by Bathla's five lenders."
+      ]
+    },
+    {
+      "url": "https://www.smh.com.au/national/nsw/literally-no-cash-failed-developer-bathla-owes-3-4bn-as-debts-continue-to-rise-20260904-p60ue4.html",
+      "sample": [
+        "Collapsed major Sydney developer Bathla Group owes creditors at least $3.4 billion, as administrators confirm work on construction sites could grind to a halt if funding isn’t secured by Monday.",
+        "Administrator Teneo told creditors on Friday that “positive discussions” were continuing with five of the company’s 43 lenders to gain funding to keep construction going, with Monday morning set as the deadline.",
+        "If the five lenders commit funding, work on its projects will continue, but Teneo would not fund the projects the other lenders are involved in, stopping construction on those sites."
+      ]
+    }
+  ]
+}

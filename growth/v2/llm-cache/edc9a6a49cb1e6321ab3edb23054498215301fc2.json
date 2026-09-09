@@ -1,0 +1,149 @@
+{
+ "text": "MIAMI (AP) — A small plane carrying four family members flying back home to Florida went missing off the Bahamas on Monday, the U.S. Coast Guard and authorities in the Bahamas said.\n\nThe plane took off from Great Harbour Cay and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.\n\n“Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros,” the agency said.\n\nIn a video statement shared by WSVN-TV in Miami, Larrieu said that the plane was also carrying Lamar’s wife Lily Lamar and two of his grandchildren, Christian Sosa and Sophie Sosa.\n\n“Whether it’s by plane, by boat, any signs that you’ve noticed, to help us find them and bring them back alive,” said Larrieu.\n\nBahamas police identified the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML. It said it departed Great Harbour Cay, a city in the Berry Islands of the Bahamas.\n\nAir traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island, Bahamas police said.",
+ "facts": [
+  {
+   "subject": "U.S. Coast Guard",
+   "predicate": "said",
+   "object": "a small plane carrying four family members flying back home to Florida went missing off the Bahamas on Monday",
+   "evidence": "A small plane carrying four family members flying back home to Florida went missing off the Bahamas on Monday, the U.S. Coast Guard and authorities in the Bahamas said.",
+   "date": "Monday",
+   "location": "off the Bahamas",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "authorities in the Bahamas",
+   "predicate": "said",
+   "object": "a small plane carrying four family members flying back home to Florida went missing off the Bahamas on Monday",
+   "evidence": "A small plane carrying four family members flying back home to Florida went missing off the Bahamas on Monday, the U.S. Coast Guard and authorities in the Bahamas said.",
+   "date": "Monday",
+   "location": "off the Bahamas",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "the plane",
+   "predicate": "took off",
+   "object": "from Great Harbour Cay",
+   "evidence": "The plane took off from Great Harbour Cay and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.",
+   "date": null,
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Bahamas police",
+   "confidence": 1
+  },
+  {
+   "subject": "the plane",
+   "predicate": "was heading",
+   "object": "to Miami Executive Airport in Miami-Dade County",
+   "evidence": "The plane took off from Great Harbour Cay and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Bahamas police",
+   "confidence": 1
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "said",
+   "object": "in a statement",
+   "evidence": "The plane took off from Great Harbour Cay and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Police on the island of Andros",
+   "predicate": "are coordinating",
+   "object": "efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros",
+   "evidence": "“Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros,” the agency said.",
+   "date": null,
+   "location": "the island of Andros",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the agency",
+   "confidence": 1
+  },
+  {
+   "subject": "the agency",
+   "predicate": "said",
+   "object": "Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros",
+   "evidence": "“Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros,” the agency said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Larrieu",
+   "predicate": "said",
+   "object": "the plane was also carrying Lamar’s wife Lily Lamar and two of his grandchildren, Christian Sosa and Sophie Sosa",
+   "evidence": "In a video statement shared by WSVN-TV in Miami, Larrieu said that the plane was also carrying Lamar’s wife Lily Lamar and two of his grandchildren, Christian Sosa and Sophie Sosa.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "identified",
+   "object": "the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML",
+   "evidence": "Bahamas police identified the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "It",
+   "predicate": "departed",
+   "object": "Great Harbour Cay, a city in the Berry Islands of the Bahamas",
+   "evidence": "It said it departed Great Harbour Cay, a city in the Berry Islands of the Bahamas.",
+   "date": null,
+   "location": "Great Harbour Cay, a city in the Berry Islands of the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Bahamas police",
+   "confidence": 1
+  },
+  {
+   "subject": "Air traffic control",
+   "predicate": "lost contact",
+   "object": "with the aircraft when it was about 13 miles west of Andros Island",
+   "evidence": "Air traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island, Bahamas police said.",
+   "date": null,
+   "location": "about 13 miles west of Andros Island",
+   "quantity": "13 miles",
+   "modality": "completed",
+   "attributedTo": "Bahamas police",
+   "confidence": 1
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "said",
+   "object": "Air traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island",
+   "evidence": "Air traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island, Bahamas police said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "text": "Qatar’s prime minister meets Iran’s foreign minister in Tehran to discuss a temporary Strait of Hormuz shipping corridor, mine-clearing efforts and regional de-escalation\n\nQatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reop\n\nDuring the talks, the two officials reviewed the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue, aiming to bolster regional security and stability.\n\nAccording to a statement published by the Qatari Foreign Ministry, discussions focused heavily on a proposed interim framework that includes establishing a temporary joint shipping corridor through the Strait of Hormuz a",
+ "facts": [
+  {
+   "subject": "Sheikh Mohammed bin Abdulrahman Al Thani",
+   "predicate": "met",
+   "object": "Abbas Araghchi in Tehran",
+   "evidence": "Qatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reop",
+   "date": "Thursday",
+   "location": "Tehran",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Abbas Araghchi",
+   "predicate": "met",
+   "object": "Sheikh Mohammed bin Abdulrahman Al Thani in Tehran",
+   "evidence": "Qatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reop",
+   "date": "Thursday",
+   "location": "Tehran",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "the two officials",
+   "predicate": "reviewed",
+   "object": "the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue",
+   "evidence": "During the talks, the two officials reviewed the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue, aiming to bolster regional security and stability.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Qatari Foreign Ministry",
+   "predicate": "published",
+   "object": "a statement",
+   "evidence": "According to a statement published by the Qatari Foreign Ministry, discussions focused heavily on a proposed interim framework that includes establishing a temporary joint shipping corridor through the Strait of Hormuz a",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

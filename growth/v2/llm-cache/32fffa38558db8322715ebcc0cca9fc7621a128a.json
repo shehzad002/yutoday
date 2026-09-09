@@ -1,0 +1,94 @@
+{
+ "text": "Air traffic control issue affecting airports across UK on Tuesday has been resolved but disruption could continue into Wednesday\n\nAirports across the UK including Manchester, Birmingham and all those in London were hit by problems at air traffic control on Tuesday.\n\nThe technical issue was announced shortly before 2pm and was resolved about three hours later. By that time, hundreds of flights had been cancelled, with knock-on disruption across Britain and at destination airports abroad likely to continue into the evening and possibly Wednesday.",
+ "facts": [
+  {
+   "subject": "Air traffic control issue",
+   "predicate": "has been resolved",
+   "object": "but disruption could continue into Wednesday",
+   "evidence": "Air traffic control issue affecting airports across UK on Tuesday has been resolved but disruption could continue into Wednesday",
+   "date": "Tuesday",
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Airports",
+   "predicate": "were hit",
+   "object": "by problems at air traffic control on Tuesday",
+   "evidence": "Airports across the UK including Manchester, Birmingham and all those in London were hit by problems at air traffic control on Tuesday.",
+   "date": "Tuesday",
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Manchester",
+   "predicate": "were hit",
+   "object": "by problems at air traffic control on Tuesday",
+   "evidence": "Airports across the UK including Manchester, Birmingham and all those in London were hit by problems at air traffic control on Tuesday.",
+   "date": "Tuesday",
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Birmingham",
+   "predicate": "were hit",
+   "object": "by problems at air traffic control on Tuesday",
+   "evidence": "Airports across the UK including Manchester, Birmingham and all those in London were hit by problems at air traffic control on Tuesday.",
+   "date": "Tuesday",
+   "location": "UK",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "all those in London",
+   "predicate": "were hit",
+   "object": "by problems at air traffic control on Tuesday",
+   "evidence": "Airports across the UK including Manchester, Birmingham and all those in London were hit by problems at air traffic control on Tuesday.",
+   "date": "Tuesday",
+   "location": "London",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The technical issue",
+   "predicate": "was announced",
+   "family": "announced",
+   "object": "shortly before 2pm",
+   "evidence": "The technical issue was announced shortly before 2pm and was resolved about three hours later.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The technical issue",
+   "predicate": "was resolved",
+   "object": "about three hours later",
+   "evidence": "The technical issue was announced shortly before 2pm and was resolved about three hours later.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "hundreds of flights",
+   "predicate": "had been cancelled",
+   "object": "by that time",
+   "evidence": "By that time, hundreds of flights had been cancelled, with knock-on disruption across Britain and at destination airports abroad likely to continue into the evening and possibly Wednesday.",
+   "date": null,
+   "location": null,
+   "quantity": "hundreds",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

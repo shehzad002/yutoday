@@ -1,0 +1,57 @@
+[diagnostic] discovering up to 1000 items; writer and publishing disabled
+[diagnostic] clustered=158 hardDisqualified=101 rankable=57 selected=50
+[diagnostic] top score range 22–86
+NO_SHARED_CORE               Lori Loughlin files for divorce from Mossimo Giannulli after nearly 30 years
+NO_SHARED_CORE               US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Bu
+NO_SHARED_CORE               Lindsay Clancy’s lawyer asks Trump to pardon mom
+NO_SHARED_CORE               Canada, France, UK to ban imports from Israeli settlements
+FACT_GRAPH_INVALID           MAC urges CFP, NCAA to recognize Western Michigan as winner over Michigan after controversia
+NO_SHARED_CORE               ‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump
+NO_SECOND_SOURCE             The NRL is a one-man band. The AFL is not. Both codes are open to a rebellion
+NO_SHARED_CORE               Report: Apple Watch shipments rise 14% in Q2 as overall market drops
+NO_SHARED_CORE               Iceland Summons U.S. Ambassador Over Provocative Trump Map
+EVENT_PURITY_FAILED          Porto v Manchester City: Champions League – live
+NO_SHARED_CORE               US Open 2026 quarter-finals: Tiafoe v Michelsen after Sabalenka edges out Noskova – live
+SECOND_SOURCE_NOT_SAME_EVENT Where the bloody hell are you? The Bunnings pic exposing odd snub from ‘Australia’s NFL team
+NO_SHARED_CORE               Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi
+EVENT_PURITY_FAILED          Colin from Accounts star leads new thriller set in bushranger country
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="ABC News almost"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="ABC News Tasmanian site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+SECOND_SOURCE_NOT_SAME_EVENT Almost one in three waiting too long for surgery under reset Tasmanian target
+SECOND_SOURCE_NOT_SAME_EVENT Anthony Albanese held undeclared honorary membership to golf club awarded $6 million
+NO_SHARED_CORE               Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest
+NO_SHARED_CORE               EU pledges €200M to Greenland hours before Trump posts map of island under U.S. flag – Eye o
+NO_SHARED_CORE               Ed Miliband has overturned decades of Foreign Office inertia on illegal Israeli settlements
+SECOND_SOURCE_NOT_SAME_EVENT Price of crude oil nears $100 a barrel as U.S.-Iran stalemate continues
+EVENT_PURITY_FAILED          Apple Releases iOS 26.6.2
+EXTRACTION_FAILED            China’s exports jump 25% in August - Investment Executive
+NO_SHARED_CORE               Smithsonian chief to retire as Trump fights to reshape the institution - The Washington Post
+NO_SHARED_CORE               Iran war latest: Arab and Gulf countries condemn 'malicious' Houthi attacks on Saudi Arabia
+SECOND_SOURCE_NOT_SAME_EVENT Spencer Lackey Jumping From Social Media to Features With ‘Lust’ for Neon, Blumhouse Atomic 
+SECOND_SOURCE_NOT_SAME_EVENT Stocks are stumbling after Labor Day. This year’s easy gains may be over.
+EXTRACTION_FAILED            Why a stronger Japanese currency could spell trouble for AI and technology stocks - MarketWa
+NO_SHARED_CORE               Carney: Canada relied 'too much' on 'easy' economic ties with US
+NO_SHARED_CORE               Apple Likely to Announce Beats 360 This Month
+SECOND_SOURCE_NOT_SAME_EVENT Dow drops 600 points to start shortened week as oil prices climb: Live updates
+NO_SHARED_CORE               Saudi civil defence sends 'potential danger' warning for three areas near Yemen
+SECOND_SOURCE_NOT_SAME_EVENT Canadian man killed while volunteering as a drone mechanic in Ukrainian army
+NO_SHARED_CORE               England coaches tell Lawes and Marchant they need to prove themselves in Prem
+NO_SHARED_CORE               Bombardier caught in the crossfire of escalating U.S.-Canada feud
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="England guardian"
+EVENT_PURITY_FAILED          The Guardian view on English schools: teachers and pupils should be proud of bucking a downw
+EXTRACTION_FAILED            Can Australia produce another outback film classic?
+EXTRACTION_FAILED            Inside the push to lower voting age to 16 for local elections
+SECOND_SOURCE_NOT_SAME_EVENT Drone activity at U.S.-Mexico border drops sharply after laser weapon use, Pentagon says
+NO_SECOND_SOURCE             Remilitarisation and support for Ukraine must not slacken, US tells Europe
+SECOND_SOURCE_NOT_SAME_EVENT Carney vs. Trump: Where the Trade War Goes Next
+EXTRACTION_FAILED            TSA PreCheck Now Unlocks Access to Visit Airports Without a Plane Ticket
+NO_SHARED_CORE               U.S. downplays Iran's seizure of unmanned sub in Hormuz Strait
+NO_SHARED_CORE               SEC seeking legal authority to expel LSU in updated federal court filing
+EVENT_PURITY_FAILED          Singapore man pleads guilty to orchestrating $240 million bitcoin theft from DC resident
+NO_SHARED_CORE               Ravens news: Why Lamar Jackson, Baltimore face 'statement game' vs. Colts
+FACT_GRAPH_INVALID           Danielle Deadwyler, Ike Barinholtz and Connor Storrie Join Billie Eilish and Carey Mulligan 
+SECOND_SOURCE_NOT_SAME_EVENT Dems Ask for Probe Into Trump Team’s Handling of Anniversary Data
+NO_SHARED_CORE               Ben Simmons returning to NBA: Kings taking upside swing as former No. 1 pick tries to salvag
+SECOND_SOURCE_NOT_SAME_EVENT Esports Was Supposed to Be Bigger Than the NBA. What Happened?
+SECOND_SOURCE_NOT_SAME_EVENT Ballon d'Or nominee finalists: Lionel Messi, Harry Kane lead field; Rose Lavelle only Americ
+[diagnostic] wrote growth/v2/WRITE-ELIGIBLE-DIAGNOSTIC.{json,md}

@@ -1,0 +1,77 @@
+{
+ "text": "Police charged three suspects in Manchester after a night raid on Tuesday. Officers said the operation recovered weapons and cash totaling £240,000. Prosecutors confirmed court dates next month for the defendants. Neighbors described hearing shouts before dawn near the warehouse. Local councilors demanded more patrols on several streets. A community meeting was scheduled for Friday evening at city hall. Detectives also seized vehicles linked to prior robberies across Greater Manchester. One inspector warned that related inquiries remain open in Liverpool.",
+ "facts": [
+  {
+   "subject": "Police",
+   "predicate": "charged",
+   "family": "charged",
+   "object": "three suspects in Manchester",
+   "evidence": "Police charged three suspects in Manchester after a night raid on Tuesday.",
+   "date": "Tuesday",
+   "location": "Manchester",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Officers",
+   "predicate": "said",
+   "family": "told",
+   "object": "the operation recovered weapons and cash totaling £240,000",
+   "evidence": "Officers said the operation recovered weapons and cash totaling £240,000.",
+   "date": null,
+   "location": null,
+   "quantity": "£240,000",
+   "modality": "announced",
+   "attributedTo": "Officers"
+  },
+  {
+   "subject": "Prosecutors",
+   "predicate": "confirmed",
+   "family": "told",
+   "object": "court dates next month for the defendants",
+   "evidence": "Prosecutors confirmed court dates next month for the defendants.",
+   "date": "next month",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Prosecutors"
+  },
+  {
+   "subject": "Local councilors",
+   "predicate": "demanded",
+   "family": "called_for",
+   "object": "more patrols on several streets",
+   "evidence": "Local councilors demanded more patrols on several streets.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Local councilors"
+  },
+  {
+   "subject": "Detectives",
+   "predicate": "seized",
+   "family": "seized",
+   "object": "vehicles linked to prior robberies across Greater Manchester",
+   "evidence": "Detectives also seized vehicles linked to prior robberies across Greater Manchester.",
+   "date": null,
+   "location": "Greater Manchester",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "One inspector",
+   "predicate": "warned",
+   "family": "warned",
+   "object": "that related inquiries remain open in Liverpool",
+   "evidence": "One inspector warned that related inquiries remain open in Liverpool.",
+   "date": null,
+   "location": "Liverpool",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "One inspector"
+  }
+ ]
+}

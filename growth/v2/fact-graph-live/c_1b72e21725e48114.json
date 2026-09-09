@@ -1,0 +1,37 @@
+{
+  "clusterId": "c_1b72e21725e48114",
+  "title": "New Mexico Democrats push back over Trump posts about renaming the state ‘New America’ - NBC News",
+  "factGraphValid": false,
+  "action": "RESEARCH_MORE",
+  "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 1,
+  "coreAudit": [
+    {
+      "claim": "In January | signed | executive order renaming Gulf Mexico “Gulf | date:January 2025 | nums:2025",
+      "subject": "In January",
+      "predicate": "signed",
+      "object": "executive order renaming Gulf Mexico “Gulf",
+      "sources": 1,
+      "entailment": "SUPPORTED",
+      "numericBinding": {
+        "value": "2025",
+        "unit": null,
+        "metric": "quantity",
+        "entity": "In January",
+        "location": null,
+        "date": "2025",
+        "comparisonBaseline": null
+      },
+      "integrityConfidence": 0.99,
+      "eventMatchScore": 0.7999999999999999,
+      "evidence": [
+        {
+          "url": "https://www.nbcnews.com/politics/donald-trump/new-mexico-democrats-push-back-trump-posts-renaming-state-new-america-rcna596473",
+          "text": "In January 2025, on his first day back in office, Trump signed an executive order renaming the Gulf of Mexico as the “Gulf of America"
+        }
+      ]
+    }
+  ],
+  "writerProvenanceStripped": true
+}

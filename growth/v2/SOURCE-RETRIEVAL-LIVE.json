@@ -1,0 +1,342 @@
+{
+  "summary": {
+    "researched": 16,
+    "twoSourcePackets": 8,
+    "sameEventToTwoSourceRate": 0.5,
+    "searchAttempts": 768,
+    "eventsWithPublisherRecovery": 8,
+    "publisherRecoveries": 14,
+    "alternateRecoveries": 0,
+    "extractionAtLeastOne": 15,
+    "targetRate": 0.5,
+    "pass": true
+  },
+  "rows": [
+    {
+      "title": "Harry and Meghan remain ‘private citizens,’ King Charles says",
+      "importance": 63,
+      "ok": true,
+      "sources": 2,
+      "publishers": "National Post | CBS News",
+      "urls": [
+        "https://nationalpost.com/news/canada/harry-and-meghan-are-private-citizens-king-charles-says",
+        "https://www.cbsnews.com/news/king-charles-prince-harry-meghan-private-citizens-uk-return/"
+      ],
+      "queries": [
+        "Meghan Markle confirm January harry",
+        "Meghan Markle King Charles confirm",
+        "Meghan Markle harry meghan charles"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 1
+    },
+    {
+      "title": "Big Time Storage Savings: Labor Day SSD Deals From Samsung, SanDisk, and More - PCMag",
+      "importance": 67,
+      "ok": false,
+      "failure": "RESEARCH_MORE:same_event",
+      "dropReason": "SAME_EVENT_SECOND_REJECTED",
+      "sources": 1,
+      "publishers": "CBS News",
+      "urls": [
+        "https://www.cbsnews.com/news/labor-day-gas-prices-record-high/"
+      ],
+      "queries": [
+        "Deals From Samsung wins Labor Day storage may 1",
+        "Deals From Samsung More PCMag Samsung wins",
+        "Deals From Samsung storage savings labor"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 2
+    },
+    {
+      "title": "Kushner attributes the lack of progress on Gaza to upcoming Israeli elections",
+      "importance": 63,
+      "ok": true,
+      "sources": 2,
+      "publishers": "CBS News | Al Jazeera",
+      "urls": [
+        "https://www.cbsnews.com/news/jared-kushner-gaza-peace-deal-israel-elections/",
+        "https://www.aljazeera.com/news/2026/9/5/gaza-teams-recover-remains-of-55-people-nearly-3-years-after-israeli-strike"
+      ],
+      "queries": [
+        "Israel plans Gaza kushner sept 7",
+        "Israel United Nations Israeli plans",
+        "Israel kushner israeli hamas"
+      ],
+      "publisherRecoveries": 1,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 3
+    },
+    {
+      "title": "The Guardian view on skin cancer: fear the heat of the sun",
+      "importance": 75,
+      "ok": false,
+      "failure": "RESEARCH_MORE:same_event",
+      "dropReason": "SAME_EVENT_SECOND_REJECTED",
+      "sources": 1,
+      "publishers": "Editorial",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cd6eyzz82z9o"
+      ],
+      "queries": [
+        "England loses Dover guardian",
+        "England From Dover loses",
+        "England guardian dover saxony"
+      ],
+      "publisherRecoveries": 2,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 6
+    },
+    {
+      "title": "Witkoff touts 'substantive progress' after peace talks with Ukraine, Russia",
+      "importance": 75,
+      "ok": false,
+      "failure": "RESEARCH_MORE:same_event",
+      "dropReason": "SAME_EVENT_SECOND_REJECTED",
+      "sources": 1,
+      "publishers": "Al-Monitor",
+      "urls": [
+        "https://www.al-monitor.com/originals/2026/09/uks-burnham-trump-discuss-working-towards-ukraine-russia-ceasefire-downing-street"
+      ],
+      "queries": [
+        "Trump Kyiv witkoff sept 7",
+        "Trump Russia Ukraine-Russia witkoff",
+        "Trump witkoff ukraine russia"
+      ],
+      "publisherRecoveries": 3,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 3
+    },
+    {
+      "title": "Policing minister makes statement on ‘intimidating and thuggish’ anti-migrant protests – UK politics",
+      "importance": 59,
+      "ok": false,
+      "failure": "RESEARCH_MORE:same_event",
+      "dropReason": "SAME_EVENT_SECOND_REJECTED",
+      "sources": 1,
+      "publishers": "The Guardian Politics",
+      "urls": [
+        "https://www.theguardian.com/politics/live/2026/sep/07/uk-politics-live-john-healey-economy-portsmouth-immigration-protests-latest-news-updates"
+      ],
+      "queries": [
+        "Masked British rejected UK policing",
+        "Masked British Andy Burnham rejected",
+        "Masked British policing sarah jones"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 2
+    },
+    {
+      "title": "Iran threatens retaliation against U.S. tanker strikes",
+      "importance": 59,
+      "ok": false,
+      "failure": "HOLD_NEED_MORE_SOURCES:no_publisher_page",
+      "dropReason": "NO_PUBLISHER_PAGE",
+      "sources": 0,
+      "publishers": "",
+      "urls": [],
+      "queries": [
+        "Meanwhile strikes Iran iranian",
+        "Meanwhile Iranian strikes",
+        "Meanwhile iranian taurean"
+      ],
+      "publisherRecoveries": 1,
+      "alternateRecoveries": 0,
+      "sameEventPass": 0,
+      "sameEventReject": 1
+    },
+    {
+      "title": "Trump: US may strike Pickaxe Mountain; Iran aims to halt all Hormuz shipping TV7 Israel News 7 Sept.",
+      "importance": 63,
+      "ok": true,
+      "sources": 2,
+      "publishers": "CBS News | abc.net.au",
+      "urls": [
+        "https://www.cbsnews.com/live-updates/iran-war-us-strait-of-hormuz-oil-gas-price-strikes/",
+        "https://www.abc.net.au/news/2026-06-20/us-iran-talks-to-take-place-in-switzerland/106823540"
+      ],
+      "queries": [
+        "Israel strike Strait trump",
+        "Israel Trump strike",
+        "Israel trump pickaxe mountain"
+      ],
+      "publisherRecoveries": 2,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 1
+    },
+    {
+      "title": "Behind the $10m project poised to transform Perth’s forgotten late-night favourite",
+      "importance": 54,
+      "ok": false,
+      "failure": "HOLD_NEED_MORE_SOURCES:off_topic",
+      "dropReason": "NO_SECOND_CANDIDATE_REACHED_MERGE",
+      "sources": 1,
+      "publishers": "Indigo Lemay-Conway",
+      "urls": [
+        "https://www.smh.com.au/national/western-australia/behind-the-10m-project-poised-to-transform-perth-s-forgotten-late-night-favourite-20260907-p60v69.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "queries": [
+        "Behind perth project",
+        "Metro Joint Development approved Perth behind september 15",
+        "Metro Joint Development Assessment Panel approved"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 0
+    },
+    {
+      "title": "Joey Barton: Former footballer to stay in custody ahead of assault trial next year",
+      "importance": 59,
+      "ok": true,
+      "sources": 2,
+      "publishers": "Press Association | uk.news.yahoo.com",
+      "urls": [
+        "https://www.theguardian.com/football/2026/apr/07/joey-barton-pleads-not-guilty-to-causing-grievous-bodily-harm-in-golf-club-incident",
+        "https://uk.news.yahoo.com/former-footballer-joey-barton-not-142740080.html"
+      ],
+      "queries": [
+        "Guardian Joey Barton rejected Liverpool",
+        "Guardian Joey Barton Telegraph Joey Barton rejected",
+        "Guardian Joey Barton liverpool barton former"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 0
+    },
+    {
+      "title": "The war happening while the world watches Iran",
+      "importance": 59,
+      "ok": false,
+      "failure": "HOLD_NEED_MORE_SOURCES:off_topic",
+      "dropReason": "NO_SECOND_CANDIDATE_REACHED_MERGE",
+      "sources": 1,
+      "publishers": "Stephanie March",
+      "urls": [
+        "https://www.abc.net.au/news/2026-09-08/lebanon-israel-hezbollah-shadow-war/107111986"
+      ],
+      "queries": [
+        "Independent Iran-US announce Strait tehran",
+        "Independent Iran-US Hormuz Independent Iran announce",
+        "Independent Iran-US tehran strait happening"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 0
+    },
+    {
+      "title": "Alleged killers of Australian, U.S. surfers go on trial in Mexico - CTV News",
+      "importance": 63,
+      "ok": true,
+      "sources": 2,
+      "publishers": "Agence France Press in Ensenada | nzherald.co.nz",
+      "urls": [
+        "https://www.theguardian.com/world/article/2024/may/05/mexico-bodies-missing-men-police",
+        "https://www.nzherald.co.nz/world/men-accused-of-killing-australian-and-american-surfers-face-trial-in-mexico/VZQFMPOHJZH6HH2TSSCJOVQHG4/"
+      ],
+      "queries": [
+        "Mexico Guardian Alleged strikes kill Mexico australian",
+        "Mexico Guardian Alleged Jack Carter Rhoad strikes kill",
+        "Mexico Guardian Alleged alleged australian mexico"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 0
+    },
+    {
+      "title": "Hurricane warning issued for western Hawaii as Lowell approaches",
+      "importance": 60,
+      "ok": true,
+      "sources": 2,
+      "publishers": "CBS News | apnews.com",
+      "urls": [
+        "https://www.cbsnews.com/news/hurricane-lowell-western-hawaii/",
+        "https://apnews.com/article/tropical-weather-hawaii-hurricane-lowell-5cd01685c99483a96672da163d684c21"
+      ],
+      "queries": [
+        "Hurricane Lowell Hawaii warning",
+        "Hurricane Lowell warning Hawaii",
+        "Hurricane Lowell hurricane hawaii lowell"
+      ],
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 0
+    },
+    {
+      "title": "Bond market rout puts global economy on financial crisis 'trajectory'",
+      "importance": 59,
+      "ok": false,
+      "failure": "CONFLICTING_FACTS",
+      "dropReason": "CONFLICTING_FACTS",
+      "sources": 1,
+      "publishers": "David Taylor",
+      "urls": [
+        "https://www.abc.net.au/news/2026-09-08/bond-markets-interest-rates-mounting-risk-global-economic-crisis/107123348"
+      ],
+      "queries": [
+        "ABC News headlines australian broadcasting",
+        "Australian loses Australia inflation",
+        "Australian Inflation loses"
+      ],
+      "publisherRecoveries": 2,
+      "alternateRecoveries": 0,
+      "sameEventPass": 1,
+      "sameEventReject": 2
+    },
+    {
+      "title": "Man United strike agreement to sign Liverpool youngster as deal 'completed' - Manchester Evening New",
+      "importance": 70,
+      "ok": true,
+      "sources": 2,
+      "publishers": "James Benge | Yahoo Sports",
+      "urls": [
+        "https://www.cbssports.com/soccer/news/champions-league-predictions-picks-league-phase-bayern-manchester-united/",
+        "https://sports.yahoo.com/videos/maresca-man-citys-perfect-form-004909597.html"
+      ],
+      "queries": [
+        "England strike Liverpool",
+        "England Manchester Evening News strike",
+        "England liverpool madrid manchester"
+      ],
+      "publisherRecoveries": 2,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 1
+    },
+    {
+      "title": "‘Safety, security and service’: behind the scenes with police at Arsenal v Chelsea",
+      "importance": 54,
+      "ok": true,
+      "sources": 2,
+      "publishers": "Sam Dalling | Voice of Nigeria",
+      "urls": [
+        "https://www.theguardian.com/football/2026/sep/06/exceptional-arteta-arsenal-fightback-win-chelsea",
+        "https://von.gov.ng/clinical-arsenal-tames-chelsea-at-emirates-stadium/"
+      ],
+      "queries": [
+        "Emirates Stadium arrest Arsenal",
+        "Emirates Stadium Chelsea Facial arrest",
+        "Emirates Stadium arsenal chelsea safety"
+      ],
+      "publisherRecoveries": 1,
+      "alternateRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 0
+    }
+  ]
+}

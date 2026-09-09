@@ -1,0 +1,27 @@
+{
+ "text": "Hawaii has declared a state of emergency as powerful Hurricane Lowell makes its way toward the islands, with the first impacts expected as soon as Monday.",
+ "facts": [
+  {
+   "subject": "Hawaii",
+   "predicate": "has declared",
+   "object": "a state of emergency",
+   "evidence": "Hawaii has declared a state of emergency as powerful Hurricane Lowell makes its way toward the islands, with the first impacts expected as soon as Monday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "makes its way",
+   "object": "toward the islands",
+   "evidence": "Hawaii has declared a state of emergency as powerful Hurricane Lowell makes its way toward the islands, with the first impacts expected as soon as Monday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

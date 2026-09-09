@@ -1,4 +1,7 @@
+import { isKeptNewsSlug, keepModeEnabled } from "./keep-pages";
 import { classifyNewsItems, clusterNewsItems, extractFacts, writeArticleFromNews } from "./ai";
+import { SkipStoryError, hasEnoughSourceText, isCelebrityGossip, isNonNewsContent } from "./story-quality";
+import { isRelatedHeadlineDump, titleLooksTruncated, cleanHeadline } from "./utils";
 import { discoverStories } from "./discovery";
 import { isFreshEnough, newsTimestamp } from "./news";
 import { notifySearchEngines } from "./notify-index";
@@ -91,6 +94,35 @@ async function publishItems(
       result.skipped += 1;
       continue;
     }
+    if (isCelebrityGossip(item.title, item.description || "")) {
+      result.skipped += 1;
+      continue;
+    }
+    if (isNonNewsContent(item.title, item.description || "")) {
+      result.skipped += 1;
+      continue;
+    }
+    if (titleLooksTruncated(cleanHeadline(item.title))) {
+      result.skipped += 1;
+      continue;
+    }
+    if (
+      isRelatedHeadlineDump(item.description || "") ||
+      (item.extra_snippets || []).some((snippet) => isRelatedHeadlineDump(snippet))
+    ) {
+      result.skipped += 1;
+      continue;
+    }
+    if (
+      !hasEnoughSourceText([
+        item.description,
+        ...(item.extra_snippets || []),
+        ...(item.facts || []),
+      ])
+    ) {
+      result.skipped += 1;
+      continue;
+    }
     try {
       const category = categories[index] || item.categoryHint || "world";
       const region = itemRegion(item);
@@ -107,6 +139,10 @@ async function publishItems(
       result.slugs.push(saved.slug);
       void notifySearchEngines([saved.slug]);
     } catch (error) {
+      if (error instanceof SkipStoryError) {
+        result.skipped += 1;
+        continue;
+      }
       result.errors.push(error instanceof Error ? error.message : "Could not save story");
     }
   }
@@ -124,6 +160,17 @@ async function classifyInBatches(items: DiscoveredNewsItem[]) {
 let ingestInFlight: Promise<IngestResult> | null = null;
 
 export async function ingestNews(options: IngestOptions = {}): Promise<IngestResult> {
+  if (keepModeEnabled()) {
+    return {
+      fetched: 0,
+      published: 0,
+      skipped: 0,
+      errors: [],
+      slugs: [],
+      discovery: { googleNews: 0, publisherRss: 0, gdelt: 0, clusters: 0 },
+      notes: ["Keep-mode: publishing stopped; only GSC keeper stories stay live"],
+    };
+  }
   if (ingestInFlight) return ingestInFlight;
   ingestInFlight = runIngest(options).finally(() => {
     ingestInFlight = null;

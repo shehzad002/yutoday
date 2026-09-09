@@ -1,0 +1,313 @@
+{
+ "text": "LSU was dominant Saturday in its season opener against Clemson. Tyler Kaufman / Getty Images\n\nThe SEC filed an amended complaint in its federal lawsuit against LSU coach Lane Kiffin and other school officials on Tuesday, noting that conference CEOs will meet Thursday to “decide whether to terminate Louisiana State University (‘LSU’) as an SEC member institution.”\n\nAs part of the amended complaint, the SEC is requesting a temporary restraining order to ensure that neither LSU nor anyone working with the school or on its behalf can take any action to block or interfere with the meeting or the conference’s First Amendment rights. A hearing is set for 1 p.m. CT Wednesday in Birmingham, Ala., according to the court docket.\n\n“Today, the Southeastern Conference, headquartered in Birmingham, Alabama, filed a request for a temporary restraining order in the United States District Court for the Northern District of Alabama to protect the right of the Conference and its member institutions to govern themselves,” the league said in a statement. “The SEC and its member universities have the right to establish, through agreed-upon governance procedures, the rules under which they voluntarily compete and to expect those rules to be followed. A commitment to those rules, and to the core principles of the Southeastern Conference, is an essential element of SEC membership. Today’s filing is necessary to defend that right and preserve the Conference’s ability to govern competition among its members.”\n\nThe SEC initially filed its federal lawsuit against LSU, Kiffin and university administrators last week on First Amendment grounds related to the ongoing eligibility standoff over LSU potentially rostering former professional football players. The SEC is seeking a preliminary and permanent injunction prohibiting LSU from playing athletes who signed NFL contracts, arguing that doing so would violate the conference’s First Amendment rights by associating the SEC with actions that undermine",
+ "facts": [
+  {
+   "subject": "SEC",
+   "predicate": "filed",
+   "object": "an amended complaint in its federal lawsuit against LSU coach Lane Kiffin and other school officials",
+   "evidence": "The SEC filed an amended complaint in its federal lawsuit against LSU coach Lane Kiffin and other school officials on Tuesday, noting that conference CEOs will meet Thursday to “decide whether to terminate Louisiana State University (‘LSU’) as an SEC member institution.”",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC",
+   "predicate": "noted",
+   "object": "that conference CEOs will meet Thursday to decide whether to terminate Louisiana State University as an SEC member institution",
+   "evidence": "The SEC filed an amended complaint in its federal lawsuit against LSU coach Lane Kiffin and other school officials on Tuesday, noting that conference CEOs will meet Thursday to “decide whether to terminate Louisiana State University (‘LSU’) as an SEC member institution.”",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC",
+   "predicate": "is requesting",
+   "object": "a temporary restraining order to ensure that neither LSU nor anyone working with the school or on its behalf can take any action to block or interfere with the meeting or the conference’s First Amendment rights",
+   "evidence": "As part of the amended complaint, the SEC is requesting a temporary restraining order to ensure that neither LSU nor anyone working with the school or on its behalf can take any action to block or interfere with the meeting or the conference’s First Amendment rights.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "court docket",
+   "predicate": "set",
+   "object": "a hearing for 1 p.m. CT Wednesday in Birmingham, Ala.",
+   "evidence": "A hearing is set for 1 p.m. CT Wednesday in Birmingham, Ala., according to the court docket.",
+   "date": null,
+   "location": "Birmingham, Ala.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "court docket"
+  },
+  {
+   "subject": "Southeastern Conference",
+   "predicate": "filed",
+   "object": "a request for a temporary restraining order in the United States District Court for the Northern District of Alabama to protect the right of the Conference and its member institutions to govern themselves",
+   "evidence": "“Today, the Southeastern Conference, headquartered in Birmingham, Alabama, filed a request for a temporary restraining order in the United States District Court for the Northern District of Alabama to protect the right of the Conference and its member institutions to govern themselves,” the league said in a statement.",
+   "date": "Today",
+   "location": "Birmingham, Alabama",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the league"
+  },
+  {
+   "subject": "SEC",
+   "predicate": "initially filed",
+   "object": "its federal lawsuit against LSU, Kiffin and university administrators",
+   "evidence": "The SEC initially filed its federal lawsuit against LSU, Kiffin and university administrators last week on First Amendment grounds related to the ongoing eligibility standoff over LSU potentially rostering former professional football players.",
+   "date": "last week",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC",
+   "predicate": "is seeking",
+   "object": "a preliminary and permanent injunction prohibiting LSU from playing athletes who signed NFL contracts",
+   "evidence": "The SEC is seeking a preliminary and permanent injunction prohibiting LSU from playing athletes who signed NFL contracts, arguing that doing so would violate the conference’s First Amendment rights by associating the SEC with actions that undermine its rules and core values.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC",
+   "predicate": "argued",
+   "object": "that doing so would violate the conference’s First Amendment rights by associating the SEC with actions that undermine its rules and core values",
+   "evidence": "The SEC is seeking a preliminary and permanent injunction prohibiting LSU from playing athletes who signed NFL contracts, arguing that doing so would violate the conference’s First Amendment rights by associating the SEC with actions that undermine its rules and core values.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Louisiana state court",
+   "predicate": "cleared",
+   "object": "the way for roughly 40 former college athletes to return to college with immediate eligibility",
+   "evidence": "Last week, a Louisiana state court cleared the way for roughly 40 former college athletes to return to college with immediate eligibility, including tight end Dae’Quan Wright and defensive tackle Zxavian Harris, who previously played for Kiffin at Ole Miss.",
+   "date": "last week",
+   "location": null,
+   "quantity": "roughly 40",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dae’Quan Wright",
+   "predicate": "previously played",
+   "object": "for Kiffin at Ole Miss",
+   "evidence": "Last week, a Louisiana state court cleared the way for roughly 40 former college athletes to return to college with immediate eligibility, including tight end Dae’Quan Wright and defensive tackle Zxavian Harris, who previously played for Kiffin at Ole Miss.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Zxavian Harris",
+   "predicate": "previously played",
+   "object": "for Kiffin at Ole Miss",
+   "evidence": "Last week, a Louisiana state court cleared the way for roughly 40 former college athletes to return to college with immediate eligibility, including tight end Dae’Quan Wright and defensive tackle Zxavian Harris, who previously played for Kiffin at Ole Miss.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dae’Quan Wright",
+   "predicate": "signed",
+   "object": "NFL contracts as undrafted free agents this offseason",
+   "evidence": "Both signed NFL contracts as undrafted free agents this offseason.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Zxavian Harris",
+   "predicate": "signed",
+   "object": "NFL contracts as undrafted free agents this offseason",
+   "evidence": "Both signed NFL contracts as undrafted free agents this offseason.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Louisiana ruling",
+   "predicate": "prevented",
+   "object": "the NCAA, SEC and LSU from taking action that would adversely affect the athletes",
+   "evidence": "The Louisiana ruling prevented the NCAA, SEC and LSU from taking action that would adversely affect the athletes.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LSU",
+   "predicate": "decided",
+   "object": "not to roster those players for Saturday’s win over Clemson",
+   "evidence": "LSU ultimately decided not to roster those players for Saturday’s win over Clemson, but both players are enrolled at the school and can be added to the roster at a later date.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "both players",
+   "predicate": "are enrolled",
+   "object": "at the school",
+   "evidence": "LSU ultimately decided not to roster those players for Saturday’s win over Clemson, but both players are enrolled at the school and can be added to the roster at a later date.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "both players",
+   "predicate": "can be added",
+   "object": "to the roster at a later date",
+   "evidence": "LSU ultimately decided not to roster those players for Saturday’s win over Clemson, but both players are enrolled at the school and can be added to the roster at a later date.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kiffin",
+   "predicate": "said",
+   "object": "“I don’t have anything on that. Sorry.”",
+   "evidence": "When Kiffin was asked during his weekly news conference Monday whether he had a timeline to update the players’ status, he said: “I don’t have anything on that. Sorry.”",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Kiffin"
+  },
+  {
+   "subject": "SEC’s amended complaint",
+   "predicate": "noted",
+   "object": "an “informal meeting” between the other 15 conference CEOs this past Friday",
+   "evidence": "The SEC’s amended complaint noted an “informal meeting” between the other 15 conference CEOs (not including LSU) this past Friday, before LSU submitted a finalized roster for Week 1.",
+   "date": "this past Friday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LSU",
+   "predicate": "submitted",
+   "object": "a finalized roster for Week 1",
+   "evidence": "The SEC’s amended complaint noted an “informal meeting” between the other 15 conference CEOs (not including LSU) this past Friday, before LSU submitted a finalized roster for Week 1.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "complaint",
+   "predicate": "reads",
+   "object": "“Although no official action was taken at the September 4 meeting, the consensus of the CEOs was and continues to be that LSU’s continued membership in the Conference would be inconsistent with the publicly stated values and principles of the Conference and its remaining member institutions, whether or not LSU ever includes Harris, Wright, or other football players who are ineligible under the Professionalism Rules on its football team roster.”",
+   "evidence": "“Although no official action was taken at the September 4 meeting, the consensus of the CEOs was and continues to be that LSU’s continued membership in the Conference would be inconsistent with the publicly stated values and principles of the Conference and its remaining member institutions,” the complaint reads, “whether or not LSU ever includes Harris, Wright, or other football players who are ineligible under the Professionalism Rules on its football team roster.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the complaint"
+  },
+  {
+   "subject": "15 conference CEOs",
+   "predicate": "expressed",
+   "object": "great concern that Kiffin was working with the counsel for the athletes in the Louisiana lawsuit, with support and involvement from Louisiana Attorney General Elizabeth Murrill and Louisiana Gov. Jeff Landry",
+   "evidence": "During that Friday meeting, according to the amended complaint, the 15 conference CEOs “expressed great concern” that Kiffin was working with the counsel for the athletes in the Louisiana lawsuit, with support and involvement from Louisiana Attorney General Elizabeth Murrill and Louisiana Gov. Jeff Landry, and that the LSU administration has “no meaningful control” over Kiffin or the LSU football program.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the amended complaint"
+  },
+  {
+   "subject": "LSU administration",
+   "predicate": "has",
+   "object": "“no meaningful control” over Kiffin or the LSU football program",
+   "evidence": "During that Friday meeting, according to the amended complaint, the 15 conference CEOs “expressed great concern” that Kiffin was working with the counsel for the athletes in the Louisiana lawsuit, with support and involvement from Louisiana Attorney General Elizabeth Murrill and Louisiana Gov. Jeff Landry, and that the LSU administration has “no meaningful control” over Kiffin or the LSU football program.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "the amended complaint"
+  },
+  {
+   "subject": "amended complaint",
+   "predicate": "adds",
+   "object": "Murrill as a defendant in the lawsuit",
+   "evidence": "The amended complaint adds Murrill as a defendant in the lawsuit.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "complaint",
+   "predicate": "noted",
+   "object": "Kiffin’s comments Saturday at halftime of LSU’s blowout win",
+   "evidence": "The complaint even noted Kiffin’s comments Saturday at halftime of LSU’s blowout win, when the coach quipped to ESPN sideline reporter Holly Rowe, “Imagine if we had pro players.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kiffin",
+   "predicate": "quipped",
+   "object": "to ESPN sideline reporter Holly Rowe, “Imagine if we had pro players.”",
+   "evidence": "The complaint even noted Kiffin’s comments Saturday at halftime of LSU’s blowout win, when the coach quipped to ESPN sideline reporter Holly Rowe, “Imagine if we had pro players.”",
+   "date": "Saturday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "SEC commissioner Greg Sankey",
+   "predicate": "included",
+   "object": "a detailed, formal declaration with the league’s amended complaint",
+   "evidence": "SEC commissioner Greg Sankey, who included a detailed, formal declaration with the league’s amended complaint, also testified on behalf of the SEC for more than three hours at a hearing in Baton Rouge in the Louisiana state case this past Thursday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Greg Sankey",
+   "predicate": "testified",
+   "object": "on behalf of the SEC for more than three hours at a hearing in Baton Rouge in the Louisiana state case",
+   "evidence": "SEC commissioner Greg Sankey, who included a detailed, formal declaration with the league’s amended complaint, also testified on behalf of the SEC for more than three hours at a hearing in Baton Rouge in the Louisiana state case this past Thursday.",
+   "date": "this past Thursday",
+   "location": "Baton Rouge",
+   "quantity": "more than three hours",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

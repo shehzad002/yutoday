@@ -1,0 +1,17 @@
+{
+ "text": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name.",
+ "facts": [
+  {
+   "subject": "Trump",
+   "predicate": "issued",
+   "family": "issued",
+   "object": "orders to change names of major geographic bodies to include America in the name",
+   "evidence": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

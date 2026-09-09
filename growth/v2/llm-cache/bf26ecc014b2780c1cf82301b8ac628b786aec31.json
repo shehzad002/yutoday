@@ -1,0 +1,38 @@
+{
+ "text": "Officials in Hawaii urged residents and visitors to prepare for heavy rains as Hurricane Lowell prompted the National Hurricane Center to issue a tropical storm warning for two islands on Sunday.",
+ "facts": [
+  {
+   "subject": "Officials in Hawaii",
+   "predicate": "urged",
+   "object": "residents and visitors to prepare for heavy rains",
+   "evidence": "Officials in Hawaii urged residents and visitors to prepare for heavy rains as Hurricane Lowell prompted the National Hurricane Center to issue a tropical storm warning for two islands on Sunday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "prompted",
+   "object": "the National Hurricane Center to issue a tropical storm warning for two islands",
+   "evidence": "Officials in Hawaii urged residents and visitors to prepare for heavy rains as Hurricane Lowell prompted the National Hurricane Center to issue a tropical storm warning for two islands on Sunday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "National Hurricane Center",
+   "predicate": "issued",
+   "object": "a tropical storm warning for two islands",
+   "evidence": "Officials in Hawaii urged residents and visitors to prepare for heavy rains as Hurricane Lowell prompted the National Hurricane Center to issue a tropical storm warning for two islands on Sunday.",
+   "date": "Sunday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

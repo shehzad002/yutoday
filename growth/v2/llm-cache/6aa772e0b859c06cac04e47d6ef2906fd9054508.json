@@ -1,0 +1,27 @@
+{
+ "text": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on easy economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+ "facts": [
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "object": "his country has overrelied on easy economic ties to the U.S.",
+   "evidence": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on easy economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mark Carney",
+   "predicate": "shared",
+   "object": "a take",
+   "evidence": "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on easy economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

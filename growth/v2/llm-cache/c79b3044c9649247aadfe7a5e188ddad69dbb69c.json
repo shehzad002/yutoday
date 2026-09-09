@@ -1,0 +1,16 @@
+{
+ "text": "In Hawaii on Tuesday, heavy rain was reported.",
+ "facts": [
+  {
+   "subject": "heavy rain",
+   "predicate": "was reported",
+   "object": "in Hawaii on Tuesday",
+   "evidence": "In Hawaii on Tuesday, heavy rain was reported.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

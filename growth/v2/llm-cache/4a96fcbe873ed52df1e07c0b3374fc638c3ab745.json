@@ -1,0 +1,27 @@
+{
+ "text": "Less than a month after Apple TV first announced Last Seen, the platform has now released the first two episodes of its newest six-part thriller.\n\nThe show is based on The Dispatcher, a novel by award-winning author Ryan David Jahn, with new episodes set to be released every Wednesday through October 7.\n\nApple TV is available for $14.99 per month or as part of the Apple One bundle. It features hit TV shows and movies like Ted Lasso, Severance, The Studio, The Morning Show, Shrinking, and Silo.",
+ "facts": [
+  {
+   "subject": "Apple TV",
+   "predicate": "announced",
+   "object": "Last Seen",
+   "evidence": "Less than a month after Apple TV first announced Last Seen, the platform has now released the first two episodes of its newest six-part thriller.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Apple TV",
+   "predicate": "released",
+   "object": "the first two episodes of its newest six-part thriller",
+   "evidence": "Less than a month after Apple TV first announced Last Seen, the platform has now released the first two episodes of its newest six-part thriller.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

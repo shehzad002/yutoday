@@ -1,0 +1,16 @@
+{
+ "text": "Separately, a parks board delayed a playground paint project until next fiscal year.",
+ "facts": [
+  {
+   "subject": "a parks board",
+   "predicate": "delayed",
+   "object": "a playground paint project until next fiscal year",
+   "evidence": "Separately, a parks board delayed a playground paint project until next fiscal year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

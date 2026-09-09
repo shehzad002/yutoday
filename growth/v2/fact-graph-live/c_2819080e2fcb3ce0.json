@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_2819080e2fcb3ce0",
+  "title": "Kushner attributes the lack of progress on Gaza to upcoming Israeli elections",
+  "factGraphValid": false,
+  "action": "RESEARCH_MORE",
+  "reason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 1,
+  "coreAudit": [
+    {
+      "claim": "Israel | launched | aimed preventing imminent threats soldiers foil",
+      "subject": "Israel",
+      "predicate": "launched",
+      "object": "aimed preventing imminent threats soldiers foil",
+      "sources": 1,
+      "entailment": "SUPPORTED",
+      "numericBinding": null,
+      "integrityConfidence": 0.99,
+      "eventMatchScore": 0.55,
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/jared-kushner-gaza-peace-deal-israel-elections/",
+          "text": "Israel says the strikes are aimed at preventing imminent threats to its soldiers and to foil efforts by Hamas to regroup and rearm"
+        }
+      ]
+    }
+  ],
+  "writerProvenanceStripped": true
+}

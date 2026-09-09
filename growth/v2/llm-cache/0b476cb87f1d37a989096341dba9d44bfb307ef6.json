@@ -1,0 +1,16 @@
+{
+ "text": "Today OpenAI announced that its internal model has proved that the Navier-Stokes equations are fatally flawed.",
+ "facts": [
+  {
+   "subject": "OpenAI",
+   "predicate": "announced",
+   "object": "that its internal model has proved that the Navier-Stokes equations are fatally flawed",
+   "evidence": "Today OpenAI announced that its internal model has proved that the Navier-Stokes equations are fatally flawed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

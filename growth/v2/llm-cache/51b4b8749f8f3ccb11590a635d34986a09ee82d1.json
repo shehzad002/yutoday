@@ -1,0 +1,16 @@
+{
+ "text": "Warnings were issued for Hawaii on Tuesday.",
+ "facts": [
+  {
+   "subject": "Warnings",
+   "predicate": "were issued",
+   "object": "for Hawaii",
+   "evidence": "Warnings were issued for Hawaii on Tuesday.",
+   "date": "Tuesday",
+   "location": "Hawaii",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "text": "SELLING BOMBARDIER IN THE UNITED STATES OF AMERICA\n\nBombardier shares fell roughly 3% on Tuesday.",
+ "facts": [
+  {
+   "subject": "Bombardier shares",
+   "predicate": "fell",
+   "object": "roughly 3%",
+   "evidence": "Bombardier shares fell roughly 3% on Tuesday.",
+   "date": "Tuesday",
+   "location": "the United States of America",
+   "quantity": "3%",
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

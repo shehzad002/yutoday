@@ -1,0 +1,17 @@
+{
+ "text": "Iran has launched missiles toward U.S. targets in Jordan, Iranian state-run media said, following the latest American strikes.",
+ "facts": [
+  {
+   "subject": "Iran",
+   "predicate": "has launched",
+   "family": "launched",
+   "object": "missiles toward U.S. targets in Jordan",
+   "evidence": "Iran has launched missiles toward U.S. targets in Jordan, Iranian state-run media said, following the latest American strikes.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Iranian state-run media"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "text": "Passengers are reminded that normal fares will continue to apply on Sydney Ferries during a notified ban on Maritime Union of Australia (MUA) members selling, collecting or validating tickets or fares from Friday 11 September until Tuesday 6 October 2026.\n\nThe protected industrial action does not require Opal readers to be deactivated. Passengers must continue to tap on and tap off using a valid Opal card or contactless payment method when travelling.\n\nTransport for NSW Coordinator General Howard Collins said passengers should stay informed and continue to tap on and tap off when travelling on Sydney Ferries.\n\n\"There has been some speculation about free travel on Sydney Ferries during this period, however, normal fares continue to apply and all passengers are required to tap on and tap off with a valid Opal card or contactless payment method when travelling,\" Mr Collins said.\n\nTransdev Sydney Ferries considers that deactivating Opal readers would fall outside the industrial action notified by the Maritime Union of Australia.\n\nWe encourage the Maritime Union of Australia to avoid actions that would further inconvenience customers and impact the travelling public.\n\nTransport for NSW and Transdev Sydney Ferries will continue to take steps to minimise the impact of industrial action on customers and are investigating options to mitigate any potential disruption.\n\nDisruptions may occur at short notice and customers should allow extra travel time and check the latest service information before travelling.\n\n\"While Sydney Ferries services are expected to continue operating, protected industrial action may result in service cancellations, delays and timetable changes across the network, and we encourage passengers to check the latest travel information before travelling,\" Mr Collins said.\n\nTransport for NSW will continue working closely with Transdev to minimise impacts where possible and provide timely updates to passengers.",
+ "facts": [
+  {
+   "subject": "normal fares",
+   "predicate": "will continue to apply",
+   "object": "on Sydney Ferries during a notified ban on Maritime Union of Australia (MUA) members selling, collecting or validating tickets or fares from Friday 11 September until Tuesday 6 October 2026",
+   "evidence": "Passengers are reminded that normal fares will continue to apply on Sydney Ferries during a notified ban on Maritime Union of Australia (MUA) members selling, collecting or validating tickets or fares from Friday 11 September until Tuesday 6 October 2026.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "protected industrial action",
+   "predicate": "does not require",
+   "object": "Opal readers to be deactivated",
+   "evidence": "The protected industrial action does not require Opal readers to be deactivated.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Passengers",
+   "predicate": "must continue to tap on and tap off",
+   "object": "using a valid Opal card or contactless payment method when travelling",
+   "evidence": "Passengers must continue to tap on and tap off using a valid Opal card or contactless payment method when travelling.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Howard Collins",
+   "predicate": "said",
+   "object": "passengers should stay informed and continue to tap on and tap off when travelling on Sydney Ferries",
+   "evidence": "Transport for NSW Coordinator General Howard Collins said passengers should stay informed and continue to tap on and tap off when travelling on Sydney Ferries.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Howard Collins"
+  },
+  {
+   "subject": "Mr Collins",
+   "predicate": "said",
+   "object": "\"There has been some speculation about free travel on Sydney Ferries during this period, however, normal fares continue to apply and all passengers are required to tap on and tap off with a valid Opal card or contactless payment method when travelling\"",
+   "evidence": "\"There has been some speculation about free travel on Sydney Ferries during this period, however, normal fares continue to apply and all passengers are required to tap on and tap off with a valid Opal card or contactless payment method when travelling,\" Mr Collins said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Mr Collins"
+  },
+  {
+   "subject": "Transdev Sydney Ferries",
+   "predicate": "considers",
+   "object": "that deactivating Opal readers would fall outside the industrial action notified by the Maritime Union of Australia",
+   "evidence": "Transdev Sydney Ferries considers that deactivating Opal readers would fall outside the industrial action notified by the Maritime Union of Australia.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Transport for NSW",
+   "predicate": "will continue to take steps",
+   "object": "to minimise the impact of industrial action on customers",
+   "evidence": "Transport for NSW and Transdev Sydney Ferries will continue to take steps to minimise the impact of industrial action on customers and are investigating options to mitigate any potential disruption.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Transdev Sydney Ferries",
+   "predicate": "will continue to take steps",
+   "object": "to minimise the impact of industrial action on customers",
+   "evidence": "Transport for NSW and Transdev Sydney Ferries will continue to take steps to minimise the impact of industrial action on customers and are investigating options to mitigate any potential disruption.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Transport for NSW",
+   "predicate": "are investigating",
+   "object": "options to mitigate any potential disruption",
+   "evidence": "Transport for NSW and Transdev Sydney Ferries will continue to take steps to minimise the impact of industrial action on customers and are investigating options to mitigate any potential disruption.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Transdev Sydney Ferries",
+   "predicate": "are investigating",
+   "object": "options to mitigate any potential disruption",
+   "evidence": "Transport for NSW and Transdev Sydney Ferries will continue to take steps to minimise the impact of industrial action on customers and are investigating options to mitigate any potential disruption.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Disruptions",
+   "predicate": "may occur",
+   "object": "at short notice",
+   "evidence": "Disruptions may occur at short notice and customers should allow extra travel time and check the latest service information before travelling.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "customers",
+   "predicate": "should allow",
+   "object": "extra travel time and check the latest service information before travelling",
+   "evidence": "Disruptions may occur at short notice and customers should allow extra travel time and check the latest service information before travelling.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mr Collins",
+   "predicate": "said",
+   "object": "\"While Sydney Ferries services are expected to continue operating, protected industrial action may result in service cancellations, delays and timetable changes across the network, and we encourage passengers to check the latest travel information before travelling\"",
+   "evidence": "\"While Sydney Ferries services are expected to continue operating, protected industrial action may result in service cancellations, delays and timetable changes across the network, and we encourage passengers to check the latest travel information before travelling,\" Mr Collins said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Mr Collins"
+  },
+  {
+   "subject": "Transport for NSW",
+   "predicate": "will continue working closely",
+   "object": "with Transdev to minimise impacts where possible and provide timely updates to passengers",
+   "evidence": "Transport for NSW will continue working closely with Transdev to minimise impacts where possible and provide timely updates to passengers.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

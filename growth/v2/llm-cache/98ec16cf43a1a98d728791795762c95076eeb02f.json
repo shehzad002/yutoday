@@ -1,0 +1,104 @@
+{
+ "text": "video US economic efforts are 'really squeezing' Iran: Sen Dave McCormick Sen. Dave McCormick, R-Pa., discusses the impact on energy costs from the Iran war, the economic pressure on the Iran and his key messages for the GOP midterm convent\n\nThe Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"\n\nTreasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"\n\n\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines. \"Let this be a warning to anyone doing business with Iran’s remaining a\n\nThe Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement",
+ "facts": [
+  {
+   "subject": "Treasury Department",
+   "predicate": "slammed",
+   "object": "Iran",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": "36 targets",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Treasury Department",
+   "predicate": "sanctioned",
+   "object": "36 targets linked to its aviation sector",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": "36 targets",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "officials",
+   "predicate": "said",
+   "object": "the regime uses its aviation sector to move weapons, personnel, and illicit cargo",
+   "evidence": "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "officials"
+  },
+  {
+   "subject": "Treasury Secretary Scott Bessent",
+   "predicate": "said",
+   "object": "the Trump administration is taking action under Operation Economic Outcast",
+   "evidence": "Treasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Treasury Secretary Scott Bessent"
+  },
+  {
+   "subject": "Treasury",
+   "predicate": "promised",
+   "object": "severe consequences for those providing financial lifelines to the Iranian regime",
+   "evidence": "Treasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Treasury"
+  },
+  {
+   "subject": "Treasury Secretary Scott Bessent",
+   "predicate": "said",
+   "object": "Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air",
+   "evidence": "\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines.",
+   "date": "Today",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Treasury Secretary Scott Bessent"
+  },
+  {
+   "subject": "Bessent",
+   "predicate": "named",
+   "object": "Mahan Air",
+   "evidence": "\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Treasury Department",
+   "predicate": "said",
+   "object": "Iran’s commercial airlines have long supported the Iranian regime’s destabilizing activities",
+   "evidence": "The Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "Treasury Department"
+  },
+  {
+   "subject": "Islamic Revolutionary Guard Corps",
+   "predicate": "using",
+   "object": "ostensibly private airlines, such as Mahan Air, for the procurement",
+   "evidence": "The Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "Treasury Department"
+  }
+ ]
+}

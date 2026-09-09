@@ -1,0 +1,192 @@
+{
+ "text": "Much like your millennial friends who won’t shut the hell up about it, the Buccaneers purchased their most important asset at the perfect time. In you friends’ case, a home. You know, right before COVID-19, for $400,000 at an interest rate less reminiscent of a medieval dowry. Great school district. Walkable to downtown. Brewery. Yada yada.\n\nIn the Buccaneers’ case, a good veteran quarterback for, like, $30 million per season.\n\nLife was good for a time—until Tuesday, really—when the Buccaneers had to extend Mayfield on a three-year deal worth an average of $55 million per season. In terms of the highest-paid quarterbacks in the NFL, Mayfield goes from the 17th-highest-paid player at his position to fourth, behind Patrick Mahomes, Dak Prescott and Matthew Stafford. I suppose in this analogy, your millennial friends did something dumb like move or refinance for some reason, but who cares about those guys. They’re a bad hang anyway, and the husband uses ChatGPT in a way that makes everyone uncomfortable (is he in love with it?).\n\nThe point is that the middle class of the quarterback market, much like your homes, vehicles and other life essentials, has been completely and totally obliterated now as the Buccaneers attempt to wriggle out from between a rock and a hard place. And soon it will be nonexistent altogether. Under general manager Jason Licht and coach Todd Bowles, Tampa Bay has been on a miniature Steelers-esque run, winning a Super Bowl in 2022 and making the playoffs in four subsequent years before last year’s end-of-season collapse. In those seasons, the team was always just good enough to justify reinvesting in the same top-tier core and keeping the head coach (thanks to the team doing a nice job of regenerating a young core underneath those top players). They were also too good to run into the kind of draft pick that could replace a quarterback at a fraction of the cost.\n\nThat’s why Tampa Bay had no choice but to pacify Mayfield, just like it did a few week",
+ "facts": [
+  {
+   "subject": "Buccaneers",
+   "predicate": "purchased",
+   "object": "their most important asset",
+   "evidence": "the Buccaneers purchased their most important asset at the perfect time.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Buccaneers",
+   "predicate": "had to extend",
+   "object": "Mayfield on a three-year deal worth an average of $55 million per season",
+   "evidence": "when the Buccaneers had to extend Mayfield on a three-year deal worth an average of $55 million per season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tampa Bay",
+   "predicate": "won",
+   "object": "a Super Bowl in 2022",
+   "evidence": "winning a Super Bowl in 2022",
+   "date": "2022",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tampa Bay",
+   "predicate": "made",
+   "object": "the playoffs in four subsequent years",
+   "evidence": "and making the playoffs in four subsequent years before last year’s end-of-season collapse.",
+   "date": null,
+   "location": null,
+   "quantity": "four",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tampa Bay",
+   "predicate": "did",
+   "object": "a nice job of regenerating a young core underneath those top players",
+   "evidence": "thanks to the team doing a nice job of regenerating a young core underneath those top players",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tampa Bay",
+   "predicate": "had no choice but to pacify",
+   "object": "Mayfield",
+   "evidence": "That’s why Tampa Bay had no choice but to pacify Mayfield,",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tampa Bay",
+   "predicate": "extended",
+   "object": "Vita Vea at the age of 31",
+   "evidence": "just like it did a few weeks ago by extending the similarly disgruntled Vita Vea at the age of 31.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Buccaneers",
+   "predicate": "isolated",
+   "object": "the only player left in this middle-class hive",
+   "evidence": "In doing so, the Buccaneers fascinatingly isolated the only player left in this middle-class hive,",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Geno Smith",
+   "predicate": "played",
+   "object": "at a higher EPA per play average than Tom Brady",
+   "evidence": "From 2022 to ’24, Geno Smith played at a higher EPA per play average than Tom Brady",
+   "date": "2022-2024",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Geno Smith",
+   "predicate": "was",
+   "object": "within the same statistical realm of Matthew Stafford",
+   "evidence": "and was within the same statistical realm of Matthew Stafford,",
+   "date": "2022-2024",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mayfield",
+   "predicate": "outplayed",
+   "object": "a handful of good quarterbacks making way more money",
+   "evidence": "Mayfield, like we pointed out, outplayed a handful of good quarterbacks making way more money.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Darnold",
+   "predicate": "won",
+   "object": "the Super Bowl last year",
+   "evidence": "And Darnold literally won the Super Bowl last year,",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Darnold",
+   "predicate": "brought",
+   "object": "the Vikings to the threshold of a deep playoff run the year prior",
+   "evidence": "after bringing the Vikings to the threshold of a deep playoff run the year prior.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Darnold",
+   "predicate": "made",
+   "object": "$10 million for one season",
+   "evidence": "In ‘24, Darnold made $10 million for one season.",
+   "date": "2024",
+   "location": null,
+   "quantity": "$10 million",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Darnold",
+   "predicate": "took home",
+   "object": "less than $35 million",
+   "evidence": "Last year, Darnold took home less than $35 million.",
+   "date": null,
+   "location": null,
+   "quantity": "less than $35 million",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Darnold",
+   "predicate": "will do his best to vacate",
+   "object": "the label of 'affordable'",
+   "evidence": "I’m guessing Darnold will do his best to vacate the label of “affordable” as soon as humanly possible,",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mayfield",
+   "predicate": "did",
+   "object": "just before the opener",
+   "evidence": "much like Mayfield did just before the opener.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

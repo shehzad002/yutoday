@@ -1,0 +1,247 @@
+{
+ "text": "Seoul reportedly seeking parliamentary approval to send military assets to Middle East but president’s office plays down claims\n\nSouth Korea is reviewing a possible deployment of military assets to the strait of Hormuz amid pressure from Donald Trump over Seoul’s reluctance to provide support in the region, according to domestic media reports.\n\nCiting unnamed government and military sources, the reports published on Thursday and Friday said preparations were under way and that the government intended to seek parliamentary approval for a new deployment. The reports, which appeared in major South Korean outlets, said the exact scale and timing had not been agreed.\n\nBut the presidential office pushed back, telling the Guardian that such reports were “different from the facts” and that “nothing related to the matter has been decided”, though it said the review was “continuing”.\n\nAn official said: “Our government has been closely discussing with the international community ways to make practical contributions for the speedy restoration of free navigation in the strait of Hormuz and peace and stability in the Middle East.”\n\nAccording to reports, the assets under consideration include a P-8 Poseidon aircraft, which would mark South Korea’s first overseas deployment of a maritime patrol aircraft, and a naval logistics support ship to provide rear support.\n\nOne outlet, Seoul Broadcasting System, additionally reported that an explosive ordnance disposal team from the navy’s underwater demolition unit was part of the package.\n\nAny new deployment in principle would require review by the national security council, a cabinet resolution and approval from the national assembly.\n\nSouth Korea is highly dependent on the strait of Hormuz, importing more than 90% of its primary energy, including roughly 70% of crude oil through the waterway.\n\nIn 2020, the government of the then president, Moon Jae-in, expanded the mandate of an existing anti-piracy unit off the coast of Somalia to cover",
+ "facts": [
+  {
+   "subject": "South Korea",
+   "predicate": "is reviewing",
+   "object": "a possible deployment of military assets to the strait of Hormuz",
+   "evidence": "South Korea is reviewing a possible deployment of military assets to the strait of Hormuz amid pressure from Donald Trump over Seoul’s reluctance to provide support in the region, according to domestic media reports.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Donald Trump",
+   "predicate": "pressured",
+   "object": "Seoul",
+   "evidence": "South Korea is reviewing a possible deployment of military assets to the strait of Hormuz amid pressure from Donald Trump over Seoul’s reluctance to provide support in the region, according to domestic media reports.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "reports",
+   "predicate": "said",
+   "object": "preparations were under way",
+   "evidence": "Citing unnamed government and military sources, the reports published on Thursday and Friday said preparations were under way and that the government intended to seek parliamentary approval for a new deployment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "unnamed government and military sources"
+  },
+  {
+   "subject": "the government",
+   "predicate": "intended to seek",
+   "object": "parliamentary approval for a new deployment",
+   "evidence": "Citing unnamed government and military sources, the reports published on Thursday and Friday said preparations were under way and that the government intended to seek parliamentary approval for a new deployment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "unnamed government and military sources"
+  },
+  {
+   "subject": "reports",
+   "predicate": "said",
+   "object": "the exact scale and timing had not been agreed",
+   "evidence": "The reports, which appeared in major South Korean outlets, said the exact scale and timing had not been agreed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "the presidential office",
+   "predicate": "told",
+   "object": "the Guardian that such reports were 'different from the facts'",
+   "evidence": "But the presidential office pushed back, telling the Guardian that such reports were “different from the facts” and that “nothing related to the matter has been decided”, though it said the review was “continuing”.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the presidential office",
+   "predicate": "said",
+   "object": "nothing related to the matter has been decided",
+   "evidence": "But the presidential office pushed back, telling the Guardian that such reports were “different from the facts” and that “nothing related to the matter has been decided”, though it said the review was “continuing”.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the presidential office",
+   "predicate": "said",
+   "object": "the review was 'continuing'",
+   "evidence": "But the presidential office pushed back, telling the Guardian that such reports were “different from the facts” and that “nothing related to the matter has been decided”, though it said the review was “continuing”.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "An official",
+   "predicate": "said",
+   "object": "Our government has been closely discussing with the international community ways to make practical contributions for the speedy restoration of free navigation in the strait of Hormuz and peace and stability in the Middle East",
+   "evidence": "An official said: “Our government has been closely discussing with the international community ways to make practical contributions for the speedy restoration of free navigation in the strait of Hormuz and peace and stability in the Middle East.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "An official"
+  },
+  {
+   "subject": "reports",
+   "predicate": "said",
+   "object": "the assets under consideration include a P-8 Poseidon aircraft",
+   "evidence": "According to reports, the assets under consideration include a P-8 Poseidon aircraft, which would mark South Korea’s first overseas deployment of a maritime patrol aircraft, and a naval logistics support ship to provide rear support.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "reports",
+   "predicate": "said",
+   "object": "the assets under consideration include a naval logistics support ship to provide rear support",
+   "evidence": "According to reports, the assets under consideration include a P-8 Poseidon aircraft, which would mark South Korea’s first overseas deployment of a maritime patrol aircraft, and a naval logistics support ship to provide rear support.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Seoul Broadcasting System",
+   "predicate": "reported",
+   "object": "an explosive ordnance disposal team from the navy’s underwater demolition unit was part of the package",
+   "evidence": "One outlet, Seoul Broadcasting System, additionally reported that an explosive ordnance disposal team from the navy’s underwater demolition unit was part of the package.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Any new deployment",
+   "predicate": "would require",
+   "object": "review by the national security council, a cabinet resolution and approval from the national assembly",
+   "evidence": "Any new deployment in principle would require review by the national security council, a cabinet resolution and approval from the national assembly.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korea",
+   "predicate": "imports",
+   "object": "more than 90% of its primary energy",
+   "evidence": "South Korea is highly dependent on the strait of Hormuz, importing more than 90% of its primary energy, including roughly 70% of crude oil through the waterway.",
+   "date": null,
+   "location": null,
+   "quantity": "more than 90%",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korea",
+   "predicate": "imports",
+   "object": "roughly 70% of crude oil through the waterway",
+   "evidence": "South Korea is highly dependent on the strait of Hormuz, importing more than 90% of its primary energy, including roughly 70% of crude oil through the waterway.",
+   "date": null,
+   "location": null,
+   "quantity": "roughly 70%",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the government of Moon Jae-in",
+   "predicate": "expanded",
+   "object": "the mandate of an existing anti-piracy unit off the coast of Somalia to cover the strait of Hormuz",
+   "evidence": "In 2020, the government of the then president, Moon Jae-in, expanded the mandate of an existing anti-piracy unit off the coast of Somalia to cover the strait of Hormuz, rather than seeking parliamentary approval for a new deployment.",
+   "date": "2020",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Korea’s defence minister Ahn Gyu-back",
+   "predicate": "told",
+   "object": "parliament that any deployment to the strait would require the national assembly’s consent",
+   "evidence": "South Korea’s defence minister, Ahn Gyu-back, in March told parliament that any deployment to the strait would require the national assembly’s consent given how different the mission would be from the unit’s existing anti-piracy mandate.",
+   "date": "March",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump",
+   "predicate": "has repeatedly complained",
+   "object": "in public that Seoul turned down his request for help over Iran",
+   "evidence": "The reports come amid growing strains in the US-South Korea alliance. Trump has repeatedly complained in public that Seoul turned down his request for help over Iran, claiming in August that South Korea’s president, Lee Jae Myung, had told him “No, thanks” despite the US stationing tens of thousands of troops on the peninsula.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump",
+   "predicate": "claimed",
+   "object": "in August that South Korea’s president Lee Jae Myung had told him 'No, thanks'",
+   "evidence": "The reports come amid growing strains in the US-South Korea alliance. Trump has repeatedly complained in public that Seoul turned down his request for help over Iran, claiming in August that South Korea’s president, Lee Jae Myung, had told him “No, thanks” despite the US stationing tens of thousands of troops on the peninsula.",
+   "date": "August",
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  },
+  {
+   "subject": "the US",
+   "predicate": "stationed",
+   "object": "tens of thousands of troops on the peninsula",
+   "evidence": "The reports come amid growing strains in the US-South Korea alliance. Trump has repeatedly complained in public that Seoul turned down his request for help over Iran, claiming in August that South Korea’s president, Lee Jae Myung, had told him “No, thanks” despite the US stationing tens of thousands of troops on the peninsula.",
+   "date": null,
+   "location": "the peninsula",
+   "quantity": "tens of thousands",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "ordered",
+   "object": "the Ulchi Freedom Shield joint military exercises to be scaled back",
+   "evidence": "Days later, he ordered the Ulchi Freedom Shield joint military exercises to be scaled back, shortening the drills by six days.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "shortened",
+   "object": "the drills by six days",
+   "evidence": "Days later, he ordered the Ulchi Freedom Shield joint military exercises to be scaled back, shortening the drills by six days.",
+   "date": null,
+   "location": null,
+   "quantity": "six days",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

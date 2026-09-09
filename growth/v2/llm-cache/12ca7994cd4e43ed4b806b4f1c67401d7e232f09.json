@@ -1,0 +1,225 @@
+{
+ "text": "Two children have died and five other children and a woman are in hospital after a car rolled near Bacchus Marsh, west of Melbourne.\n\nA seven-year-old girl died at the scene despite CPR being performed, police said. An 11-year-old boy died overnight in hospital, police said on Wednesday morning.\n\nFive more children were taken to hospital with non-life-threatening injuries, and a 34-year-old woman was in hospital for observation.\n\nTwo specialist Air Ambulance helicopter crews, intensive paramedic crews and advanced life support crews went to the accident scene, Ambulance Victoria said.\n\nPolice said emergency services were called to the scene near the Nerowie and Parwan-Exford roads intersection just before 4pm.\n\nIn May 2023, 13 children were taken to hospital after a truck hit a school bus carrying 45 primary school students on the same road. Seven children were left with serious injuries, including one 10-year-old who lost her arm.\n\nThat crash occurred less than a kilometre from the primary school on the suburban border between Exford and Eynesbury, about 40 kilometres west of Melbourne’s CBD.\n\nThe driver of the truck was cleared of all charges by a jury in the County Court in 2025.",
+ "facts": [
+  {
+   "subject": "Two children",
+   "predicate": "have died",
+   "object": "after a car rolled near Bacchus Marsh",
+   "evidence": "Two children have died and five other children and a woman are in hospital after a car rolled near Bacchus Marsh, west of Melbourne.",
+   "date": null,
+   "location": "near Bacchus Marsh",
+   "quantity": "2",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "five other children",
+   "predicate": "are in hospital",
+   "object": "after a car rolled near Bacchus Marsh",
+   "evidence": "Two children have died and five other children and a woman are in hospital after a car rolled near Bacchus Marsh, west of Melbourne.",
+   "date": null,
+   "location": "near Bacchus Marsh",
+   "quantity": "5",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a woman",
+   "predicate": "is in hospital",
+   "object": "after a car rolled near Bacchus Marsh",
+   "evidence": "Two children have died and five other children and a woman are in hospital after a car rolled near Bacchus Marsh, west of Melbourne.",
+   "date": null,
+   "location": "near Bacchus Marsh",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A seven-year-old girl",
+   "predicate": "died",
+   "object": "at the scene",
+   "evidence": "A seven-year-old girl died at the scene despite CPR being performed, police said.",
+   "date": null,
+   "location": "at the scene",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "CPR",
+   "predicate": "was performed",
+   "object": "at the scene",
+   "evidence": "A seven-year-old girl died at the scene despite CPR being performed, police said.",
+   "date": null,
+   "location": "at the scene",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "An 11-year-old boy",
+   "predicate": "died",
+   "object": "overnight in hospital",
+   "evidence": "An 11-year-old boy died overnight in hospital, police said on Wednesday morning.",
+   "date": "Wednesday morning",
+   "location": "in hospital",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "Five more children",
+   "predicate": "were taken to hospital",
+   "object": "with non-life-threatening injuries",
+   "evidence": "Five more children were taken to hospital with non-life-threatening injuries, and a 34-year-old woman was in hospital for observation.",
+   "date": null,
+   "location": null,
+   "quantity": "5",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a 34-year-old woman",
+   "predicate": "was in hospital",
+   "object": "for observation",
+   "evidence": "Five more children were taken to hospital with non-life-threatening injuries, and a 34-year-old woman was in hospital for observation.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Two specialist Air Ambulance helicopter crews",
+   "predicate": "went",
+   "object": "to the accident scene",
+   "evidence": "Two specialist Air Ambulance helicopter crews, intensive paramedic crews and advanced life support crews went to the accident scene, Ambulance Victoria said.",
+   "date": null,
+   "location": "to the accident scene",
+   "quantity": "2",
+   "modality": "completed",
+   "attributedTo": "Ambulance Victoria"
+  },
+  {
+   "subject": "intensive paramedic crews",
+   "predicate": "went",
+   "object": "to the accident scene",
+   "evidence": "Two specialist Air Ambulance helicopter crews, intensive paramedic crews and advanced life support crews went to the accident scene, Ambulance Victoria said.",
+   "date": null,
+   "location": "to the accident scene",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Ambulance Victoria"
+  },
+  {
+   "subject": "advanced life support crews",
+   "predicate": "went",
+   "object": "to the accident scene",
+   "evidence": "Two specialist Air Ambulance helicopter crews, intensive paramedic crews and advanced life support crews went to the accident scene, Ambulance Victoria said.",
+   "date": null,
+   "location": "to the accident scene",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Ambulance Victoria"
+  },
+  {
+   "subject": "Police",
+   "predicate": "said",
+   "object": "emergency services were called to the scene near the Nerowie and Parwan-Exford roads intersection just before 4pm",
+   "evidence": "Police said emergency services were called to the scene near the Nerowie and Parwan-Exford roads intersection just before 4pm.",
+   "date": null,
+   "location": "near the Nerowie and Parwan-Exford roads intersection",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Police"
+  },
+  {
+   "subject": "emergency services",
+   "predicate": "were called",
+   "object": "to the scene near the Nerowie and Parwan-Exford roads intersection just before 4pm",
+   "evidence": "Police said emergency services were called to the scene near the Nerowie and Parwan-Exford roads intersection just before 4pm.",
+   "date": "just before 4pm",
+   "location": "near the Nerowie and Parwan-Exford roads intersection",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Police"
+  },
+  {
+   "subject": "13 children",
+   "predicate": "were taken to hospital",
+   "object": "after a truck hit a school bus carrying 45 primary school students on the same road",
+   "evidence": "In May 2023, 13 children were taken to hospital after a truck hit a school bus carrying 45 primary school students on the same road.",
+   "date": "May 2023",
+   "location": "on the same road",
+   "quantity": "13",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a truck",
+   "predicate": "hit",
+   "object": "a school bus carrying 45 primary school students",
+   "evidence": "In May 2023, 13 children were taken to hospital after a truck hit a school bus carrying 45 primary school students on the same road.",
+   "date": "May 2023",
+   "location": "on the same road",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Seven children",
+   "predicate": "were left",
+   "object": "with serious injuries",
+   "evidence": "Seven children were left with serious injuries, including one 10-year-old who lost her arm.",
+   "date": null,
+   "location": null,
+   "quantity": "7",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "one 10-year-old",
+   "predicate": "lost",
+   "object": "her arm",
+   "evidence": "Seven children were left with serious injuries, including one 10-year-old who lost her arm.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "That crash",
+   "predicate": "occurred",
+   "object": "less than a kilometre from the primary school on the suburban border between Exford and Eynesbury",
+   "evidence": "That crash occurred less than a kilometre from the primary school on the suburban border between Exford and Eynesbury, about 40 kilometres west of Melbourne’s CBD.",
+   "date": null,
+   "location": "less than a kilometre from the primary school on the suburban border between Exford and Eynesbury",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The driver of the truck",
+   "predicate": "was cleared",
+   "object": "of all charges by a jury in the County Court",
+   "evidence": "The driver of the truck was cleared of all charges by a jury in the County Court in 2025.",
+   "date": "2025",
+   "location": "in the County Court",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a jury",
+   "predicate": "cleared",
+   "object": "the driver of the truck of all charges",
+   "evidence": "The driver of the truck was cleared of all charges by a jury in the County Court in 2025.",
+   "date": "2025",
+   "location": "in the County Court",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

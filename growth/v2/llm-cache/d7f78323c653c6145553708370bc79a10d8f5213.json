@@ -1,0 +1,39 @@
+{
+ "text": "The bodies of two Australian men and their American friend who were shot dead while on a surfing trip in Mexico in 2024 were found through the United States FBI, a murder trial has been told.\n\nThree men are on trial on a number of charges for the alleged killing of Jake and Callum Robinson.",
+ "facts": [
+  {
+   "subject": "FBI",
+   "predicate": "found",
+   "object": "the bodies of two Australian men and their American friend",
+   "evidence": "The bodies of two Australian men and their American friend who were shot dead while on a surfing trip in Mexico in 2024 were found through the United States FBI, a murder trial has been told.",
+   "date": "2024",
+   "location": "Mexico",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "two Australian men and their American friend",
+   "predicate": "were shot dead",
+   "family": "died_or_killed",
+   "object": "while on a surfing trip in Mexico in 2024",
+   "evidence": "The bodies of two Australian men and their American friend who were shot dead while on a surfing trip in Mexico in 2024 were found through the United States FBI, a murder trial has been told.",
+   "date": "2024",
+   "location": "Mexico",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Three men",
+   "predicate": "are on trial",
+   "object": "on a number of charges for the alleged killing of Jake and Callum Robinson",
+   "evidence": "Three men are on trial on a number of charges for the alleged killing of Jake and Callum Robinson.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

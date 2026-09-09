@@ -1,0 +1,16 @@
+{
+ "text": "Jaguar Land Rover cut 4,000 jobs in the United Kingdom last year, filings showed.",
+ "facts": [
+  {
+   "subject": "Jaguar Land Rover",
+   "predicate": "cut",
+   "object": "4,000 jobs in the United Kingdom last year",
+   "evidence": "Jaguar Land Rover cut 4,000 jobs in the United Kingdom last year, filings showed.",
+   "date": null,
+   "location": null,
+   "quantity": "4,000",
+   "modality": "completed",
+   "attributedTo": "filings"
+  }
+ ]
+}

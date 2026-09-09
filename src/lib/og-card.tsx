@@ -1,4 +1,5 @@
 import { getCategory } from "./categories";
+import { OgBrandMark } from "./logo-og";
 
 const PALETTES: Record<string, [string, string]> = {
   world: ["#1d4ed8", "#0b1220"],
@@ -38,23 +39,8 @@ export function OgCard({
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-        <div
-          style={{
-            width: 64,
-            height: 64,
-            background: "#c8102e",
-            borderRadius: 999,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: 34,
-            fontWeight: 800,
-            border: "3px solid #ffffff",
-          }}
-        >
-          Y
-        </div>
-        <div style={{ fontSize: 34, fontWeight: 800 }}>YUTODAY</div>
+        <OgBrandMark size={64} />
+        <div style={{ fontSize: 34, fontWeight: 800, letterSpacing: -1 }}>YuToday</div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
         <div

@@ -1,0 +1,17 @@
+{
+ "text": "Bruce Campbell announced a cancer diagnosis. He said \"I won't touch a 10-foot pole\" when asked about Hollywood politics.",
+ "facts": [
+  {
+   "subject": "Bruce Campbell",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "a cancer diagnosis",
+   "evidence": "Bruce Campbell announced a cancer diagnosis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "text": "The Treasury Department on Tuesday announced new sanctions against Iranian oil exports.",
+ "facts": [
+  {
+   "subject": "The Treasury Department",
+   "predicate": "announced",
+   "object": "new sanctions against Iranian oil exports",
+   "evidence": "The Treasury Department on Tuesday announced new sanctions against Iranian oil exports.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

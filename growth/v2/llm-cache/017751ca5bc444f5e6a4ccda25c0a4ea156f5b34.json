@@ -1,0 +1,269 @@
+{
+ "text": "Exclusive: The Australian Criminal Intelligence Commission, which has access to NDIA data, used Palantir as part of a multi-agency fraud taskforce\n\nPersonal information of national disability insurance scheme participants may have ended up in controversial software company Palantir’s analytics platform as part of a massive multi-agency sharing program investigating fraud, Guardian Australia can reveal.\n\nThere have been calls to ban the use of Palantir’s software by the Australian government since May, after it implied some cultures are inferior to others in a manifesto described by one UK MP as the “ramblings of a supervillain”.\n\nLast month, the National Disability Insurance Agency (NDIA) denied using Palantir’s software, following questions from Guardian Australia after a freedom of information request revealed the agency had met with representatives of the company co-founded by US Trump-aligned billionaire Peter Thiel in 2023.\n\nHowever, Guardian Australia can reveal data from the agency is being shared with the Australian Criminal Intelligence Commission (ACIC), which has used Palantir as part of the Fraud Fusion Taskforce of 25 government agencies that is responsible for investigating fraud.\n\nThe taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.\n\nThe ACIC last year said the agency was using “a range of specialist tools … to gather intelligence, advanced data analysis” to “identify behavioural patterns and financial activity, and access to extensive intelligence databases that provide deep insights into serious and organised crime networks”.\n\nACIC has paid millions in contracts to Palantir in the past few years for its software to map connections between people, and the FoI docs suggest",
+ "facts": [
+  {
+   "subject": "The Australian Criminal Intelligence Commission",
+   "predicate": "used",
+   "object": "Palantir as part of a multi-agency fraud taskforce",
+   "evidence": "The Australian Criminal Intelligence Commission, which has access to NDIA data, used Palantir as part of a multi-agency fraud taskforce",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Guardian Australia",
+   "predicate": "can reveal",
+   "object": "personal information of national disability insurance scheme participants may have ended up in controversial software company Palantir’s analytics platform as part of a massive multi-agency sharing program investigating fraud",
+   "evidence": "Personal information of national disability insurance scheme participants may have ended up in controversial software company Palantir’s analytics platform as part of a massive multi-agency sharing program investigating fraud, Guardian Australia can reveal.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Guardian Australia"
+  },
+  {
+   "subject": "Palantir",
+   "predicate": "implied",
+   "object": "some cultures are inferior to others in a manifesto",
+   "evidence": "after it implied some cultures are inferior to others in a manifesto described by one UK MP as the “ramblings of a supervillain”.",
+   "date": "May",
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  },
+  {
+   "subject": "one UK MP",
+   "predicate": "described",
+   "object": "a manifesto as the “ramblings of a supervillain”",
+   "evidence": "after it implied some cultures are inferior to others in a manifesto described by one UK MP as the “ramblings of a supervillain”.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the National Disability Insurance Agency",
+   "predicate": "denied",
+   "object": "using Palantir’s software",
+   "evidence": "Last month, the National Disability Insurance Agency (NDIA) denied using Palantir’s software, following questions from Guardian Australia after a freedom of information request revealed the agency had met with representatives of the company co-founded by US Trump-aligned billionaire Peter Thiel in 2023.",
+   "date": "Last month",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the National Disability Insurance Agency"
+  },
+  {
+   "subject": "a freedom of information request",
+   "predicate": "revealed",
+   "object": "the agency had met with representatives of the company co-founded by US Trump-aligned billionaire Peter Thiel in 2023",
+   "evidence": "Last month, the National Disability Insurance Agency (NDIA) denied using Palantir’s software, following questions from Guardian Australia after a freedom of information request revealed the agency had met with representatives of the company co-founded by US Trump-aligned billionaire Peter Thiel in 2023.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Guardian Australia",
+   "predicate": "can reveal",
+   "object": "data from the agency is being shared with the Australian Criminal Intelligence Commission",
+   "evidence": "However, Guardian Australia can reveal data from the agency is being shared with the Australian Criminal Intelligence Commission (ACIC), which has used Palantir as part of the Fraud Fusion Taskforce of 25 government agencies that is responsible for investigating fraud.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Guardian Australia"
+  },
+  {
+   "subject": "the Australian Criminal Intelligence Commission",
+   "predicate": "has used",
+   "object": "Palantir as part of the Fraud Fusion Taskforce of 25 government agencies",
+   "evidence": "However, Guardian Australia can reveal data from the agency is being shared with the Australian Criminal Intelligence Commission (ACIC), which has used Palantir as part of the Fraud Fusion Taskforce of 25 government agencies that is responsible for investigating fraud.",
+   "date": null,
+   "location": null,
+   "quantity": "25 government agencies",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Fraud Fusion Taskforce",
+   "predicate": "is responsible for",
+   "object": "investigating fraud",
+   "evidence": "However, Guardian Australia can reveal data from the agency is being shared with the Australian Criminal Intelligence Commission (ACIC), which has used Palantir as part of the Fraud Fusion Taskforce of 25 government agencies that is responsible for investigating fraud.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the taskforce",
+   "predicate": "was established",
+   "object": "in 2022",
+   "evidence": "The taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.",
+   "date": "2022",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the NDIA and Services Australia",
+   "predicate": "led",
+   "object": "the taskforce",
+   "evidence": "The taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the ACIC",
+   "predicate": "is responsible for",
+   "object": "the Fraud Fusion Centre",
+   "evidence": "The taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Fraud Fusion Centre",
+   "predicate": "brings in",
+   "object": "large volumes of information, data and intelligence held by agencies that could be relevant to the taskforce’s work",
+   "evidence": "The taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "documents",
+   "predicate": "were released",
+   "object": "under freedom of information",
+   "evidence": "The taskforce – established in 2022 – is led by the NDIA and Services Australia, while the ACIC is responsible for the Fraud Fusion Centre, which brings in “large volumes of information, data and intelligence” held by agencies that could be relevant to the taskforce’s work, according to documents released under freedom of information.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The ACIC",
+   "predicate": "said",
+   "object": "the agency was using a range of specialist tools … to gather intelligence, advanced data analysis to identify behavioural patterns and financial activity, and access to extensive intelligence databases that provide deep insights into serious and organised crime networks",
+   "evidence": "The ACIC last year said the agency was using “a range of specialist tools … to gather intelligence, advanced data analysis” to “identify behavioural patterns and financial activity, and access to extensive intelligence databases that provide deep insights into serious and organised crime networks”.",
+   "date": "last year",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "The ACIC"
+  },
+  {
+   "subject": "ACIC",
+   "predicate": "has paid",
+   "object": "millions in contracts to Palantir in the past few years for its software to map connections between people",
+   "evidence": "ACIC has paid millions in contracts to Palantir in the past few years for its software to map connections between people, and the FoI docs suggest ACIC’s capabilities include bulk data analytics and data-matching across participating agencies’ databases.",
+   "date": null,
+   "location": null,
+   "quantity": "millions",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the FoI docs",
+   "predicate": "suggest",
+   "object": "ACIC’s capabilities include bulk data analytics and data-matching across participating agencies’ databases",
+   "evidence": "ACIC has paid millions in contracts to Palantir in the past few years for its software to map connections between people, and the FoI docs suggest ACIC’s capabilities include bulk data analytics and data-matching across participating agencies’ databases.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Gabrielle Josling",
+   "predicate": "filed",
+   "object": "a number of the freedom of information requests to participating agencies in the taskforce",
+   "evidence": "Gabrielle Josling, a data scientist and researcher, who filed a number of the freedom of information requests to participating agencies in the taskforce, attempted to obtain from the ACIC records of data from the fraud taskforce or centre being fed into Palantir’s software.",
+   "date": null,
+   "location": null,
+   "quantity": "a number",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Gabrielle Josling",
+   "predicate": "attempted to obtain",
+   "object": "from the ACIC records of data from the fraud taskforce or centre being fed into Palantir’s software",
+   "evidence": "Gabrielle Josling, a data scientist and researcher, who filed a number of the freedom of information requests to participating agencies in the taskforce, attempted to obtain from the ACIC records of data from the fraud taskforce or centre being fed into Palantir’s software.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "an FoI officer",
+   "predicate": "revealed",
+   "object": "reluctance to process the request given the process for ingesting one FFC dataset into Palantir generates an amount of documents that … would likely not be manageable",
+   "evidence": "In correspondence from late August, an FoI officer revealed reluctance to process the request given “the process for ingesting one FFC dataset into Palantir generates an amount of documents that … would likely not be manageable”.",
+   "date": "late August",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A spokesperson for the NDIA",
+   "predicate": "confirmed",
+   "object": "it was sharing participant information with the taskforce",
+   "evidence": "A spokesperson for the NDIA confirmed it was sharing participant information with the taskforce.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "A spokesperson for the NDIA"
+  },
+  {
+   "subject": "A spokesperson for the NDIA",
+   "predicate": "said",
+   "object": "NDIS participant information is only shared with Fraud Fusion Taskforce partners on a restricted basis where potential criminal conduct is suspected to protect participants from fraud",
+   "evidence": "“NDIS participant information is only shared with Fraud Fusion Taskforce partners on a restricted basis where potential criminal conduct is suspected to protect participants from fraud,” a spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "A spokesperson for the NDIA"
+  },
+  {
+   "subject": "A spokesperson for the ACIC",
+   "predicate": "said",
+   "object": "it used a suite of analytical tools and capabilities and taskforce-related data collected and stored by the ACIC is consistent with the restrictions agreed with the provisioning agency",
+   "evidence": "A spokesperson for the ACIC said it used “a suite of analytical tools and capabilities” and taskforce-related data collected and stored by the ACIC is consistent with the restrictions agreed with the provisioning agency.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "A spokesperson for the ACIC"
+  },
+  {
+   "subject": "The contributing agency",
+   "predicate": "is responsible for",
+   "object": "articulating any use, handling, and disclosure restrictions to the ACIC",
+   "evidence": "“The contributing agency is responsible for articulating any use, handling, and disclosure restrictions to the ACIC.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

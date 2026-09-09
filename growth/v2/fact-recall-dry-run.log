@@ -1,0 +1,85 @@
+[v2-dry-run] archived previous → /Users/edwardmaison/Desktop/YOUNEWS/growth/v2/dry-run-archive/2026-09-07T22-44-25-580Z
+[v2-dry-run] start {
+  dryRun: 'true',
+  autoPublish: 'false',
+  deskCompile: 'false',
+  store: '/Users/edwardmaison/Desktop/YOUNEWS/growth/v2/dry-run'
+}
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Canadian survivor"
+[v2-dry-run] stats {
+  discovered: 1500,
+  countryRejected: 607,
+  duplicateClustered: 671,
+  lowImportance: 44,
+  poorSource: 77,
+  opinionRejected: 11,
+  insufficientFacts: 0,
+  keeperConflicts: 0,
+  researched: 18,
+  drafts: 2,
+  validationFailures: 0,
+  originalityHolds: 0,
+  sourceDominanceHolds: 2,
+  researchMoreHolds: 24,
+  ready: 2,
+  published: 0,
+  held: 38,
+  avgQuality: 94,
+  aiCalls: 2,
+  estimatedAiCostUsd: 0.0015,
+  discovered_US: 1580,
+  discovered_UK: 1568,
+  discovered_CA: 1045,
+  discovered_AU: 1068,
+  ready_US: 0,
+  ready_UK: 1,
+  ready_CA: 0,
+  ready_AU: 0,
+  notes: [
+    'DRY_RUN=true',
+    'AUTO_PUBLISH=false',
+    'keepers_protected=67',
+    'V2_ALLOW_DESK_COMPILE=false',
+    'v2_google_jobs=63',
+    'publisher_target_country_items=1578',
+    'discovery_categories={"unknown":702,"sports":593,"science":372,"technology":625,"business":602,"world":429,"entertainment":320,"politics":1001,"health":535,"climate":82}',
+    'discovery_capped=1500',
+    'research_queue=40/90',
+    'publish_blocked:DRY_RUN=true',
+    'publish_blocked:DRY_RUN=true',
+    'research_attempts=40;source_searches=1712;two_source_ok=18;same_event_pass=51;same_event_reject=48;conflicting_facts=4;third_source_searches=81;third_source_recoveries=7;source_dominance_holds=2;research_more=24'
+  ],
+  warnings: []
+}
+[v2-dry-run] READY drafts: 2
+ - [q=94 orig=84 dom=0.5] INTL/world Russia Rejects German Allegations Over Leipzig Drone Incident (243w)
+     Country: INTL — confidence 92
+     Event importance: 63
+     Independent sources: 2
+     Primary sources: 0
+     Dominant source ratio (facts): 50%
+     Expression overlap: 39%
+     Originality: 84
+     Verified facts: 6 (multi=2, core_multi=2)
+     Unsupported claims: 0 (automated)
+     Duplicate risk: low
+     Opinion: false
+     Scrape chrome: false
+     Quality score: 94
+     Critical: none
+ - [q=94 orig=87 dom=0.63] UK/politics Green Party Gains in Brighton Conference Vote (317w)
+     Country: UK — confidence 70
+     Event importance: 66
+     Independent sources: 2
+     Primary sources: 0
+     Dominant source ratio (facts): 63%
+     Expression overlap: 42%
+     Originality: 87
+     Verified facts: 12 (multi=1, core_multi=1)
+     Unsupported claims: 0 (automated)
+     Duplicate risk: low
+     Opinion: false
+     Scrape chrome: false
+     Quality score: 94
+     Critical: none
+[v2-dry-run] complete — nothing published

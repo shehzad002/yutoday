@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { fetchRemoteImage } from "@/lib/brand-images";
 import { clearThumbnail } from "@/lib/media";
 import { OgCard } from "@/lib/og-card";
-import { ensureArticles, getArticle } from "@/lib/store";
+import { getArticle } from "@/lib/store";
 
 export const runtime = "nodejs";
 export const alt = "YuToday news briefing";
@@ -15,7 +15,6 @@ export default async function Image({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  await ensureArticles();
   const article = await getArticle(slug);
   if (!article) {
     return new ImageResponse(<OgCard title="YuToday briefing" />, size);
@@ -61,7 +60,7 @@ export default async function Image({
                 fontFamily: "Arial, Helvetica, sans-serif",
               }}
             >
-              <div style={{ fontSize: 22, fontWeight: 800, color: "#ff8a8a" }}>YUTODAY</div>
+              <div style={{ fontSize: 22, fontWeight: 800, color: "#ff8a8a" }}>YuToday</div>
               <div style={{ fontSize: 40, fontWeight: 900, lineHeight: 1.15, maxWidth: 1040 }}>
                 {article.title.length > 100
                   ? `${article.title.slice(0, 99).trimEnd()}…`

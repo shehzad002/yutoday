@@ -46,3 +46,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.env.v2.tmp
+
+# V2 desk working artefacts — run output, not source. The frozen fixtures the
+# regression suites replay (growth/v2/snapshots, growth/v2/llm-cache) are kept.
+growth/v2/dry-run/
+growth/v2/dry-run-archive/
+growth/v2/archive/
+growth/v2/writer-validation/
+growth/v2/writer-regression/
+growth/v2/fact-recall-diagnose/

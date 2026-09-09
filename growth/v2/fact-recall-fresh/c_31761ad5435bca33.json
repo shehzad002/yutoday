@@ -1,0 +1,60 @@
+{
+  "clusterId": "c_31761ad5435bca33",
+  "title": "Trump posts updates about his DC ‘beautification’ projects",
+  "sources": [
+    "https://www.nbcnews.com/politics/donald-trump/new-mexico-democrats-push-back-trump-posts-renaming-state-new-america-rcna596473",
+    "https://www.newsweek.com/trump-rename-new-mexico-claims-moon-is-ours-12410814"
+  ],
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCore": [
+    {
+      "claim": "Trump | signed | executive order directing federal agencies refer | type:RESULT",
+      "subject": "Trump",
+      "predicate": "signed",
+      "object": "executive order directing federal agencies refer",
+      "roles": {
+        "actor": "Trump",
+        "action": "signed",
+        "patient": "executive order renaming Gulf Mexico “Gulf",
+        "polarity": "affirmative",
+        "modality": "factual",
+        "evidenceType": "RESULT",
+        "dateType": "unknown",
+        "time": "January 2025",
+        "location": null,
+        "attribution": null,
+        "directionValid": true,
+        "entailment": "SUPPORTED"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nbcnews.com/politics/donald-trump/new-mexico-democrats-push-back-trump-posts-renaming-state-new-america-rcna596473",
+          "text": "In January 2025, on his first day back in office, Trump signed an executive order renaming the Gulf of Mexico as the “Gulf of America"
+        },
+        {
+          "url": "https://www.newsweek.com/trump-rename-new-mexico-claims-moon-is-ours-12410814",
+          "text": "Earlier this year, Trump signed an executive order directing federal agencies to refer to the Gulf of Mexico as the \" Gulf of America,\" though the change applies only to the US federal government and is not recognized in"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "url": "https://www.nbcnews.com/politics/donald-trump/new-mexico-democrats-push-back-trump-posts-renaming-state-new-america-rcna596473",
+      "sample": [
+        "New Mexico Democratic leaders are aggressively pushing back on President Donald Trump’s social media posts about renaming the state of New Mexico as “New America.”",
+        "“New Mexico’s name isn’t up for debate — it’s been ours since before the United States existed,” New Mexico Gov. Michelle Lujan Grisham, a Democrat, said in a post on X featuring an image of the state labeled with “New Mexico.” “While the President tries to distract Americans fro",
+        "“Under Democratic leadership here in New Mexico, we’re providing families with free childcare and college, protecting access to health care and investing in housing,” the governor continued. “While the White House wastes time coloring on maps, Nuevo México is busy doing the work."
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-rename-new-mexico-claims-moon-is-ours-12410814",
+      "sample": [
+        "President Donald Trump spent much of Sunday evening sharing apparently AI -generated images and memes on Truth Social, including one suggesting New Mexico should be renamed \"New America\" and another declaring, \"The Moon Is Ours.\"",
+        "Among the posts was a mock-up of a New Mexico state map with the word \"Mexico\" crossed out and replaced with \"America.\" Trump amplified the image by writing in a separate post that \"many people suggested changing the name of New Mexico\" and describing \"New America\" as a \"much mor",
+        "The New Mexico post touches on a long-running political theme for Trump: rebranding geographic landmarks and places."
+      ]
+    }
+  ]
+}

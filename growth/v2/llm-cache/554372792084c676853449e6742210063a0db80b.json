@@ -1,0 +1,247 @@
+{
+ "text": "Australia’s Cameron Smith is among a group of players who are owed millions of dollars after LIV Golf filed for bankruptcy protection on Wednesday (AEST) – a dramatic fall for the Saudi-backed league that had big ambitions to challenge the supremacy of the PGA Tour.\n\nSaudi Arabia’s Public Investment Fund, its main benefactor that earlier this year pulled its financing, has agreed to provide $US49.6 million ($68.7 million) in debtor-in-possession financing. The league said in a press release it remains in “advanced discussions” with players to take control of the business, while BC Partners Credit and other investors are expected to provide exit financing when the reorganised company exits Chapter 11.\n\nLIV said in its bankruptcy filing it owes millions of dollars to golfers: Jon Rahm, more than $US7.4 million ($10.2 million); Bryson DeChambeau, roughly $US5.7 million ($7.8 million); and Dustin Johnson, $US5.4 million ($7.4 million) and Cameron Smith, $US4.8 million ($6.6 million). The league valued its assets between $US100 million and $US500 million ($138 million-$690 million) and its liabilities between $500 million and $1 billion ($690 million-$1.3 billion).\n\nAustralian Lucas Herbert is also owed about $US1 million ($1.3 million).\n\nLIV burst onto the golf scene in 2022, shaking up the sport by signing top professional players to giant contracts and offering faster tournament play with more theatrics. It was all made possible by the Saudis, part of their big push into sports investing that also includes soccer and tennis.\n\nBut earlier this year, the Saudis decided to stop funding LIV amid a broader shift in strategy toward investments with better returns. PIF had invested an estimated $US5 billion ($6.9 billion) over four years in the league.\n\nThe question remains how sustainable this version of LIV will be without the Saudis’ deep pockets. The pull-back by the Saudis was reported in April and in the following months LIV couldn’t secure another funding source to av",
+ "facts": [
+  {
+   "subject": "LIV Golf",
+   "predicate": "filed for",
+   "object": "bankruptcy protection on Wednesday (AEST)",
+   "evidence": "Australia’s Cameron Smith is among a group of players who are owed millions of dollars after LIV Golf filed for bankruptcy protection on Wednesday (AEST) – a dramatic fall for the Saudi-backed league that had big ambitions to challenge the supremacy of the PGA Tour.",
+   "date": "Wednesday (AEST)",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Saudi Arabia’s Public Investment Fund",
+   "predicate": "pulled",
+   "object": "its financing",
+   "evidence": "Saudi Arabia’s Public Investment Fund, its main benefactor that earlier this year pulled its financing, has agreed to provide $US49.6 million ($68.7 million) in debtor-in-possession financing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Saudi Arabia’s Public Investment Fund",
+   "predicate": "has agreed to provide",
+   "object": "$US49.6 million ($68.7 million) in debtor-in-possession financing",
+   "evidence": "Saudi Arabia’s Public Investment Fund, its main benefactor that earlier this year pulled its financing, has agreed to provide $US49.6 million ($68.7 million) in debtor-in-possession financing.",
+   "date": null,
+   "location": null,
+   "quantity": "$US49.6 million ($68.7 million)",
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The league",
+   "predicate": "remains in",
+   "object": "advanced discussions with players to take control of the business",
+   "evidence": "The league said in a press release it remains in “advanced discussions” with players to take control of the business, while BC Partners Credit and other investors are expected to provide exit financing when the reorganised company exits Chapter 11.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "The league"
+  },
+  {
+   "subject": "BC Partners Credit",
+   "predicate": "are expected to provide",
+   "object": "exit financing when the reorganised company exits Chapter 11",
+   "evidence": "The league said in a press release it remains in “advanced discussions” with players to take control of the business, while BC Partners Credit and other investors are expected to provide exit financing when the reorganised company exits Chapter 11.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "other investors",
+   "predicate": "are expected to provide",
+   "object": "exit financing when the reorganised company exits Chapter 11",
+   "evidence": "The league said in a press release it remains in “advanced discussions” with players to take control of the business, while BC Partners Credit and other investors are expected to provide exit financing when the reorganised company exits Chapter 11.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "LIV",
+   "predicate": "owes",
+   "object": "millions of dollars to golfers",
+   "evidence": "LIV said in its bankruptcy filing it owes millions of dollars to golfers: Jon Rahm, more than $US7.4 million ($10.2 million); Bryson DeChambeau, roughly $US5.7 million ($7.8 million); and Dustin Johnson, $US5.4 million ($7.4 million) and Cameron Smith, $US4.8 million ($6.6 million).",
+   "date": null,
+   "location": null,
+   "quantity": "millions of dollars",
+   "modality": "completed",
+   "attributedTo": "LIV"
+  },
+  {
+   "subject": "LIV",
+   "predicate": "valued",
+   "object": "its assets between $US100 million and $US500 million ($138 million-$690 million)",
+   "evidence": "The league valued its assets between $US100 million and $US500 million ($138 million-$690 million) and its liabilities between $500 million and $1 billion ($690 million-$1.3 billion).",
+   "date": null,
+   "location": null,
+   "quantity": "$US100 million and $US500 million ($138 million-$690 million)",
+   "modality": "completed",
+   "attributedTo": "LIV"
+  },
+  {
+   "subject": "LIV",
+   "predicate": "valued",
+   "object": "its liabilities between $500 million and $1 billion ($690 million-$1.3 billion)",
+   "evidence": "The league valued its assets between $US100 million and $US500 million ($138 million-$690 million) and its liabilities between $500 million and $1 billion ($690 million-$1.3 billion).",
+   "date": null,
+   "location": null,
+   "quantity": "$500 million and $1 billion ($690 million-$1.3 billion)",
+   "modality": "completed",
+   "attributedTo": "LIV"
+  },
+  {
+   "subject": "LIV",
+   "predicate": "burst onto",
+   "object": "the golf scene in 2022",
+   "evidence": "LIV burst onto the golf scene in 2022, shaking up the sport by signing top professional players to giant contracts and offering faster tournament play with more theatrics.",
+   "date": "2022",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LIV",
+   "predicate": "shaking up",
+   "object": "the sport by signing top professional players to giant contracts and offering faster tournament play with more theatrics",
+   "evidence": "LIV burst onto the golf scene in 2022, shaking up the sport by signing top professional players to giant contracts and offering faster tournament play with more theatrics.",
+   "date": "2022",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Saudis",
+   "predicate": "made possible",
+   "object": "it all",
+   "evidence": "It was all made possible by the Saudis, part of their big push into sports investing that also includes soccer and tennis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Saudis",
+   "predicate": "decided to stop",
+   "object": "funding LIV",
+   "evidence": "But earlier this year, the Saudis decided to stop funding LIV amid a broader shift in strategy toward investments with better returns.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "PIF",
+   "predicate": "had invested",
+   "object": "an estimated $US5 billion ($6.9 billion) over four years in the league",
+   "evidence": "PIF had invested an estimated $US5 billion ($6.9 billion) over four years in the league.",
+   "date": null,
+   "location": null,
+   "quantity": "$US5 billion ($6.9 billion)",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the pull-back by the Saudis",
+   "predicate": "was reported",
+   "object": "in April",
+   "evidence": "The pull-back by the Saudis was reported in April and in the following months LIV couldn’t secure another funding source to avoid bankruptcy.",
+   "date": "April",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LIV",
+   "predicate": "couldn’t secure",
+   "object": "another funding source to avoid bankruptcy",
+   "evidence": "The pull-back by the Saudis was reported in April and in the following months LIV couldn’t secure another funding source to avoid bankruptcy.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "some of the top golfers",
+   "predicate": "have returned",
+   "object": "to the PGA Tour",
+   "evidence": "Maintaining players will be crucial and some of the top golfers the league lured away have returned to the PGA Tour and been financially penalised to do so.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "some of the top golfers",
+   "predicate": "have been financially penalised",
+   "object": "to do so",
+   "evidence": "Maintaining players will be crucial and some of the top golfers the league lured away have returned to the PGA Tour and been financially penalised to do so.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LIV",
+   "predicate": "is trying to persuade",
+   "object": "players to stay with settlements on what they were owed on their previous contracts and then offering ownership in the league",
+   "evidence": "But others haven’t gone back to the PGA Tour, and LIV is trying to persuade players to stay with settlements on what they were owed on their previous contracts and then offering ownership in the league.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The 2026 LIV season",
+   "predicate": "ended",
+   "object": "earlier than planned after the cancellation of the team championship in Detroit",
+   "evidence": "The 2026 LIV season ended earlier than planned after the cancellation of the team championship in Detroit.",
+   "date": null,
+   "location": "Detroit",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "LIV",
+   "predicate": "confirmed",
+   "object": "it was scaling back operations",
+   "evidence": "LIV confirmed it was “scaling back operations”, and some employees were laid off at the start of this month.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "LIV"
+  },
+  {
+   "subject": "some employees",
+   "predicate": "were laid off",
+   "object": "at the start of this month",
+   "evidence": "LIV confirmed it was “scaling back operations”, and some employees were laid off at the start of this month.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

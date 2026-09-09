@@ -1,0 +1,93 @@
+{
+ "text": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.\n\nThe moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.\n\nThe three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.\n\n\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.\n\n\"All too often the Israeli government has turned a blind eye to this and worse, members of it have made statements and taken actions to support the forced displacement of Palestinians.\"",
+ "facts": [
+  {
+   "subject": "Britain",
+   "predicate": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "France",
+   "predicate": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Canada",
+   "predicate": "said",
+   "object": "they will ban imports from Israeli settlements in the occupied West Bank",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "a UK minister",
+   "predicate": "accused",
+   "object": "Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there",
+   "evidence": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+   "date": null,
+   "location": "the occupied West Bank",
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": null
+  },
+  {
+   "subject": "Israel",
+   "predicate": "unveiled",
+   "object": "immediate counter-measures targeting Britain",
+   "evidence": "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The three Western allies",
+   "predicate": "revealed",
+   "object": "the trade curbs",
+   "evidence": "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "British Foreign Secretary Ed Miliband",
+   "predicate": "told",
+   "object": "parliament",
+   "evidence": "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The British government",
+   "predicate": "agrees",
+   "object": "that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists",
+   "evidence": "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.",
+   "date": null,
+   "location": "areas of the West Bank",
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "British Foreign Secretary Ed Miliband"
+  }
+ ]
+}

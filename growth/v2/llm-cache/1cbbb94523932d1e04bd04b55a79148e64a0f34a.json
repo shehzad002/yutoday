@@ -1,0 +1,16 @@
+{
+ "text": "Sources said the contracts from the previous iteration of LIV Golf would finish at the end of the season.",
+ "facts": [
+  {
+   "subject": "Sources",
+   "predicate": "said",
+   "object": "the contracts from the previous iteration of LIV Golf would finish at the end of the season",
+   "evidence": "Sources said the contracts from the previous iteration of LIV Golf would finish at the end of the season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

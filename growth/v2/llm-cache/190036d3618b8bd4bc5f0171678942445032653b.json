@@ -1,0 +1,65 @@
+{
+ "text": "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hor\n\nCommission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.\n\nHe said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”\n\nThe parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports. Tehran has strongly rejected Washington’s attempts to dictate the ter",
+ "facts": [
+  {
+   "subject": "Abbas Araghchi",
+   "predicate": "has briefed",
+   "family": "told",
+   "object": "Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hormuz",
+   "evidence": "Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hor",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ebrahim Azizi",
+   "predicate": "said",
+   "family": "said",
+   "object": "the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz",
+   "evidence": "Commission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ebrahim Azizi",
+   "predicate": "said",
+   "family": "said",
+   "object": "Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz”",
+   "evidence": "He said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "US",
+   "predicate": "imposed",
+   "family": "imposed",
+   "object": "a naval blockade targeting Iranian oil exports",
+   "evidence": "The parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Tehran",
+   "predicate": "has strongly rejected",
+   "family": "denied",
+   "object": "Washington’s attempts to dictate the terms",
+   "evidence": "Tehran has strongly rejected Washington’s attempts to dictate the ter",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

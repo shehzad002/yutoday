@@ -1,0 +1,17 @@
+{
+ "text": "Heavy rain and howling winds pounded Kauai as the outer bands of Hurricane Milton spread over the state.",
+ "facts": [
+  {
+   "subject": "Hurricane Milton",
+   "predicate": "spread",
+   "family": "spread",
+   "object": "over the state",
+   "evidence": "Heavy rain and howling winds pounded Kauai as the outer bands of Hurricane Milton spread over the state.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

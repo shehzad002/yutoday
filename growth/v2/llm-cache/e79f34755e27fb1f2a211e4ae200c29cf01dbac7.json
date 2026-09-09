@@ -1,0 +1,159 @@
+{
+ "text": "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.\n\nLawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.\n\nLawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç\n\nWhile both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be na",
+ "facts": [
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "have been warned",
+   "object": "they must go 'over and above' the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn",
+   "evidence": "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Joe Marchant",
+   "predicate": "have been warned",
+   "object": "they must go 'over and above' the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn",
+   "evidence": "Courtney Lawes and Joe Marchant have been warned they must go “over and above” the performances of their rivals in the first five weeks of the new season to earn England recalls this autumn.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "joined",
+   "object": "Sale this summer",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Marchant",
+   "predicate": "joined",
+   "object": "Sale this summer",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "stated",
+   "object": "their ambition to resurrect their international careers",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Marchant",
+   "predicate": "stated",
+   "object": "their ambition to resurrect their international careers",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "represented",
+   "object": "England at the 2023 World Cup",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Marchant",
+   "predicate": "represented",
+   "object": "England at the 2023 World Cup",
+   "evidence": "Lawes, 37, and the 30-year-old Marchant have both joined Sale this summer after spells in France and stated their ambition to resurrect their international careers, having last represented England at the 2023 World Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "retired",
+   "object": "from international duty after that tournament",
+   "evidence": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "helped",
+   "object": "Northampton to secure the Prem title",
+   "evidence": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "heading",
+   "object": "to Brive in France’s second tier for two years",
+   "evidence": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Marchant",
+   "predicate": "spent",
+   "object": "three seasons at Stade Français",
+   "evidence": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title before heading to Brive in France’s second tier for two years, while Marchant spent three seasons at Stade Franç",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Steve Borthwick",
+   "predicate": "has not chosen",
+   "object": "them for the pre-season camp this week",
+   "evidence": "While both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be na",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the pair",
+   "predicate": "have been challenged",
+   "object": "to prove they warrant a place in the autumn squad",
+   "evidence": "While both are now eligible for selection again, Steve Borthwick has not chosen them for the pre-season camp this week and the pair have been challenged to prove they warrant a place in the autumn squad expected to be na",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

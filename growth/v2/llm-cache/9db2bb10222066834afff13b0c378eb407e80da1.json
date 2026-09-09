@@ -1,0 +1,16 @@
+{
+ "text": "At the time of writing early Tuesday morning, the islands of Kauai and Niihau in Hawaii were under a hurricane warning as Hurricane Lowell passed west.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "passed",
+   "object": "west",
+   "evidence": "Hurricane Lowell passed west.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

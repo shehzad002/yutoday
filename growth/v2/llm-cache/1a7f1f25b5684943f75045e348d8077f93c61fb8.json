@@ -1,0 +1,16 @@
+{
+ "text": "Goods from Israeli settlements were banned from sale last week, according to the trade register.",
+ "facts": [
+  {
+   "subject": "Goods from Israeli settlements",
+   "predicate": "were banned",
+   "object": "from sale",
+   "evidence": "Goods from Israeli settlements were banned from sale last week, according to the trade register.",
+   "date": "last week",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the trade register"
+  }
+ ]
+}

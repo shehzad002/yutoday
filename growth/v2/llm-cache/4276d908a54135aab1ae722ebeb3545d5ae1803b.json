@@ -1,0 +1,27 @@
+{
+ "text": "Lawes retired from international duty after that tournament and helped Northampton to secure the Prem title.",
+ "facts": [
+  {
+   "subject": "Lawes",
+   "predicate": "retired",
+   "object": "from international duty after that tournament",
+   "evidence": "Lawes retired from international duty after that tournament",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lawes",
+   "predicate": "helped",
+   "object": "Northampton to secure the Prem title",
+   "evidence": "and helped Northampton to secure the Prem title.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

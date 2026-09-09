@@ -1,0 +1,16 @@
+{
+ "text": "Smithsonian Secretary Lonnie Bunch plans to announce his retirement from the institution at the end of this year, bringing to a close a tenure marked by unprecedented pressure.",
+ "facts": [
+  {
+   "subject": "Lonnie Bunch",
+   "predicate": "plans to announce",
+   "object": "his retirement from the institution at the end of this year",
+   "evidence": "Smithsonian Secretary Lonnie Bunch plans to announce his retirement from the institution at the end of this year, bringing to a close a tenure marked by unprecedented pressure.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

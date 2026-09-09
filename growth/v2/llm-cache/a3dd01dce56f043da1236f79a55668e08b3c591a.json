@@ -1,0 +1,93 @@
+{
+ "text": "SEATTLE — New Washington State University quarterback Caden Pinnick got off to a slow start, picked up his playmaking in the second half, but threw a second interception late in the game of the Cougars' loss in the Apple Cup.\n\nThe 17th-ranked Washington Huskies emerged a 24-10 victory Sunday in their home stadium.\n\nPinnick passed for 142 yards, rushed for 61 yards and a touchdown but was responsible for two interceptions. The offense overall committed three turnovers.\n\n“Obviously when you commit two turnovers, you’re not helping the team. I’ve just got to play better, prepare better and mostly help give my guys a chance to actually have a chance to go win something. You can’t weigh down the team with two turnovers like that.”\n\n“What we were expecting … didn’t exactly happen how we planned it. There was a lot of first times for us seeing (UW pressure). Hats off to them, they are a good team and they are going to make adjustments on the fly. It was cool to see our team adapt around that. We just fell short.”\n\n“That is how the ball rolls sometimes. We cannot really plan that. We’ve definitely got to get better and got to improve on that part of the game. When you go 0-of-11, you are not going to win a lot of games on third down.”\n\n“That was something we’ve been designing for a minute, something we felt confident in the (offensive) line did their job of blocking their guys, and I believe it was Leo (Pulalasi) that got up there and got the block on the linebacker. When everyone does their job right, that is how it’s going to look.”\n\n“When you get hit, you take some hits these years and you start to get used to it. I wasn’t going to come out under no circumstances. I can’t quit on my guys like that.”\n\n“Coach Moore is very low-key, and a very poised coach, which I love … He’ll come up occasionally and go, ‘Hey, I thought you did well here; keep the drive going,’ just kind of positive affirmations here and there. But the majority (of time), he is trying to coach the whole t",
+ "facts": [
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "got off to",
+   "object": "a slow start",
+   "evidence": "New Washington State University quarterback Caden Pinnick got off to a slow start, picked up his playmaking in the second half, but threw a second interception late in the game of the Cougars' loss in the Apple Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "picked up",
+   "object": "his playmaking in the second half",
+   "evidence": "New Washington State University quarterback Caden Pinnick got off to a slow start, picked up his playmaking in the second half, but threw a second interception late in the game of the Cougars' loss in the Apple Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "threw",
+   "object": "a second interception late in the game of the Cougars' loss in the Apple Cup",
+   "evidence": "New Washington State University quarterback Caden Pinnick got off to a slow start, picked up his playmaking in the second half, but threw a second interception late in the game of the Cougars' loss in the Apple Cup.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Washington Huskies",
+   "predicate": "emerged",
+   "object": "a 24-10 victory Sunday in their home stadium",
+   "evidence": "The 17th-ranked Washington Huskies emerged a 24-10 victory Sunday in their home stadium.",
+   "date": "Sunday",
+   "location": "their home stadium",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "passed for",
+   "object": "142 yards",
+   "evidence": "Pinnick passed for 142 yards, rushed for 61 yards and a touchdown but was responsible for two interceptions.",
+   "date": null,
+   "location": null,
+   "quantity": "142 yards",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "rushed for",
+   "object": "61 yards and a touchdown",
+   "evidence": "Pinnick passed for 142 yards, rushed for 61 yards and a touchdown but was responsible for two interceptions.",
+   "date": null,
+   "location": null,
+   "quantity": "61 yards and a touchdown",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Caden Pinnick",
+   "predicate": "was responsible for",
+   "object": "two interceptions",
+   "evidence": "Pinnick passed for 142 yards, rushed for 61 yards and a touchdown but was responsible for two interceptions.",
+   "date": null,
+   "location": null,
+   "quantity": "two",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the offense",
+   "predicate": "committed",
+   "object": "three turnovers",
+   "evidence": "The offense overall committed three turnovers.",
+   "date": null,
+   "location": null,
+   "quantity": "three",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

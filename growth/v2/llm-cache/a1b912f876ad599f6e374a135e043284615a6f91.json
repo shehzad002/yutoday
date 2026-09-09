@@ -1,0 +1,181 @@
+{
+ "text": "A balaclava wearing gunman has shot a man in the hand and torso after storming into his Central Coast home in what police believe to be a targeted attack.\n\nNSW Ambulance treated the 37-year-old man for “multiple injuries” following the shooting in Berkeley Vale, 60 kilometres north of Sydney, about 6am on Wednesday.\n\nSuperintendent Chad Gillies said the man was allegedly shot in his home by the balaclava-wearing man in his late teens or early 20s.\n\n“Investigators are working on the belief that it was a targeted attack,” Gillies said.\n\n“This is a rare occurrence in this particular area, this type of violence, and I’m not prepared at this stage to elaborate whether this is linked to anything else. Obviously, that will be a major part of the investigation going forward.”\n\nAt least two shots were fired. Police are yet to establish what kind of gun was used.\n\nGillies said he was unable to elaborate on the alleged motivation for the attack, but said the victim was known to police. It is not yet known whether the incident was gang related.\n\nPolice have been talking to the victim’s partner, who was also in the home but was not physically injured, and are searching for a silver Great Wall Motors 4WD ute with roof racks and a roll bar seen in the area.\n\nLast week, two mistaken identity shootings, on consecutive days, sparked a state government crackdown targeting people accused of orchestrating attacks linked to Sydney’s escalating gang conflicts.\n\nUniversity student Marco Tapia, 23, was shot in his bed in Glen Alpine, before business owner Joshua Macdonald, 40, was killed outside a Merrylands West home.\n\nPremier Chris Minns said the tough new laws were needed to target the offshore kingpins and local middle men behind such attacks, and the teenagers often contracted to carry them out.\n\n“Most shamefully of all, they’re using juveniles, children, to carry out these horrible crimes,” Minns said earlier this week.\n\n“We can’t have a situation where innocent people are being shot ",
+ "facts": [
+  {
+   "subject": "A balaclava wearing gunman",
+   "predicate": "has shot",
+   "object": "a man in the hand and torso",
+   "evidence": "A balaclava wearing gunman has shot a man in the hand and torso after storming into his Central Coast home in what police believe to be a targeted attack.",
+   "date": null,
+   "location": "Central Coast home",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A balaclava wearing gunman",
+   "predicate": "stormed",
+   "object": "into his Central Coast home",
+   "evidence": "A balaclava wearing gunman has shot a man in the hand and torso after storming into his Central Coast home in what police believe to be a targeted attack.",
+   "date": null,
+   "location": "Central Coast home",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NSW Ambulance",
+   "predicate": "treated",
+   "object": "the 37-year-old man for “multiple injuries”",
+   "evidence": "NSW Ambulance treated the 37-year-old man for “multiple injuries” following the shooting in Berkeley Vale, 60 kilometres north of Sydney, about 6am on Wednesday.",
+   "date": "Wednesday",
+   "location": "Berkeley Vale",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Superintendent Chad Gillies",
+   "predicate": "said",
+   "object": "the man was allegedly shot in his home by the balaclava-wearing man in his late teens or early 20s",
+   "evidence": "Superintendent Chad Gillies said the man was allegedly shot in his home by the balaclava-wearing man in his late teens or early 20s.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "Superintendent Chad Gillies"
+  },
+  {
+   "subject": "Investigators",
+   "predicate": "are working",
+   "object": "on the belief that it was a targeted attack",
+   "evidence": "“Investigators are working on the belief that it was a targeted attack,” Gillies said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Superintendent Chad Gillies"
+  },
+  {
+   "subject": "Police",
+   "predicate": "are yet to establish",
+   "object": "what kind of gun was used",
+   "evidence": "Police are yet to establish what kind of gun was used.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Gillies",
+   "predicate": "said",
+   "object": "he was unable to elaborate on the alleged motivation for the attack",
+   "evidence": "Gillies said he was unable to elaborate on the alleged motivation for the attack, but said the victim was known to police.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Superintendent Chad Gillies"
+  },
+  {
+   "subject": "Gillies",
+   "predicate": "said",
+   "object": "the victim was known to police",
+   "evidence": "Gillies said he was unable to elaborate on the alleged motivation for the attack, but said the victim was known to police.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Superintendent Chad Gillies"
+  },
+  {
+   "subject": "Police",
+   "predicate": "have been talking",
+   "object": "to the victim’s partner",
+   "evidence": "Police have been talking to the victim’s partner, who was also in the home but was not physically injured, and are searching for a silver Great Wall Motors 4WD ute with roof racks and a roll bar seen in the area.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Police",
+   "predicate": "are searching",
+   "object": "for a silver Great Wall Motors 4WD ute with roof racks and a roll bar seen in the area",
+   "evidence": "Police have been talking to the victim’s partner, who was also in the home but was not physically injured, and are searching for a silver Great Wall Motors 4WD ute with roof racks and a roll bar seen in the area.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "two mistaken identity shootings",
+   "predicate": "sparked",
+   "object": "a state government crackdown targeting people accused of orchestrating attacks linked to Sydney’s escalating gang conflicts",
+   "evidence": "Last week, two mistaken identity shootings, on consecutive days, sparked a state government crackdown targeting people accused of orchestrating attacks linked to Sydney’s escalating gang conflicts.",
+   "date": "Last week",
+   "location": null,
+   "quantity": "two",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "University student Marco Tapia",
+   "predicate": "was shot",
+   "object": "in his bed in Glen Alpine",
+   "evidence": "University student Marco Tapia, 23, was shot in his bed in Glen Alpine, before business owner Joshua Macdonald, 40, was killed outside a Merrylands West home.",
+   "date": null,
+   "location": "Glen Alpine",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "business owner Joshua Macdonald",
+   "predicate": "was killed",
+   "object": "outside a Merrylands West home",
+   "evidence": "University student Marco Tapia, 23, was shot in his bed in Glen Alpine, before business owner Joshua Macdonald, 40, was killed outside a Merrylands West home.",
+   "date": null,
+   "location": "Merrylands West",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Premier Chris Minns",
+   "predicate": "said",
+   "object": "the tough new laws were needed to target the offshore kingpins and local middle men behind such attacks, and the teenagers often contracted to carry them out",
+   "evidence": "Premier Chris Minns said the tough new laws were needed to target the offshore kingpins and local middle men behind such attacks, and the teenagers often contracted to carry them out.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Premier Chris Minns"
+  },
+  {
+   "subject": "Premier Chris Minns",
+   "predicate": "said",
+   "object": "“Most shamefully of all, they’re using juveniles, children, to carry out these horrible crimes”",
+   "evidence": "“Most shamefully of all, they’re using juveniles, children, to carry out these horrible crimes,” Minns said earlier this week.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Premier Chris Minns"
+  },
+  {
+   "subject": "Premier Chris Minns",
+   "predicate": "said",
+   "object": "“We can’t have a situation where innocent people are being shot in the street who have got nothing to do with organised crime.”",
+   "evidence": "“We can’t have a situation where innocent people are being shot in the street who have got nothing to do with organised crime.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Premier Chris Minns"
+  }
+ ]
+}

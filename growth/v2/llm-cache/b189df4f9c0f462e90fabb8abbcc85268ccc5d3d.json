@@ -1,0 +1,71 @@
+{
+ "text": "Canadian aircraft maker Bombardier is an emblem of the intricate economic relationship between the U.S. and its northern neighbor, and a prime example of how the countries' escalating trade feud can ensnare employers with thousands of worke\n\nOn Truth Social, Mr. Trump threatened on Monday to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America.\n\n\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday. \"If they want our Market, they mus\n\nWall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.\n\nThe business jet \"market remains historically tight, and a ban on Bombardier products would severely disrupt U.S. customers\" who already face multi-year waits for private jets, analysts with investment bank Stifel said in a report.",
+ "facts": [
+  {
+   "subject": "Mr. Trump",
+   "predicate": "threatened",
+   "object": "to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America",
+   "evidence": "On Truth Social, Mr. Trump threatened on Monday to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mr. Trump",
+   "predicate": "posted",
+   "object": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\"",
+   "evidence": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Canadian tariffs",
+   "predicate": "took effect",
+   "object": "just after midnight on Tuesday",
+   "evidence": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": "$20 billion",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Wall Street analysts",
+   "predicate": "said",
+   "object": "it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers",
+   "evidence": "Wall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wall Street analysts"
+  },
+  {
+   "subject": "Wall Street analysts",
+   "predicate": "noted",
+   "object": "that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets",
+   "evidence": "Wall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Wall Street analysts"
+  },
+  {
+   "subject": "analysts with investment bank Stifel",
+   "predicate": "said",
+   "object": "in a report",
+   "evidence": "The business jet \"market remains historically tight, and a ban on Bombardier products would severely disrupt U.S. customers\" who already face multi-year waits for private jets, analysts with investment bank Stifel said in a report.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "analysts with investment bank Stifel"
+  }
+ ]
+}

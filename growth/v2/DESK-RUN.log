@@ -1,0 +1,51 @@
+[v2-dry-run] start {
+  dryRun: 'true',
+  autoPublish: 'false',
+  deskCompile: 'false',
+  store: '/Users/edwardmaison/Desktop/YOUNEWS/growth/v2/dry-run'
+}
+[v2-dry-run] stats {
+  discovered: 900,
+  countryRejected: 350,
+  duplicateClustered: 441,
+  lowImportance: 42,
+  poorSource: 40,
+  opinionRejected: 3,
+  insufficientFacts: 1,
+  keeperConflicts: 0,
+  researched: 8,
+  drafts: 1,
+  validationFailures: 1,
+  originalityHolds: 1,
+  sourceDominanceHolds: 0,
+  researchMoreHolds: 13,
+  ready: 0,
+  published: 0,
+  held: 23,
+  avgQuality: 70,
+  aiCalls: 26,
+  estimatedAiCostUsd: 0.0309,
+  discovered_US: 1515,
+  discovered_UK: 1582,
+  discovered_CA: 1057,
+  discovered_AU: 1161,
+  ready_US: 0,
+  ready_UK: 0,
+  ready_CA: 0,
+  ready_AU: 0,
+  notes: [
+    'DRY_RUN=true',
+    'AUTO_PUBLISH=false',
+    'keepers_protected=67',
+    'V2_ALLOW_DESK_COMPILE=false',
+    'v2_google_jobs=63',
+    'publisher_target_country_items=1584',
+    'discovery_categories={"sports":573,"politics":1031,"unknown":711,"world":408,"technology":671,"health":550,"science":387,"business":594,"entertainment":308,"climate":82}',
+    'discovery_capped=900',
+    'research_queue=24/24',
+    'research_attempts=23;source_searches=992;two_source_ok=8;same_event_pass=30;same_event_reject=63;conflicting_facts=10;third_source_searches=34;third_source_recoveries=2;source_dominance_holds=0;research_more=13'
+  ],
+  warnings: []
+}
+[v2-dry-run] READY drafts: 0
+[v2-dry-run] complete — nothing published

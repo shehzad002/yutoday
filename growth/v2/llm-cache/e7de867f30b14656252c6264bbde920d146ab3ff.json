@@ -1,0 +1,189 @@
+{
+ "text": "1 of 4 | Carlos Alcaraz, of Spain, celebrates winning a match against Jaime Faria, of Portugal, during the second round of the U.S. Open tennis championships, Wednesday, Sept. 2, 2026, in New York. (AP Photo/Adam Hunger)\n\n2 of 4 | Carlos Alcaraz, of Spain, celebrates winning a match against Jaime Faria, of Portugal, during the second round of the U.S. Open tennis championships, Wednesday, Sept. 2, 2026, in New York. (AP Photo/Adam Hunger)\n\n3 of 4 | Carlos Alcaraz, of Spain, left, meets Jaime Faria, of Portugal, at the net after winning a match during the second round of the U.S. Open tennis championships, Wednesday, Sept. 2, 2026, in New York. (AP Photo/Adam Hunger)\n\n4 of 4 | Carlos Alcaraz, of Spain, celebrates winning a match against Jaime Faria, of Portugal, during the second round of the U.S. Open tennis championships, Wednesday, Sept. 2, 2026, in New York. (AP Photo/Adam Hunger)\n\nNEW YORK (AP) — Carlos Alcaraz was already in the final by the time he dropped a set last year in the U.S. Open.\n\nWhen it happened in his second match this year, Alcaraz tried to look at the positives. After missing four months with a right wrist injury, the extra work might help.\n\n“I wanted to be quick, to be honest. I’m not going to lie,” Alcaraz said. “But at the end, I realized that just playing four sets, it was really good for me to test everything physically, to test my body, how I feel, and tomorrow how I’m going to feel after this match.”\n\nThe defending champion rebounded from a quick deficit by winning eight straight games and beat Jaime Faria 4-6, 6-0, 6-3, 6-2 on Wednesday night.\n\nThe No. 2-seeded Alcaraz dropped his serve midway through the first set but soon was back to playing long stretches of flawless tennis.\n\n“After that I just tried to be focused, tried to stay calm and I’m thinking that good things are going to happen again,” Alcaraz said.\n\nHe didn’t drop a set last year until the final against Jannik Sinner, becoming the first man since Roger Federer in 2015 to go through his first six matches without doing so. He then beat Sinner in four sets for his second U.S. Open title.\n\nThe 23-year-old Alcaraz then picked up his seventh major title at this year’s Australian Open and is on a 16-match winning streak in Grand Slam tournaments.",
+ "facts": [
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "won",
+   "family": "won",
+   "object": "a match against Jaime Faria",
+   "evidence": "Carlos Alcaraz was already in the final by the time he dropped a set last year in the U.S. Open.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "dropped",
+   "family": "lost",
+   "object": "a set",
+   "evidence": "When it happened in his second match this year, Alcaraz tried to look at the positives.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "missed",
+   "object": "four months with a right wrist injury",
+   "evidence": "After missing four months with a right wrist injury, the extra work might help.",
+   "date": null,
+   "location": null,
+   "quantity": "four months",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "said",
+   "family": "said",
+   "object": "\"I wanted to be quick, to be honest. I’m not going to lie\"",
+   "evidence": "“I wanted to be quick, to be honest. I’m not going to lie,” Alcaraz said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Carlos Alcaraz"
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "realized",
+   "object": "that just playing four sets, it was really good for me to test everything physically, to test my body, how I feel, and tomorrow how I’m going to feel after this match",
+   "evidence": "But at the end, I realized that just playing four sets, it was really good for me to test everything physically, to test my body, how I feel, and tomorrow how I’m going to feel after this match.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Carlos Alcaraz"
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "rebounded",
+   "object": "from a quick deficit by winning eight straight games",
+   "evidence": "The defending champion rebounded from a quick deficit by winning eight straight games and beat Jaime Faria 4-6, 6-0, 6-3, 6-2 on Wednesday night.",
+   "date": "Wednesday night",
+   "location": null,
+   "quantity": "eight straight games",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "beat",
+   "family": "won",
+   "object": "Jaime Faria 4-6, 6-0, 6-3, 6-2",
+   "evidence": "The defending champion rebounded from a quick deficit by winning eight straight games and beat Jaime Faria 4-6, 6-0, 6-3, 6-2 on Wednesday night.",
+   "date": "Wednesday night",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "dropped",
+   "family": "lost",
+   "object": "his serve midway through the first set",
+   "evidence": "The No. 2-seeded Alcaraz dropped his serve midway through the first set but soon was back to playing long stretches of flawless tennis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "was back to playing",
+   "object": "long stretches of flawless tennis",
+   "evidence": "The No. 2-seeded Alcaraz dropped his serve midway through the first set but soon was back to playing long stretches of flawless tennis.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "tried",
+   "object": "to be focused, tried to stay calm",
+   "evidence": "“After that I just tried to be focused, tried to stay calm and I’m thinking that good things are going to happen again,” Alcaraz said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Carlos Alcaraz"
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "did not drop",
+   "object": "a set",
+   "evidence": "He didn’t drop a set last year until the final against Jannik Sinner, becoming the first man since Roger Federer in 2015 to go through his first six matches without doing so.",
+   "date": "last year",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "became",
+   "object": "the first man since Roger Federer in 2015 to go through his first six matches without doing so",
+   "evidence": "He didn’t drop a set last year until the final against Jannik Sinner, becoming the first man since Roger Federer in 2015 to go through his first six matches without doing so.",
+   "date": "last year",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "beat",
+   "family": "won",
+   "object": "Sinner in four sets",
+   "evidence": "He then beat Sinner in four sets for his second U.S. Open title.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "won",
+   "family": "won",
+   "object": "his second U.S. Open title",
+   "evidence": "He then beat Sinner in four sets for his second U.S. Open title.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "picked up",
+   "family": "won",
+   "object": "his seventh major title",
+   "evidence": "The 23-year-old Alcaraz then picked up his seventh major title at this year’s Australian Open and is on a 16-match winning streak in Grand Slam tournaments.",
+   "date": null,
+   "location": "this year’s Australian Open",
+   "quantity": "seventh",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carlos Alcaraz",
+   "predicate": "is on",
+   "object": "a 16-match winning streak in Grand Slam tournaments",
+   "evidence": "The 23-year-old Alcaraz then picked up his seventh major title at this year’s Australian Open and is on a 16-match winning streak in Grand Slam tournaments.",
+   "date": null,
+   "location": null,
+   "quantity": "16-match",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

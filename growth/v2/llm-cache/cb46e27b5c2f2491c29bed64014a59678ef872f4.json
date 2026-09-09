@@ -1,0 +1,16 @@
+{
+ "text": "Bombardier was banned from selling aircraft in the United States.",
+ "facts": [
+  {
+   "subject": "Bombardier",
+   "predicate": "was banned from selling",
+   "object": "aircraft in the United States",
+   "evidence": "Bombardier was banned from selling aircraft in the United States.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "clusterId": "c_29993a04fe3a49a6",
+    "title": "US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Business",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 0,
+    "multiCore": [],
+    "laterHold": "NO_SHARED_CORE",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_92392964d43ff39b",
+    "title": "Canada, France, UK to ban imports from Israeli settlements",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 1,
+    "multiCore": [
+      {
+        "spo": "UK France Canada | announced | settlement import ban",
+        "entailment": "SUPPORTED",
+        "sources": 2
+      }
+    ],
+    "laterHold": "HOLD_SOURCE_DOMINANT",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_873e8dbe3fb30c5f",
+    "title": "‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 1,
+    "multiCore": [
+      {
+        "spo": "South Park | announced | name change",
+        "entailment": "SUPPORTED",
+        "sources": 2
+      }
+    ],
+    "laterHold": "HOLD_SOURCE_DOMINANT",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_6a61197638300eb6",
+    "title": "Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 1,
+    "multiCore": [
+      {
+        "spo": "Hurricane Lowell | caused_impact | rain wind",
+        "entailment": "SUPPORTED",
+        "sources": 2
+      }
+    ],
+    "laterHold": "HOLD_SOURCE_DOMINANT",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_45530d95a5c57fa0",
+    "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 1,
+    "multiCore": [
+      {
+        "spo": "Canada | imposed | counter tariffs",
+        "entailment": "SUPPORTED",
+        "sources": 2
+      }
+    ],
+    "laterHold": "HOLD_SOURCE_DOMINANT",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_d9a1a7b78559e652",
+    "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 1,
+    "multiCore": [
+      {
+        "spo": "Mark Carney | said | economic ties",
+        "entailment": "SUPPORTED",
+        "sources": 2
+      }
+    ],
+    "laterHold": "none_in_this_replay",
+    "dominantSourceRatio": 0,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  },
+  {
+    "clusterId": "c_0915780eb1e2b59c",
+    "title": "Bombardier caught in the crossfire of escalating U.S.-Canada feud",
+    "beforeTerminal": "NO_SHARED_CORE",
+    "verifiedMulti": 0,
+    "multiCore": [],
+    "laterHold": "NO_SHARED_CORE",
+    "dominantSourceRatio": 1,
+    "source": "frozen_snapshot",
+    "retrievalNote": "frozen_snapshot"
+  }
+]

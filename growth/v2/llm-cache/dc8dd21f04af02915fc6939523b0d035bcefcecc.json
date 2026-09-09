@@ -1,0 +1,225 @@
+{
+ "text": "A model of President Donald Trump's proposed triumphal arch to commemorate the country’s 250th anniversary is seen on the Resolute Desk as President Trump holds a press conference with FBI Director Kash Patel and Attorney General Pam Bondi in the Oval Office of the White House on October 15, 2025 in Washington, DC. Kevin Dietsch/Getty Images Donald Trump History uncovered See all topics Facebook Tweet Email Link Threads Link Copied! Follow The Trump administration plans to break ground on the president’s “triumphal arch” in the next two weeks, Interior Secretary Doug Burgum announced Thursday, immediately spurring opponents to go to federal court for an emergency injunction.\n\n“We are pleased to announce that after a very long wait (over 125 years!), we are preparing to start, over the next two-week period, the excavation work necessary for the Great Triumphal Arch,” Burgum wrote on X.\n\nLate Friday, government lawyers seemed to backtrack, saying in a court filing what’s currently planned is archeological survey work that’s needed to “ensure compliance with statutes such as the National Historic Preservation Act.” The work would start no later than September 21, and the land would be restored by October 31, according to the filing.\n\n“This activity is not construction, or demolition in preparation for construction, of an arch,” the lawyers said in the filing.\n\nAfter the new filings, Judge Tanya Chutkan ordered the administration to give her 48 hours notice before it begins any other work on the project, besides the grounds testing described in the Friday filings.\n\nBurgum’s announcement stoked fears that the project is moving forward even though a pending lawsuit aims to stop it, critics say it needs congressional approval, it hasn’t gotten the greenlight from a DC planning commission, and an FAA review of potential impact on flights hasn’t been completed.\n\nThat familiar pattern under President Donald Trump – who has plowed ahead with various “beautification” projects i",
+ "facts": [
+  {
+   "subject": "Interior Secretary Doug Burgum",
+   "predicate": "announced",
+   "object": "the Trump administration plans to break ground on the president’s 'triumphal arch' in the next two weeks",
+   "evidence": "The Trump administration plans to break ground on the president’s “triumphal arch” in the next two weeks, Interior Secretary Doug Burgum announced Thursday, immediately spurring opponents to go to federal court for an emergency injunction.",
+   "date": "2025-10-15",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "opponents",
+   "predicate": "went",
+   "object": "to federal court for an emergency injunction",
+   "evidence": "The Trump administration plans to break ground on the president’s “triumphal arch” in the next two weeks, Interior Secretary Doug Burgum announced Thursday, immediately spurring opponents to go to federal court for an emergency injunction.",
+   "date": "2025-10-15",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Interior Secretary Doug Burgum",
+   "predicate": "wrote",
+   "object": "on X",
+   "evidence": "“We are pleased to announce that after a very long wait (over 125 years!), we are preparing to start, over the next two-week period, the excavation work necessary for the Great Triumphal Arch,” Burgum wrote on X.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Interior Secretary Doug Burgum",
+   "predicate": "announced",
+   "object": "that after a very long wait (over 125 years!), we are preparing to start, over the next two-week period, the excavation work necessary for the Great Triumphal Arch",
+   "evidence": "“We are pleased to announce that after a very long wait (over 125 years!), we are preparing to start, over the next two-week period, the excavation work necessary for the Great Triumphal Arch,” Burgum wrote on X.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Interior Secretary Doug Burgum"
+  },
+  {
+   "subject": "government lawyers",
+   "predicate": "said",
+   "object": "in a court filing what’s currently planned is archeological survey work that’s needed to 'ensure compliance with statutes such as the National Historic Preservation Act'",
+   "evidence": "Late Friday, government lawyers seemed to backtrack, saying in a court filing what’s currently planned is archeological survey work that’s needed to “ensure compliance with statutes such as the National Historic Preservation Act.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "government lawyers"
+  },
+  {
+   "subject": "the work",
+   "predicate": "would start",
+   "object": "no later than September 21",
+   "evidence": "The work would start no later than September 21, and the land would be restored by October 31, according to the filing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": "the filing"
+  },
+  {
+   "subject": "the land",
+   "predicate": "would be restored",
+   "object": "by October 31",
+   "evidence": "The work would start no later than September 21, and the land would be restored by October 31, according to the filing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": "the filing"
+  },
+  {
+   "subject": "the lawyers",
+   "predicate": "said",
+   "object": "in the filing",
+   "evidence": "“This activity is not construction, or demolition in preparation for construction, of an arch,” the lawyers said in the filing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the lawyers"
+  },
+  {
+   "subject": "Judge Tanya Chutkan",
+   "predicate": "ordered",
+   "object": "the administration to give her 48 hours notice before it begins any other work on the project, besides the grounds testing described in the Friday filings",
+   "evidence": "After the new filings, Judge Tanya Chutkan ordered the administration to give her 48 hours notice before it begins any other work on the project, besides the grounds testing described in the Friday filings.",
+   "date": null,
+   "location": null,
+   "quantity": "48 hours",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Burgum’s announcement",
+   "predicate": "stoked",
+   "object": "fears that the project is moving forward even though a pending lawsuit aims to stop it",
+   "evidence": "Burgum’s announcement stoked fears that the project is moving forward even though a pending lawsuit aims to stop it, critics say it needs congressional approval, it hasn’t gotten the greenlight from a DC planning commission, and an FAA review of potential impact on flights hasn’t been completed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "critics",
+   "predicate": "say",
+   "object": "it needs congressional approval",
+   "evidence": "Burgum’s announcement stoked fears that the project is moving forward even though a pending lawsuit aims to stop it, critics say it needs congressional approval, it hasn’t gotten the greenlight from a DC planning commission, and an FAA review of potential impact on flights hasn’t been completed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "critics"
+  },
+  {
+   "subject": "it",
+   "predicate": "hasn’t gotten",
+   "object": "the greenlight from a DC planning commission",
+   "evidence": "Burgum’s announcement stoked fears that the project is moving forward even though a pending lawsuit aims to stop it, critics say it needs congressional approval, it hasn’t gotten the greenlight from a DC planning commission, and an FAA review of potential impact on flights hasn’t been completed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "an FAA review",
+   "predicate": "hasn’t been completed",
+   "object": "of potential impact on flights",
+   "evidence": "Burgum’s announcement stoked fears that the project is moving forward even though a pending lawsuit aims to stop it, critics say it needs congressional approval, it hasn’t gotten the greenlight from a DC planning commission, and an FAA review of potential impact on flights hasn’t been completed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "has plowed ahead",
+   "object": "with various 'beautification' projects in the nation’s capital despite opposition and without going through normal processes",
+   "evidence": "That familiar pattern under President Donald Trump – who has plowed ahead with various “beautification” projects in the nation’s capital despite opposition and without going through normal processes – again prompted an outcry.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "that familiar pattern",
+   "predicate": "prompted",
+   "object": "an outcry",
+   "evidence": "That familiar pattern under President Donald Trump – who has plowed ahead with various “beautification” projects in the nation’s capital despite opposition and without going through normal processes – again prompted an outcry.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ed Stierli",
+   "predicate": "told",
+   "object": "CNN",
+   "evidence": "“The fact that they’re moving forward on this before any of the legal steps required is egregious,” Ed Stierli, of National Parks Conservation Association told CNN.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Democratic Rep. Don Beyer",
+   "predicate": "said",
+   "object": "This project is not even close to being ready for prime time",
+   "evidence": "Democratic Rep. Don Beyer, who represents a Northern Virginia district that includes Arlington National Cemetery, the historic grounds across the Potomac River from where the arch would be built, said: “This project is not even close to being ready for prime time.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Democratic Rep. Don Beyer"
+  },
+  {
+   "subject": "Democratic Rep. Don Beyer",
+   "predicate": "added",
+   "object": "Plans to begin excavation are 'plainly illegal without congressional authorization'",
+   "evidence": "Plans to begin excavation are “plainly illegal without congressional authorization,” he added.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Democratic Rep. Don Beyer"
+  },
+  {
+   "subject": "the arch’s opponents",
+   "predicate": "filed",
+   "object": "a request for a temporary restraining order on Friday",
+   "evidence": "The arch’s opponents filed a request for a temporary restraining order on Friday.",
+   "date": "2025-10-18",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "lawyers against the plan",
+   "predicate": "said",
+   "object": "in the Friday filing",
+   "evidence": "“This Court should enter a temporary restraining order blocking Defendants’ efforts to blaze ahead with an unlawful course of conduct in the hope that they can render the arch a fait accompli before this Court has had the chance to reach a final determination as to whether Defendants’ project is authorized by law,” lawyers against the plan said in the Friday filing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "lawyers against the plan"
+  }
+ ]
+}

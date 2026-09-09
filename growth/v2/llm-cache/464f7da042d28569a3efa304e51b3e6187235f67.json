@@ -1,0 +1,148 @@
+{
+ "text": "The bodies of four members of a Florida family whose plane disappeared off the Bahamas have been recovered, relatives said Tuesday.\n\nThe four victims were discovered in the water Tuesday by other relatives who joined the search operation, family member Silvia Larrieu said.\n\nThe National Transportation Safety Board later concluded that the aircraft stalled after the pilot failed to maintain sufficient airspeed. Investigators also found that the plane was operating above its maximum weight and had encountered severe icing conditions.\n\nIn June 2025, six people were reported missing after a Cessna 414 crashed into the Pacific Ocean about 3 miles west of Point Loma, California. The Coast Guard and partner agencies covered more than 300 square miles during 35 hours of searching before suspending the operation. “The decision to suspend a search is never an easy one,” Coast Guard Lieutenant Commander Justin Brooks said.\n\nThe pilot in that case had reported difficulty climbing and maintaining the flight path before issuing several distress calls. The NTSB opened an investigation into the crash.",
+ "facts": [
+  {
+   "subject": "relatives",
+   "predicate": "said",
+   "object": "the bodies of four members of a Florida family whose plane disappeared off the Bahamas have been recovered",
+   "evidence": "The bodies of four members of a Florida family whose plane disappeared off the Bahamas have been recovered, relatives said Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "relatives"
+  },
+  {
+   "subject": "other relatives",
+   "predicate": "discovered",
+   "object": "the four victims in the water",
+   "evidence": "The four victims were discovered in the water Tuesday by other relatives who joined the search operation, family member Silvia Larrieu said.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "said",
+   "object": "the four victims were discovered in the water Tuesday by other relatives who joined the search operation",
+   "evidence": "The four victims were discovered in the water Tuesday by other relatives who joined the search operation, family member Silvia Larrieu said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "National Transportation Safety Board",
+   "predicate": "concluded",
+   "object": "the aircraft stalled after the pilot failed to maintain sufficient airspeed",
+   "evidence": "The National Transportation Safety Board later concluded that the aircraft stalled after the pilot failed to maintain sufficient airspeed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Investigators",
+   "predicate": "found",
+   "object": "the plane was operating above its maximum weight and had encountered severe icing conditions",
+   "evidence": "Investigators also found that the plane was operating above its maximum weight and had encountered severe icing conditions.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "six people",
+   "predicate": "were reported missing",
+   "object": "after a Cessna 414 crashed into the Pacific Ocean about 3 miles west of Point Loma, California",
+   "evidence": "In June 2025, six people were reported missing after a Cessna 414 crashed into the Pacific Ocean about 3 miles west of Point Loma, California.",
+   "date": "June 2025",
+   "location": "about 3 miles west of Point Loma, California",
+   "quantity": "six",
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Coast Guard",
+   "predicate": "covered",
+   "object": "more than 300 square miles during 35 hours of searching",
+   "evidence": "The Coast Guard and partner agencies covered more than 300 square miles during 35 hours of searching before suspending the operation.",
+   "date": null,
+   "location": null,
+   "quantity": "more than 300 square miles",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "partner agencies",
+   "predicate": "covered",
+   "object": "more than 300 square miles during 35 hours of searching",
+   "evidence": "The Coast Guard and partner agencies covered more than 300 square miles during 35 hours of searching before suspending the operation.",
+   "date": null,
+   "location": null,
+   "quantity": "more than 300 square miles",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Coast Guard",
+   "predicate": "suspended",
+   "object": "the operation",
+   "evidence": "The Coast Guard and partner agencies covered more than 300 square miles during 35 hours of searching before suspending the operation.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Coast Guard Lieutenant Commander Justin Brooks",
+   "predicate": "said",
+   "object": "\"The decision to suspend a search is never an easy one\"",
+   "evidence": "“The decision to suspend a search is never an easy one,” Coast Guard Lieutenant Commander Justin Brooks said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Coast Guard Lieutenant Commander Justin Brooks"
+  },
+  {
+   "subject": "The pilot",
+   "predicate": "reported",
+   "object": "difficulty climbing and maintaining the flight path",
+   "evidence": "The pilot in that case had reported difficulty climbing and maintaining the flight path before issuing several distress calls.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The pilot",
+   "predicate": "issued",
+   "object": "several distress calls",
+   "evidence": "The pilot in that case had reported difficulty climbing and maintaining the flight path before issuing several distress calls.",
+   "date": null,
+   "location": null,
+   "quantity": "several",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NTSB",
+   "predicate": "opened",
+   "object": "an investigation into the crash",
+   "evidence": "The NTSB opened an investigation into the crash.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

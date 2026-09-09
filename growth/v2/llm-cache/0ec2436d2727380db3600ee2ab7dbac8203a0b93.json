@@ -1,0 +1,115 @@
+{
+ "text": "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.\n\nAlthough the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.\n\nThe center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Eme\n\nOn Kauaʻi, known as the Garden Island for its rich, tropical rainforests and verdant valleys, a rain gauge at Mount Waialeale in the middle of the island reported more than 17 inches as of early Tuesday.\n\nMore than 33,000 customers — about 90% of the island — were out of power, according to the Kauaʻi Island Utility Cooperative.",
+ "facts": [
+  {
+   "subject": "Heavy rain and howling winds",
+   "predicate": "pounded",
+   "object": "Kauaʻi",
+   "evidence": "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+   "date": "early Tuesday",
+   "location": "Kauaʻi",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Heavy rain and howling winds",
+   "predicate": "left",
+   "object": "nearly all of the Hawaiian island without power",
+   "evidence": "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+   "date": "early Tuesday",
+   "location": "Hawaiian island",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "outer bands of Hurricane Lowell",
+   "predicate": "spread",
+   "object": "over the western part of the state",
+   "evidence": "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+   "date": "early Tuesday",
+   "location": "western part of the state",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "storm",
+   "predicate": "began to pull away",
+   "object": "from Hawaiʻi",
+   "evidence": "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+   "date": null,
+   "location": "Hawaiʻi",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "hurricane conditions",
+   "predicate": "brought",
+   "object": "the threat of flash floods and mudslides",
+   "evidence": "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "threat of flash floods and mudslides",
+   "predicate": "was expected to continue",
+   "object": "through the middle of the week",
+   "evidence": "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lowell",
+   "predicate": "remained",
+   "object": "a Category 2 hurricane",
+   "evidence": "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Emergency Management Agency.",
+   "date": "early Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Hawaiʻi Emergency Management Agency"
+  },
+  {
+   "subject": "Lowell",
+   "predicate": "passed",
+   "object": "the islands 90 miles west of Lihue",
+   "evidence": "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Emergency Management Agency.",
+   "date": "early Tuesday",
+   "location": "90 miles west of Lihue",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Hawaiʻi Emergency Management Agency"
+  },
+  {
+   "subject": "rain gauge at Mount Waialeale",
+   "predicate": "reported",
+   "object": "more than 17 inches",
+   "evidence": "On Kauaʻi, known as the Garden Island for its rich, tropical rainforests and verdant valleys, a rain gauge at Mount Waialeale in the middle of the island reported more than 17 inches as of early Tuesday.",
+   "date": "early Tuesday",
+   "location": "Mount Waialeale",
+   "quantity": "more than 17 inches",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Kauaʻi Island Utility Cooperative",
+   "predicate": "stated",
+   "object": "More than 33,000 customers — about 90% of the island — were out of power",
+   "evidence": "More than 33,000 customers — about 90% of the island — were out of power, according to the Kauaʻi Island Utility Cooperative.",
+   "date": null,
+   "location": "Kauaʻi",
+   "quantity": "More than 33,000 customers",
+   "modality": "completed",
+   "attributedTo": "Kauaʻi Island Utility Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "text": "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods.",
+ "facts": [
+  {
+   "subject": "Trump",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "50% tariffs on Canadian goods",
+   "evidence": "Trump announced 50% tariffs on Canadian goods.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

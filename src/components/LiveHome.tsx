@@ -68,7 +68,7 @@ function EmptyNewsroom() {
     <section className="rounded-2xl bg-yn-raised p-5 sm:p-8">
       <h1 className="text-2xl font-bold sm:text-3xl">Stories are on the way</h1>
       <p className="mt-3 max-w-xl text-sm text-yn-muted sm:text-base">
-        The desk is gathering the latest briefings from the United States, Canada, Europe, Asia, Australia, and Africa.
+        The desk is gathering the latest briefings from the United States, Canada, the United Kingdom, Europe, the Middle East, Asia, Australia, and Africa.
       </p>
     </section>
   );

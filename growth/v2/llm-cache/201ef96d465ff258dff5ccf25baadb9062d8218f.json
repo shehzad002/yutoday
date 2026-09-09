@@ -1,0 +1,17 @@
+{
+ "text": "President Donald Trump has warned Canadian aircraft company Bombardier that it can no longer sell in the US unless it moves its manufacturing there.",
+ "facts": [
+  {
+   "subject": "President Donald Trump",
+   "predicate": "has warned",
+   "family": "warned",
+   "object": "Canadian aircraft company Bombardier",
+   "evidence": "President Donald Trump has warned Canadian aircraft company Bombardier that it can no longer sell in the US unless it moves its manufacturing there.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

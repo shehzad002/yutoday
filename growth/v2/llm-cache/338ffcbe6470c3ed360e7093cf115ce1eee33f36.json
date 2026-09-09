@@ -1,0 +1,77 @@
+{
+ "text": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said it targeted several vessels that attempted to pass through what it described as the \"forbidden and unsafe area\" of ​​the Strait of Hormuz.\n\nAccording to the IRGC's latest statement, its navy attacked and \"caused great damage\" to two American vessels and eight oil tankers in retaliation to earlier US strikes on Iranian vessels.\n\nIt also targeted 10 \"violating ships\", that it said were \"attempting to pass through the prohibited and unsafe area of ​​the Strait of Hormuz, with the instigation and support of the invading terrorist army of the United States\".\n\n\"The Strait of Hormuz is under the strong and powerful surveillance and management of the capable and brave naval force of the Islamic Revolutionary Guard Corps,\" it added.",
+ "facts": [
+  {
+   "subject": "Iran’s Islamic Revolutionary Guard Corps",
+   "predicate": "said",
+   "family": "told",
+   "object": "it targeted several vessels that attempted to pass through what it described as the \"forbidden and unsafe area\" of ​​the Strait of Hormuz",
+   "evidence": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said it targeted several vessels that attempted to pass through what it described as the \"forbidden and unsafe area\" of ​​the Strait of Hormuz.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Iran’s Islamic Revolutionary Guard Corps"
+  },
+  {
+   "subject": "Iran’s Islamic Revolutionary Guard Corps",
+   "predicate": "targeted",
+   "family": "retaliated",
+   "object": "several vessels that attempted to pass through what it described as the \"forbidden and unsafe area\" of ​​the Strait of Hormuz",
+   "evidence": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said it targeted several vessels that attempted to pass through what it described as the \"forbidden and unsafe area\" of ​​the Strait of Hormuz.",
+   "date": null,
+   "location": "Strait of Hormuz",
+   "quantity": "several",
+   "modality": "announced",
+   "attributedTo": "Iran’s Islamic Revolutionary Guard Corps"
+  },
+  {
+   "subject": "IRGC's navy",
+   "predicate": "attacked",
+   "family": "retaliated",
+   "object": "two American vessels and eight oil tankers",
+   "evidence": "According to the IRGC's latest statement, its navy attacked and \"caused great damage\" to two American vessels and eight oil tankers in retaliation to earlier US strikes on Iranian vessels.",
+   "date": null,
+   "location": null,
+   "quantity": "10",
+   "modality": "announced",
+   "attributedTo": "IRGC"
+  },
+  {
+   "subject": "IRGC's navy",
+   "predicate": "caused great damage",
+   "family": "retaliated",
+   "object": "to two American vessels and eight oil tankers",
+   "evidence": "According to the IRGC's latest statement, its navy attacked and \"caused great damage\" to two American vessels and eight oil tankers in retaliation to earlier US strikes on Iranian vessels.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "IRGC"
+  },
+  {
+   "subject": "It",
+   "predicate": "targeted",
+   "family": "retaliated",
+   "object": "10 \"violating ships\"",
+   "evidence": "It also targeted 10 \"violating ships\", that it said were \"attempting to pass through the prohibited and unsafe area of ​​the Strait of Hormuz, with the instigation and support of the invading terrorist army of the United States\".",
+   "date": null,
+   "location": "Strait of Hormuz",
+   "quantity": "10",
+   "modality": "announced",
+   "attributedTo": "IRGC"
+  },
+  {
+   "subject": "It",
+   "predicate": "added",
+   "family": "told",
+   "object": "\"The Strait of Hormuz is under the strong and powerful surveillance and management of the capable and brave naval force of the Islamic Revolutionary Guard Corps\"",
+   "evidence": "\"The Strait of Hormuz is under the strong and powerful surveillance and management of the capable and brave naval force of the Islamic Revolutionary Guard Corps,\" it added.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "IRGC"
+  }
+ ]
+}

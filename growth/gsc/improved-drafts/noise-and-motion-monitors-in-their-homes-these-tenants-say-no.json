@@ -1,0 +1,70 @@
+{
+  "id": "1788459030655-445722111",
+  "slug": "noise-and-motion-monitors-in-their-homes-these-tenants-say-no",
+  "title": "Concord public-housing tenants sue over Minut noise and motion sensors",
+  "seoTitle": "Concord NH housing authority sued over Minut apartment sensors",
+  "metaDescription": "ACLU and New Hampshire Legal Assistance sued Concord Housing after Minut monitors logged noise, motion and more inside ~300 public-housing units.",
+  "excerpt": "Tenants of Concord, New Hampshire\u2019s public housing authority filed a class action on 2 September 2026 seeking to stop Minut sensors that log noise, motion and related data inside their apartments.",
+  "lead": "Residents of Concord Housing and Redevelopment Authority (CHRA) properties in New Hampshire sued on 2 September 2026 to block the agency from continuing to collect granular activity data through Minut Inc. monitors installed in roughly 300 apartments \u2014 devices tenants say turned lease-compliance tools into warrantless surveillance.",
+  "sections": [
+    {
+      "heading": "What the lawsuit alleges",
+      "body": "The ACLU, ACLU of New Hampshire and New Hampshire Legal Assistance filed LaValley v. Concord Housing and Redevelopment Authority in Merrimack County Superior Court. The complaint says CHRA began installing Minut Monitors in fall 2024 and gained remote access to noise decibel readings, motion events, smoke and humidity data, and iOS signal scans that can estimate how many people are nearby. Plaintiffs say the mosaic can reveal when people wake, leave, host guests or engage in intimate activity, with sound logged roughly every minute and data kept indefinitely. One unit reportedly logged more than 140,000 motion events in seven months."
+    },
+    {
+      "heading": "How tenants say they were told",
+      "body": "Tenants were required to sign lease addendums with no opt-out and faced a reported $300 penalty if a sensor was damaged. CHRA told residents the devices had no cameras and could not record conversations, but plaintiffs say the agency soft-pedalled motion sensing and minute-by-minute noise logging. Minut markets similar hardware to short-term rental hosts who want party and smoke alerts \u2014 a different use case from permanent public housing."
+    },
+    {
+      "heading": "What CHRA says",
+      "body": "Executive Director Julie Palmeri told local media the agency respects resident privacy and uses sensors for health, safety and lease compliance such as indoor smoking and noise complaints. In statements carried by Concord Monitor reporting, CHRA disputed the surveillance framing and said it does not use occupancy-estimation features the way the lawsuit describes."
+    },
+    {
+      "heading": "Legal stakes",
+      "body": "Plaintiffs invoke New Hampshire\u2019s constitutional privacy amendment and limits on warrantless government searches, asking the court to order data deletion and bar non-consensual Minut installations. Advocates frame Concord as a warning shot to landlords deploying always-on smart sensors without a real right to refuse."
+    },
+    {
+      "heading": "Sources",
+      "body": "Primary materials include the ACLU press release and case page for LaValley v. CHRA, plus NHPR and Concord Monitor coverage of the 2 September 2026 filing."
+    }
+  ],
+  "keyTakeaways": [
+    "Class action filed 2 Sept 2026 against Concord Housing.",
+    "~300 units with Minut monitors since fall 2024.",
+    "Plaintiffs: continuous noise/motion mosaic = surveillance.",
+    "CHRA: devices for smoke/noise lease enforcement only."
+  ],
+  "faq": [
+    {
+      "question": "Are there cameras in the monitors?",
+      "answer": "Both sides have said the Minut devices are not cameras; the dispute is over sensor logs of noise, motion and related signals."
+    },
+    {
+      "question": "Can tenants opt out?",
+      "answer": "Plaintiffs say lease addendums offered no meaningful opt-out when devices were installed."
+    }
+  ],
+  "whatNext": "The Superior Court will decide whether CHRA must delete data and stop non-consensual monitoring.",
+  "category": "technology",
+  "region": "united-states",
+  "tags": [
+    "privacy",
+    "housing",
+    "surveillance"
+  ],
+  "keywords": [
+    "concord minut lawsuit",
+    "public housing sensors",
+    "aclu new hampshire tenants"
+  ],
+  "thumbnail": "https://static01.nyt.com/images/2026/09/02/multimedia/02biz-noise-monitoring-01-bjpv/02biz-noise-monitoring-01-bjpv-mediumSquareAt3X.jpg",
+  "images": [],
+  "sourceUrl": "https://www.nytimes.com/2026/09/02/technology/noise-monitors-public-housing.html",
+  "sourceName": "ACLU",
+  "publishedAt": "2026-09-03T18:10:30.615Z",
+  "updatedAt": "2026-09-06T22:47:49.000Z",
+  "readTimeMinutes": 1.5909091,
+  "views": 0,
+  "onDemand": false,
+  "writtenBy": "desk"
+}

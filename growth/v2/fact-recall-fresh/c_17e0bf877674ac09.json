@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_17e0bf877674ac09",
+  "title": "From a paediatric doctor to a podium dancer: meet the 2026 stars of The Great British Bake Off",
+  "sources": [
+    "https://www.theguardian.com/food/2026/jan/26/nigella-lawson-confirmed-as-new-great-british-bake-off-judge",
+    "https://uk.news.yahoo.com/nigella-lawson-admits-she-nervous-164338716.html"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/food/2026/jan/26/nigella-lawson-confirmed-as-new-great-british-bake-off-judge",
+      "sample": [
+        "The TV cook and food writer replaces Prue Leith, who has stepped down after nine seasons on the show",
+        "Nigella Lawson has been announced as the new judge on The Great British Bake Off. She replaces Prue Leith, who stepped down after nine seasons of judging contestants’ culinary creations, so she could spend summers enjoying her garden, explaining: “I’m 86 for goodness sake!”",
+        "Lawson will join the programme for its next series, the 17th, which will launch later this year."
+      ]
+    },
+    {
+      "url": "https://uk.news.yahoo.com/nigella-lawson-admits-she-nervous-164338716.html",
+      "sample": [
+        "Nigella Lawson has admitted she is a \"bit nervous\" ahead of appearing on The Great British Bake Off.",
+        "Lawson, 66, is replacing Dame Prue Leith as a judge on the Channel 4 baking show after the 86-year-old announced in January she was stepping down from the programme she had joined in 2017.",
+        "Before the new season premieres next month, Lawson has shared a post about joining the long-running series."
+      ]
+    }
+  ]
+}

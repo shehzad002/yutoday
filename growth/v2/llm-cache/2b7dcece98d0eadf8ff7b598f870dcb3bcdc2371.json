@@ -1,0 +1,16 @@
+{
+ "text": "Sources said the contracts from the previous iteration of LIV Golf run to the end of the season.",
+ "facts": [
+  {
+   "subject": "contracts",
+   "predicate": "run to the end of the season",
+   "object": "the end of the season",
+   "evidence": "Sources said the contracts from the previous iteration of LIV Golf run to the end of the season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Sources"
+  }
+ ]
+}

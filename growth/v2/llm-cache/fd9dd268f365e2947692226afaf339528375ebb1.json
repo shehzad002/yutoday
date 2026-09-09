@@ -1,0 +1,181 @@
+{
+ "text": "Aaron Donald 's return to NFL action will wait until at least the second week of the season.\n\nRams head coach Sean McVay told reporters on Tuesday that Donald will not play in Los Angeles' regular-season opener against the San Francisco 49ers in Melbourne, Australia, which kicks off at 8:35 p.m. ET on Thursday night.\n\n\"I think he'll be ready to go sooner rather than later, but we're making a decision that we think is best for him and for our team,\" McVay said. \"... It will add value when he's ready to go, but being two years off retirement, he's attacked this the right way, but it would have been a really quick turnaround.\"\n\nDonald declined to discuss his plans for Week 1 when speaking with reporters on Monday.\n\n\"Feeling good, feeling really good. Come up with a game plan and see,\" Donald said when asked if he planned to travel to Australia.\n\nDonald reiterated the same message when asked if he would play period.\n\n\"Feeling really good,\" he said. \"Come up with a game plan to see. But I feel great, feel really good.\"\n\nWell, that game plan is now likely geared toward a Week 2 return against the New York Giants on Monday, Sept. 21.\n\nDonald officially unretired on Aug. 30 to join the Rams' Super Bowl push and to be featured on a defensive line that already added Myles Garrett earlier this offseason.\n\nWhile Donald won't suit up at the Melbourne Cricket Ground, Garrett will be in action after being limited during training camp and the preseason with a knee issue.\n\nMcVay told reporters on Tuesday that Garrett will be \"ready to go\" the league's first-ever regular-season game Down Under, per The Orange County Register.",
+ "facts": [
+  {
+   "subject": "Aaron Donald",
+   "predicate": "return to NFL action will wait until at least",
+   "object": "the second week of the season",
+   "evidence": "Aaron Donald 's return to NFL action will wait until at least the second week of the season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "told",
+   "object": "reporters on Tuesday that Donald will not play in Los Angeles' regular-season opener against the San Francisco 49ers in Melbourne, Australia",
+   "evidence": "Rams head coach Sean McVay told reporters on Tuesday that Donald will not play in Los Angeles' regular-season opener against the San Francisco 49ers in Melbourne, Australia, which kicks off at 8:35 p.m. ET on Thursday night.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "said",
+   "object": "\"I think he'll be ready to go sooner rather than later, but we're making a decision that we think is best for him and for our team\"",
+   "evidence": "\"I think he'll be ready to go sooner rather than later, but we're making a decision that we think is best for him and for our team,\" McVay said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Sean McVay"
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "said",
+   "object": "\"It will add value when he's ready to go, but being two years off retirement, he's attacked this the right way, but it would have been a really quick turnaround.\"",
+   "evidence": "\"... It will add value when he's ready to go, but being two years off retirement, he's attacked this the right way, but it would have been a really quick turnaround.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Sean McVay"
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "declined to discuss",
+   "object": "his plans for Week 1",
+   "evidence": "Donald declined to discuss his plans for Week 1 when speaking with reporters on Monday.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "said",
+   "object": "\"Feeling good, feeling really good. Come up with a game plan and see.\"",
+   "evidence": "\"Feeling good, feeling really good. Come up with a game plan and see,\" Donald said when asked if he planned to travel to Australia.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Aaron Donald"
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "reiterated",
+   "object": "the same message",
+   "evidence": "Donald reiterated the same message when asked if he would play period.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "said",
+   "object": "\"Feeling really good.\"",
+   "evidence": "\"Feeling really good,\" he said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Aaron Donald"
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "said",
+   "object": "\"Come up with a game plan to see. But I feel great, feel really good.\"",
+   "evidence": "\"Come up with a game plan to see. But I feel great, feel really good.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Aaron Donald"
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "officially unretired",
+   "object": "on Aug. 30",
+   "evidence": "Donald officially unretired on Aug. 30 to join the Rams' Super Bowl push and to be featured on a defensive line that already added Myles Garrett earlier this offseason.",
+   "date": "Aug. 30",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "joined",
+   "object": "the Rams' Super Bowl push",
+   "evidence": "Donald officially unretired on Aug. 30 to join the Rams' Super Bowl push and to be featured on a defensive line that already added Myles Garrett earlier this offseason.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "is featured",
+   "object": "on a defensive line that already added Myles Garrett earlier this offseason",
+   "evidence": "Donald officially unretired on Aug. 30 to join the Rams' Super Bowl push and to be featured on a defensive line that already added Myles Garrett earlier this offseason.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Myles Garrett",
+   "predicate": "added",
+   "object": "earlier this offseason",
+   "evidence": "Donald officially unretired on Aug. 30 to join the Rams' Super Bowl push and to be featured on a defensive line that already added Myles Garrett earlier this offseason.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "will not suit up",
+   "object": "at the Melbourne Cricket Ground",
+   "evidence": "While Donald won't suit up at the Melbourne Cricket Ground, Garrett will be in action after being limited during training camp and the preseason with a knee issue.",
+   "date": null,
+   "location": "Melbourne Cricket Ground",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Myles Garrett",
+   "predicate": "will be in action",
+   "object": "after being limited during training camp and the preseason with a knee issue",
+   "evidence": "While Donald won't suit up at the Melbourne Cricket Ground, Garrett will be in action after being limited during training camp and the preseason with a knee issue.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "told",
+   "object": "reporters on Tuesday that Garrett will be \"ready to go\" the league's first-ever regular-season game Down Under",
+   "evidence": "McVay told reporters on Tuesday that Garrett will be \"ready to go\" the league's first-ever regular-season game Down Under, per The Orange County Register.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

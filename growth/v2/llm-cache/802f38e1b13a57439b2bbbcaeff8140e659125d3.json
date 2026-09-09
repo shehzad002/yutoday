@@ -1,0 +1,16 @@
+{
+ "text": "Scotland will cut the number of NHS boards from 14 to two under a government plan announced this week.",
+ "facts": [
+  {
+   "subject": "Scotland",
+   "predicate": "will cut",
+   "object": "the number of NHS boards from 14 to two",
+   "evidence": "Scotland will cut the number of NHS boards from 14 to two under a government plan announced this week.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

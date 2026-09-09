@@ -8,7 +8,9 @@ import { REGIONS } from "@/lib/regions";
 const SHORT: Record<string, string> = {
   "united-states": "US",
   canada: "CA",
+  "united-kingdom": "UK",
   europe: "EU",
+  "middle-east": "ME",
   asia: "Asia",
   australia: "AU",
   africa: "AF",

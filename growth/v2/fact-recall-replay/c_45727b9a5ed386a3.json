@@ -1,0 +1,37 @@
+{
+  "clusterId": "c_45727b9a5ed386a3",
+  "title": "‘South Park’ Mocks Trump While Celebrating Emmy Win for Outstanding Animated Program",
+  "humanGold": true,
+  "factGraphValid": true,
+  "rejectionReason": "ok",
+  "multiCoreCount": 1,
+  "multiCore": [
+    {
+      "claim": "South Park | won | Outstanding Animated Program",
+      "subject": "South Park",
+      "predicate": "won",
+      "object": "Outstanding Animated Program",
+      "evidence": [
+        {
+          "url": "https://variety.com/2026/tv/news/south-park-trump-emmy-win-outstanding-animated-program-1236854156/",
+          "text": "“ South Park ” threw one final jab at President Donald Trump Sunday night as the show celebrated its Emmy win for Outstanding Animated Program"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/south-park-trump-emmy-win-outstanding-animated-program-1236854156/",
+          "text": "“South Park” threw one final jab at President Donald Trump Sunday night as the show celebrated its Emmy win for Outstanding Animated Program"
+        },
+        {
+          "url": "https://deadline.com/2026/09/south-park-trolls-donald-trump-emmy-win-animated-program-1237069894/",
+          "text": "Don’t call it a comeback — Comedy Central’s South Park, which returned to the Outstanding Animated Program category with its first nomination in five years, landed its first win in 13 years"
+        }
+      ]
+    }
+  ],
+  "allCore": [
+    {
+      "claim": "South Park | won | Outstanding Animated Program",
+      "sources": 2
+    }
+  ],
+  "recovered": true
+}

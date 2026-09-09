@@ -1,0 +1,17 @@
+{
+ "text": "Lonnie Bunch will retire from the leadership of the Smithsonian Institution at the end of the year.",
+ "facts": [
+  {
+   "subject": "Lonnie Bunch",
+   "predicate": "will retire",
+   "family": "stepping_down",
+   "object": "from the leadership of the Smithsonian Institution at the end of the year",
+   "evidence": "Lonnie Bunch will retire from the leadership of the Smithsonian Institution at the end of the year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

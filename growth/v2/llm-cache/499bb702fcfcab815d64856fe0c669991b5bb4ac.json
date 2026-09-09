@@ -1,0 +1,93 @@
+{
+ "text": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.\n\nWith the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.\n\n\"We have everything we need to pivot and prosper,\" Carney said. \"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"\n\nOttawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.\n\nIn the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations.",
+ "facts": [
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "object": "reducing economic ties with the United States would come at a cost but the long-term benefits were clear",
+   "evidence": "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "new Canadian duties",
+   "predicate": "apply to",
+   "object": "$27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese",
+   "evidence": "With the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.",
+   "date": null,
+   "location": null,
+   "quantity": "$27.6 billion (US$20 billion)",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "object": "\"We have everything we need to pivot and prosper\"",
+   "evidence": "\"We have everything we need to pivot and prosper,\" Carney said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Mark Carney"
+  },
+  {
+   "subject": "Mark Carney",
+   "predicate": "said",
+   "object": "\"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+   "evidence": "\"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Mark Carney"
+  },
+  {
+   "subject": "Donald Trump",
+   "predicate": "imposed tariffs on",
+   "object": "a similar value of Canadian products",
+   "evidence": "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Washington",
+   "predicate": "deemed",
+   "object": "\"discriminatory treatment\" against US alcohol, automobile and dairy industries",
+   "evidence": "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Scott Bessent",
+   "predicate": "said",
+   "object": "Carney \"needs to stop campaigning and start governing\"",
+   "evidence": "In the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Scott Bessent"
+  },
+  {
+   "subject": "Scott Bessent",
+   "predicate": "added",
+   "object": "the US was unsure why Canada pulled out of negotiations",
+   "evidence": "In the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Scott Bessent"
+  }
+ ]
+}

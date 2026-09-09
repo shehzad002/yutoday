@@ -1,0 +1,27 @@
+{
+ "text": "Police in Manchester charged suspects after a Tuesday raid, officials confirmed.",
+ "facts": [
+  {
+   "subject": "Police",
+   "predicate": "charged",
+   "object": "suspects",
+   "evidence": "Police in Manchester charged suspects after a Tuesday raid, officials confirmed.",
+   "date": null,
+   "location": "Manchester",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "officials",
+   "predicate": "confirmed",
+   "object": "Police in Manchester charged suspects after a Tuesday raid",
+   "evidence": "Police in Manchester charged suspects after a Tuesday raid, officials confirmed.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

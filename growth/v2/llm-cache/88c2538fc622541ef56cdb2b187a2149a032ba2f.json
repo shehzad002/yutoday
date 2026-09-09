@@ -1,0 +1,280 @@
+{
+ "text": "A 34-year-old mother had just picked up children from school when her 4WD ran off the road and rolled at Melbourne’s western fringe on Tuesday afternoon, leaving two children dead and six people injured.\n\nA car containing seven children was travelling west on Nerowie Road in Parwan before it “inexplicably” rolled onto a nature strip about 4.28pm on Tuesday, police said.\n\nA seven-year-old girl died at the scene. An 11-year-old boy died overnight in hospital, police said early on Wednesday.\n\nMelton South’s Al Iman College confirmed the victims had been members of their school’s community. A spokesperson declined to comment further, other than to say the college was “focused on supporting the family” and asked the community to respect their privacy as they grieved.\n\nA relative of the children who died said the seven-year-old girl had received a student of the week award in the hours before the crash.\n\n“She was the smartest kid at school,” the said. “She was an angel… she is an angel now.”\n\n“I’m just shocked, I can’t believe she’s gone. We tried to go there, and [police] wouldn’t let us see her, but they let my daughter, she saw her.”\n\nThe scale of the crash required a huge response from emergency services. Two air ambulances and nine paramedic crews were dispatched to the area, transporting seven people to hospital.\n\nThree boys were taken to the Royal Children’s Hospital, two of them in the air ambulances with upper- and lower-body injuries, with one of the two in a critical condition. The third boy was taken in an ambulance with upper-body injuries in a stable condition.\n\nA further three children – a female toddler with minor injuries, and a teenage boy and primary school-aged boy with upper-body injuries – were taken to Sunshine Hospital, all in a stable condition.\n\nOn Wednesday morning, the children’s hospital said the patients being treated there were stable.\n\nThe driver was taken by ambulance to the Royal Melbourne Hospital in a stable condition. That hospital has",
+ "facts": [
+  {
+   "subject": "a 34-year-old mother",
+   "predicate": "had just picked up",
+   "object": "children from school",
+   "evidence": "A 34-year-old mother had just picked up children from school when her 4WD ran off the road and rolled at Melbourne’s western fringe on Tuesday afternoon, leaving two children dead and six people injured.",
+   "date": "Tuesday afternoon",
+   "location": "Melbourne’s western fringe",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "her 4WD",
+   "predicate": "ran off",
+   "object": "the road",
+   "evidence": "A 34-year-old mother had just picked up children from school when her 4WD ran off the road and rolled at Melbourne’s western fringe on Tuesday afternoon, leaving two children dead and six people injured.",
+   "date": "Tuesday afternoon",
+   "location": "Melbourne’s western fringe",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "her 4WD",
+   "predicate": "rolled",
+   "object": "at Melbourne’s western fringe",
+   "evidence": "A 34-year-old mother had just picked up children from school when her 4WD ran off the road and rolled at Melbourne’s western fringe on Tuesday afternoon, leaving two children dead and six people injured.",
+   "date": "Tuesday afternoon",
+   "location": "Melbourne’s western fringe",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a car",
+   "predicate": "was travelling",
+   "object": "west on Nerowie Road in Parwan",
+   "evidence": "A car containing seven children was travelling west on Nerowie Road in Parwan before it “inexplicably” rolled onto a nature strip about 4.28pm on Tuesday, police said.",
+   "date": "Tuesday",
+   "location": "Nerowie Road in Parwan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "a car",
+   "predicate": "rolled",
+   "object": "onto a nature strip",
+   "evidence": "A car containing seven children was travelling west on Nerowie Road in Parwan before it “inexplicably” rolled onto a nature strip about 4.28pm on Tuesday, police said.",
+   "date": "about 4.28pm on Tuesday",
+   "location": "Nerowie Road in Parwan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "police"
+  },
+  {
+   "subject": "police",
+   "predicate": "said",
+   "object": "early on Wednesday",
+   "evidence": "A seven-year-old girl died at the scene. An 11-year-old boy died overnight in hospital, police said early on Wednesday.",
+   "date": "early on Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "a seven-year-old girl",
+   "predicate": "died",
+   "object": "at the scene",
+   "evidence": "A seven-year-old girl died at the scene.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "An 11-year-old boy",
+   "predicate": "died",
+   "object": "overnight in hospital",
+   "evidence": "An 11-year-old boy died overnight in hospital, police said early on Wednesday.",
+   "date": "overnight",
+   "location": "hospital",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Al Iman College",
+   "predicate": "confirmed",
+   "object": "the victims had been members of their school’s community",
+   "evidence": "Melton South’s Al Iman College confirmed the victims had been members of their school’s community.",
+   "date": null,
+   "location": "Melton South",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "A spokesperson",
+   "predicate": "declined",
+   "object": "to comment further",
+   "evidence": "A spokesperson declined to comment further, other than to say the college was “focused on supporting the family” and asked the community to respect their privacy as they grieved.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A spokesperson",
+   "predicate": "said",
+   "object": "the college was “focused on supporting the family”",
+   "evidence": "A spokesperson declined to comment further, other than to say the college was “focused on supporting the family” and asked the community to respect their privacy as they grieved.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "A spokesperson",
+   "predicate": "asked",
+   "object": "the community to respect their privacy as they grieved",
+   "evidence": "A spokesperson declined to comment further, other than to say the college was “focused on supporting the family” and asked the community to respect their privacy as they grieved.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "a relative of the children who died",
+   "predicate": "said",
+   "object": "the seven-year-old girl had received a student of the week award in the hours before the crash",
+   "evidence": "A relative of the children who died said the seven-year-old girl had received a student of the week award in the hours before the crash.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "a relative of the children who died"
+  },
+  {
+   "subject": "the scale of the crash",
+   "predicate": "required",
+   "object": "a huge response from emergency services",
+   "evidence": "The scale of the crash required a huge response from emergency services.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Two air ambulances",
+   "predicate": "were dispatched",
+   "object": "to the area",
+   "evidence": "Two air ambulances and nine paramedic crews were dispatched to the area, transporting seven people to hospital.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "nine paramedic crews",
+   "predicate": "were dispatched",
+   "object": "to the area",
+   "evidence": "Two air ambulances and nine paramedic crews were dispatched to the area, transporting seven people to hospital.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Two air ambulances and nine paramedic crews",
+   "predicate": "transporting",
+   "object": "seven people to hospital",
+   "evidence": "Two air ambulances and nine paramedic crews were dispatched to the area, transporting seven people to hospital.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Three boys",
+   "predicate": "were taken",
+   "object": "to the Royal Children’s Hospital",
+   "evidence": "Three boys were taken to the Royal Children’s Hospital, two of them in the air ambulances with upper- and lower-body injuries, with one of the two in a critical condition.",
+   "date": null,
+   "location": "Royal Children’s Hospital",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "two of them",
+   "predicate": "were taken",
+   "object": "in the air ambulances with upper- and lower-body injuries",
+   "evidence": "Three boys were taken to the Royal Children’s Hospital, two of them in the air ambulances with upper- and lower-body injuries, with one of the two in a critical condition.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "one of the two",
+   "predicate": "was",
+   "object": "in a critical condition",
+   "evidence": "Three boys were taken to the Royal Children’s Hospital, two of them in the air ambulances with upper- and lower-body injuries, with one of the two in a critical condition.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The third boy",
+   "predicate": "was taken",
+   "object": "in an ambulance with upper-body injuries in a stable condition",
+   "evidence": "The third boy was taken in an ambulance with upper-body injuries in a stable condition.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A further three children",
+   "predicate": "were taken",
+   "object": "to Sunshine Hospital",
+   "evidence": "A further three children – a female toddler with minor injuries, and a teenage boy and primary school-aged boy with upper-body injuries – were taken to Sunshine Hospital, all in a stable condition.",
+   "date": null,
+   "location": "Sunshine Hospital",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the children’s hospital",
+   "predicate": "said",
+   "object": "the patients being treated there were stable",
+   "evidence": "On Wednesday morning, the children’s hospital said the patients being treated there were stable.",
+   "date": "Wednesday morning",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "The driver",
+   "predicate": "was taken",
+   "object": "by ambulance to the Royal Melbourne Hospital in a stable condition",
+   "evidence": "The driver was taken by ambulance to the Royal Melbourne Hospital in a stable condition.",
+   "date": null,
+   "location": "Royal Melbourne Hospital",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "That hospital",
+   "predicate": "has been contacted",
+   "object": "for comment",
+   "evidence": "That hospital has been contacted for comment.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

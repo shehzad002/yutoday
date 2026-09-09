@@ -1,0 +1,2112 @@
+[
+  {
+    "clusterId": "c_29993a04fe3a49a6",
+    "title": "US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Business",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.5,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6076934-trump-sanctions-iran-airlines/",
+          "tier": "B"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/us-hits-iranian-airlines-sweeping-sanctions-under-operation-economic-outcast",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {},
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 2,
+      "clusterId": "c_29993a04fe3a49a6",
+      "title": "US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Business",
+      "score": 84,
+      "sourceCandidateCount": 3,
+      "independentSourceFamilyCount": 3,
+      "sameEventConfidence": 0.267,
+      "hardOutcome": true,
+      "penalties": [
+        "no_official_source",
+        "medium_factual_overlap",
+        "soft_or_complex_framing"
+      ],
+      "reasonSelected": "three_independent_families,one_reputable_candidate,medium_factual_overlap,explicit_hard_event,third_source_fallback,no_official_source"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://thehill.com/homenews/administration/6076934-trump-sanctions-iran-airlines/",
+        "name": "The Hill",
+        "htmlLen": 386414,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 13,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar",
+          "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war stalled out.",
+          "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+          "This includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer. The aircraft originated from a retired fleet and passed through ECT Aviation",
+          "Mahan Air was originally sanctioned in 2011 for being a critical asset for the IRGC, the military branch tasked with ensuring the survival of the Islamic Republic, responsible for global terrorist attacks and a sponsor of proxy military gro"
+        ],
+        "facts": [
+          {
+            "spo": "Operation Economic Outcast | launched | month military front six-month war stalled",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war",
+            "claim": "Operation Economic Outcast | launched | month military front six-month war stalled"
+          }
+        ]
+      },
+      {
+        "url": "https://www.foxbusiness.com/politics/us-hits-iranian-airlines-sweeping-sanctions-under-operation-economic-outcast",
+        "name": "Fox Business",
+        "htmlLen": 195181,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "video US economic efforts are 'really squeezing' Iran: Sen Dave McCormick Sen. Dave McCormick, R-Pa., discusses the impact on energy costs from the Iran war, the economic pressure on the Iran and his key messages for the GOP midterm convent",
+          "The Treasury Department slammed Iran Tuesday by sanctioning 36 targets linked to its aviation sector, which officials said the regime uses to \"move weapons, personnel, and illicit cargo.\"",
+          "Treasury Secretary Scott Bessent said the Trump administration is taking action under Operation Economic Outcast, where the Treasury \"promised severe consequences for those providing financial lifelines to the Iranian regime.\"",
+          "\"Today, we followed through on that promise with sanctions on companies that continue to support Mahan Air,\" Bessent said, naming one of the country’s largest airlines. \"Let this be a warning to anyone doing business with Iran’s remaining a",
+          "The Treasury Department said Iran’s commercial airlines have \"long supported the Iranian regime’s destabilizing activities, with the Islamic Revolutionary Guard Corps using ostensibly private airlines, such as Mahan Air, for the procurement"
+        ],
+        "facts": []
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Operation Economic Outcast | launched | month military front six-month war stalled",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war",
+        "claim": "Operation Economic Outcast | launched | month military front six-month war stalled"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_92392964d43ff39b",
+    "title": "Canada, France, UK to ban imports from Israeli settlements",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.813,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/international/6077070-canada-france-uk-to-ban-imports-from-israeli-settlements/",
+          "tier": "B"
+        },
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/09/uk-france-canada-ban-imports-israeli-settlements",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {},
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 4,
+      "clusterId": "c_92392964d43ff39b",
+      "title": "Canada, France, UK to ban imports from Israeli settlements",
+      "score": 78,
+      "sourceCandidateCount": 7,
+      "independentSourceFamilyCount": 7,
+      "sameEventConfidence": 0.318,
+      "hardOutcome": false,
+      "penalties": [
+        "no_official_source",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal"
+      ],
+      "reasonSelected": "three_independent_families,two_reputable_candidates,medium_factual_overlap,third_source_fallback,no_official_source,medium_factual_overlap"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://thehill.com/policy/international/6077070-canada-france-uk-to-ban-imports-from-israeli-settlements/",
+        "name": "The Hill",
+        "htmlLen": 400420,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a two-state solution in the region.",
+          "“One year ago, we recognized the State of Palestine,” the nations wrote in a statement. “The time has come to take further action to uphold our commitment to protect the two-state solution, our interests and to stand up for our values, befo",
+          "The statement from Canadian Prime Minister Mark Carney, U.K. Prime Minister Andy Burnham and French President Emmanuel Macron follows Israeli Prime Minister Benjamin Netanyahu’s decision to press forward with a controversial housing settlem",
+          "The E1 section is a 4.5-square-mile area that lies to the east of Jerusalem. The Israeli government’s planned development on this land has long provoked fierce opposition from around the globe.",
+          "The Israeli government’s plan includes seven residential compounds with a total of 1,234 housing units, according to The Times of Israel. A tender published by Israel’s construction and housing ministry gives contractors until Oct. 19 to bi"
+        ],
+        "facts": [
+          {
+            "spo": "Israeli | announced | joint ban imported goods Israeli settlements",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a tw",
+            "claim": "Israeli | announced | joint ban imported goods Israeli settlements | type:ANNOUNCED_ACTION | dateType:announcementDate | loc:Israeli"
+          }
+        ]
+      },
+      {
+        "url": "https://www.al-monitor.com/originals/2026/09/uk-france-canada-ban-imports-israeli-settlements",
+        "name": "Al-Monitor",
+        "htmlLen": 82785,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"ethnic cleansing\" of Palestinians there.",
+          "The moves prompted a furious Israel to unveil immediate counter-measures targeting Britain.",
+          "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians.",
+          "\"The British government agrees that there is ethnic cleansing of Palestinians in areas of the West Bank -- perpetrated by settler terrorists,\" British Foreign Secretary Ed Miliband told parliament.",
+          "\"All too often the Israeli government has turned a blind eye to this and worse, members of it have made statements and taken actions to support the forced displacement of Palestinians.\""
+        ],
+        "facts": [
+          {
+            "spo": "Israeli | banned | imports Israeli settlements occupied West k,",
+            "role": "uncertainty",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"",
+            "claim": "Israeli | banned:accused | imports Israeli settlements occupied West k, | type:ALLEGATION | dateType:announcementDate | loc:Israeli"
+          },
+          {
+            "spo": "Israel's West Bank | announced | trade curbs response Israel's West Bank",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians",
+            "claim": "Israel's West Bank | announced | trade curbs response Israel's West Bank | type:ANNOUNCED_ACTION | dateType:effectiveDate"
+          },
+          {
+            "spo": "Britain's | announced | angry response, ordering closure Britain's consulate",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Earlier, Israel had announced its angry response, ordering the closure of Britain's consulate in Jerusalem and banning 12 Britons from visiting the country, including lawmakers fro",
+            "claim": "Britain's | announced | angry response, ordering closure Britain's consulate | type:ANNOUNCED_ACTION | loc:Jerusalem | nums:12"
+          },
+          {
+            "spo": "France | block | members",
+            "role": "detail",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Ireland and Spain have already taken measures against trade with settlements, and France has for weeks been pushing for a similar decision from the European Union, Israel's leading",
+            "claim": "France | block | members | dateType:effectiveDate"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Israeli | announced | joint ban imported goods Israeli settlements",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Canada, France and the United Kingdom on Tuesday announced a joint ban on imported goods from Israeli settlements in what they called a “turning point” in the efforts to reach a tw",
+        "claim": "Israeli | announced | joint ban imported goods Israeli settlements | type:ANNOUNCED_ACTION | dateType:announcementDate | loc:Israeli"
+      },
+      {
+        "spo": "Israeli | banned | imports Israeli settlements occupied West k,",
+        "role": "uncertainty",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Britain, France and Canada said Tuesday they will ban imports from Israeli settlements in the occupied West Bank, with a UK minister accusing Israel of turning a blind eye to the \"",
+        "claim": "Israeli | banned:accused | imports Israeli settlements occupied West k, | type:ALLEGATION | dateType:announcementDate | loc:Israeli"
+      },
+      {
+        "spo": "Israel's West Bank | announced | trade curbs response Israel's West Bank",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The three Western allies revealed the trade curbs in response to Israel's West Bank settlements policy and reports of increasing attacks by settlers there against Palestinians",
+        "claim": "Israel's West Bank | announced | trade curbs response Israel's West Bank | type:ANNOUNCED_ACTION | dateType:effectiveDate"
+      },
+      {
+        "spo": "Britain's | announced | angry response, ordering closure Britain's consulate",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Earlier, Israel had announced its angry response, ordering the closure of Britain's consulate in Jerusalem and banning 12 Britons from visiting the country, including lawmakers fro",
+        "claim": "Britain's | announced | angry response, ordering closure Britain's consulate | type:ANNOUNCED_ACTION | loc:Jerusalem | nums:12"
+      },
+      {
+        "spo": "France | block | members",
+        "role": "detail",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Ireland and Spain have already taken measures against trade with settlements, and France has for weeks been pushing for a similar decision from the European Union, Israel's leading",
+        "claim": "France | block | members | dateType:effectiveDate"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_873e8dbe3fb30c5f",
+    "title": "‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 1,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-changing-name-season-29-premiere-1236694350/",
+          "tier": "C"
+        },
+        {
+          "name": "variety.com",
+          "url": "https://variety.com/2026/tv/news/south-park-south-america-trump-lake-america-1236854908/",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {
+        "html_empty": 1
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 6,
+      "clusterId": "c_873e8dbe3fb30c5f",
+      "title": "‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump",
+      "score": 78,
+      "sourceCandidateCount": 5,
+      "independentSourceFamilyCount": 5,
+      "sameEventConfidence": 0.272,
+      "hardOutcome": false,
+      "penalties": [
+        "no_official_source",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal"
+      ],
+      "reasonSelected": "three_independent_families,two_reputable_candidates,medium_factual_overlap,third_source_fallback,no_official_source,medium_factual_overlap"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-changing-name-season-29-premiere-1236694350/",
+        "name": "Hollywood Reporter",
+        "htmlLen": 624047,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 8,
+        "clean": 8,
+        "zones": {
+          "ARTICLE_BODY": 8
+        },
+        "sample": [
+          "South Park says its “changing its name” ahead of the show’s 29th season.",
+          "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+          "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of South Park to SOUTH AMERICA,” the duo wrote in a press release. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+          "South Park released some season 29 art showing the change (below). It wasn’t immediately clear if the change was just a one-day gag or if the production plans to continue the joke into the new season. One thing seems certain: The show’s hea",
+          "The move mocks President Trump’s fixation with trying to change the names of geographic features to say “America” — such as directing the federal government to refer to the Gulf of Mexico and Lake Ontario as the Gulf of America and Lake Ame"
+        ],
+        "facts": []
+      },
+      {
+        "url": "https://variety.com/2026/tv/news/south-park-south-america-trump-lake-america-1236854908/",
+        "name": "variety.com",
+        "htmlLen": 577817,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 5,
+        "clean": 5,
+        "zones": {
+          "ARTICLE_BODY": 5
+        },
+        "sample": [
+          "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series.",
+          "“Inspired by the bravery and patriotism of Apple and Google, we are changing the name of ‘South Park’ to ‘South America,'” the pair shared in a statement. “We especially want to thank our parent company Paramount — a Skydance Capitulation.”",
+          "The switch is “South Park’s” latest shot at President Donald Trump, whom the show mocked after winning the Creative Arts Emmy award for Outstanding Animated Program for a season that repeatedly skewered him and his administration. That incl",
+          "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name. Most recently, he announced that his administration would now be referring to Lake Ontario as Lake America follow",
+          "“South Park” Season 29 premieres on Sept. 16 at 10 p.m. ET/PT on Comedy Central, with new episodes available to stream on Paramount+ the next day in the U.S., Canada and Australia."
+        ],
+        "facts": [
+          {
+            "spo": "Season | announced | changing name series",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series",
+            "claim": "Season | announced | changing name series | type:ANNOUNCED_ACTION"
+          },
+          {
+            "spo": "America | ordered | change names major geographic bodies include",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name",
+            "claim": "America | ordered | change names major geographic bodies include | type:ANNOUNCED_ACTION"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Season | announced | changing name series",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Ahead of the premiere of the show’s 29th Season, creators Trey Parker and Matt Stone have announced they are changing the name of the series",
+        "claim": "Season | announced | changing name series | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "America | ordered | change names major geographic bodies include",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "It also comes as Trump has repeatedly issued orders to change names of major geographic bodies to include America in the name",
+        "claim": "America | ordered | change names major geographic bodies include | type:ANNOUNCED_ACTION"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_6a61197638300eb6",
+    "title": "Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.875,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Seattle Times",
+          "url": "https://www.seattletimes.com/nation-world/hurricane-lowells-bands-bring-rain-fierce-wind-and-outages-on-kaua%ca%bbi/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+          "tier": "C"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/hurricane-lowell-hawaii-heavy-rain-strong-winds-waves/",
+          "tier": "B"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {},
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 13,
+      "clusterId": "c_6a61197638300eb6",
+      "title": "Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi",
+      "score": 66,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.143,
+      "hardOutcome": true,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "weak_headline_agreement",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,one_reputable_candidate,explicit_hard_event,only_two_publisher_families,no_official_source,weak_headline_agreement"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.seattletimes.com/nation-world/hurricane-lowells-bands-bring-rain-fierce-wind-and-outages-on-kaua%ca%bbi/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+        "name": "Seattle Times",
+        "htmlLen": 270600,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 11,
+        "clean": 11,
+        "zones": {
+          "ARTICLE_BODY": 11
+        },
+        "sample": [
+          "Heavy rain and howling winds pounded Kauaʻi and left nearly all of the Hawaiian island without power early Tuesday, as the outer bands of Hurricane Lowell spread over the western part of the state.",
+          "Although the storm began to pull away from Hawaiʻi, hurricane conditions brought the threat of flash floods and mudslides that was expected to continue through the middle of the week.",
+          "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of Lihue, the main town on Kauaʻi, according to the Hawaiʻi Eme",
+          "On Kauaʻi, known as the Garden Island for its rich, tropical rainforests and verdant valleys, a rain gauge at Mount Waialeale in the middle of the island reported more than 17 inches as of early Tuesday.",
+          "More than 33,000 customers — about 90% of the island — were out of power, according to the Kauaʻi Island Utility Cooperative."
+        ],
+        "facts": [
+          {
+            "spo": "Kaua | announced | Category 2 hurricane early Tuesday —",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of ",
+            "claim": "Kaua | announced:reported | Category 2 hurricane early Tuesday — | type:ANNOUNCED_ACTION | nums:2,96,110,90"
+          }
+        ]
+      },
+      {
+        "url": "https://www.cbsnews.com/news/hurricane-lowell-hawaii-heavy-rain-strong-winds-waves/",
+        "name": "CBS News",
+        "htmlLen": 626946,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said. The storm has also left tens of thousands of homes and businesses ",
+          "The hurricane, now a Category 1, had maximum sustained winds of 80 mph on Tuesday, after initially approaching the islands as a major Category 3 storm. It was expected to become a tropical storm later in the day.",
+          "As of the latest advisory at 8 a.m. Tuesday local time, Lowell was 190 miles northwest of Lihue, the county seat of Kauai County, which includes the islands of Kauai and Niihau, and 285 miles northwest of Honolulu. It was moving northward a",
+          "Hurricane-force winds extended outward as much as 70 miles from Lowell's center.",
+          "Lowell had the potential of pouring up to 2 feet of rain on parts of the island chain as well as producing \"life-threatening surf and rip current conditions\" and even some tornadoes, the hurricane center said."
+        ],
+        "facts": [
+          {
+            "spo": "Kauai County | warned | Kauai County tropical storm island Oahu",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Although a hurricane warning for Kauai County and a tropical storm warning for the island of Oahu were both discontinued as Lowell began to abate, the hurricane center said risks o",
+            "claim": "Kauai County | warned | Kauai County tropical storm island Oahu"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Kaua | announced | Category 2 hurricane early Tuesday —",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The center of Lowell, which remained a Category 2 hurricane as of early Tuesday — meaning its sustained winds were between 96 mph and 110 mph — passed the islands 90 miles west of ",
+        "claim": "Kaua | announced:reported | Category 2 hurricane early Tuesday — | type:ANNOUNCED_ACTION | nums:2,96,110,90"
+      },
+      {
+        "spo": "Kauai County | warned | Kauai County tropical storm island Oahu",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Although a hurricane warning for Kauai County and a tropical storm warning for the island of Oahu were both discontinued as Lowell began to abate, the hurricane center said risks o",
+        "claim": "Kauai County | warned | Kauai County tropical storm island Oahu"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_45530d95a5c57fa0",
+    "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.813,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12050985/donald-trump-tariffs-retaliation-consumer-impact/",
+          "tier": "B"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/sep/07/canada-tariffs-us-trump",
+          "tier": "B"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 2,
+      "retrievalFailures": {
+        "html_empty": 2,
+        "chrome_or_thin": 2
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 17,
+      "clusterId": "c_45530d95a5c57fa0",
+      "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+      "score": 66,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.111,
+      "hardOutcome": true,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "weak_headline_agreement",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,one_reputable_candidate,explicit_hard_event,only_two_publisher_families,no_official_source,weak_headline_agreement"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://globalnews.ca/news/12050985/donald-trump-tariffs-retaliation-consumer-impact/",
+        "name": "Global News",
+        "htmlLen": 359964,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 13,
+        "clean": 13,
+        "zones": {
+          "ARTICLE_BODY": 13
+        },
+        "sample": [
+          "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.",
+          "Tariffs are taxes or duties applied for importing certain goods, and as businesses generally face heightened costs, including from these new counter-tariff measures, experts say they may choose to pass them along to consumers by raising sti",
+          "These latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive sectors.",
+          "Although the U.S. tariffs are mainly felt by American businesses and consumers, at least in the near term, some experts say Canada’s counter-tariff measures in response could soon lead to higher prices for Canadian consumers.",
+          "“The longer this goes on, the longer that increased cost of business is kind of with us, the more it’s going to reduce our economy overall.”"
+        ],
+        "facts": [
+          {
+            "spo": "Canada | launched | trade war world year, especially Trump’s",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Consumer patriotism has been on the rise in Canada ever since the US launched its trade war with the world last year, and especially with Trump’s repeated threats on Canada’s sover",
+            "claim": "Canada | launched | trade war world year, especially Trump’s | loc:Canada"
+          }
+        ]
+      },
+      {
+        "url": "https://www.theguardian.com/world/2026/sep/07/canada-tariffs-us-trump",
+        "name": "The Guardian",
+        "htmlLen": 313715,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+          "Canada’s retaliatory tariffs on billions of dollars’ worth of American imports have come into effect, escalating a trade fight that has been marked by intensifying tensions between the US president, Donald Trump, and the Canadian prime mini",
+          "The tariffs took effect at 12.01am on Tuesday, and range from 15% to 50% and apply to products covering $20bn in imports from the US. The measures target sectors including steel, dairy, appliances, agricultural equipment, pulp and paper, an",
+          "The retaliatory tariffs come “as a result of the United States’ decision to impose a 50% tariff on $20bn of Canadian goods effective August 22”, the Canadian government said.",
+          "Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States. “In too many areas, they wanted dependency, not a true economic partnership,” said Carney. “We can’t let American goods into Canada tari"
+        ],
+        "facts": [
+          {
+            "spo": "Canadian | announced | 50% tariffs Canadian goods",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+            "claim": "Canadian | announced | 50% tariffs Canadian goods | type:ANNOUNCED_ACTION | nums:50"
+          },
+          {
+            "spo": "Canadian | rejected | s taken series symbolic digs Canada",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Trump has taken a series of symbolic digs at Canada including signing an executive order renaming Lake Ontario as “Lake America” – which Canadians have rejected",
+            "claim": "Canadian | rejected | s taken series symbolic digs Canada | loc:Canada"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Canada | launched | trade war world year, especially Trump’s",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Consumer patriotism has been on the rise in Canada ever since the US launched its trade war with the world last year, and especially with Trump’s repeated threats on Canada’s sover",
+        "claim": "Canada | launched | trade war world year, especially Trump’s | loc:Canada"
+      },
+      {
+        "spo": "Canadian | announced | 50% tariffs Canadian goods",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Counter-measures covering several sectors come after Trump announced 50% tariffs on Canadian goods",
+        "claim": "Canadian | announced | 50% tariffs Canadian goods | type:ANNOUNCED_ACTION | nums:50"
+      },
+      {
+        "spo": "Canadian | rejected | s taken series symbolic digs Canada",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Trump has taken a series of symbolic digs at Canada including signing an executive order renaming Lake Ontario as “Lake America” – which Canadians have rejected",
+        "claim": "Canadian | rejected | s taken series symbolic digs Canada | loc:Canada"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_84d03baf1f038b0d",
+    "title": "EU pledges €200M to Greenland hours before Trump posts map of island under U.S. flag – Eye on the Arctic - Radio-Canada",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.8,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Radio-Canada",
+          "url": "https://www.rcinet.ca/eye-on-the-arctic/2026/09/08/eu-pledges-e200m-to-greenland-hours-before-trump-posts-map-of-island-under-u-s-flag/",
+          "tier": "C"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/canada-will-move-faster-from-us-reliance-as-tariffs-take-effect-and-trump-response-looms",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 4,
+      "retrievalFailures": {
+        "html_empty": 1
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 18,
+      "clusterId": "c_84d03baf1f038b0d",
+      "title": "EU pledges €200M to Greenland hours before Trump posts map of island under U.S. flag – Eye on the Arctic - Radio-Canada",
+      "score": 60,
+      "sourceCandidateCount": 3,
+      "independentSourceFamilyCount": 3,
+      "sameEventConfidence": 0.189,
+      "hardOutcome": false,
+      "penalties": [
+        "no_official_source",
+        "no_reputable_candidate",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal"
+      ],
+      "reasonSelected": "three_independent_families,medium_factual_overlap,third_source_fallback,no_official_source,no_reputable_candidate,medium_factual_overlap"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.rcinet.ca/eye-on-the-arctic/2026/09/08/eu-pledges-e200m-to-greenland-hours-before-trump-posts-map-of-island-under-u-s-flag/",
+        "name": "Radio-Canada",
+        "htmlLen": 107167,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "The European Union announced a €200 million partnership package with Greenland on Sept. 7 aimed at expanding investment in the Arctic island as it becomes an increasing focus of geopolitical competition.",
+          "The investment came the same day the EU, Greenland and Denmark signed a joint declaration to expand cooperation in areas like education, fisheries, natural resources, energy and technology.",
+          "The money will be invested this year and in 2027, the European Commission said, and will also contribute to areas it describes as ”investments that improve everyday life” like better housing, sustainable tourism and support for small busine",
+          "“Greenland can count on the EU,” European Commission President Ursula von der Leyen said in a statement.",
+          "“This [package] will create new opportunities and a strong and engaged EU in both Greenland and the Arctic. Because Greenland is a strategic ally and a trusted friend.”"
+        ],
+        "facts": [
+          {
+            "spo": "Greenland | announced | €200 million partnership package Greenland Sept",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The European Union announced a €200 million partnership package with Greenland on Sept 7 aimed at expanding investment in the Arctic island as it becomes an increasing focus of geo",
+            "claim": "Greenland | announced | €200 million partnership package Greenland Sept | type:ANNOUNCED_ACTION | date:Sept 7 | nums:200 million"
+          },
+          {
+            "spo": "Greenland | signed | joint declaration expand cooperation areas like",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The investment came the same day the EU, Greenland and Denmark signed a joint declaration to expand cooperation in areas like education, fisheries, natural resources, energy and te",
+            "claim": "Greenland | signed | joint declaration expand cooperation areas like | type:RESULT"
+          }
+        ]
+      },
+      {
+        "url": "https://www.france24.com/en/canada-will-move-faster-from-us-reliance-as-tariffs-take-effect-and-trump-response-looms",
+        "name": "France 24",
+        "htmlLen": 376870,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 2,
+        "clean": 2,
+        "zones": {
+          "ARTICLE_BODY": 2
+        },
+        "sample": [
+          "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.",
+          "Canadian Prime Minister Mark Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States as retaliatory tariffs took effect on about $20 billion worth of U.S. goods and the country braced for Presi"
+        ],
+        "facts": [
+          {
+            "spo": "Canadian Prime Minister Mark Carney | cut | economic reliance United States retaliatory tariffs",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Canadian Prime Minister Mark Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States as retaliatory tariffs took effect on about $20 ",
+            "claim": "Canadian Prime Minister Mark Carney | cut | economic reliance United States retaliatory tariffs | type:RESULT | dateType:announcementDate | nums:20 billion"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Greenland | announced | €200 million partnership package Greenland Sept",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The European Union announced a €200 million partnership package with Greenland on Sept 7 aimed at expanding investment in the Arctic island as it becomes an increasing focus of geo",
+        "claim": "Greenland | announced | €200 million partnership package Greenland Sept | type:ANNOUNCED_ACTION | date:Sept 7 | nums:200 million"
+      },
+      {
+        "spo": "Greenland | signed | joint declaration expand cooperation areas like",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The investment came the same day the EU, Greenland and Denmark signed a joint declaration to expand cooperation in areas like education, fisheries, natural resources, energy and te",
+        "claim": "Greenland | signed | joint declaration expand cooperation areas like | type:RESULT"
+      },
+      {
+        "spo": "Canadian Prime Minister Mark Carney | cut | economic reliance United States retaliatory tariffs",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Canadian Prime Minister Mark Carney said Tuesday that Canada would move faster to reduce its economic reliance on the United States as retaliatory tariffs took effect on about $20 ",
+        "claim": "Canadian Prime Minister Mark Carney | cut | economic reliance United States retaliatory tariffs | type:RESULT | dateType:announcementDate | nums:20 billion"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_d9a1a7b78559e652",
+    "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.643,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6077085-mark-carney-canada-u-s-easy-ties/",
+          "tier": "B"
+        },
+        {
+          "name": "News.com.au",
+          "url": "https://www.news.com.au/breaking-news/canadas-countertariffs-take-effect-on-various-us-goods/news-story/dcc612dd87812d8561dfd133208a112b",
+          "tier": "B"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {
+        "html_empty": 5,
+        "chrome_or_thin": 1
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 28,
+      "clusterId": "c_d9a1a7b78559e652",
+      "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+      "score": 46,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.154,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "weak_headline_agreement",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,one_reputable_candidate,only_two_publisher_families,no_official_source,weak_headline_agreement,weaker_hard_outcome_signal"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://thehill.com/business/6077085-mark-carney-canada-u-s-easy-ties/",
+        "name": "The Hill",
+        "htmlLen": 386742,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 10,
+        "clean": 9,
+        "zones": {
+          "ARTICLE_BODY": 10
+        },
+        "sample": [
+          "Canadian Prime Minister Mark Carney said Tuesday his country has overrelied on “easy” economic ties to the U.S., a take he shared as his retaliatory tariffs on American goods went into effect.",
+          "“The past 40 years has been a period of deeper economic integration with the United States. Truth is, it was easy business, but it meant we relied too much on one economic partner. It’s clear that time is over,” Carney said in a video poste",
+          "The prime minister continued, “This is why our plan, since I came into office, has been development and diversification, not denial, waiting to go back to some good old days, and not continued dependence.”",
+          "Trade tensions between the U.S. and Canada have flared over the past few weeks after negotiations between the two countries broke down. A trade war ensued, with Washington and Ottawa slapping tariffs on each other’s goods.",
+          "Canada’s retaliatory tariffs on $27.6 billion of American products went into effect Tuesday. Fifteen percent, 25 percent and 50 percent tariffs were imposed on close to 6 percent of what the U.S. exported to Canada last year."
+        ],
+        "facts": []
+      },
+      {
+        "url": "https://www.news.com.au/breaking-news/canadas-countertariffs-take-effect-on-various-us-goods/news-story/dcc612dd87812d8561dfd133208a112b",
+        "name": "News.com.au",
+        "htmlLen": 210886,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 6,
+        "clean": 6,
+        "zones": {
+          "ARTICLE_BODY": 6
+        },
+        "sample": [
+          "Canadian Prime Minister Mark Carney on Tuesday said reducing economic ties with the United States would come at a cost but the long-term benefits were clear, as retaliatory tariffs on US products took effect.",
+          "With the trade war between the North American neighbors heating up, the new Canadian duties apply to $27.6 billion (US$20 billion) in US imports, covering steel and aluminum products as well as dairy goods like cheese.",
+          "\"We have everything we need to pivot and prosper,\" Carney said. \"That pivot will come at a cost. There's always a cost to action. But it doesn't come close to the cost of standing still.\"",
+          "Ottawa's pushback comes after President Donald Trump imposed tariffs on a similar value of Canadian products, over what Washington deemed \"discriminatory treatment\" against US alcohol, automobile and dairy industries.",
+          "In the latest colorful US rhetoric, Treasury Secretary Scott Bessent said Tuesday that Carney \"needs to stop campaigning and start governing,\" adding the US was unsure why Canada pulled out of negotiations."
+        ],
+        "facts": []
+      }
+    ],
+    "merged": [],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_147179d07b953028",
+    "title": "Saudi civil defence sends 'potential danger' warning for three areas near Yemen",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.636,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Fleur Hargreaves",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-sends-potential-danger-warning-three-areas-near",
+          "tier": "C"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/09/08/world/middleeast/saudi-arabia-yemen-houthis-energy-attack.html",
+          "tier": "B"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 3,
+      "retrievalFailures": {
+        "html_empty": 4,
+        "tier_low": 2,
+        "chrome_or_thin": 2
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 31,
+      "clusterId": "c_147179d07b953028",
+      "title": "Saudi civil defence sends 'potential danger' warning for three areas near Yemen",
+      "score": 42,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": true,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "no_reputable_candidate",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,headline_event_agreement,explicit_hard_event,single_family_or_one_candidate,no_official_source,no_reputable_candidate"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-sends-potential-danger-warning-three-areas-near",
+        "name": "Fleur Hargreaves",
+        "htmlLen": 40196,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 3,
+        "clean": 3,
+        "zones": {
+          "ARTICLE_BODY": 3
+        },
+        "sample": [
+          "Saudi authorities on Tuesday issued brief alerts warning of potential danger in three areas bordering Yemen, hours after overnight strikes from the Houthis injured dozens in the south of the kingdom.",
+          "\"A warning has been issued by the National Early Warning Platform in the Najran Province to alert of a potential danger,\" civil defence said in a statement on X, after issuing similar messages for Abha city and Jazan province. Shortly after",
+          "A warning has been issued by the National Early Warning Platform in the Najran Province to alert of a potential danger. Please follow the instructions below: pic.twitter.com/pqCoUOsITg"
+        ],
+        "facts": [
+          {
+            "spo": "Saudi | warned | potential danger three areas bordering Yemen,",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Saudi authorities on Tuesday issued brief alerts warning of potential danger in three areas bordering Yemen, hours after overnight strikes from the Houthis injured dozens in the so",
+            "claim": "Saudi | warned | potential danger three areas bordering Yemen, | dateType:eventDate"
+          }
+        ]
+      },
+      {
+        "url": "https://www.nytimes.com/2026/09/08/world/middleeast/saudi-arabia-yemen-houthis-energy-attack.html",
+        "name": "The New York Times",
+        "htmlLen": 0,
+        "ok": false,
+        "reason": "html_empty",
+        "allowed": 0,
+        "clean": 0,
+        "sample": [],
+        "facts": []
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Saudi | warned | potential danger three areas bordering Yemen,",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Saudi authorities on Tuesday issued brief alerts warning of potential danger in three areas bordering Yemen, hours after overnight strikes from the Houthis injured dozens in the so",
+        "claim": "Saudi | warned | potential danger three areas bordering Yemen, | dateType:eventDate"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_0915780eb1e2b59c",
+    "title": "Bombardier caught in the crossfire of escalating U.S.-Canada feud",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.75,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/bombardier-trump-jets-canada-tariffs-us/",
+          "tier": "B"
+        },
+        {
+          "name": "malaysia.news.yahoo.com",
+          "url": "https://malaysia.news.yahoo.com/trump-declares-canada-bombardier-jets-202445800.html",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {},
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 34,
+      "clusterId": "c_0915780eb1e2b59c",
+      "title": "Bombardier caught in the crossfire of escalating U.S.-Canada feud",
+      "score": 36,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,one_reputable_candidate,headline_event_agreement,single_family_or_one_candidate,no_official_source,weaker_hard_outcome_signal"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.cbsnews.com/news/bombardier-trump-jets-canada-tariffs-us/",
+        "name": "CBS News",
+        "htmlLen": 624706,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Canadian aircraft maker Bombardier is an emblem of the intricate economic relationship between the U.S. and its northern neighbor, and a prime example of how the countries' escalating trade feud can ensnare employers with thousands of worke",
+          "On Truth Social, Mr. Trump threatened on Monday to block the Montreal-based company's sales in the U.S. if it doesn't manufacture its aircraft in America.",
+          "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES! Their products aren't good enough!\" Mr. Trump posted hours before Canadian tariffs on $20 billion in U.S. goods took effect just after midnight on Tuesday. \"If they want our Market, they mus",
+          "Wall Street analysts said it's unclear if Mr. Trump could legally ban Bombardier from selling its planes to U.S. customers, and noted that such a move would hurt domestic suppliers and buyers at a time of strong demand for private jets.",
+          "The business jet \"market remains historically tight, and a ban on Bombardier products would severely disrupt U.S. customers\" who already face multi-year waits for private jets, analysts with investment bank Stifel said in a report."
+        ],
+        "facts": [
+          {
+            "spo": "Bombardier | banned | Bombardier selling planes US customers, noted",
+            "role": "uncertainty",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Wall Street analysts said it's unclear if Mr Trump could legally ban Bombardier from selling its planes to US customers, and noted that such a move would hurt domestic suppliers an",
+            "claim": "Bombardier | banned:possible | Bombardier selling planes US customers, noted | type:FORECAST"
+          },
+          {
+            "spo": "Bombardier | fell | roughly 3% Tuesday following Mr Trump's",
+            "role": "detail",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Bombardier shares fell roughly 3% on Tuesday following Mr Trump's threat",
+            "claim": "Bombardier | fell | roughly 3% Tuesday following Mr Trump's | dateType:eventDate | nums:3"
+          }
+        ]
+      },
+      {
+        "url": "https://malaysia.news.yahoo.com/trump-declares-canada-bombardier-jets-202445800.html",
+        "name": "malaysia.news.yahoo.com",
+        "htmlLen": 383821,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"",
+          "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\" he wrote in a Truth Social post Monday. \"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"",
+          "Trump's post closed with a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"",
+          "Monday's post lands a fortnight into a renewed trade war with Canada that shows no sign of easing. The U.S.'s 50 percent tariffs took effect last month on roughly $28 billion of Canadian exports after Prime Minister Mark Carney walked away ",
+          "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month."
+        ],
+        "facts": [
+          {
+            "spo": "President Donald Trump | market_exclusion_threat | Bombardier US market",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good en",
+            "claim": "President Donald Trump | market_exclusion_threat | Bombardier US market"
+          },
+          {
+            "spo": "Bombardier Global Express | announced | time restriction apply aircraft rather 5,400",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Trump made a similar claim on January 29, saying the US was \"decertifying\" the Bombardier Global Express - however the aircraft was never decertified, and White House officials cla",
+            "claim": "Bombardier Global Express | announced | time restriction apply aircraft rather 5,400 | type:ANNOUNCED_ACTION | date:January 29 | dateType:eventDate | nums:5,400"
+          },
+          {
+            "spo": "Gulfstream Aerospace | block | Gulfstream Aerospace doing business Canada —",
+            "role": "detail",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "He wrote that Canada \"even blocked Gulfstream Aerospace from doing business in Canada — Completely unjust and unfair",
+            "claim": "Gulfstream Aerospace | block | Gulfstream Aerospace doing business Canada — | loc:Canada"
+          },
+          {
+            "spo": "GREAT American Banks | block | GREAT American Banks",
+            "role": "detail",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Trump also repeated the baseless assertion that Canada \"blocks our GREAT American Banks",
+            "claim": "GREAT American Banks | block | GREAT American Banks"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Bombardier | banned | Bombardier selling planes US customers, noted",
+        "role": "uncertainty",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Wall Street analysts said it's unclear if Mr Trump could legally ban Bombardier from selling its planes to US customers, and noted that such a move would hurt domestic suppliers an",
+        "claim": "Bombardier | banned:possible | Bombardier selling planes US customers, noted | type:FORECAST"
+      },
+      {
+        "spo": "Bombardier | fell | roughly 3% Tuesday following Mr Trump's",
+        "role": "detail",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Bombardier shares fell roughly 3% on Tuesday following Mr Trump's threat",
+        "claim": "Bombardier | fell | roughly 3% Tuesday following Mr Trump's | dateType:eventDate | nums:3"
+      },
+      {
+        "spo": "President Donald Trump | market_exclusion_threat | Bombardier US market",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good en",
+        "claim": "President Donald Trump | market_exclusion_threat | Bombardier US market"
+      },
+      {
+        "spo": "Bombardier Global Express | announced | time restriction apply aircraft rather 5,400",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Trump made a similar claim on January 29, saying the US was \"decertifying\" the Bombardier Global Express - however the aircraft was never decertified, and White House officials cla",
+        "claim": "Bombardier Global Express | announced | time restriction apply aircraft rather 5,400 | type:ANNOUNCED_ACTION | date:January 29 | dateType:eventDate | nums:5,400"
+      },
+      {
+        "spo": "Gulfstream Aerospace | block | Gulfstream Aerospace doing business Canada —",
+        "role": "detail",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "He wrote that Canada \"even blocked Gulfstream Aerospace from doing business in Canada — Completely unjust and unfair",
+        "claim": "Gulfstream Aerospace | block | Gulfstream Aerospace doing business Canada — | loc:Canada"
+      },
+      {
+        "spo": "GREAT American Banks | block | GREAT American Banks",
+        "role": "detail",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Trump also repeated the baseless assertion that Canada \"blocks our GREAT American Banks",
+        "claim": "GREAT American Banks | block | GREAT American Banks"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_b14bb2d645d8842c",
+    "title": "U.S. downplays Iran's seizure of unmanned sub in Hormuz Strait",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.688,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "dohanews.co",
+          "url": "https://dohanews.co/qatar-pm-fm-meets-iranian-foreign-minister-in-tehran-to-discuss-mediation-and-strait-of-hormuz-de-escalation/",
+          "tier": "C"
+        },
+        {
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/news/529843/FM-briefs-parliamentary-committee-on-regional-security-and-Hormuz",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 3,
+      "retrievalFailures": {
+        "html_empty": 2
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 42,
+      "clusterId": "c_b14bb2d645d8842c",
+      "title": "U.S. downplays Iran's seizure of unmanned sub in Hormuz Strait",
+      "score": 32,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.154,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weak_headline_agreement",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,only_two_publisher_families,no_official_source,no_reputable_candidate,weak_headline_agreement,weaker_hard_outcome_signal"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://dohanews.co/qatar-pm-fm-meets-iranian-foreign-minister-in-tehran-to-discuss-mediation-and-strait-of-hormuz-de-escalation/",
+        "name": "dohanews.co",
+        "htmlLen": 192808,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Qatar’s prime minister meets Iran’s foreign minister in Tehran to discuss a temporary Strait of Hormuz shipping corridor, mine-clearing efforts and regional de-escalation",
+          "Qatar’s Prime Minister and Minister of Foreign Affairs Sheikh Mohammed bin Abdulrahman Al Thani met with Iranian Foreign Minister Abbas Araghchi in Tehran on Thursday to discuss regional de-escalation and efforts to reopen the Strait of Hor",
+          "During the talks, the two officials reviewed the latest regional developments and efforts to lower tensions and create conditions conducive to dialogue, aiming to bolster regional security and stability.",
+          "According to a statement published by the Qatari Foreign Ministry, discussions focused heavily on a proposed interim framework that includes establishing a temporary joint shipping corridor through the Strait of Hormuz and an agreement to i",
+          "The Qatari prime minister stressed the necessity of respecting the sovereignty of neighbouring countries and freedom of navigation, emphasising the importance of continuing diplomatic efforts to de-escalate tensions and resolve disputes thr"
+        ],
+        "facts": [
+          {
+            "spo": "Pakistani | signed | June through Qatari Pakistani mediation, implementation",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "While a memorandum of understanding was signed in June through Qatari and Pakistani mediation, its implementation fell apart over disagreements over control of the Strait of Hormuz",
+            "claim": "Pakistani | signed | June through Qatari Pakistani mediation, implementation | type:RESULT | loc:June"
+          },
+          {
+            "spo": "Iran | announced | focal point regional tensions, Iran Oman",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "The waterway remains a focal point of regional tensions, with Iran and Oman actively negotiating a temporary transit route",
+            "claim": "Iran | announced | focal point regional tensions, Iran Oman | type:ANNOUNCED_ACTION"
+          },
+          {
+            "spo": "Iranian | announced | significant threat navigation",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "However, Iranian officials and international allies maintain that drifting mines remain a significant threat to navigation",
+            "claim": "Iranian | announced | significant threat navigation | type:ANNOUNCED_ACTION"
+          }
+        ]
+      },
+      {
+        "url": "https://www.tehrantimes.com/news/529843/FM-briefs-parliamentary-committee-on-regional-security-and-Hormuz",
+        "name": "Tehran Times",
+        "htmlLen": 32483,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 10,
+        "clean": 10,
+        "zones": {
+          "ARTICLE_BODY": 10
+        },
+        "sample": [
+          "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts and maritime security in the Strait of Hormuz, as Iran continu",
+          "Commission Chairman Ebrahim Azizi said the meeting focused on recent domestic developments, cooperation under the Iran-Oman memorandum of understanding, and security in the Strait of Hormuz.",
+          "He said Araghchi’s briefing would provide valuable input for lawmakers as they consider the proposed “Strategic Action Plan for Securing and Advancing the Strait of Hormuz.”",
+          "The parliamentary initiative comes amid heightened tensions over the strategic waterway following the US naval blockade targeting Iranian oil exports. Tehran has strongly rejected Washington’s attempts to dictate the terms of maritime traff",
+          "Iran has repeatedly emphasized that the Strait of Hormuz is under the effective control of its armed forces and that any arrangement concerning maritime traffic must take into account the country’s security interests. Tehran has also been c"
+        ],
+        "facts": [
+          {
+            "spo": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts an",
+            "claim": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway"
+          },
+          {
+            "spo": "Iran | rejected | Washington’s attempts dictate terms maritime traffic",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Tehran has strongly rejected Washington’s attempts to dictate the terms of maritime traffic in the area, stressing that the security of the Strait of Hormuz must be addressed with ",
+            "claim": "Iran | rejected | Washington’s attempts dictate terms maritime traffic"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Pakistani | signed | June through Qatari Pakistani mediation, implementation",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "While a memorandum of understanding was signed in June through Qatari and Pakistani mediation, its implementation fell apart over disagreements over control of the Strait of Hormuz",
+        "claim": "Pakistani | signed | June through Qatari Pakistani mediation, implementation | type:RESULT | loc:June"
+      },
+      {
+        "spo": "Iran | announced | focal point regional tensions, Iran Oman",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "The waterway remains a focal point of regional tensions, with Iran and Oman actively negotiating a temporary transit route",
+        "claim": "Iran | announced | focal point regional tensions, Iran Oman | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "Iranian | announced | significant threat navigation",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "However, Iranian officials and international allies maintain that drifting mines remain a significant threat to navigation",
+        "claim": "Iranian | announced | significant threat navigation | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "TEHRAN — Iranian Foreign Minister Abbas Araghchi has briefed Parliament’s National Security and Foreign Policy Commission on the latest regional developments, diplomatic efforts an",
+        "claim": "Iranian Foreign Minister Abbas Araghchi | confronted | US pressure strategic waterway"
+      },
+      {
+        "spo": "Iran | rejected | Washington’s attempts dictate terms maritime traffic",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Tehran has strongly rejected Washington’s attempts to dictate the terms of maritime traffic in the area, stressing that the security of the Strait of Hormuz must be addressed with ",
+        "claim": "Iran | rejected | Washington’s attempts dictate terms maritime traffic"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  },
+  {
+    "clusterId": "c_13cda1e6998aa073",
+    "title": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie Join Billie Eilish and Carey Mulligan in ‘The Bell Jar’",
+    "terminal": "FACT_GRAPH_INVALID",
+    "graph": {
+      "action": "HOLD_SOURCE_DOMINANT",
+      "reason": "extreme_fact_dominance=1",
+      "health": {
+        "ok": true,
+        "factGraphValid": true,
+        "action": "WRITE",
+        "reason": "ok",
+        "multiSupportedCoreFacts": 1,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.615,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 1
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2628175/the-bell-jar-adds-danielle-deadwyler-ike-barinholtz-and-connor-storrie-to-cast",
+          "tier": "C"
+        },
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/danielle-deadwyler-ella-beatty-ike-180000404.html",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {
+        "chrome_or_thin": 1
+      },
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 46,
+      "clusterId": "c_13cda1e6998aa073",
+      "title": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie Join Billie Eilish and Carey Mulligan in ‘The Bell Jar’",
+      "score": 22,
+      "sourceCandidateCount": 1,
+      "independentSourceFamilyCount": 1,
+      "sameEventConfidence": 0.5,
+      "hardOutcome": false,
+      "penalties": [
+        "single_family_or_one_candidate",
+        "no_official_source",
+        "no_reputable_candidate",
+        "weaker_hard_outcome_signal",
+        "fewer_than_two_source_candidates"
+      ],
+      "reasonSelected": "one_family_rankable,headline_event_agreement,single_family_or_one_candidate,no_official_source,no_reputable_candidate,weaker_hard_outcome_signal"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://tribune.com.pk/story/2628175/the-bell-jar-adds-danielle-deadwyler-ike-barinholtz-and-connor-storrie-to-cast",
+        "name": "tribune.com.pk",
+        "htmlLen": 181549,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Sylvia Plath’s The Bell Jar was first published in 1963 and remains one of the author’s most recognised works",
+          "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed by Academy Award winner Sarah Polley.",
+          "Focus Features has confirmed the full cast for the film, which stars Eilish as Esther Greenwood. The project marks the two-time Oscar-winning singer-songwriter’s feature film acting debut.",
+          "Eilish takes on the role of Esther, the protagonist of Plath’s semi-autobiographical novel. The story follows the aspiring young writer after she lands a magazine internship in New York City, chronicling her struggles with ambition, identit",
+          "Production on The Bell Jar has now wrapped, with Polley directing from her own adapted screenplay. The filmmaker previously won the Academy Award for Best Adapted Screenplay for Women Talking."
+        ],
+        "facts": [
+          {
+            "spo": "The Bell Jar | announced | one author’s recognised works",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Sylvia Plath’s The Bell Jar was first published in 1963 and remains one of the author’s most recognised works",
+            "claim": "The Bell Jar | announced | one author’s recognised works | type:ANNOUNCED_ACTION | dateType:publicationDate | nums:1963"
+          },
+          {
+            "spo": "Danielle Deadwyler | joined | The Bell Jar",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed",
+            "claim": "Danielle Deadwyler | joined | The Bell Jar | dateType:effectiveDate | loc:The Bell Jar"
+          },
+          {
+            "spo": "Eilish | announced | full cast film, ",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Focus Features has confirmed the full cast for the film, which stars Eilish as Esther Greenwood",
+            "claim": "Eilish | announced | full cast film,  | type:ANNOUNCED_ACTION"
+          },
+          {
+            "spo": "Mrs Greenwood | signed | play",
+            "role": "context",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Mulligan stars as Esther’s mother, Mrs Greenwood, a role Variety previously reported she had signed on to play",
+            "claim": "Mrs Greenwood | signed:reported | play | type:BACKGROUND"
+          },
+          {
+            "spo": "Deadwyler | joined | the cast",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Deadwyler has also joined the cast as Dr Nolan, Esther’s psychiatrist",
+            "claim": "Deadwyler | joined | the cast"
+          }
+        ]
+      },
+      {
+        "url": "https://www.yahoo.com/entertainment/movies/articles/danielle-deadwyler-ella-beatty-ike-180000404.html",
+        "name": "yahoo.com",
+        "htmlLen": 562669,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 5,
+        "clean": 5,
+        "zones": {
+          "ARTICLE_BODY": 5
+        },
+        "sample": [
+          "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice",
+          "We previously reported on Beatty being in final talks; Storrie had been heavily rumored as part of the cast.",
+          "The only novel penned by American writer and poet Plath, The Bell Jar is a semi-autobiographical work charting a young woman's descent into mental illness and the burden of societal pressures. Originally published in 1963, the book parallel",
+          "The Bell Jar marks 10-time Grammy winner Eilish's feature acting debut. She plays the lead role of Esther Greenwood, with Mulligan as Mrs. Greenwood, Deadwyler as Dr. Nolan, Hawco as Buddy Willard, Taylor as Jay Cee, Beatty as Joan, Kuntz a",
+          "Sarah Polley directs from her own adapted screenplay, in her first feature outing since winning the Oscar for Best Adapted Screenplay for Women Talking in 2023. The film is produced by Plan B, Studiocanal and Joy Coalition."
+        ],
+        "facts": [
+          {
+            "spo": "Danielle Deadwyler | joined | The Bell Jar",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, w",
+            "claim": "Danielle Deadwyler | joined | The Bell Jar"
+          }
+        ]
+      }
+    ],
+    "merged": [
+      {
+        "spo": "The Bell Jar | announced | one author’s recognised works",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Sylvia Plath’s The Bell Jar was first published in 1963 and remains one of the author’s most recognised works",
+        "claim": "The Bell Jar | announced | one author’s recognised works | type:ANNOUNCED_ACTION | dateType:publicationDate | nums:1963"
+      },
+      {
+        "spo": "Danielle Deadwyler | joined | The Bell Jar",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 2,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed",
+        "claim": "Danielle Deadwyler | joined | The Bell Jar"
+      },
+      {
+        "spo": "Eilish | announced | full cast film, ",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Focus Features has confirmed the full cast for the film, which stars Eilish as Esther Greenwood",
+        "claim": "Eilish | announced | full cast film,  | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "Mrs Greenwood | signed | play",
+        "role": "context",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Mulligan stars as Esther’s mother, Mrs Greenwood, a role Variety previously reported she had signed on to play",
+        "claim": "Mrs Greenwood | signed:reported | play | type:BACKGROUND"
+      },
+      {
+        "spo": "Deadwyler | joined | the cast",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Deadwyler has also joined the cast as Dr Nolan, Esther’s psychiatrist",
+        "claim": "Deadwyler | joined | the cast"
+      }
+    ],
+    "verifiedMulti": 1,
+    "multiFacts": [
+      {
+        "spo": "Danielle Deadwyler | joined | The Bell Jar",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 2,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Danielle Deadwyler, Ike Barinholtz and Connor Storrie have joined Billie Eilish and Carey Mulligan in The Bell Jar, the upcoming adaptation of Sylvia Plath’s classic novel directed",
+        "claim": "Danielle Deadwyler | joined | The Bell Jar"
+      }
+    ]
+  },
+  {
+    "clusterId": "c_b7ee2e59ded3d751",
+    "title": "Ed Miliband has overturned decades of Foreign Office inertia on illegal Israeli settlements",
+    "terminal": "NO_SHARED_CORE",
+    "graph": {
+      "action": "RESEARCH_MORE",
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+      "health": {
+        "ok": false,
+        "factGraphValid": false,
+        "action": "RESEARCH_MORE",
+        "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0",
+        "multiSupportedCoreFacts": 0,
+        "malformedCoreRejected": 0,
+        "unsupportedRejected": 0,
+        "roleDirectionRejected": 0,
+        "invalidPassageProvenance": 0,
+        "conflicts": [],
+        "eventPurity": 0.727,
+        "eventPurityPass": true,
+        "details": []
+      },
+      "multiSupportedCoreFacts": 0
+    },
+    "research": {
+      "ok": true,
+      "sources": [
+        {
+          "name": "Patrick Wintour Diplomatic editor",
+          "url": "https://www.theguardian.com/world/2026/sep/08/israel-close-british-consulate-jerusalem-sanctions",
+          "tier": "B"
+        },
+        {
+          "name": "Fleur Hargreaves",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-welcomes-countries-move-restrict-trade-illegal-israeli-settlements",
+          "tier": "C"
+        }
+      ],
+      "sameEventPass": 2,
+      "sameEventReject": 0,
+      "retrievalFailures": {},
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0
+    },
+    "verifiability": {
+      "rank": 19,
+      "clusterId": "c_b7ee2e59ded3d751",
+      "title": "Ed Miliband has overturned decades of Foreign Office inertia on illegal Israeli settlements",
+      "score": 58,
+      "sourceCandidateCount": 2,
+      "independentSourceFamilyCount": 2,
+      "sameEventConfidence": 0.214,
+      "hardOutcome": false,
+      "penalties": [
+        "only_two_publisher_families",
+        "no_official_source",
+        "medium_factual_overlap",
+        "weaker_hard_outcome_signal",
+        "only_two_source_candidates"
+      ],
+      "reasonSelected": "two_independent_families,one_reputable_candidate,medium_factual_overlap,only_two_publisher_families,no_official_source,medium_factual_overlap"
+    },
+    "clusterHeadlines": [],
+    "perSource": [
+      {
+        "url": "https://www.theguardian.com/world/2026/sep/08/israel-close-british-consulate-jerusalem-sanctions",
+        "name": "Patrick Wintour Diplomatic editor",
+        "htmlLen": 437021,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 14,
+        "clean": 14,
+        "zones": {
+          "ARTICLE_BODY": 14
+        },
+        "sample": [
+          "Several MPs also banned from Israel after UK steps up condemnation of settlements and announces sweeping sanctions",
+          "Israel has ordered the closure of the British consulate in occupied East Jerusalem in response to sweeping UK sanctions on goods from illegal settlements.",
+          "Reacting to Ed Miliband’s description of violent Jewish settler activity on the occupied Palestinian West Bank as “ethnic cleansing” carried out with the tacit backing of the Netanyahu government, Israel’s foreign minister, Gideon Sa’ar, an",
+          "It is the latest stage in a furious and escalating row between the countries in which diplomatic relations have hit rock bottom.",
+          "The consulate in the Sheikh Jarrah area of the city focuses on Palestinian issues in the occupied territories, including Gaza, the West Bank and Jerusalem. The British embassy in Tel Aviv is where the UK’s ambassador to Israel is based."
+        ],
+        "facts": [
+          {
+            "spo": "Several MPs | banned | Israel UK steps up condemnation settlements",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Several MPs also banned from Israel after UK steps up condemnation of settlements and announces sweeping sanctions",
+            "claim": "Several MPs | banned | Israel UK steps up condemnation settlements | type:ANNOUNCED_ACTION | loc:Israel"
+          },
+          {
+            "spo": "East Jerusalem | ordered | closure British consulate occupied East Jerusalem",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Israel has ordered the closure of the British consulate in occupied East Jerusalem in response to sweeping UK sanctions on goods from illegal settlements",
+            "claim": "East Jerusalem | ordered | closure British consulate occupied East Jerusalem | type:ANNOUNCED_ACTION"
+          },
+          {
+            "spo": "Ed Miliband | announced | retaliatory measures including closure consulate entry",
+            "role": "core",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Reacting to Ed Miliband’s description of violent Jewish settler activity on the occupied Palestinian West Bank as “ethnic cleansing” carried out with the tacit backing of the Netan",
+            "claim": "Ed Miliband | announced | retaliatory measures including closure consulate entry | type:ANNOUNCED_ACTION"
+          },
+          {
+            "spo": "Israel | agre | channels violating Israel’s sovereignty",
+            "role": "detail",
+            "entailment": "SUPPORTED",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "“Any foreign activity in the area must be conducted through accepted and agreed channels and without violating Israel’s sovereignty",
+            "claim": "Israel | agre | channels violating Israel’s sovereignty"
+          },
+          {
+            "spo": "October | voted | late October",
+            "role": "detail",
+            "entailment": "AMBIGUOUS",
+            "sources": 1,
+            "zone": "ARTICLE_BODY",
+            "provOk": true,
+            "span": "Israel will hold an election in late October",
+            "claim": "October | voted | late October"
+          }
+        ]
+      },
+      {
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-welcomes-countries-move-restrict-trade-illegal-israeli-settlements",
+        "name": "Fleur Hargreaves",
+        "htmlLen": 39696,
+        "ok": true,
+        "reason": "ok",
+        "allowed": 3,
+        "clean": 3,
+        "zones": {
+          "ARTICLE_BODY": 3
+        },
+        "sample": [
+          "The United Nations human rights office on Tuesday commended the plans by the 12 countries to introduce restrictions on trade in goods with illegal Israeli settlements.",
+          "“The seriousness of the situation in the West Bank calls for urgent and concrete measures,” said the spokesperson to the UN High Commissioner for Human Rights, Volker Türk.",
+          "Egypt, Jordan and the Palestinian Presidency also issued statements on Tuesday welcoming the measures by 11 European countries and Canada to sanction illegal Israeli settlements."
+        ],
+        "facts": []
+      }
+    ],
+    "merged": [
+      {
+        "spo": "Several MPs | banned | Israel UK steps up condemnation settlements",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Several MPs also banned from Israel after UK steps up condemnation of settlements and announces sweeping sanctions",
+        "claim": "Several MPs | banned | Israel UK steps up condemnation settlements | type:ANNOUNCED_ACTION | loc:Israel"
+      },
+      {
+        "spo": "East Jerusalem | ordered | closure British consulate occupied East Jerusalem",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Israel has ordered the closure of the British consulate in occupied East Jerusalem in response to sweeping UK sanctions on goods from illegal settlements",
+        "claim": "East Jerusalem | ordered | closure British consulate occupied East Jerusalem | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "Ed Miliband | announced | retaliatory measures including closure consulate entry",
+        "role": "core",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Reacting to Ed Miliband’s description of violent Jewish settler activity on the occupied Palestinian West Bank as “ethnic cleansing” carried out with the tacit backing of the Netan",
+        "claim": "Ed Miliband | announced | retaliatory measures including closure consulate entry | type:ANNOUNCED_ACTION"
+      },
+      {
+        "spo": "Israel | agre | channels violating Israel’s sovereignty",
+        "role": "detail",
+        "entailment": "SUPPORTED",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "“Any foreign activity in the area must be conducted through accepted and agreed channels and without violating Israel’s sovereignty",
+        "claim": "Israel | agre | channels violating Israel’s sovereignty"
+      },
+      {
+        "spo": "October | voted | late October",
+        "role": "detail",
+        "entailment": "AMBIGUOUS",
+        "sources": 1,
+        "zone": "ARTICLE_BODY",
+        "provOk": true,
+        "span": "Israel will hold an election in late October",
+        "claim": "October | voted | late October"
+      }
+    ],
+    "verifiedMulti": 0,
+    "multiFacts": []
+  }
+]

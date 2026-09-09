@@ -1,6 +1,17 @@
 import { CATEGORIES, isCategorySlug } from "./categories";
 import { isNearDuplicateTitle } from "./dedupe";
 import { pickClusterLead } from "./thumbnail";
+import { briefingFromSourceUrl, compileBriefingFromParagraphs } from "./source-article";
+import {
+  SkipStoryError,
+  cleanSourceName,
+  isCelebrityGossip,
+  isGenericBriefing,
+  isNonNewsContent,
+  isShallowBriefing,
+  sourceTextLength,
+  uniqueProseStats,
+} from "./story-quality";
 import type { Article, ArticleFaq, ArticleSection, DiscoveredNewsItem } from "./types";
 import { clearThumbnail } from "./media";
 import {
@@ -9,7 +20,9 @@ import {
   cleanNewsText,
   estimateReadMinutes,
   hostnameFromUrl,
+  isRelatedHeadlineDump,
   slugify,
+  titleLooksTruncated,
 } from "./utils";
 
 type DeskDraft = {
@@ -29,7 +42,7 @@ type DeskDraft = {
 };
 
 function sourceName(item: DiscoveredNewsItem) {
-  return item.sourceName || hostnameFromUrl(item.url);
+  return cleanSourceName(item.sourceName || "", item.url) || hostnameFromUrl(item.url);
 }
 
 const CATEGORY_RULES: [string, string[]][] = [
@@ -39,83 +52,63 @@ const CATEGORY_RULES: [string, string[]][] = [
   ["technology", ["apple", "google", "microsoft", "app", "chip", "software", "cyber"]],
   ["science", ["nasa", "space", "study", "researchers", "scientists"]],
   ["health", ["hospital", "vaccine", "cdc", "outbreak", "doctor", "medical"]],
-  ["entertainment", ["movie", "oscar", "netflix", "celebrity", "album", "actor"]],
+  ["entertainment", ["movie", "oscar", "netflix", "celebrity", "album", "actor", "this morning", "co-parenting", "fashion", "dress", "high street"]],
   ["climate", ["climate", "hurricane", "wildfire", "flood", "emissions"]],
 ];
 
 export function inferCategoryFallback(item: DiscoveredNewsItem) {
-  if (item.categoryHint && isCategorySlug(item.categoryHint)) return item.categoryHint;
   const text = `${item.title} ${item.description || ""}`.toLowerCase();
+  if (
+    /\b(crash|collision|killed|fatal|tributes?|police)\b/.test(text) &&
+    !/\b(stock|market|server|app|iphone|software)\b/.test(text)
+  ) {
+    return "world";
+  }
+  if (item.categoryHint && isCategorySlug(item.categoryHint)) return item.categoryHint;
   for (const [slug, words] of CATEGORY_RULES) {
     if (words.some((word) => text.includes(word))) return slug;
   }
   return "world";
 }
 
-function fallbackDraft(item: DiscoveredNewsItem, category: string): DeskDraft {
-  const title = clampText(item.title.replace(/\s+\|\s+.+$/, ""), 70);
-  const snippets = [item.description, ...(item.extra_snippets || [])]
-    .filter(Boolean)
-    .join(" ");
-  const outlet = sourceName(item);
-  const lead = item.description
-    ? `${clampText(item.description, 240)} ${outlet} first reported the story. This YuToday briefing gathers the confirmed facts, what changed, and what to watch next.`
-    : `${title}: details are still coming in. This YuToday briefing covers the confirmed facts from ${outlet} and will be updated as more is verified.`;
+function uniqueSnippets(item: DiscoveredNewsItem) {
+  const seen = new Set<string>();
+  const bits: string[] = [];
+  for (const raw of [item.description, ...(item.extra_snippets || []), ...(item.facts || [])]) {
+    const text = cleanNewsText(raw || "");
+    if (!text || text.length < 40 || isGenericBriefing(text)) continue;
+    const key = text.slice(0, 80).toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    bits.push(text);
+  }
+  return bits;
+}
 
-  const context =
-    snippets ||
-    "Officials, companies, and independent outlets are still publishing details. This page will be refreshed as the story develops.";
-
-  return {
-    title,
-    seoTitle: clampText(`${title} | Latest Updates`, 60),
-    metaDescription: clampText(
-      `${lead} Read the latest ${category} briefing, key takeaways, and what happens next.`,
-      158,
-    ),
-    slug: slugify(title),
-    excerpt: clampText(lead, 220),
-    lead,
-    sections: [
-      {
-        heading: "What we know so far",
-        body: context,
-      },
-      {
-        heading: "Why this story matters",
-        body: `This ${category} story is being watched because it can affect readers, markets, or public policy in the hours after it breaks. ${outlet} was among the first outlets to surface the report. YuToday writes an original briefing around the confirmed facts instead of reprinting another outlet’s article.`,
-      },
-      {
-        heading: "The latest reporting",
-        body: snippets
-          ? `Reported context includes the following: ${snippets}`
-          : "Additional on-the-record detail was limited when this briefing was published. Check back for the next desk update.",
-      },
-      {
-        heading: "How YuToday is covering it",
-        body: "The newsroom gathers the confirmed facts, writes a structured briefing with takeaways and common questions, and credits the originating outlet. That keeps the page useful for readers who want the story in one place.",
-      },
-    ],
-    keyTakeaways: [
-      `${title} is among the latest ${category} stories in circulation.`,
-      `Original reporting is credited to ${outlet}.`,
-      "YuToday publishes an original briefing rather than a syndicated reprint.",
-    ],
-    faq: [
-      {
-        question: `What is the latest update on ${title}?`,
-        answer: lead,
-      },
-      {
-        question: "Where did this news come from?",
-        answer: `The first report we used was published by ${outlet}.`,
-      },
-    ],
-    whatNext:
-      "Watch for official statements, follow-up data, and confirmation from a second independent outlet. YuToday will refresh this briefing when new facts appear.",
-    tags: [category, "breaking", outlet.toLowerCase().replace(/\s+/g, "-")],
-    keywords: [title.split(" ").slice(0, 4).join(" "), `${category} news today`],
+function fallbackDraft(item: DiscoveredNewsItem, category: string): DeskDraft | null {
+  const bits = uniqueSnippets(item);
+  const compiled = compileBriefingFromParagraphs({
+    title: item.title,
+    url: item.url,
+    sourceName: sourceName(item),
+    paragraphs: bits,
     category,
+  });
+  if (!compiled) return null;
+  return {
+    title: compiled.title,
+    seoTitle: compiled.seoTitle,
+    metaDescription: compiled.metaDescription,
+    slug: compiled.slug,
+    excerpt: compiled.excerpt,
+    lead: compiled.lead,
+    sections: compiled.sections,
+    keyTakeaways: compiled.keyTakeaways,
+    faq: compiled.faq,
+    whatNext: compiled.whatNext,
+    tags: compiled.tags,
+    keywords: compiled.keywords,
+    category: compiled.category,
   };
 }
 
@@ -183,7 +176,7 @@ function parseDraft(raw: string, fallback: DeskDraft): DeskDraft {
       slug: slugify(parsed.slug || parsed.title || fallback.slug),
       excerpt: parsed.excerpt?.trim() || fallback.excerpt,
       lead: parsed.lead?.trim() || fallback.lead,
-      sections: sections.length >= 3 ? sections : fallback.sections,
+      sections: sections.length >= 1 ? sections : fallback.sections,
       keyTakeaways:
         parsed.keyTakeaways?.filter(Boolean).slice(0, 6) || fallback.keyTakeaways,
       faq: faq.length >= 2 ? faq : fallback.faq,
@@ -334,13 +327,95 @@ Return JSON: {"facts":["..."],"who":"","what":"","when":"","where":""}`,
   }
 }
 
+function titleShell(item: DiscoveredNewsItem, category: string): DeskDraft {
+  const title = cleanHeadline(item.title.replace(/\s+\|\s+.+$/, ""));
+  return {
+    title,
+    seoTitle: clampText(title, 60),
+    metaDescription: title,
+    slug: slugify(title),
+    excerpt: "",
+    lead: "",
+    sections: [],
+    keyTakeaways: [],
+    faq: [],
+    whatNext: "",
+    tags: [category],
+    keywords: [],
+    category,
+  };
+}
+
+function draftIsPublishable(draft: DeskDraft | null) {
+  if (!draft) return false;
+  if (isNonNewsContent(draft.title, `${draft.lead} ${draft.excerpt}`)) return false;
+  if (titleLooksTruncated(draft.title) || titleLooksTruncated(draft.seoTitle || "")) return false;
+  const bodies = draft.sections.map((section) => section.body).filter(Boolean);
+  const parts = [draft.lead, ...bodies];
+  const body = parts.join(" ");
+  if (isGenericBriefing(body) || isGenericBriefing(draft.lead)) return false;
+  if (isRelatedHeadlineDump(body) || isRelatedHeadlineDump(draft.lead || "")) return false;
+  if (isShallowBriefing(parts)) return false;
+  if (bodies.length < 2) return false;
+  const useful = bodies.filter(
+    (section) =>
+      section.length >= 120 &&
+      !isGenericBriefing(section) &&
+      !isRelatedHeadlineDump(section) &&
+      section.toLowerCase() !== draft.title.toLowerCase(),
+  );
+  if (useful.length < 2) return false;
+  const stats = uniqueProseStats(parts);
+  if (stats.sentences < 4 || stats.chars < 520) return false;
+  return sourceTextLength([body]) >= 520;
+}
+
 export async function writeArticleFromNews(
   item: DiscoveredNewsItem,
   category: string,
   region = "united-states",
 ): Promise<Omit<Article, "id" | "views">> {
-  const fallback = fallbackDraft(item, category);
+  if (isCelebrityGossip(item.title, `${item.description || ""} ${item.extra_snippets?.join(" ") || ""}`)) {
+    throw new SkipStoryError("not news");
+  }
+  if (isNonNewsContent(item.title, `${item.description || ""} ${item.extra_snippets?.join(" ") || ""}`)) {
+    throw new SkipStoryError("not news");
+  }
+  if (titleLooksTruncated(cleanHeadline(item.title))) {
+    throw new SkipStoryError("truncated title");
+  }
+
   const outlet = sourceName(item);
+  const fromSource = await briefingFromSourceUrl({
+    title: item.title,
+    url: item.url,
+    sourceName: outlet,
+    category,
+    description: item.description,
+    extra_snippets: item.extra_snippets,
+  });
+  const sourceDraft: DeskDraft | null = fromSource
+    ? {
+        title: fromSource.title,
+        seoTitle: fromSource.seoTitle,
+        metaDescription: fromSource.metaDescription,
+        slug: fromSource.slug,
+        excerpt: fromSource.excerpt,
+        lead: fromSource.lead,
+        sections: fromSource.sections,
+        keyTakeaways: fromSource.keyTakeaways,
+        faq: fromSource.faq,
+        whatNext: fromSource.whatNext,
+        tags: fromSource.tags,
+        keywords: fromSource.keywords,
+        category: fromSource.category,
+      }
+    : fallbackDraft(item, category);
+
+  if (!draftIsPublishable(sourceDraft)) {
+    throw new SkipStoryError("thin");
+  }
+
   const facts = item.facts?.length ? item.facts : await extractFacts(item);
   const snippets = [item.description, ...(item.extra_snippets || []), ...facts]
     .filter(Boolean)
@@ -355,63 +430,48 @@ Headline: ${item.title}
 Published: ${item.publishedAt || item.page_age || item.age || "unknown"}
 Confirmed facts:
 ${facts.join("\n") || "(none extracted)"}
-Snippets:
+Source paragraphs:
 ${snippets || "(no extra snippets)"}
 
 Allowed categories: ${CATEGORIES.map((entry) => entry.slug).join(", ")}
 
 Return JSON with:
-- title: punchy news headline, 50-70 characters, primary keyword first
-- seoTitle: 50-60 characters, include a qualifier like Today, Latest, or Update
+- title: full news headline, keep the complete wording (up to ~120 characters), primary keyword first — never mid-word truncate
+- seoTitle: 50-60 characters for search snippets only
 - metaDescription: 145-160 characters, include the keyword and a reason to click
 - slug: kebab-case, keyword rich, no stop words if possible
 - excerpt: 1-2 sentences
 - lead: opening paragraph answering who, what, when, where, why
-- sections: 4-6 objects {heading, body}. Headings are H2 search queries. Each body is 90-160 words. Total article 900-1300 words.
+- sections: 4-6 objects {heading, body}. Headings are H2 search queries. Each body is 90-160 words. Total article 700-1200 words.
 - keyTakeaways: 4 short bullets
-- faq: 4 objects {question, answer} targeting People Also Ask
-- whatNext: 60-100 words, forward looking
+- faq: 3 objects {question, answer}
+- whatNext: 40-80 words, forward looking
 - tags: 4-6
 - keywords: 3-6
 - category: one allowed slug
 
 Rules:
-- Original wording only
+- Original wording only — paraphrase the source paragraphs
+- Keep every hard fact (numbers, names, places, prices, quotes)
 - Neutral, factual, current
 - Write as YuToday staff. Never mention AI, bots, models, automation, or the publishing stack
-- First 100 words must include the primary keyword
 - No invented quotes, numbers, or unnamed officials
-- If a fact is missing, say it is unconfirmed
 - Mention ${outlet} as the originating report once`;
 
-  let draft = fallback;
+  let draft = sourceDraft;
 
   try {
-    const raw = await completeMistral(
-      process.env.VERCEL
-        ? `Write an original ${category} news briefing. Do not copy the source.
-
-Outlet: ${outlet}
-URL: ${item.url}
-Headline: ${item.title}
-Facts:
-${facts.join("\n") || snippets || "(headline only)"}
-
-Return JSON:
-title (50-70 chars, unique, not a paste of the source headline),
-seoTitle (50-60 chars, include Latest or Update),
-metaDescription (145-160 chars),
-slug, excerpt, lead (who/what/when/where/why),
-sections: 4 objects {heading, body} 80-140 words each,
-keyTakeaways: 4, faq: 4 {question, answer}, whatNext,
-tags: 5, keywords: 5, category: one of ${CATEGORIES.map((entry) => entry.slug).join(", ")}
-
-Original wording. Credit ${outlet} once. No invented quotes or numbers.`
-        : prompt,
-    );
-    if (raw) draft = parseDraft(raw, fallback);
+    const raw = await completeMistral(prompt);
+    if (raw) {
+      const polished = parseDraft(raw, sourceDraft || titleShell(item, category));
+      if (draftIsPublishable(polished)) draft = polished;
+    }
   } catch (error) {
-    console.error("Desk rewrite failed, using fallback compiler:", error);
+    console.error("Desk rewrite failed, using source briefing:", error);
+  }
+
+  if (!draft || !draftIsPublishable(draft)) {
+    throw new SkipStoryError("thin");
   }
 
   const bodyText = [
@@ -423,9 +483,9 @@ Original wording. Credit ${outlet} once. No invented quotes or numbers.`
   ].join(" ");
 
   return {
-    slug: draft.slug || fallback.slug,
+    slug: draft.slug || sourceDraft?.slug || slugify(draft.title),
     title: cleanHeadline(draft.title),
-    seoTitle: cleanHeadline(draft.seoTitle),
+    seoTitle: clampText(cleanHeadline(draft.seoTitle || draft.title), 60),
     metaDescription: cleanNewsText(draft.metaDescription),
     excerpt: cleanNewsText(draft.excerpt),
     lead: cleanNewsText(draft.lead),

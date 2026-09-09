@@ -1,0 +1,313 @@
+{
+ "text": "Family members on Tuesday said they have recovered the bodies of an elderly couple and their grandchildren who were aboard a small plane that vanished near the Bahamas.\n\nOfficials said four people were aboard the Piper PA-34 aircraft that departed after 10 a.m. on Monday from the Great Harbour Cay Airport and lost contact while on its way to Miami Executive Airport.\n\nThey had all spent the weekend at a second home the family owns in Great Harbour Cay and were returning to South Florida when their plane vanished, family members said.\n\nMario Lamar, 80, was flying the plane with his family aboard, relatives said.\n\n\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.\n\n\"My uncle is a lifelong, very experienced pilot, and they were departing business as usual, like he's done his entire life,\" Silvi Larreau, Mario Lamar's niece, told NBC6.\n\nAccording to the Florida Bar, Lamar is a licensed attorney who was admitted to the bar in 1973. He also has a law office in Miami.\n\nLili Lamar, 79, was the wife of Mario Lamar. Her grandchildren, Sofia and Christian Sosa, were also aboard the plane.\n\nSofia Sosa, who went by Sofi, was the granddaughter of Mario and Lili Lamar and the sister of Christian Sosa. She was 28.\n\nHer body was the first to be recovered by her relatives, who searched the waters near the Bahamas in private vessels, according to family members.\n\n\"At this time, one of our family members has been found deceased,\" the family said at the time. \"What is especially devastating is that a civilian, one of our own family members, was the person who located our loved one and had to bring their deceased relative onto th",
+ "facts": [
+  {
+   "subject": "Family members",
+   "predicate": "recovered",
+   "object": "the bodies of an elderly couple and their grandchildren",
+   "evidence": "Family members on Tuesday said they have recovered the bodies of an elderly couple and their grandchildren who were aboard a small plane that vanished near the Bahamas.",
+   "date": "Tuesday",
+   "location": "near the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Officials",
+   "predicate": "said",
+   "object": "four people were aboard the Piper PA-34 aircraft",
+   "evidence": "Officials said four people were aboard the Piper PA-34 aircraft that departed after 10 a.m. on Monday from the Great Harbour Cay Airport and lost contact while on its way to Miami Executive Airport.",
+   "date": null,
+   "location": null,
+   "quantity": "four",
+   "modality": "announced",
+   "attributedTo": "Officials"
+  },
+  {
+   "subject": "the Piper PA-34 aircraft",
+   "predicate": "departed",
+   "object": "after 10 a.m. on Monday from the Great Harbour Cay Airport",
+   "evidence": "Officials said four people were aboard the Piper PA-34 aircraft that departed after 10 a.m. on Monday from the Great Harbour Cay Airport and lost contact while on its way to Miami Executive Airport.",
+   "date": "Monday",
+   "location": "Great Harbour Cay Airport",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Piper PA-34 aircraft",
+   "predicate": "lost contact",
+   "object": "while on its way to Miami Executive Airport",
+   "evidence": "Officials said four people were aboard the Piper PA-34 aircraft that departed after 10 a.m. on Monday from the Great Harbour Cay Airport and lost contact while on its way to Miami Executive Airport.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "They",
+   "predicate": "had spent",
+   "object": "the weekend at a second home the family owns in Great Harbour Cay",
+   "evidence": "They had all spent the weekend at a second home the family owns in Great Harbour Cay and were returning to South Florida when their plane vanished, family members said.",
+   "date": null,
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "family members"
+  },
+  {
+   "subject": "They",
+   "predicate": "were returning",
+   "object": "to South Florida",
+   "evidence": "They had all spent the weekend at a second home the family owns in Great Harbour Cay and were returning to South Florida when their plane vanished, family members said.",
+   "date": null,
+   "location": "South Florida",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "family members"
+  },
+  {
+   "subject": "relatives",
+   "predicate": "said",
+   "object": "Mario Lamar, 80, was flying the plane with his family aboard",
+   "evidence": "Mario Lamar, 80, was flying the plane with his family aboard, relatives said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "relatives"
+  },
+  {
+   "subject": "Mario Lamar",
+   "predicate": "was flying",
+   "object": "the plane with his family aboard",
+   "evidence": "Mario Lamar, 80, was flying the plane with his family aboard, relatives said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the family",
+   "predicate": "said",
+   "object": "Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board",
+   "evidence": "\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the family"
+  },
+  {
+   "subject": "Mario Lamar",
+   "predicate": "was piloting",
+   "object": "the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board",
+   "evidence": "\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The aircraft",
+   "predicate": "took off",
+   "object": "from Great Harbour Cay at approximately 10:12 a.m.",
+   "evidence": "\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.",
+   "date": null,
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The aircraft",
+   "predicate": "was bound",
+   "object": "for Miami Executive Airport",
+   "evidence": "\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "its last recorded contact",
+   "predicate": "occurred",
+   "object": "around 11:04 a.m., near the western side of Andros Island",
+   "evidence": "\"Mario Lamar, an experienced pilot with more than 40 years of flying experience, was piloting the aircraft with his wife, Lili, and grandchildren, Christian and Sofi, on board. The aircraft took off from Great Harbour Cay at approximately 10:12 a.m., bound for Miami Executive Airport, and its last recorded contact occurred around 11:04 a.m., near the western side of Andros Island,\" the family said in a statement.",
+   "date": null,
+   "location": "near the western side of Andros Island",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silvi Larreau",
+   "predicate": "told",
+   "object": "NBC6",
+   "evidence": "\"My uncle is a lifelong, very experienced pilot, and they were departing business as usual, like he's done his entire life,\" Silvi Larreau, Mario Lamar's niece, told NBC6.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvi Larreau"
+  },
+  {
+   "subject": "the Florida Bar",
+   "predicate": "admitted",
+   "object": "Lamar to the bar in 1973",
+   "evidence": "According to the Florida Bar, Lamar is a licensed attorney who was admitted to the bar in 1973.",
+   "date": "1973",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lamar",
+   "predicate": "has",
+   "object": "a law office in Miami",
+   "evidence": "He also has a law office in Miami.",
+   "date": null,
+   "location": "Miami",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lili Lamar",
+   "predicate": "was",
+   "object": "the wife of Mario Lamar",
+   "evidence": "Lili Lamar, 79, was the wife of Mario Lamar.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Her grandchildren",
+   "predicate": "were",
+   "object": "also aboard the plane",
+   "evidence": "Her grandchildren, Sofia and Christian Sosa, were also aboard the plane.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sofia Sosa",
+   "predicate": "went by",
+   "object": "Sofi",
+   "evidence": "Sofia Sosa, who went by Sofi, was the granddaughter of Mario and Lili Lamar and the sister of Christian Sosa.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sofia Sosa",
+   "predicate": "was",
+   "object": "the granddaughter of Mario and Lili Lamar and the sister of Christian Sosa",
+   "evidence": "Sofia Sosa, who went by Sofi, was the granddaughter of Mario and Lili Lamar and the sister of Christian Sosa.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "She",
+   "predicate": "was",
+   "object": "28",
+   "evidence": "She was 28.",
+   "date": null,
+   "location": null,
+   "quantity": "28",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Her body",
+   "predicate": "was",
+   "object": "the first to be recovered by her relatives",
+   "evidence": "Her body was the first to be recovered by her relatives, who searched the waters near the Bahamas in private vessels, according to family members.",
+   "date": null,
+   "location": "near the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "family members"
+  },
+  {
+   "subject": "her relatives",
+   "predicate": "searched",
+   "object": "the waters near the Bahamas in private vessels",
+   "evidence": "Her body was the first to be recovered by her relatives, who searched the waters near the Bahamas in private vessels, according to family members.",
+   "date": null,
+   "location": "near the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the family",
+   "predicate": "said",
+   "object": "one of our family members has been found deceased",
+   "evidence": "\"At this time, one of our family members has been found deceased,\" the family said at the time.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the family"
+  },
+  {
+   "subject": "a civilian",
+   "predicate": "was",
+   "object": "the person who located our loved one",
+   "evidence": "\"What is especially devastating is that a civilian, one of our own family members, was the person who located our loved one and had to bring their deceased relative onto their own boat.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a civilian",
+   "predicate": "had to bring",
+   "object": "their deceased relative onto their own boat",
+   "evidence": "\"What is especially devastating is that a civilian, one of our own family members, was the person who located our loved one and had to bring their deceased relative onto their own boat.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sofi Sosa",
+   "predicate": "graduated",
+   "object": "in 2016 from Carrollton School of the Sacred Heart",
+   "evidence": "Sofi Sosa graduated in 2016 from Carrollton School of the Sacred Heart, a Catholic, all-girls high school in Coconut Grove, according to the school.",
+   "date": "2016",
+   "location": "Carrollton School of the Sacred Heart",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "the school"
+  },
+  {
+   "subject": "the school",
+   "predicate": "shared",
+   "object": "in an Instagram story",
+   "evidence": "\"As the Carrollton community, especially our alumnae family, we continue to hold in our hearts and prayers those affected by yesterday's tragedy,\" the school shared in an Instagram story, followed by the names of the deceased.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

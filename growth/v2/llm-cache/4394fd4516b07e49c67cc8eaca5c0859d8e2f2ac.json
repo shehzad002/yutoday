@@ -1,0 +1,27 @@
+{
+ "text": "Google and NextEra Energy announced a deal last year to restart the nuclear plant.",
+ "facts": [
+  {
+   "subject": "Google",
+   "predicate": "announced",
+   "object": "a deal to restart the nuclear plant",
+   "evidence": "Google and NextEra Energy announced a deal last year to restart the nuclear plant.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "NextEra Energy",
+   "predicate": "announced",
+   "object": "a deal to restart the nuclear plant",
+   "evidence": "Google and NextEra Energy announced a deal last year to restart the nuclear plant.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

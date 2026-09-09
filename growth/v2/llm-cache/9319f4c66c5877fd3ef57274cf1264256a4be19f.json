@@ -1,0 +1,28 @@
+{
+ "text": "A hurricane watch was in effect for Kauai and Niihau as Hurricane Lowell passed west of the islands.",
+ "facts": [
+  {
+   "subject": "A hurricane watch",
+   "predicate": "was in effect",
+   "family": "took_effect",
+   "object": "for Kauai and Niihau",
+   "evidence": "A hurricane watch was in effect for Kauai and Niihau as Hurricane Lowell passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "passed",
+   "object": "west of the islands",
+   "evidence": "A hurricane watch was in effect for Kauai and Niihau as Hurricane Lowell passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

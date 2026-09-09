@@ -34,13 +34,13 @@ function isJunkThumbnail(url: string) {
   if (!/^https?:\/\//i.test(url)) return true;
   if (/\.(svg|ico|gif)(\?|$)/i.test(url)) return true;
   if (
-    /news\.google\.com|gstatic\.com\/gnews\/logo|google\.com\/images\/branding|favicon|sprite|1x1|pixel|emoji|avatar|\/70x70\/|\/16x16\/|\/24x24\/|\/32x32\/|\/48x48\//i.test(
+    /news\.google\.com|gstatic\.com|encrypted-tbn|faviconv2|ggpht\.com|play-lh\.googleusercontent|google\.com\/s2\/favicons|google\.com\/images\/branding|gnews\/logo|publisher.?logo|news_pub_icon|favicon|sprite|1x1|pixel|emoji|avatar|\/70x70\/|\/16x16\/|\/24x24\/|\/32x32\/|\/48x48\//i.test(
       url,
     )
   ) {
     return true;
   }
-  if (/lh3\.googleusercontent\.com/i.test(url) && !/=s0-w/i.test(url)) return true;
+  if (/lh3\.googleusercontent\.com|lh\d+\.googleusercontent\.com/i.test(url)) return true;
   if (
     /facebook\.com\/tr|doubleclick|googletagmanager|yahoo_default_logo|gravatar\.com|placeholder|default[-_]image|default[-_]og|og[-_]default|site-icon|apple-touch|wordmark|globenewswire|notified\.com|gnw[-_]?logo|newswire/i.test(
       url,
@@ -49,6 +49,7 @@ function isJunkThumbnail(url: string) {
     return true;
   }
   if (/[-_/]logo(?:[-_.s]|\.(?:png|jpe?g|gif|svg|webp)|$)/i.test(url)) return true;
+  if (/logo\.(?:png|jpe?g|gif|svg|webp)/i.test(url)) return true;
   if (/https?:\/\/[^/\s]+%[0-9a-f]{2}/i.test(url)) return true;
   return false;
 }
@@ -69,9 +70,8 @@ export function clearThumbnail(src?: string, original?: string) {
   } catch {
     return "";
   }
-  cleaned = upscaleGooglePhoto(cleaned);
   if (isJunkThumbnail(cleaned)) return "";
-  return cleaned;
+  return upscaleGooglePhoto(cleaned);
 }
 
 export function mediaSrc(url: string) {

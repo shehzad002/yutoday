@@ -1,0 +1,120 @@
+{
+ "text": "SINGAPORE, Sept 9 (Reuters) - Six commodity vessels transited the Strait of Hormuz on Tuesday, down from nine a day earlier and below the 10-day average of about 12, preliminary shipping data showed on Wednesday.\n\nThe figures could change as some ships typically switch off their transponders during the voyage.\n\nOf the six vessels, five were entering and one was exiting, initial data from shiptracker Kpler showed at 0200 GMT. They included one Panamax and one intermediate tanker.\n\nThe U.S.-Israeli war on Iran intensified on Tuesday with Tehran-backed Houthis in Yemen launching strikes on several Saudi Arabian cities, further embroiling a U.S. ally in the conflict. In addition, American forces hit multiple Iranian oil tankers and Iran struck a U.S. base in Jordan.\n\nMeanwhile, 25 commodity vessels transited the Bab el-Mandeb strait on Tuesday, another major maritime chokepoint in the Middle East, with 11 vessels entering and 14 exiting.\n\nThis compares with an average of around 27 ships going through Bab el-Mandeb over the past 10 days.\n\nAmong the vessels travelling through the strait were two Suezmax tankers, eight Aframax tankers and one Very Large Crude Carrier.",
+ "facts": [
+  {
+   "subject": "Six commodity vessels",
+   "predicate": "transited",
+   "object": "the Strait of Hormuz on Tuesday",
+   "evidence": "Six commodity vessels transited the Strait of Hormuz on Tuesday, down from nine a day earlier and below the 10-day average of about 12, preliminary shipping data showed on Wednesday.",
+   "date": "2024-09-09",
+   "location": "Strait of Hormuz",
+   "quantity": "6",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "preliminary shipping data",
+   "predicate": "showed",
+   "family": "announced",
+   "object": "on Wednesday",
+   "evidence": "Six commodity vessels transited the Strait of Hormuz on Tuesday, down from nine a day earlier and below the 10-day average of about 12, preliminary shipping data showed on Wednesday.",
+   "date": "2024-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "some ships",
+   "predicate": "switch off",
+   "object": "their transponders during the voyage",
+   "evidence": "The figures could change as some ships typically switch off their transponders during the voyage.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "initial data from shiptracker Kpler",
+   "predicate": "showed",
+   "family": "announced",
+   "object": "at 0200 GMT",
+   "evidence": "Of the six vessels, five were entering and one was exiting, initial data from shiptracker Kpler showed at 0200 GMT.",
+   "date": "2024-09-09",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Kpler"
+  },
+  {
+   "subject": "Tehran-backed Houthis in Yemen",
+   "predicate": "launching",
+   "family": "launched",
+   "object": "strikes on several Saudi Arabian cities",
+   "evidence": "The U.S.-Israeli war on Iran intensified on Tuesday with Tehran-backed Houthis in Yemen launching strikes on several Saudi Arabian cities, further embroiling a U.S. ally in the conflict.",
+   "date": "2024-09-09",
+   "location": "Yemen",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "American forces",
+   "predicate": "hit",
+   "family": "launched",
+   "object": "multiple Iranian oil tankers",
+   "evidence": "In addition, American forces hit multiple Iranian oil tankers and Iran struck a U.S. base in Jordan.",
+   "date": "2024-09-09",
+   "location": null,
+   "quantity": "multiple",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iran",
+   "predicate": "struck",
+   "family": "launched",
+   "object": "a U.S. base in Jordan",
+   "evidence": "In addition, American forces hit multiple Iranian oil tankers and Iran struck a U.S. base in Jordan.",
+   "date": "2024-09-09",
+   "location": "Jordan",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "25 commodity vessels",
+   "predicate": "transited",
+   "object": "the Bab el-Mandeb strait on Tuesday",
+   "evidence": "Meanwhile, 25 commodity vessels transited the Bab el-Mandeb strait on Tuesday, another major maritime chokepoint in the Middle East, with 11 vessels entering and 14 exiting.",
+   "date": "2024-09-09",
+   "location": "Bab el-Mandeb strait",
+   "quantity": "25",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "11 vessels",
+   "predicate": "entering",
+   "object": "the Bab el-Mandeb strait",
+   "evidence": "Meanwhile, 25 commodity vessels transited the Bab el-Mandeb strait on Tuesday, another major maritime chokepoint in the Middle East, with 11 vessels entering and 14 exiting.",
+   "date": "2024-09-09",
+   "location": "Bab el-Mandeb strait",
+   "quantity": "11",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "14 vessels",
+   "predicate": "exiting",
+   "object": "the Bab el-Mandeb strait",
+   "evidence": "Meanwhile, 25 commodity vessels transited the Bab el-Mandeb strait on Tuesday, another major maritime chokepoint in the Middle East, with 11 vessels entering and 14 exiting.",
+   "date": "2024-09-09",
+   "location": "Bab el-Mandeb strait",
+   "quantity": "14",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "researched": 10,
+  "factGraphValid": 1,
+  "multiCoreFacts": 1,
+  "suspectFalseHeuristic": 0,
+  "precisionProxy": 1,
+  "packets": [
+    {
+      "id": "c_06987b58217d3653",
+      "title": "Alcohol-Attributable Cancer Mortality Has Doubled in the US Since 1990",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "event_purity=0;contaminants=-years-live-cancer-diagnosis-1236693322/:Bruce Campbell is speaking out further after revealing his c|-years-live-cancer-diagnosis-1236693322/:During a Sept. 2 appearance on The Adam Carolla Show, the Ev"
+    },
+    {
+      "id": "c_166e4c0eaf27ba5a",
+      "title": "‘Safety, security and service’: behind the scenes with police at Arsenal v Chelsea",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_17e0bf877674ac09",
+      "title": "From a paediatric doctor to a podium dancer: meet the 2026 stars of The Great British Bake Off",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_31761ad5435bca33",
+      "title": "Trump posts updates about his DC ‘beautification’ projects",
+      "valid": true,
+      "multiCore": 1,
+      "reason": "ok"
+    },
+    {
+      "id": "c_3a4beb3363edd043",
+      "title": "Ohio Democrat Amy Acton reflects on a ‘rough day’ as witnesses recall ‘frightening’ confrontation",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_53c5dfd8369c6ab5",
+      "title": "Alleged killers of Australian surfers and American friend go on trial in Mexico",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.313;contaminants=/may/05/mexico-bodies-missing-men-police:The trio, who went missing in the Pacific coast state of Baj|/may/05/mexico-bodies-missing-men-police:The victims’ relatives identified the bodies without need fo"
+    },
+    {
+      "id": "c_583d3a991cdacf93",
+      "title": "Witnesses 'intimidated' before murder trial over brothers killed in Mexico",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    },
+    {
+      "id": "c_5ecc7dc154cccabe",
+      "title": "Swimmer missing at Falls Lake on Labor Day; part of Sandling Beach closed - WRAL",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.25;contaminants=m/news/labor-day-gas-prices-record-high/:At the same time, diesel hit a national average of $5.85 a g|m/news/labor-day-gas-prices-record-high/:Trucks and other freight delivery systems use a lot of diese"
+    },
+    {
+      "id": "c_6edb32fdee169d7a",
+      "title": "Australia politics live: Howard warns about limiting immigration; Chaney condemns Labor ‘park barrelling’ allegations",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "event_purity=0.286;contaminants=s-taylor-coalition-pauline-hanson-ntwnfb:Barnaby Joyce is using every which way he can to say that On|s-taylor-coalition-pauline-hanson-ntwnfb:After a pretty heated exchange on 7.30 last night, Joyce is "
+    },
+    {
+      "id": "c_71764aa0c1f563d3",
+      "title": "Bathla suspensions point to 'larger storm' coming in construction industry",
+      "valid": false,
+      "multiCore": 0,
+      "reason": "no_verified_multi_core;malformed=0;unsupported=0;roleRejected=0"
+    }
+  ]
+}

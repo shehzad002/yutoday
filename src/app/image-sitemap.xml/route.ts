@@ -1,4 +1,4 @@
-import { articleImageUrl } from "@/lib/brand-images";
+import { articleImageUrl, publisherLogoUrl } from "@/lib/brand-images";
 import { getSiteUrl } from "@/lib/site";
 import { ensureArticles, listPublicArticles } from "@/lib/store";
 import { postedAt } from "@/lib/utils";
@@ -35,6 +35,14 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>${site}/</loc>
+    <image:image>
+      <image:loc>${publisherLogoUrl()}</image:loc>
+      <image:title>YuToday</image:title>
+      <image:caption>YuToday publisher logo</image:caption>
+    </image:image>
+  </url>
 ${items}
 </urlset>`;
 

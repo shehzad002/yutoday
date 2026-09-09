@@ -1,0 +1,126 @@
+{
+ "text": "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar\n\nThe sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war stalled out.\n\nThe newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.\n\nThis includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer. The aircraft originated from a retired fleet and passed through ECT Aviation\n\nMahan Air was originally sanctioned in 2011 for being a critical asset for the IRGC, the military branch tasked with ensuring the survival of the Islamic Republic, responsible for global terrorist attacks and a sponsor of proxy military gro",
+ "facts": [
+  {
+   "subject": "The Trump administration",
+   "predicate": "announced",
+   "object": "new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air",
+   "evidence": "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Iran’s Mahan Air",
+   "predicate": "had been sanctioned",
+   "object": "for its ties to the Islamic Revolutionary Guard Corps",
+   "evidence": "The Trump administration on Tuesday announced new sanctions against all of Iran’s airlines and nearly a dozen foreign companies doing business with Iran’s Mahan Air, which had earlier been sanctioned for its ties to the Islamic Revolutionar",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the administration",
+   "predicate": "launched",
+   "object": "Operation Economic Outcast",
+   "evidence": "The sanctions are part of Operation Economic Outcast, a financial pressure campaign that the administration launched last month as the military front of the more than six-month war stalled out.",
+   "date": "last month",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The newest sanctions",
+   "predicate": "target",
+   "object": "27 Iranian airlines and nine entities, cargo service providers and general sales agents",
+   "evidence": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+   "date": null,
+   "location": null,
+   "quantity": "27 Iranian airlines and nine entities",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the Treasury Department",
+   "predicate": "said",
+   "object": "the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials",
+   "evidence": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "the Treasury Department"
+  },
+  {
+   "subject": "the IRGC",
+   "predicate": "has used",
+   "object": "27 Iranian airlines and nine entities, cargo service providers and general sales agents to obtain American aircraft or other U.S.-origin aviation materials",
+   "evidence": "The newest sanctions target 27 Iranian airlines and nine entities, cargo service providers and general sales agents that the Treasury Department said the IRGC has used to obtain American aircraft or other U.S.-origin aviation materials.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "alleged",
+   "attributedTo": "the Treasury Department"
+  },
+  {
+   "subject": "This",
+   "predicate": "includes",
+   "object": "sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer",
+   "evidence": "This includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer.",
+   "date": "this summer",
+   "location": "Turkey and the United Arab Emirates",
+   "quantity": "at least three Boeing B-777 aircraft",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "several firms",
+   "predicate": "helped",
+   "object": "Mahan Air secure at least three Boeing B-777 aircraft this summer",
+   "evidence": "This includes sanctioning several firms based in Turkey and the United Arab Emirates for helping Mahan Air secure at least three Boeing B-777 aircraft this summer.",
+   "date": "this summer",
+   "location": "Turkey and the United Arab Emirates",
+   "quantity": "at least three Boeing B-777 aircraft",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The aircraft",
+   "predicate": "originated",
+   "object": "from a retired fleet",
+   "evidence": "The aircraft originated from a retired fleet and passed through ECT Aviation",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The aircraft",
+   "predicate": "passed through",
+   "object": "ECT Aviation",
+   "evidence": "The aircraft originated from a retired fleet and passed through ECT Aviation",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mahan Air",
+   "predicate": "was originally sanctioned",
+   "object": "in 2011 for being a critical asset for the IRGC",
+   "evidence": "Mahan Air was originally sanctioned in 2011 for being a critical asset for the IRGC, the military branch tasked with ensuring the survival of the Islamic Republic, responsible for global terrorist attacks and a sponsor of proxy military gro",
+   "date": "2011",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

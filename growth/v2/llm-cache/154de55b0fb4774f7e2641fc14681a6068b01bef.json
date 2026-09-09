@@ -1,0 +1,16 @@
+{
+ "text": "In a statement Monday following Mr Trump's post, the State Department said it uses Bombardier planes to conduct surveillance flights.",
+ "facts": [
+  {
+   "subject": "the State Department",
+   "predicate": "uses",
+   "object": "Bombardier planes to conduct surveillance flights",
+   "evidence": "the State Department said it uses Bombardier planes to conduct surveillance flights",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "the State Department"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "text": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "weakened",
+   "object": "Tuesday",
+   "evidence": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "skirting",
+   "object": "western Hawaii",
+   "evidence": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "bringing",
+   "object": "damaging winds, heavy rain, punishing waves and flash flooding",
+   "evidence": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "National Hurricane Center",
+   "predicate": "said",
+   "object": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding",
+   "evidence": "Hurricane Lowell weakened Tuesday while skirting western Hawaii, bringing damaging winds, heavy rain, punishing waves and flash flooding, the National Hurricane Center said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

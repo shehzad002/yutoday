@@ -1,0 +1,16 @@
+{
+ "text": "OpenAI announced its internal model proved the Navier-Stokes equations.",
+ "facts": [
+  {
+   "subject": "OpenAI",
+   "predicate": "announced",
+   "object": "its internal model proved the Navier-Stokes equations",
+   "evidence": "OpenAI announced its internal model proved the Navier-Stokes equations.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

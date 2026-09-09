@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_53c5dfd8369c6ab5",
+  "title": "Alleged killers of Australian surfers and American friend go on trial in Mexico",
+  "sources": [
+    "https://www.theguardian.com/world/article/2024/may/05/mexico-bodies-missing-men-police",
+    "https://www.nzherald.co.nz/world/men-accused-of-killing-australian-and-american-surfers-face-trial-in-mexico/VZQFMPOHJZH6HH2TSSCJOVQHG4/"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0.313;contaminants=/may/05/mexico-bodies-missing-men-police:The trio, who went missing in the Pacific coast state of Baj|/may/05/mexico-bodies-missing-men-police:The victims’ relatives identified the bodies without need fo",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/world/article/2024/may/05/mexico-bodies-missing-men-police",
+      "sample": [
+        "Families of two Australians and American who went missing in Baja California have identified the bodies, officials say",
+        "Mexican authorities have identified the three dead bodies found in a well in Mexico as Australian brothers Callum and Jake Robinson and their travelling companion, Jack Carter Rhoad.",
+        "The trio, who went missing in the Pacific coast state of Baja California, were killed with gunshots to the head, Mexican authorities said on Sunday."
+      ]
+    },
+    {
+      "url": "https://www.nzherald.co.nz/world/men-accused-of-killing-australian-and-american-surfers-face-trial-in-mexico/VZQFMPOHJZH6HH2TSSCJOVQHG4/",
+      "sample": [
+        "The alleged killers of two Australians and an American at a Mexican surfing hotspot in 2024 are facing trial in the border resort where the three were murdered.",
+        "Australian brothers Jake and Callum Robinson, aged 30 and 33, and 30-year-old American friend Jack Carter Rhoad were shot dead after being robbed in Mexico’s violence-hit Baja California.",
+        "They were camping in a remote beachside area when they were attacked. Their bodies were found hidden in a well."
+      ]
+    }
+  ]
+}

@@ -13,23 +13,14 @@ export function VideoCard({ article }: { article: FeedArticle }) {
     <article className="min-w-0">
       <Link href={`/news/${article.slug}`} className="group block">
         <Thumb article={article} className="mb-3 aspect-video rounded-xl" />
-        <div className="flex gap-3">
-          <span
-            aria-hidden
-            className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-yn-red text-xs font-bold"
-          >
-            {(category?.label || "YN").slice(0, 2).toUpperCase()}
-          </span>
-          <div className="min-w-0">
-            <h3 className="line-clamp-2 text-sm font-semibold leading-5 text-yn-text group-hover:text-yn-text sm:text-[15px] sm:leading-5">
-              {article.title}
-            </h3>
-            <p className="mt-1 text-xs leading-5 text-yn-muted">
-              {region?.label || "World"} · {category?.label || article.category}
-              <span className="font-semibold text-yn-text"> · {formatTimeAgo(postedAt(article))}</span>
-            </p>
-          </div>
-        </div>
+        <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#8b1e3f]">
+          {category?.label || "News"}
+          {region?.label ? ` · ${region.label}` : ""}
+        </p>
+        <h3 className="mt-1 line-clamp-2 text-sm font-semibold leading-5 text-yn-text group-hover:underline sm:text-[15px] sm:leading-5">
+          {article.title}
+        </h3>
+        <p className="mt-1 text-xs leading-5 text-yn-muted">{formatTimeAgo(postedAt(article))}</p>
       </Link>
     </article>
   );

@@ -1,0 +1,247 @@
+{
+ "text": "Miami — Four bodies were found Tuesday after a small plane carrying members of a Miami family went missing off the Bahamas, authorities in the Bahamas said Tuesday.\n\nThe plane took off from Great Harbour Cay at about 10:12 a.m. Monday and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement. The plane's last-known contact was at 11:04 a.m. near the western side of Andros Island, according to a statement from the family.\n\n\"Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros,\" Bahamas police said.\n\nThe bodies were found on Tuesday, the Royal Bahamas Defense Force said. The remains were being transported to the Bahamas, police there said.\n\nThe people on board were identified by a relative as pilot Mario Lamar, 80, his wife, Lili Lamar, 79, and two of their grandchildren, 28-year-old Sofia Sosa and 22-year-old Christian Sosa.\n\nThey were returning home to Miami from a trip over the long weekend, said Silvia Larrieu, Mario and Lili's niece. Sofi Sosa had texted her parents in a family chat that they were leaving, and a flight plan her uncle filed showed the time the plane was expected to land, Larrieu said.\n\nThe family contacted authorities after seeing messages were not being delivered.\n\nMario Lamar has over 40 years of flying experience, kept the plane in pristine condition and was very cautious, Larrieu said.\n\n\"This is awful,\" she told The Associated Press in a brief phone interview.\n\nOne of the bodies was found by a relative out searching by boat, Larrieu said.\n\nBahamas police identified the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML. It said it departed Great Harbour Cay, a city in the Berry Islands of the Bahamas.\n\nAir traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island, Bahamas police said.\n\nBahamian officials contacted the U.S. Coast Guard at about 2 p.m. and",
+ "facts": [
+  {
+   "subject": "authorities in the Bahamas",
+   "predicate": "said",
+   "object": "Four bodies were found Tuesday after a small plane carrying members of a Miami family went missing off the Bahamas",
+   "evidence": "Four bodies were found Tuesday after a small plane carrying members of a Miami family went missing off the Bahamas, authorities in the Bahamas said Tuesday.",
+   "date": "Tuesday",
+   "location": "off the Bahamas",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "authorities in the Bahamas"
+  },
+  {
+   "subject": "The plane",
+   "predicate": "took off",
+   "object": "from Great Harbour Cay at about 10:12 a.m. Monday",
+   "evidence": "The plane took off from Great Harbour Cay at about 10:12 a.m. Monday and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.",
+   "date": "Monday",
+   "location": "Great Harbour Cay",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Bahamas police"
+  },
+  {
+   "subject": "The plane",
+   "predicate": "was heading",
+   "object": "to Miami Executive Airport in Miami-Dade County",
+   "evidence": "The plane took off from Great Harbour Cay at about 10:12 a.m. Monday and was heading to Miami Executive Airport in Miami-Dade County, Bahamas police said in a statement.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Bahamas police"
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "said",
+   "object": "The plane's last-known contact was at 11:04 a.m. near the western side of Andros Island",
+   "evidence": "The plane's last-known contact was at 11:04 a.m. near the western side of Andros Island, according to a statement from the family.",
+   "date": null,
+   "location": "near the western side of Andros Island",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Bahamas police"
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "said",
+   "object": "Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros",
+   "evidence": "\"Police on the island of Andros are coordinating efforts to locate an aircraft believed to have crash-landed off the coast of Red Bays, North Andros,\" Bahamas police said.",
+   "date": null,
+   "location": "off the coast of Red Bays, North Andros",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Bahamas police"
+  },
+  {
+   "subject": "The Royal Bahamas Defense Force",
+   "predicate": "said",
+   "object": "The bodies were found on Tuesday",
+   "evidence": "The bodies were found on Tuesday, the Royal Bahamas Defense Force said.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "The Royal Bahamas Defense Force"
+  },
+  {
+   "subject": "police there",
+   "predicate": "said",
+   "object": "The remains were being transported to the Bahamas",
+   "evidence": "The remains were being transported to the Bahamas, police there said.",
+   "date": null,
+   "location": "the Bahamas",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "police there"
+  },
+  {
+   "subject": "a relative",
+   "predicate": "identified",
+   "object": "the people on board as pilot Mario Lamar, 80, his wife, Lili Lamar, 79, and two of their grandchildren, 28-year-old Sofia Sosa and 22-year-old Christian Sosa",
+   "evidence": "The people on board were identified by a relative as pilot Mario Lamar, 80, his wife, Lili Lamar, 79, and two of their grandchildren, 28-year-old Sofia Sosa and 22-year-old Christian Sosa.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "said",
+   "object": "They were returning home to Miami from a trip over the long weekend",
+   "evidence": "They were returning home to Miami from a trip over the long weekend, said Silvia Larrieu, Mario and Lili's niece.",
+   "date": null,
+   "location": "Miami",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Sofi Sosa",
+   "predicate": "texted",
+   "object": "her parents in a family chat that they were leaving",
+   "evidence": "Sofi Sosa had texted her parents in a family chat that they were leaving, and a flight plan her uncle filed showed the time the plane was expected to land, Larrieu said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a flight plan her uncle filed",
+   "predicate": "showed",
+   "object": "the time the plane was expected to land",
+   "evidence": "Sofi Sosa had texted her parents in a family chat that they were leaving, and a flight plan her uncle filed showed the time the plane was expected to land, Larrieu said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The family",
+   "predicate": "contacted",
+   "object": "authorities after seeing messages were not being delivered",
+   "evidence": "The family contacted authorities after seeing messages were not being delivered.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "said",
+   "object": "Mario Lamar has over 40 years of flying experience, kept the plane in pristine condition and was very cautious",
+   "evidence": "Mario Lamar has over 40 years of flying experience, kept the plane in pristine condition and was very cautious, Larrieu said.",
+   "date": null,
+   "location": null,
+   "quantity": "over 40 years",
+   "modality": "announced",
+   "attributedTo": "Silvia Larrieu"
+  },
+  {
+   "subject": "Silvia Larrieu",
+   "predicate": "told",
+   "object": "The Associated Press in a brief phone interview \"This is awful\"",
+   "evidence": "\"This is awful,\" she told The Associated Press in a brief phone interview.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a relative",
+   "predicate": "found",
+   "object": "one of the bodies out searching by boat",
+   "evidence": "One of the bodies was found by a relative out searching by boat, Larrieu said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bahamas police",
+   "predicate": "identified",
+   "object": "the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML",
+   "evidence": "Bahamas police identified the plane as a PA-34 Piper five-seater aircraft, with tail number N212ML.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "It",
+   "predicate": "departed",
+   "object": "Great Harbour Cay, a city in the Berry Islands of the Bahamas",
+   "evidence": "It said it departed Great Harbour Cay, a city in the Berry Islands of the Bahamas.",
+   "date": null,
+   "location": "Great Harbour Cay, a city in the Berry Islands of the Bahamas",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Air traffic control",
+   "predicate": "lost contact",
+   "object": "with the aircraft when it was about 13 miles west of Andros Island",
+   "evidence": "Air traffic control lost contact with the aircraft when it was about 13 miles west of Andros Island, Bahamas police said.",
+   "date": null,
+   "location": "about 13 miles west of Andros Island",
+   "quantity": "13 miles",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bahamian officials",
+   "predicate": "contacted",
+   "object": "the U.S. Coast Guard at about 2 p.m.",
+   "evidence": "Bahamian officials contacted the U.S. Coast Guard at about 2 p.m. and requested assistance finding a downed plane, a spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bahamian officials",
+   "predicate": "requested",
+   "object": "assistance finding a downed plane",
+   "evidence": "Bahamian officials contacted the U.S. Coast Guard at about 2 p.m. and requested assistance finding a downed plane, a spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a spokesperson",
+   "predicate": "said",
+   "object": "Bahamian officials contacted the U.S. Coast Guard at about 2 p.m. and requested assistance finding a downed plane",
+   "evidence": "Bahamian officials contacted the U.S. Coast Guard at about 2 p.m. and requested assistance finding a downed plane, a spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "a spokesperson"
+  },
+  {
+   "subject": "Southeast District command center watchstanders",
+   "predicate": "coordinated",
+   "object": "the launch of an HC-144 Ocean Sentry to assist Bahamian authorities with the search",
+   "evidence": "\"Southeast District command center watchstanders coordinated the launch of an HC-144 Ocean Sentry to assist Bahamian authorities with the search,\" the spokesperson said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

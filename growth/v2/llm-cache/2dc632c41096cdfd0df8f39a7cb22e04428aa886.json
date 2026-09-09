@@ -1,0 +1,60 @@
+{
+ "text": "Former England captain Courtney Lawes is set to leave French side Brive at the end of the season.\n\nLawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.\n\nIn a statement, Brive said Lawes has a \"desire to seize the opportunity of a new challenge\" back in England, with Leicester Tigers reportedly interested in signing the 37-year-old flanker.\n\nLawes retired from international rugby at the end of the 2023 World Cup in France but playing in the Prem again could open the door to an England return.",
+ "facts": [
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "is set to leave",
+   "object": "French side Brive at the end of the season",
+   "evidence": "Former England captain Courtney Lawes is set to leave French side Brive at the end of the season.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "joined",
+   "object": "the Pro D2 club",
+   "evidence": "Lawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "captained",
+   "object": "Northampton Saints to their first Prem Rugby title in 10 years in 2024",
+   "evidence": "Lawes joined the Pro D2 club two years ago after captaining Northampton Saints to their first Prem Rugby title in 10 years in 2024.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Brive",
+   "predicate": "said",
+   "object": "Lawes has a \"desire to seize the opportunity of a new challenge\" back in England",
+   "evidence": "In a statement, Brive said Lawes has a \"desire to seize the opportunity of a new challenge\" back in England, with Leicester Tigers reportedly interested in signing the 37-year-old flanker.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Brive"
+  },
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "retired",
+   "object": "from international rugby at the end of the 2023 World Cup in France",
+   "evidence": "Lawes retired from international rugby at the end of the 2023 World Cup in France but playing in the Prem again could open the door to an England return.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

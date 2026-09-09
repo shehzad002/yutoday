@@ -1,0 +1,17 @@
+{
+ "text": "Minutes later, Iran's Revolutionary Guards -- the most powerful arm of the Iranian military -- said they had struck the US air base of Al-Azraq in Jordan with missiles, state media reported.",
+ "facts": [
+  {
+   "subject": "Iran's Revolutionary Guards",
+   "predicate": "said",
+   "family": "told",
+   "object": "they had struck the US air base of Al-Azraq in Jordan with missiles",
+   "evidence": "Minutes later, Iran's Revolutionary Guards -- the most powerful arm of the Iranian military -- said they had struck the US air base of Al-Azraq in Jordan with missiles, state media reported.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "state media"
+  }
+ ]
+}

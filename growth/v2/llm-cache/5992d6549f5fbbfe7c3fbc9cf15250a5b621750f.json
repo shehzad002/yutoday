@@ -1,0 +1,49 @@
+{
+ "text": "Bruce Davis, who served as chief executive of the Academy of Motion Picture Arts And Sciences for more than 20 years, died Saturday, Sept. 5 surrounded by family at his home in Los Angeles. He was 83.\n\nDavis joined the Academy in 1981, following a position as chair of the theater department at Pennsylvania’s Juniata College. He was named executive director in 1989, a role in which he remained until his retirement in 2011.",
+ "facts": [
+  {
+   "subject": "Bruce Davis",
+   "predicate": "died",
+   "object": "Saturday, Sept. 5 surrounded by family at his home in Los Angeles",
+   "evidence": "Bruce Davis, who served as chief executive of the Academy of Motion Picture Arts And Sciences for more than 20 years, died Saturday, Sept. 5 surrounded by family at his home in Los Angeles.",
+   "date": "Sept. 5",
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "joined",
+   "object": "the Academy",
+   "evidence": "Davis joined the Academy in 1981, following a position as chair of the theater department at Pennsylvania’s Juniata College.",
+   "date": "1981",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "was named",
+   "object": "executive director",
+   "evidence": "He was named executive director in 1989, a role in which he remained until his retirement in 2011.",
+   "date": "1989",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bruce Davis",
+   "predicate": "remained",
+   "object": "in a role until his retirement in 2011",
+   "evidence": "He was named executive director in 1989, a role in which he remained until his retirement in 2011.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -3,15 +3,15 @@ import { Pagination } from "@/components/Pagination";
 import { VideoCard } from "@/components/VideoCard";
 import { CATEGORIES } from "@/lib/categories";
 import { articleImageUrl } from "@/lib/brand-images";
-import { PAGE_SIZE, paginateItems, parsePage } from "@/lib/pagination";
+import { parsePage } from "@/lib/pagination";
 import { JsonLd, articleUrl, itemListJsonLd } from "@/lib/seo";
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
-import { ensureArticles, listPublicArticles, toFeedArticle } from "@/lib/store";
+import { getFeedPage, toFeedArticle } from "@/lib/store";
 import { formatDate, formatTimeAgo, postedAt } from "@/lib/utils";
 import type { Article } from "@/lib/types";
 import type { Metadata } from "next";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 30;
 
 function dayKey(iso: string) {
   const date = new Date(iso);
@@ -93,8 +93,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { page: pageParam } = await searchParams;
   const page = parsePage(pageParam);
-  await ensureArticles();
-  const newest = listPublicArticles()[0];
+  const feed = await getFeedPage({ page: parsePage(pageParam) });
+  const newest = feed.items[0];
   const freshest = newest ? postedAt(newest) : new Date().toISOString();
   const site = getSiteUrl();
   const canonical = page > 1 ? `${site}/latest?page=${page}` : `${site}/latest`;
@@ -140,15 +140,9 @@ export default async function LatestPage({
   searchParams: Promise<{ page?: string }>;
 }) {
   const { page: pageParam } = await searchParams;
-  await ensureArticles();
-  const newest = [...listPublicArticles()].sort(
-    (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
-  );
-  const { items, page, totalPages, total } = paginateItems(
-    newest,
-    parsePage(pageParam),
-    PAGE_SIZE,
-  );
+  const { items, page, totalPages, total } = await getFeedPage({
+    page: parsePage(pageParam),
+  });
   const groups = groupByDay(items);
   const updatedAt = items[0] ? postedAt(items[0]) : new Date().toISOString();
 

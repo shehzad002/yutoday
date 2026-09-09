@@ -1,0 +1,38 @@
+{
+ "text": "A Super Bowl-winning coach who spent nearly two decades with a storied franchise has identified who he thinks is the best overall player in football, and interestingly enough, it's a former division rival.\n\nMike Tomlin, who guided the Pittsburgh Steelers for 19 seasons and won Super Bowl XLIII, is now in broadcasting, freeing him up to make his opinions and insights public.",
+ "facts": [
+  {
+   "subject": "Mike Tomlin",
+   "predicate": "guided",
+   "object": "the Pittsburgh Steelers for 19 seasons",
+   "evidence": "Mike Tomlin, who guided the Pittsburgh Steelers for 19 seasons and won Super Bowl XLIII, is now in broadcasting, freeing him up to make his opinions and insights public.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mike Tomlin",
+   "predicate": "won",
+   "object": "Super Bowl XLIII",
+   "evidence": "Mike Tomlin, who guided the Pittsburgh Steelers for 19 seasons and won Super Bowl XLIII, is now in broadcasting, freeing him up to make his opinions and insights public.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mike Tomlin",
+   "predicate": "is",
+   "object": "now in broadcasting",
+   "evidence": "Mike Tomlin, who guided the Pittsburgh Steelers for 19 seasons and won Super Bowl XLIII, is now in broadcasting, freeing him up to make his opinions and insights public.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

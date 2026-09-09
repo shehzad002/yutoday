@@ -1,0 +1,93 @@
+{
+ "text": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+ "facts": [
+  {
+   "subject": "Focus Features",
+   "predicate": "has wrapped production on",
+   "object": "its adaptation of the classic Sylvia Plath novel The Bell Jar",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Focus Features",
+   "predicate": "confirming",
+   "object": "the supporting cast",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Billie Eilish",
+   "predicate": "starring",
+   "object": "its adaptation of the classic Sylvia Plath novel The Bell Jar",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Carey Mulligan",
+   "predicate": "starring",
+   "object": "its adaptation of the classic Sylvia Plath novel The Bell Jar",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Danielle Deadwyler",
+   "predicate": "includes",
+   "object": "the supporting cast",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dylan Hawco",
+   "predicate": "includes",
+   "object": "the supporting cast",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Lili Taylor",
+   "predicate": "includes",
+   "object": "the supporting cast",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "several other named actors",
+   "predicate": "announced",
+   "object": "in supporting roles this week after production wrapped",
+   "evidence": "Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler ( Till ), Dylan Hawco ( Ice Cream Man ), Lili Taylor ( Daredevil: Born Again ), and several other named actors in supporting roles announced this week after production wrapped.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "The SEC announced Tuesday a $12 million settlement with Acme Corp over disclosure failures. Acme will pay the civil penalty in New York.",
+ "facts": [
+  {
+   "subject": "SEC",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "a $12 million settlement with Acme Corp over disclosure failures",
+   "evidence": "The SEC announced Tuesday a $12 million settlement with Acme Corp over disclosure failures.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Acme Corp",
+   "predicate": "will pay",
+   "family": "fined",
+   "object": "the civil penalty in New York",
+   "evidence": "Acme will pay the civil penalty in New York.",
+   "date": null,
+   "location": "New York",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

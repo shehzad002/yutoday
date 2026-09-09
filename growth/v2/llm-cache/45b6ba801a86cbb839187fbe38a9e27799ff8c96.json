@@ -1,0 +1,16 @@
+{
+ "text": "AfD secured about 13 percent in an earlier local council poll in Saxony, unrelated to Sunday's state vote.",
+ "facts": [
+  {
+   "subject": "AfD",
+   "predicate": "secured",
+   "object": "about 13 percent in an earlier local council poll in Saxony",
+   "evidence": "AfD secured about 13 percent in an earlier local council poll in Saxony, unrelated to Sunday's state vote.",
+   "date": null,
+   "location": "Saxony",
+   "quantity": "about 13 percent",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

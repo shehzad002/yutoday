@@ -1,0 +1,170 @@
+{
+ "text": "Burnham seeks to gather supporters on the left - and go further than his predecessor published at 18:37 BST 8 September 18:37 BST 8 September Chris Mason Political editor\n\nThere is little doubt that today marks another significant shift in Britain’s posture in the Middle East, just as did the recognition of a Palestinian state did almost exactly one year ago.\n\nIt is both, senior figures argue, a logical extension of that decision from 12 months ago, but also - in words and actions - an expression of Andy Burnham’s desire to go further than his predecessor Keir Starmer was willing to.\n\nIt is, the Foreign Secretary Ed Miliband believes, a re-assertion of the logic of eventually arriving at a two state solution - a viable Palestinian state alongside Israel.\n\nMiliband, I’m told, was alive to what he saw as the necessity of a response to accelerating settler violence as soon as he arrived at the Foreign Office in July.\n\nSources talk of the diplomatic effort put into securing the breadth of co-ordinated international action today.\n\nThe domestic political context is this: plenty in the Labour movement and the wider British left have long clamoured for this to happen. Labour has, in recent years, haemorrhaged support in many communities with a significant Muslim population.\n\nFor a new British prime minister seeking to bind as many on the left - and beyond - under Labour’s umbrella, this diplomatic intervention sits in that context. It also comes in the weeks before - at the United Nations and beyond - Burnham meets many of his international counterparts for the first time.",
+ "facts": [
+  {
+   "subject": "Burnham",
+   "predicate": "seeks to gather",
+   "object": "supporters on the left",
+   "evidence": "Burnham seeks to gather supporters on the left - and go further than his predecessor",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Burnham",
+   "predicate": "go further than",
+   "object": "his predecessor",
+   "evidence": "Burnham seeks to gather supporters on the left - and go further than his predecessor",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Britain",
+   "predicate": "marks",
+   "object": "another significant shift in Britain’s posture in the Middle East",
+   "evidence": "There is little doubt that today marks another significant shift in Britain’s posture in the Middle East, just as did the recognition of a Palestinian state did almost exactly one year ago.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Britain",
+   "predicate": "recognised",
+   "object": "a Palestinian state",
+   "evidence": "There is little doubt that today marks another significant shift in Britain’s posture in the Middle East, just as did the recognition of a Palestinian state did almost exactly one year ago.",
+   "date": "almost exactly one year ago",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Andy Burnham",
+   "predicate": "desires to go further than",
+   "object": "his predecessor Keir Starmer was willing to",
+   "evidence": "but also - in words and actions - an expression of Andy Burnham’s desire to go further than his predecessor Keir Starmer was willing to.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "senior figures"
+  },
+  {
+   "subject": "Ed Miliband",
+   "predicate": "believes",
+   "object": "a re-assertion of the logic of eventually arriving at a two state solution - a viable Palestinian state alongside Israel",
+   "evidence": "It is, the Foreign Secretary Ed Miliband believes, a re-assertion of the logic of eventually arriving at a two state solution - a viable Palestinian state alongside Israel.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Ed Miliband"
+  },
+  {
+   "subject": "Ed Miliband",
+   "predicate": "was alive to",
+   "object": "what he saw as the necessity of a response to accelerating settler violence",
+   "evidence": "Miliband, I’m told, was alive to what he saw as the necessity of a response to accelerating settler violence as soon as he arrived at the Foreign Office in July.",
+   "date": "in July",
+   "location": "the Foreign Office",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ed Miliband",
+   "predicate": "arrived at",
+   "object": "the Foreign Office",
+   "evidence": "Miliband, I’m told, was alive to what he saw as the necessity of a response to accelerating settler violence as soon as he arrived at the Foreign Office in July.",
+   "date": "in July",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sources",
+   "predicate": "talk of",
+   "object": "the diplomatic effort put into securing the breadth of co-ordinated international action today",
+   "evidence": "Sources talk of the diplomatic effort put into securing the breadth of co-ordinated international action today.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Sources"
+  },
+  {
+   "subject": "plenty in the Labour movement",
+   "predicate": "have long clamoured for",
+   "object": "this to happen",
+   "evidence": "plenty in the Labour movement and the wider British left have long clamoured for this to happen.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "plenty in the wider British left",
+   "predicate": "have long clamoured for",
+   "object": "this to happen",
+   "evidence": "plenty in the Labour movement and the wider British left have long clamoured for this to happen.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Labour",
+   "predicate": "has haemorrhaged",
+   "object": "support in many communities with a significant Muslim population",
+   "evidence": "Labour has, in recent years, haemorrhaged support in many communities with a significant Muslim population.",
+   "date": "in recent years",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a new British prime minister",
+   "predicate": "seeks to bind",
+   "object": "as many on the left - and beyond - under Labour’s umbrella",
+   "evidence": "For a new British prime minister seeking to bind as many on the left - and beyond - under Labour’s umbrella, this diplomatic intervention sits in that context.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "this diplomatic intervention",
+   "predicate": "sits in",
+   "object": "that context",
+   "evidence": "For a new British prime minister seeking to bind as many on the left - and beyond - under Labour’s umbrella, this diplomatic intervention sits in that context.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Burnham",
+   "predicate": "meets",
+   "object": "many of his international counterparts for the first time",
+   "evidence": "It also comes in the weeks before - at the United Nations and beyond - Burnham meets many of his international counterparts for the first time.",
+   "date": null,
+   "location": "at the United Nations and beyond",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

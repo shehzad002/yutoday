@@ -1,0 +1,71 @@
+[v2-dry-run] archived previous → /Users/edwardmaison/Desktop/YOUNEWS/growth/v2/dry-run-archive/2026-09-07T19-02-50-064Z
+[v2-dry-run] start {
+  dryRun: 'true',
+  autoPublish: 'false',
+  deskCompile: 'false',
+  store: '/Users/edwardmaison/Desktop/YOUNEWS/growth/v2/dry-run'
+}
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Trump plans US site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Parkville rais site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+[research] QUERY_REJECTED_LOW_INFORMATION:no_event_signal query="Trump Greenland"
+[v2-dry-run] stats {
+  discovered: 800,
+  countryRejected: 370,
+  duplicateClustered: 308,
+  lowImportance: 32,
+  poorSource: 29,
+  opinionRejected: 3,
+  insufficientFacts: 0,
+  keeperConflicts: 0,
+  researched: 19,
+  drafts: 15,
+  validationFailures: 14,
+  originalityHolds: 9,
+  sourceDominanceHolds: 0,
+  researchMoreHolds: 13,
+  ready: 1,
+  published: 0,
+  held: 36,
+  avgQuality: 73.4,
+  aiCalls: 16,
+  estimatedAiCostUsd: 0.0118,
+  discovered_US: 1583,
+  discovered_UK: 1584,
+  discovered_CA: 1048,
+  discovered_AU: 1043,
+  ready_US: 0,
+  ready_UK: 0,
+  ready_CA: 0,
+  ready_AU: 0,
+  notes: [
+    'DRY_RUN=true',
+    'AUTO_PUBLISH=false',
+    'keepers_protected=67',
+    'V2_ALLOW_DESK_COMPILE=false',
+    'v2_google_jobs=63',
+    'publisher_target_country_items=1577',
+    'discovery_categories={"entertainment":315,"unknown":702,"technology":634,"politics":997,"science":364,"sports":611,"health":528,"business":591,"world":436,"climate":80}',
+    'discovery_capped=800',
+    'research_queue=40/58',
+    'publish_blocked:DRY_RUN=true',
+    'research_attempts=40;source_searches=1854;two_source_ok=19;same_event_pass=48;same_event_reject=38;conflicting_facts=2;third_source_searches=59;third_source_recoveries=6;source_dominance_holds=0;research_more=13'
+  ],
+  warnings: []
+}
+[v2-dry-run] READY drafts: 1
+ - [q=92 orig=81 dom=0.583] INTL/sports Courtney Lawes returns to England squad after Sale Sharks move (273w)
+     Country: INTL — confidence 92
+     Event importance: 67
+     Independent sources: 2
+     Primary sources: 0
+     Dominant source ratio (facts): 58%
+     Expression overlap: 35%
+     Originality: 81
+     Verified facts: 8 (multi=2, core_multi=1)
+     Unsupported claims: 0 (automated)
+     Duplicate risk: low
+     Opinion: false
+     Scrape chrome: false
+     Quality score: 92
+     Critical: none
+[v2-dry-run] complete — nothing published

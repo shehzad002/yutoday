@@ -1,0 +1,28 @@
+{
+ "text": "EXCLUSIVE The elusive goal is in sight but the finish line is still a way off in the race to get a federal film and TV tax incentive bill passed and signed into law by Donald Trump, California’s junior senator says.\n\n“Over the past two years, Senator Adam Schiff has been working to build bipartisan support for his federal film tax incentive legislation,” a spokesperson for the man once known as the Congressman from Hollywood told Deadline this evening.",
+ "facts": [
+  {
+   "subject": "Donald Trump",
+   "predicate": "signed",
+   "family": "signed",
+   "object": "a federal film and TV tax incentive bill into law",
+   "evidence": "the race to get a federal film and TV tax incentive bill passed and signed into law by Donald Trump, California’s junior senator says.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": "California’s junior senator"
+  },
+  {
+   "subject": "Senator Adam Schiff",
+   "predicate": "has been working",
+   "object": "to build bipartisan support for his federal film tax incentive legislation",
+   "evidence": "“Over the past two years, Senator Adam Schiff has been working to build bipartisan support for his federal film tax incentive legislation,”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "a spokesperson for the man once known as the Congressman from Hollywood"
+  }
+ ]
+}

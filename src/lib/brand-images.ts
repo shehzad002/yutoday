@@ -6,8 +6,15 @@ export function articleImageUrl(slug: string) {
   return `${getSiteUrl()}/img/${encodeURIComponent(slug)}`;
 }
 
+/** Bump when the mark changes so Google recrawls favicon + Organization logo. */
+export const LOGO_VERSION = "6";
+
 export function publisherLogoUrl() {
-  return `${getSiteUrl()}/publisher-logo`;
+  return `${getSiteUrl()}/publisher-logo?v=${LOGO_VERSION}`;
+}
+
+export function faviconUrl(path: string) {
+  return `${path}${path.includes("?") ? "&" : "?"}v=${LOGO_VERSION}`;
 }
 
 export function defaultOgImageUrl() {

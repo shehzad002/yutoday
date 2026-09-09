@@ -1,0 +1,230 @@
+{
+ "text": "The transformation of the MCG into an NFL field of dreams is almost complete, but one of the sport’s more “scary” sights will be missing from Friday’s historic clash.\n\nAhead of the sell-out game between the Los Angeles Rams and San Francisco 49ers, the home of AFL and cricket has the full NFL vibe, complete with all the on-field markings required for a rectangular field of almost 110 metres long and 49m wide, vertical posts and painted end zones and team logos.\n\nThe field is not perfectly central, for the 49ers and Rams wanted the AFL coaches’ boxes they will use to be at the midfield line. The completed field also features the familiar yard lines, numbers and hash marks, helping to deal with yardage measurements.\n\nThere is dead spacing between the outside line of the field and bottom tier of seating of the oval-shaped venue, NFL officials opting not to fill these areas with seats because of potential beverage and amenity issues.\n\nNFL-mandated camera positions have been installed around the ground, while media have been shifted from the customary press box at centre-wing of the MCC members side to high in the stands.\n\nSenior event architect Todd Barnes of Populous, the company employed by the NFL to get the MCG ready for the game, said the MCG was spectacular, but suggested it could have more LED lighting inside the venue.\n\n“This is probably one of the best international stadiums that I’ve been in. But one of the things I’ve noticed in the NFL marketplaces is that the more LED [lighting] that you have, it just seems like it’s a really big deal,” he said.\n\nBarnes also believes the ground’s two high-definition LED scoreboards, which are 25.24 metres wide and 13.1 metres high, should be larger.\n\n“It just seems like it’s the way of the world, is just like getting the fans more integrated with more video type of stuff,” he said.\n\nAs ground works continue, including extended security areas outside the venue, the 49ers and Rams continue their pre-game preparations.\n\nThe 49ers were bracing for the Rams to unleash defensive duo Myles Garrett and Aaron Donald for the first time at the MCG on Friday, with Donald, a 185-centimetre, 127-kilogram, three-time defensive player of the year, beast, emerging from retirement on August 30 after two years out.\n\nBut the Rams coach Sean McVay revealed on Wednesday that Donald, a defensive end, was not ready to play.\n\n“He’s doing a great job. I think he’ll be ready to go sooner rather than later, but we’re making a decision that we think is best for him and for our team,” McVay said in Los Angeles, hours before his team boarded a chartered flight for Melbourne.\n\n“He’s attacked this the right way, but it would have been a really quick turnaround.”",
+ "facts": [
+  {
+   "subject": "MCG",
+   "predicate": "is",
+   "object": "almost complete",
+   "evidence": "The transformation of the MCG into an NFL field of dreams is almost complete, but one of the sport’s more “scary” sights will be missing from Friday’s historic clash.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "MCG",
+   "predicate": "has",
+   "object": "the full NFL vibe, complete with all the on-field markings required for a rectangular field of almost 110 metres long and 49m wide, vertical posts and painted end zones and team logos",
+   "evidence": "Ahead of the sell-out game between the Los Angeles Rams and San Francisco 49ers, the home of AFL and cricket has the full NFL vibe, complete with all the on-field markings required for a rectangular field of almost 110 metres long and 49m wide, vertical posts and painted end zones and team logos.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "49ers",
+   "predicate": "wanted",
+   "object": "the AFL coaches’ boxes they will use to be at the midfield line",
+   "evidence": "The field is not perfectly central, for the 49ers and Rams wanted the AFL coaches’ boxes they will use to be at the midfield line.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Rams",
+   "predicate": "wanted",
+   "object": "the AFL coaches’ boxes they will use to be at the midfield line",
+   "evidence": "The field is not perfectly central, for the 49ers and Rams wanted the AFL coaches’ boxes they will use to be at the midfield line.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "completed field",
+   "predicate": "features",
+   "object": "the familiar yard lines, numbers and hash marks",
+   "evidence": "The completed field also features the familiar yard lines, numbers and hash marks, helping to deal with yardage measurements.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NFL officials",
+   "predicate": "opted",
+   "object": "not to fill these areas with seats because of potential beverage and amenity issues",
+   "evidence": "There is dead spacing between the outside line of the field and bottom tier of seating of the oval-shaped venue, NFL officials opting not to fill these areas with seats because of potential beverage and amenity issues.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "NFL-mandated camera positions",
+   "predicate": "have been installed",
+   "object": "around the ground",
+   "evidence": "NFL-mandated camera positions have been installed around the ground, while media have been shifted from the customary press box at centre-wing of the MCC members side to high in the stands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "media",
+   "predicate": "have been shifted",
+   "object": "from the customary press box at centre-wing of the MCC members side to high in the stands",
+   "evidence": "NFL-mandated camera positions have been installed around the ground, while media have been shifted from the customary press box at centre-wing of the MCC members side to high in the stands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Todd Barnes",
+   "predicate": "said",
+   "family": "told",
+   "object": "the MCG was spectacular, but suggested it could have more LED lighting inside the venue",
+   "evidence": "Senior event architect Todd Barnes of Populous, the company employed by the NFL to get the MCG ready for the game, said the MCG was spectacular, but suggested it could have more LED lighting inside the venue.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Todd Barnes"
+  },
+  {
+   "subject": "Todd Barnes",
+   "predicate": "suggested",
+   "family": "called_for",
+   "object": "it could have more LED lighting inside the venue",
+   "evidence": "Senior event architect Todd Barnes of Populous, the company employed by the NFL to get the MCG ready for the game, said the MCG was spectacular, but suggested it could have more LED lighting inside the venue.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Todd Barnes"
+  },
+  {
+   "subject": "Todd Barnes",
+   "predicate": "believes",
+   "object": "the ground’s two high-definition LED scoreboards, which are 25.24 metres wide and 13.1 metres high, should be larger",
+   "evidence": "Barnes also believes the ground’s two high-definition LED scoreboards, which are 25.24 metres wide and 13.1 metres high, should be larger.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Todd Barnes"
+  },
+  {
+   "subject": "ground works",
+   "predicate": "continue",
+   "object": "including extended security areas outside the venue",
+   "evidence": "As ground works continue, including extended security areas outside the venue, the 49ers and Rams continue their pre-game preparations.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "49ers",
+   "predicate": "continue",
+   "object": "their pre-game preparations",
+   "evidence": "As ground works continue, including extended security areas outside the venue, the 49ers and Rams continue their pre-game preparations.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Rams",
+   "predicate": "continue",
+   "object": "their pre-game preparations",
+   "evidence": "As ground works continue, including extended security areas outside the venue, the 49ers and Rams continue their pre-game preparations.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "49ers",
+   "predicate": "were bracing",
+   "object": "for the Rams to unleash defensive duo Myles Garrett and Aaron Donald for the first time at the MCG on Friday",
+   "evidence": "The 49ers were bracing for the Rams to unleash defensive duo Myles Garrett and Aaron Donald for the first time at the MCG on Friday, with Donald, a 185-centimetre, 127-kilogram, three-time defensive player of the year, beast, emerging from retirement on August 30 after two years out.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Aaron Donald",
+   "predicate": "emerged",
+   "object": "from retirement on August 30 after two years out",
+   "evidence": "The 49ers were bracing for the Rams to unleash defensive duo Myles Garrett and Aaron Donald for the first time at the MCG on Friday, with Donald, a 185-centimetre, 127-kilogram, three-time defensive player of the year, beast, emerging from retirement on August 30 after two years out.",
+   "date": "August 30",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "revealed",
+   "family": "told",
+   "object": "Donald, a defensive end, was not ready to play",
+   "evidence": "But the Rams coach Sean McVay revealed on Wednesday that Donald, a defensive end, was not ready to play.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Sean McVay"
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "said",
+   "family": "told",
+   "object": "He’s doing a great job. I think he’ll be ready to go sooner rather than later, but we’re making a decision that we think is best for him and for our team",
+   "evidence": "\"He’s doing a great job. I think he’ll be ready to go sooner rather than later, but we’re making a decision that we think is best for him and for our team,\" McVay said in Los Angeles, hours before his team boarded a chartered flight for Melbourne.",
+   "date": null,
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Sean McVay"
+  },
+  {
+   "subject": "Sean McVay",
+   "predicate": "said",
+   "family": "told",
+   "object": "He’s attacked this the right way, but it would have been a really quick turnaround",
+   "evidence": "\"He’s attacked this the right way, but it would have been a really quick turnaround.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Sean McVay"
+  },
+  {
+   "subject": "team",
+   "predicate": "boarded",
+   "object": "a chartered flight for Melbourne",
+   "evidence": "\"He’s doing a great job. I think he’ll be ready to go sooner rather than later, but we’re making a decision that we think is best for him and for our team,\" McVay said in Los Angeles, hours before his team boarded a chartered flight for Melbourne.",
+   "date": null,
+   "location": "Los Angeles",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_858138834e544159",
+  "title": "‘Safety, security and service’: behind the scenes with police at Arsenal v Chelsea",
+  "sources": [
+    "https://www.theguardian.com/football/2026/sep/06/exceptional-arteta-arsenal-fightback-win-chelsea",
+    "https://von.gov.ng/clinical-arsenal-tames-chelsea-at-emirates-stadium/"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "no_verified_multi_core;malformed=0;unsupported=0",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/football/2026/sep/06/exceptional-arteta-arsenal-fightback-win-chelsea",
+      "sample": [
+        "Mikel Arteta warned that Arsenal are capable of hitting even greater heights after the Premier League champions sent a statement to their title rivals by fighting back from a goal down to beat Chelsea on Sunday.",
+        "Arteta’s side were under pressure after conceding for the first time this season when Morgan Rogers struck early at the Emirates Stadium, but the response to the setback was outstanding. Kai Havertz equalised before conjuring a brilliant dummy for a rejuvenated Martin Ødegaard to",
+        "“It was an exceptional performance,” Arteta said. “I enjoyed every minute from beginning to end, and the beginning was tough. But the team responded in a spectacular way – the conviction, the determination, the quality. It was beautiful. It was a fascinating game."
+      ]
+    },
+    {
+      "url": "https://von.gov.ng/clinical-arsenal-tames-chelsea-at-emirates-stadium/",
+      "sample": [
+        "Arsenal delivered a tactical masterclass at the Emirates Stadium, taming a spirited Chelsea side with a commanding 2-1 Premier League victory in a high-stakes London derby.",
+        "The Gunners conceded ​their first goal of the season when England midfielder, Morgan Rogers, stunned the home fans as he swung his right foot at a dropping ball to place a volley past goalkeeper David Raya.",
+        "Arsenal thought they had levelled shortly afterwards when Riccardo Calafiori bundled in after Ezri Konsa’s effort had ​come back off the post in ​a goalmouth scramble, but a VAR ⁠check adjudged Konsa to have been offside."
+      ]
+    }
+  ]
+}

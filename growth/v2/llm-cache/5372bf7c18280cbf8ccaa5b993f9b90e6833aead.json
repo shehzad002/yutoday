@@ -1,0 +1,107 @@
+{
+ "text": "As Shohei Ohtani strode up to the plate Monday, Michael Bublé’s voice crooned over the Dodger Stadium speakers as always. But after four games out of the lineup, the song seemed to be asking fans to believe:\n\nOhtani at least looked more comfortable in the batter’s box than he did Wednesday, when pain in his biceps had him shaking his right arm. But his performance at the plate still remains in a slump — he went 0 for 3 with a walk in the Dodgers’ 6-3 win over the Cincinnati Reds.\n\n“It’s hard to really feel 100% at any time in the season,” Ohtani said through interpreter Will Ireton. “So I wouldn’t say I’m there.”\n\nRoberts will continue to closely monitor Ohtani, saying he’ll see how the superstar designated hitter feels Tuesday before finalizing any decisions about playing time.",
+ "facts": [
+  {
+   "subject": "Shohei Ohtani",
+   "predicate": "strode up",
+   "object": "to the plate",
+   "evidence": "As Shohei Ohtani strode up to the plate Monday, Michael Bublé’s voice crooned over the Dodger Stadium speakers as always.",
+   "date": "Monday",
+   "location": "Dodger Stadium",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Michael Bublé’s voice",
+   "predicate": "crooned",
+   "object": "over the Dodger Stadium speakers",
+   "evidence": "As Shohei Ohtani strode up to the plate Monday, Michael Bublé’s voice crooned over the Dodger Stadium speakers as always.",
+   "date": "Monday",
+   "location": "Dodger Stadium",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ohtani",
+   "predicate": "looked",
+   "object": "more comfortable in the batter’s box",
+   "evidence": "Ohtani at least looked more comfortable in the batter’s box than he did Wednesday, when pain in his biceps had him shaking his right arm.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "pain in his biceps",
+   "predicate": "had",
+   "object": "him shaking his right arm",
+   "evidence": "Ohtani at least looked more comfortable in the batter’s box than he did Wednesday, when pain in his biceps had him shaking his right arm.",
+   "date": "Wednesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ohtani",
+   "predicate": "went",
+   "object": "0 for 3 with a walk",
+   "evidence": "But his performance at the plate still remains in a slump — he went 0 for 3 with a walk in the Dodgers’ 6-3 win over the Cincinnati Reds.",
+   "date": null,
+   "location": null,
+   "quantity": "0 for 3 with a walk",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dodgers",
+   "predicate": "won",
+   "family": "scored_or_defeated",
+   "object": "6-3 over the Cincinnati Reds",
+   "evidence": "But his performance at the plate still remains in a slump — he went 0 for 3 with a walk in the Dodgers’ 6-3 win over the Cincinnati Reds.",
+   "date": null,
+   "location": null,
+   "quantity": "6-3",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ohtani",
+   "predicate": "said",
+   "family": "said",
+   "object": "\"It’s hard to really feel 100% at any time in the season, So I wouldn’t say I’m there.\"",
+   "evidence": "“It’s hard to really feel 100% at any time in the season,” Ohtani said through interpreter Will Ireton. “So I wouldn’t say I’m there.”",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Roberts",
+   "predicate": "will continue to closely monitor",
+   "object": "Ohtani",
+   "evidence": "Roberts will continue to closely monitor Ohtani, saying he’ll see how the superstar designated hitter feels Tuesday before finalizing any decisions about playing time.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Roberts",
+   "predicate": "said",
+   "family": "said",
+   "object": "he’ll see how the superstar designated hitter feels Tuesday before finalizing any decisions about playing time",
+   "evidence": "Roberts will continue to closely monitor Ohtani, saying he’ll see how the superstar designated hitter feels Tuesday before finalizing any decisions about playing time.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Roberts"
+  }
+ ]
+}

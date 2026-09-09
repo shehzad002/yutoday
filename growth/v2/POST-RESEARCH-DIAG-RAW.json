@@ -1,0 +1,515 @@
+{
+  "packets": [
+    {
+      "kind": "draft",
+      "title": "Hurricane Lowell Approaches Western Hawaii as Category 3 Storm",
+      "country": "INTL",
+      "category": "climate",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 54,
+      "expr": 0.533,
+      "ngram": 8,
+      "finger": 0.15,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.556,
+      "indie": 2,
+      "multi": 3,
+      "verified": 13,
+      "sources": [
+        "CBS News",
+        "apnews.com"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Harry loses 2024 legal challenge over UK security downgrade",
+      "country": "UK",
+      "category": "world",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 63,
+      "expr": 0.465,
+      "ngram": 8,
+      "finger": 0,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.714,
+      "indie": 2,
+      "multi": 3,
+      "verified": 6,
+      "sources": [
+        "National Post",
+        "CBS News"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Israeli Airstrikes Kill 12 in Southern Lebanon, Hospital Damaged in Tyre",
+      "country": "INTL",
+      "category": "health",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 51,
+      "expr": 0.413,
+      "ngram": 8,
+      "finger": 0.15,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.529,
+      "indie": 2,
+      "multi": 3,
+      "verified": 11,
+      "sources": [
+        "uk.news.yahoo.com",
+        "AP News"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Warriors' Eden Park Move, Tuivasa-Sheck's Return, and Boyd's Season-End Injury",
+      "country": "INTL",
+      "category": "sports",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 59,
+      "expr": 0.592,
+      "ngram": 8,
+      "finger": 0,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.621,
+      "indie": 2,
+      "multi": 1,
+      "verified": 16,
+      "sources": [
+        "Dan Walsh",
+        "nzherald.co.nz"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "AfD secures automatic control of Saxony-Anhalt government after state election",
+      "country": "INTL",
+      "category": "business",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 56,
+      "expr": 0.708,
+      "ngram": 6,
+      "finger": 0,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.522,
+      "indie": 2,
+      "multi": 3,
+      "verified": 17,
+      "sources": [
+        "CBS News",
+        "apnews.com"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Trump’s 2026 Greenland oil project approval sparks Canadian tariff response",
+      "country": "US",
+      "category": "politics",
+      "status": "HOLD",
+      "q": 69,
+      "orig": 61,
+      "expr": 0.442,
+      "ngram": 8,
+      "finger": 0.05,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:69",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.783,
+      "indie": 2,
+      "multi": 2,
+      "verified": 12,
+      "sources": [
+        "The Globe and Mail",
+        "ca.news.yahoo.com"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE",
+        "SOURCE_DOMINANT"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Aston Villa Midfield Focus as Champions League League Phase Schedule Confirmed",
+      "country": "INTL",
+      "category": "sports",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 86,
+      "expr": 0.33,
+      "ngram": 5,
+      "finger": 0,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_CORE_NOT_MULTI_SUPPORTED; quality_below_threshold:70",
+      "critical": "Critical: HOLD_CORE_NOT_MULTI_SUPPORTED",
+      "dom": 0.55,
+      "indie": 2,
+      "multi": 3,
+      "verified": 20,
+      "sources": [
+        "Francesco Porzio",
+        "nytimes.com"
+      ],
+      "riskFlags": [
+        "LOW_FACT_DENSITY"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Global Summer Box Office Hits Record $4.76 Billion",
+      "country": "INTL",
+      "category": "entertainment",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 79,
+      "expr": 0.485,
+      "ngram": 5,
+      "finger": 0.075,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_CORE_NOT_MULTI_SUPPORTED; quality_below_threshold:70",
+      "critical": "Critical: HOLD_CORE_NOT_MULTI_SUPPORTED",
+      "dom": 0.5,
+      "indie": 2,
+      "multi": 2,
+      "verified": 9,
+      "sources": [
+        "Variety",
+        "Deadline"
+      ],
+      "riskFlags": [
+        "LOW_FACT_DENSITY"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Joey Barton appears via video link in Liverpool prison plea hearing",
+      "country": "UK",
+      "category": "world",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 51,
+      "expr": 0.653,
+      "ngram": 8,
+      "finger": 0.225,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.692,
+      "indie": 2,
+      "multi": 1,
+      "verified": 7,
+      "sources": [
+        "Press Association",
+        "uk.news.yahoo.com"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "UK to Ban Trade with Illegal Israeli Settlements",
+      "country": "UK",
+      "category": "politics",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 58,
+      "expr": 0.521,
+      "ngram": 8,
+      "finger": 0.1,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.595,
+      "indie": 2,
+      "multi": 3,
+      "verified": 20,
+      "sources": [
+        "aljazeera.com",
+        "The Guardian"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Iran Strikes Strait of Hormuz Amid US Dispute; Israel and Hezbollah Clash in Lebanon",
+      "country": "INTL",
+      "category": "politics",
+      "status": "HOLD",
+      "q": 70,
+      "orig": 54,
+      "expr": 0.561,
+      "ngram": 8,
+      "finger": 0.05,
+      "holdSrc": true,
+      "holdDep": true,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "HOLD_SOURCE_DERIVATIVE; HOLD_SOURCE_DEPENDENT; quality_below_threshold:70",
+      "critical": "Critical: HOLD_SOURCE_DERIVATIVE",
+      "dom": 0.52,
+      "indie": 2,
+      "multi": 2,
+      "verified": 13,
+      "sources": [
+        "CBS News",
+        "abc.net.au"
+      ],
+      "riskFlags": [
+        "SOURCE_DERIVATIVE"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Bernie Ecclestone detained at Portuguese airport following firearm incident",
+      "country": "INTL",
+      "category": "sports",
+      "status": "REJECTED",
+      "q": 75,
+      "orig": 83,
+      "expr": 0.301,
+      "ngram": 5,
+      "finger": 0.075,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "quality_below_threshold:75",
+      "critical": "Critical: none",
+      "dom": 0.75,
+      "indie": 2,
+      "multi": 3,
+      "verified": 8,
+      "sources": [
+        "Miguel Dantas in Porto",
+        "sportsnet.ca"
+      ],
+      "riskFlags": [
+        "SOURCE_DOMINANT"
+      ]
+    },
+    {
+      "kind": "draft",
+      "title": "Russia orders closure of German consulate in Saint Petersburg",
+      "country": "AU",
+      "category": "world",
+      "status": "REJECTED",
+      "q": 83,
+      "orig": 72,
+      "expr": 0.474,
+      "ngram": 4,
+      "finger": 0,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "quality_below_threshold:83",
+      "critical": "Critical: none",
+      "dom": 0.6,
+      "indie": 2,
+      "multi": 3,
+      "verified": 5,
+      "sources": [
+        "ABC Australia",
+        "politico.eu"
+      ],
+      "riskFlags": []
+    },
+    {
+      "kind": "draft",
+      "title": "Syrian nuclear reactor construction completed after Assad’s fall",
+      "country": "AU",
+      "category": "world",
+      "status": "REJECTED",
+      "q": 82,
+      "orig": 63,
+      "expr": 0.585,
+      "ngram": 6,
+      "finger": 0.075,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "quality_below_threshold:82",
+      "critical": "Critical: none",
+      "dom": 0.545,
+      "indie": 2,
+      "multi": 3,
+      "verified": 8,
+      "sources": [
+        "Al-Monitor",
+        "The Guardian"
+      ],
+      "riskFlags": []
+    },
+    {
+      "kind": "draft",
+      "title": "Courtney Lawes returns to England squad after Sale Sharks move",
+      "country": "INTL",
+      "category": "sports",
+      "status": "READY",
+      "q": 92,
+      "orig": 81,
+      "expr": 0.353,
+      "ngram": 5,
+      "finger": 0,
+      "holdSrc": false,
+      "holdDep": false,
+      "holdTitle": false,
+      "holdExcl": false,
+      "holdReason": "awaiting_activation",
+      "critical": "Critical: none",
+      "dom": 0.583,
+      "indie": 2,
+      "multi": 2,
+      "verified": 8,
+      "sources": [
+        "Gerard Meagher",
+        "BBC"
+      ],
+      "riskFlags": []
+    },
+    {
+      "kind": "write_fail",
+      "title": "Is Polymarket Legal in California? September 2026 Status",
+      "country": "US",
+      "category": "sports",
+      "status": "HOLD",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=0",
+      "sources": [
+        "James Holliman",
+        "gov.uk"
+      ]
+    },
+    {
+      "kind": "write_fail",
+      "title": "Witkoff touts 'substantive progress' after peace talks with Ukraine, Russia",
+      "country": "UK",
+      "category": "politics",
+      "status": "HOLD",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=2",
+      "sources": [
+        "The Hill",
+        "The Independent",
+        "Axios"
+      ]
+    },
+    {
+      "kind": "write_fail",
+      "title": "Bond market increases risks to the global economy — ABC News Australia",
+      "country": "AU",
+      "category": "politics",
+      "status": "HOLD",
+      "rejectReason": "title_fact",
+      "rejectDetail": "HOLD_TITLE_FACT_CONTRADICTION:lost_vs_won",
+      "sources": [
+        "UA.NEWS",
+        "Google News",
+        "David Taylor"
+      ]
+    },
+    {
+      "kind": "write_fail",
+      "title": "Coming up in the Commons 7-11 September - UK Parliament",
+      "country": "UK",
+      "category": "politics",
+      "status": "HOLD",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=0",
+      "sources": [
+        "UK Parliament",
+        "TCI SUN Newspaper",
+        "London Evening Standard"
+      ]
+    }
+  ],
+  "writeFails": [
+    {
+      "id": "c_361b7c332d57239b",
+      "title": "Is Polymarket Legal in California? September 2026 Status",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=0"
+    },
+    {
+      "id": "c_bb599b119ebd4f2f",
+      "title": "Witkoff touts 'substantive progress' after peace talks with Ukraine, Russia",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=2"
+    },
+    {
+      "id": "c_d2eae068ec5b5542",
+      "title": "Bond market increases risks to the global economy — ABC News Australia",
+      "rejectReason": "title_fact",
+      "rejectDetail": "HOLD_TITLE_FACT_CONTRADICTION:lost_vs_won"
+    },
+    {
+      "id": "c_fc070251ee2e1620",
+      "title": "Coming up in the Commons 7-11 September - UK Parliament",
+      "rejectReason": "research_more",
+      "rejectDetail": "RESEARCH_MORE:core_not_multi_supported:multiCore=0,multi=0"
+    }
+  ]
+}

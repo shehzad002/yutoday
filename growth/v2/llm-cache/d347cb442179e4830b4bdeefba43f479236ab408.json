@@ -1,0 +1,17 @@
+{
+ "text": "The Energy Department on Tuesday announced a $1.9 billion loan to NextEra Energy to finance the restart of the Duane Arnold Nuclear Plant in Iowa.",
+ "facts": [
+  {
+   "subject": "The Energy Department",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "a $1.9 billion loan to NextEra Energy to finance the restart of the Duane Arnold Nuclear Plant in Iowa",
+   "evidence": "The Energy Department on Tuesday announced a $1.9 billion loan to NextEra Energy to finance the restart of the Duane Arnold Nuclear Plant in Iowa.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

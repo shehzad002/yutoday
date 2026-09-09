@@ -1,0 +1,17 @@
+{
+ "text": "The Treasury Department sanctioned Iranian oil traders Tuesday.",
+ "facts": [
+  {
+   "subject": "The Treasury Department",
+   "predicate": "sanctioned",
+   "family": "sanctioned",
+   "object": "Iranian oil traders",
+   "evidence": "The Treasury Department sanctioned Iranian oil traders Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

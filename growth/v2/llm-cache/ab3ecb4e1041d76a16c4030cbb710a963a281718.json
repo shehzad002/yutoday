@@ -1,0 +1,27 @@
+{
+ "text": "The Scottish Government announced plans to reduce NHS health boards from 14 to two on Tuesday.\n\nOfficials said the reform is part of a long-term efficiency programme dating back several years.",
+ "facts": [
+  {
+   "subject": "The Scottish Government",
+   "predicate": "announced plans to reduce",
+   "object": "NHS health boards from 14 to two",
+   "evidence": "The Scottish Government announced plans to reduce NHS health boards from 14 to two on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Officials",
+   "predicate": "said",
+   "object": "the reform is part of a long-term efficiency programme dating back several years",
+   "evidence": "Officials said the reform is part of a long-term efficiency programme dating back several years.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Officials"
+  }
+ ]
+}

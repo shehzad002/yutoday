@@ -1,0 +1,16 @@
+{
+ "text": "A hurricane warning was in effect for Kauai and Niihau as Hurricane Lowell passed west of the islands.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "passed",
+   "object": "west of the islands",
+   "evidence": "A hurricane warning was in effect for Kauai and Niihau as Hurricane Lowell passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

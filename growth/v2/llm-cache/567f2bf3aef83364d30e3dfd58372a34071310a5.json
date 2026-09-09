@@ -1,0 +1,49 @@
+{
+ "text": "UPDATED with evacuation order: Malibu City officials have just issued an evacuation order for much of the Point Lechuza community near Broad Beach after a sinkhole opened up in the driveway of one beachfront property. Specifically, the homes on the sand and on the other side of Sea Level Drive fall under the order. See map below.\n\nWhile many Angelenos were busy dealing with unseasonable rain from the remnants of Hurricane Marie, beach communities have been hit hard by high tides and massive waves associated with the storm. Among the most-impacted enclaves are Malibu, where a sinkhole opened up under one multimillion dollar beachfront home; Pacific Palisades, where the waterfront has been […]",
+ "facts": [
+  {
+   "subject": "Malibu City officials",
+   "predicate": "issued",
+   "object": "an evacuation order for much of the Point Lechuza community near Broad Beach",
+   "evidence": "Malibu City officials have just issued an evacuation order for much of the Point Lechuza community near Broad Beach after a sinkhole opened up in the driveway of one beachfront property.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a sinkhole",
+   "predicate": "opened up",
+   "object": "in the driveway of one beachfront property",
+   "evidence": "Malibu City officials have just issued an evacuation order for much of the Point Lechuza community near Broad Beach after a sinkhole opened up in the driveway of one beachfront property.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "beach communities",
+   "predicate": "have been hit hard",
+   "object": "by high tides and massive waves associated with the storm",
+   "evidence": "beach communities have been hit hard by high tides and massive waves associated with the storm.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "a sinkhole",
+   "predicate": "opened up",
+   "object": "under one multimillion dollar beachfront home",
+   "evidence": "Malibu, where a sinkhole opened up under one multimillion dollar beachfront home;",
+   "date": null,
+   "location": "Malibu",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

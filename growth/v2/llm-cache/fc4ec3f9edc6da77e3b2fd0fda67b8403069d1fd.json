@@ -1,0 +1,115 @@
+{
+ "text": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"\n\n\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\" he wrote in a Truth Social post Monday. \"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"\n\nTrump's post closed with a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"\n\nMonday's post lands a fortnight into a renewed trade war with Canada that shows no sign of easing. The U.S.'s 50 percent tariffs took effect last month on roughly $28 billion of Canadian exports after Prime Minister Mark Carney walked away \n\nIt is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month.",
+ "facts": [
+  {
+   "subject": "President Donald Trump",
+   "predicate": "called for",
+   "object": "Bombardier to be shut out of the American market",
+   "evidence": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "declared",
+   "object": "the Canadian plane manufacturer's aircraft \"aren't good enough\"",
+   "evidence": "President Donald Trump called for Bombardier to be shut out of the American market, declaring in a social media post that the Canadian plane manufacturer's aircraft \"aren't good enough.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "wrote",
+   "object": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\"",
+   "evidence": "\"NO MORE SELLING BOMBARDIER IN THE UNITED STATES!\" he wrote in a Truth Social post Monday.",
+   "date": "Monday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Donald Trump",
+   "predicate": "wrote",
+   "object": "\"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"",
+   "evidence": "\"If they want our Market, they must build here, and stop treating America like a 'piggybank.'\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump's post",
+   "predicate": "closed with",
+   "object": "a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"",
+   "evidence": "Trump's post closed with a call to \"BUY AMERICAN. FLY ON AMERICAN AIRLINERS. ENJOY AMERICAN LIQUOR AND BEVERAGES. SAIL ON LAKE AMERICA.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Monday's post",
+   "predicate": "lands",
+   "object": "a fortnight into a renewed trade war with Canada",
+   "evidence": "Monday's post lands a fortnight into a renewed trade war with Canada that shows no sign of easing.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the U.S.",
+   "predicate": "took effect",
+   "object": "50 percent tariffs last month on roughly $28 billion of Canadian exports",
+   "evidence": "The U.S.'s 50 percent tariffs took effect last month on roughly $28 billion of Canadian exports after Prime Minister Mark Carney walked away",
+   "date": "last month",
+   "location": null,
+   "quantity": "$28 billion",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the president",
+   "predicate": "has threatened",
+   "object": "Bombardier by name",
+   "evidence": "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month.",
+   "date": "this year",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the president",
+   "predicate": "appeared to be",
+   "object": "the latest escalation in the trade war",
+   "evidence": "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the president",
+   "predicate": "started",
+   "object": "the trade war with America's northern neighbor",
+   "evidence": "It is the second time this year the president has threatened Bombardier, a Montreal-based manufacturer, by name and appeared to be the latest escalation in the trade war he started with America's northern neighbor last month.",
+   "date": "last month",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

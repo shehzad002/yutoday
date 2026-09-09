@@ -1,0 +1,17 @@
+{
+ "text": "The first game of the NFL season is usually played on a Thursday night, but that won't be happening this year. For just the second time in league history, the NFL will be kicking off on a Wednesday, so be sure to mark your calendar for 8:20 p.m. ET on Sept. 9.",
+ "facts": [
+  {
+   "subject": "NFL",
+   "predicate": "will be kicking off",
+   "family": "launched",
+   "object": "on a Wednesday",
+   "evidence": "For just the second time in league history, the NFL will be kicking off on a Wednesday, so be sure to mark your calendar for 8:20 p.m. ET on Sept. 9.",
+   "date": "Sept. 9",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+ "facts": [
+  {
+   "subject": "Trey Parker",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "that the show will supposedly change its title to South America",
+   "evidence": "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Matt Stone",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "that the show will supposedly change its title to South America",
+   "evidence": "Creators Trey Parker and Matt Stone announced Tuesday that the show will supposedly change its title to South America.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

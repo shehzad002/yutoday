@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-09-08T23:00:38.786Z",
+  "mode": "STOP_BEFORE_WRITING",
+  "braveKeyPresent": true,
+  "discovered": 5266,
+  "clustered": 569,
+  "rankable": 73,
+  "A": {
+    "selected": 50,
+    "researchOk": 29,
+    "independentSourcesGe2": 30,
+    "verifiedMultiCore": 0,
+    "FACT_GRAPH_VALID": 0,
+    "WRITE_ELIGIBLE": 0,
+    "terminals": {
+      "NO_SECOND_SOURCE": 3,
+      "SECOND_SOURCE_NOT_SAME_EVENT": 12,
+      "SOURCE_NOT_INDEPENDENT": 0,
+      "EXTRACTION_FAILED": 6,
+      "NO_SHARED_CORE": 21,
+      "CORE_ROLE_MISMATCH": 0,
+      "CORE_ENTAILMENT_FAILED": 0,
+      "FACT_GRAPH_INVALID": 0,
+      "INSUFFICIENT_VERIFIED_CORE": 0,
+      "SOURCE_DOMINANCE": 0,
+      "EVENT_PURITY_FAILED": 8,
+      "OTHER": 0,
+      "WRITE_ELIGIBLE": 0
+    }
+  },
+  "B": {
+    "selected": 50,
+    "researchOk": 30,
+    "independentSourcesGe2": 31,
+    "verifiedMultiCore": 1,
+    "FACT_GRAPH_VALID": 1,
+    "WRITE_ELIGIBLE": 1,
+    "terminals": {
+      "NO_SECOND_SOURCE": 2,
+      "SECOND_SOURCE_NOT_SAME_EVENT": 17,
+      "SOURCE_NOT_INDEPENDENT": 0,
+      "EXTRACTION_FAILED": 1,
+      "NO_SHARED_CORE": 19,
+      "CORE_ROLE_MISMATCH": 0,
+      "CORE_ENTAILMENT_FAILED": 0,
+      "FACT_GRAPH_INVALID": 0,
+      "INSUFFICIENT_VERIFIED_CORE": 0,
+      "SOURCE_DOMINANCE": 0,
+      "EVENT_PURITY_FAILED": 10,
+      "OTHER": 0,
+      "WRITE_ELIGIBLE": 1
+    }
+  },
+  "uniqueHumanSafeWriteEligibleB": 1,
+  "brave": {
+    "apiRequests": 67,
+    "eventsInvoked": 40,
+    "newIndependentCandidateUrls": 101,
+    "rejectedSyndication": 152,
+    "rejectedWrongEvent": 79,
+    "incrementalTwoSourceSuccesses": 1,
+    "incrementalVerifiedCore": 1
+  },
+  "writeEligibleB": [
+    {
+      "title": "Trump says Canadian products to be removed from U.S. government contract lists in response to counter-tariffs - CBC",
+      "clusterId": "c_1fb1529cf13cd54a"
+    }
+  ]
+}

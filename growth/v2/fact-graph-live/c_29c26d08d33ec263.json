@@ -1,0 +1,11 @@
+{
+  "clusterId": "c_29c26d08d33ec263",
+  "title": "Joey Barton: Former footballer to stay in custody ahead of assault trial next year - Sky News",
+  "factGraphValid": false,
+  "action": "HOLD_FACT_GRAPH",
+  "reason": "event_purity=0.286;contaminants=ievous-bodily-harm-in-golf-club-incident:He pleaded not guilty to causing grievous bodily harm with i|ievous-bodily-harm-in-golf-club-incident:Judge Andrew Menary set a trial date of 1 September, with th",
+  "multiSupportedCoreFacts": 0,
+  "eventPurity": 0.286,
+  "coreAudit": [],
+  "writerProvenanceStripped": true
+}

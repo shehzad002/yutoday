@@ -1,0 +1,27 @@
+{
+ "text": "U.S. President Donald Trump told Russian President Vladimir Putin on Tuesday in a phone call that he wanted a swift end to the war in Ukraine.",
+ "facts": [
+  {
+   "subject": "U.S. President Donald Trump",
+   "predicate": "told",
+   "object": "Russian President Vladimir Putin",
+   "evidence": "U.S. President Donald Trump told Russian President Vladimir Putin on Tuesday in a phone call that he wanted a swift end to the war in Ukraine.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. President Donald Trump",
+   "predicate": "wanted",
+   "object": "a swift end to the war in Ukraine",
+   "evidence": "U.S. President Donald Trump told Russian President Vladimir Putin on Tuesday in a phone call that he wanted a swift end to the war in Ukraine.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

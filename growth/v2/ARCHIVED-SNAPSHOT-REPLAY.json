@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "mode": "FROZEN_SNAPSHOT",
+    "recovery_pass": 4,
+    "recovery_fail": 0,
+    "FALSE_REJECT_recovered": 3,
+    "TRUE_REJECT_incorrectly_admitted": 0,
+    "false_multi_CORE": 0,
+    "inverted_malformed_CORE": 0,
+    "event_mixing": 0,
+    "provenance_contamination": 0,
+    "live_retrieval_failures": 0
+  },
+  "rows": [
+    {
+      "id": "settlement_ban",
+      "kind": "recovery",
+      "clusterId": "c_92392964d43ff39b",
+      "title": "Canada, France, UK to ban imports from Israeli settlements",
+      "gold": "FALSE_REJECT",
+      "verifiedMulti": 1,
+      "expectedOk": true,
+      "multiCore": [
+        {
+          "spo": "UK France Canada | announced | settlement import ban",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "south_park_rename",
+      "kind": "recovery",
+      "clusterId": "c_873e8dbe3fb30c5f",
+      "title": "‘South Park’ Is “Changing Its Name” to ‘South America’ for Season 29 to Mock Trump",
+      "gold": "FALSE_REJECT",
+      "verifiedMulti": 1,
+      "expectedOk": true,
+      "multiCore": [
+        {
+          "spo": "South Park | announced | name change",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "canada_retaliatory_tariffs",
+      "kind": "recovery",
+      "clusterId": "c_45530d95a5c57fa0",
+      "title": "Here’s where Canada’s counter-tariffs will hit Canadian wallets the hardest",
+      "gold": "UNKNOWN",
+      "verifiedMulti": 1,
+      "expectedOk": true,
+      "multiCore": [
+        {
+          "spo": "Canada | imposed | counter tariffs",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "carney_us_ties",
+      "kind": "recovery",
+      "clusterId": "c_d9a1a7b78559e652",
+      "title": "Carney: Canada relied 'too much' on 'easy' economic ties with US",
+      "gold": "UNKNOWN",
+      "verifiedMulti": 1,
+      "expectedOk": true,
+      "multiCore": [
+        {
+          "spo": "Mark Carney | said | economic ties",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "archived_c_29993a04fe3a49a6",
+      "kind": "archived_other",
+      "clusterId": "c_29993a04fe3a49a6",
+      "title": "US hits Iranian airlines with 'sweeping sanctions' under Operation Economic Outcast - Fox Business",
+      "gold": "UNKNOWN",
+      "verifiedMulti": 0,
+      "expectedOk": true,
+      "multiCore": [],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "archived_c_6a61197638300eb6",
+      "kind": "archived_other",
+      "clusterId": "c_6a61197638300eb6",
+      "title": "Hurricane Lowell’s bands bring rain, fierce wind and outages on Kauaʻi",
+      "gold": "FALSE_REJECT",
+      "verifiedMulti": 1,
+      "expectedOk": false,
+      "multiCore": [
+        {
+          "spo": "Hurricane Lowell | caused_impact | rain wind",
+          "sources": 2,
+          "entailment": "SUPPORTED"
+        }
+      ],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "archived_c_0915780eb1e2b59c",
+      "kind": "archived_other",
+      "clusterId": "c_0915780eb1e2b59c",
+      "title": "Bombardier caught in the crossfire of escalating U.S.-Canada feud",
+      "gold": "UNKNOWN",
+      "verifiedMulti": 0,
+      "expectedOk": true,
+      "multiCore": [],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "true_reject_c_575aa40055025e92",
+      "kind": "gold_true_reject",
+      "clusterId": "c_575aa40055025e92",
+      "title": "US Open 2026 quarter-finals: Tiafoe v Michelsen after Sabalenka edges out Noskova – live",
+      "gold": "TRUE_REJECT",
+      "verifiedMulti": 0,
+      "expectedOk": true,
+      "multiCore": [],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "true_reject_c_da0cc0171035bd20",
+      "kind": "gold_true_reject",
+      "clusterId": "c_da0cc0171035bd20",
+      "title": "England coaches tell Lawes and Marchant they need to prove themselves in Prem",
+      "gold": "TRUE_REJECT",
+      "verifiedMulti": 0,
+      "expectedOk": true,
+      "multiCore": [],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    },
+    {
+      "id": "true_reject_c_b14bb2d645d8842c",
+      "kind": "gold_true_reject",
+      "clusterId": "c_b14bb2d645d8842c",
+      "title": "U.S. downplays Iran's seizure of unmanned sub in Hormuz Strait",
+      "gold": "TRUE_REJECT",
+      "verifiedMulti": 0,
+      "expectedOk": true,
+      "multiCore": [],
+      "inverted": [],
+      "smithsonianTold": false,
+      "contaminated": false
+    }
+  ]
+}

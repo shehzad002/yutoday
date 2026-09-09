@@ -1,0 +1,27 @@
+{
+ "text": "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.\n\nTariffs are taxes or duties applied for importing certain goods, and as businesses generally face heightened costs, including from these new counter-tariff measures, experts say they may choose to pass them along to consumers by raising sti\n\nThese latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive sectors.\n\nAlthough the U.S. tariffs are mainly felt by American businesses and consumers, at least in the near term, some experts say Canada’s counter-tariff measures in response could soon lead to higher prices for Canadian consumers.\n\n“The longer this goes on, the longer that increased cost of business is kind of with us, the more it’s going to reduce our economy overall.”",
+ "facts": [
+  {
+   "subject": "Canada",
+   "predicate": "imposed",
+   "object": "new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion",
+   "evidence": "Canadian consumers are likely to face higher prices, even for some Canadian products, as a result of new counter-tariffs of up to 50 per cent on hundreds of U.S. goods worth about $28 billion.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "U.S. President Donald Trump",
+   "predicate": "imposed",
+   "object": "50 per cent tariffs on hundreds of Canadian products last month",
+   "evidence": "These latest counter-tariff measures come as a response to U.S. President Donald Trump imposing 50 per cent tariffs on hundreds of Canadian products last month, especially those within the dairy, alcohol and automotive sectors.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "c_6c5ab44bcef33b36",
+    "title": "Russia shutters German consulate as diplomatic freeze deepens",
+    "valid": true,
+    "multi": [
+      {
+        "claim": "Russia | announced | Monday  | date:September 18",
+        "subj": "Russia",
+        "pred": "announced",
+        "obj": "Monday ",
+        "ev": [
+          "Russia’s Ministry of Foreign Affairs announced on Monday that the consulate in the second city must cease operations by September 18",
+          "The Russian Foreign Ministry announced on Monday that it is closing Germany's consulate in St"
+        ]
+      }
+    ],
+    "reason": "ok"
+  },
+  {
+    "id": "c_0d54fdf7097ecb29",
+    "title": "Family of 14-year-old found dead in singer D4vd’s Tesla seeks the death penalty - NBC News",
+    "valid": false,
+    "multi": [],
+    "reason": "event_purity=0.333;contaminants=rnandez-calls-singer-face-dea-rcna596491:“If the death penalty were activated, it would be perfect fo|rnandez-calls-singer-face-dea-rcna596491:They released the statement on what would have been her 16th"
+  },
+  {
+    "id": "c_3a4beb3363edd043",
+    "title": "Ohio Democrat Amy Acton reflects on a ‘rough day’ as witnesses recall ‘frightening’ confrontation",
+    "valid": true,
+    "multi": [
+      {
+        "claim": "Democrat Amy Acton | charged | county fair",
+        "subj": "Democrat Amy Acton",
+        "pred": "charged",
+        "obj": "county fair",
+        "ev": [
+          "Democrat Amy Acton vowed to continue on as a “fierce warrior” in her campaign for Ohio governor Monday, a day after law enforcement official",
+          "WASHINGTON (AP) — An armed assailant charged toward the Democratic candidate for Ohio governor, Amy Acton, on Sunday during a campaign stop "
+        ]
+      }
+    ],
+    "reason": "ok"
+  },
+  {
+    "id": "c_121a807f06e6f25a",
+    "title": "Bernie Ecclestone questioned after shotgun found on his private jet in Portugal",
+    "valid": false,
+    "multi": [],
+    "reason": "no_verified_multi_core;malformed=0;unsupported=0"
+  },
+  {
+    "id": "c_71764aa0c1f563d3",
+    "title": "Bathla suspensions point to 'larger storm' coming in construction industry",
+    "valid": false,
+    "multi": [],
+    "reason": "no_verified_multi_core;malformed=0;unsupported=0"
+  },
+  {
+    "id": "c_858138834e544159",
+    "title": "‘Safety, security and service’: behind the scenes with police at Arsenal v Chelsea",
+    "valid": false,
+    "multi": [],
+    "reason": "no_verified_multi_core;malformed=0;unsupported=0"
+  }
+]

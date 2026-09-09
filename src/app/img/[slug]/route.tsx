@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { articleImageUrl, fetchRemoteImage } from "@/lib/brand-images";
 import { clearThumbnail } from "@/lib/media";
 import { OgCard } from "@/lib/og-card";
-import { ensureArticles, getArticle } from "@/lib/store";
+import { getArticle } from "@/lib/store";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -21,7 +21,6 @@ async function brandedPng(title: string, category: string) {
 
 export async function GET(_request: Request, { params }: Params) {
   const { slug } = await params;
-  await ensureArticles();
   const article = await getArticle(slug);
 
   if (!article) {

@@ -1,0 +1,27 @@
+{
+ "text": "A hurricane warning was in effect for Kauai and Niihau as Hurricane Milton passed west of the islands.",
+ "facts": [
+  {
+   "subject": "A hurricane warning",
+   "predicate": "was in effect",
+   "object": "for Kauai and Niihau",
+   "evidence": "A hurricane warning was in effect for Kauai and Niihau as Hurricane Milton passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hurricane Milton",
+   "predicate": "passed",
+   "object": "west of the islands",
+   "evidence": "A hurricane warning was in effect for Kauai and Niihau as Hurricane Milton passed west of the islands.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

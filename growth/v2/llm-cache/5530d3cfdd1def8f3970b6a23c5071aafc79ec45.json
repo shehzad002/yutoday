@@ -1,0 +1,17 @@
+{
+ "text": "Iran issued a warning to South Korea regarding energy imports amid Hormuz tensions.",
+ "facts": [
+  {
+   "subject": "Iran",
+   "predicate": "issued",
+   "family": "issued",
+   "object": "a warning to South Korea regarding energy imports amid Hormuz tensions",
+   "evidence": "Iran issued a warning to South Korea regarding energy imports amid Hormuz tensions.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

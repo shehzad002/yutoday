@@ -1,0 +1,15 @@
+---
+description: YuToday growth desk — keywords, traffic, and ranking work lives in growth/
+globs: growth/**
+alwaysApply: false
+---
+
+# Growth desk
+
+When the user wants growth, traffic, keywords, or ranking:
+
+1. Run `npm run growth` immediately.
+2. Read `growth/reports/latest.json`.
+3. Apply every fail/warn fix in code without asking.
+4. Run `npm run growth` again.
+5. Do not invent Search Console numbers.

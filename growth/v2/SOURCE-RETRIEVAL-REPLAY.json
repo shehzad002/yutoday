@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total": 1,
+    "twoSourcePackets": 1,
+    "twoSourceRate": 1,
+    "humanObvious": 1,
+    "humanObviousTwoSource": 1,
+    "humanObviousRate": 1,
+    "softSkipped": 0,
+    "publisherRecoveries": 0,
+    "alternateRecoveries": 0,
+    "extractionAtLeastOne": 1,
+    "targetHumanObvious": ">=6/10 if human-obvious existed (diag said 6 YES)",
+    "passBar": false
+  },
+  "rows": [
+    {
+      "title": "Israel Launches Deadly Strikes in Lebanon as Military Campaign Intensifies",
+      "priorClass": "EXTRACTION_FAILURE",
+      "humanObvious": "YES",
+      "ok": true,
+      "softStorySkipped": false,
+      "sources": 2,
+      "independentUrls": 2,
+      "publishers": "B:abc.net.au | B:news.com.au",
+      "urls": [
+        "https://www.abc.net.au/news/2026-09-08/israel-lebanon-fresh-strikes/107126714",
+        "https://www.news.com.au/breaking-news/lebanon-says-israel-conducts-wave-of-deadly-strikes/news-story/c4f627b0173bb4757a2015470e948c96"
+      ],
+      "queries": [
+        "Israel strikes Lebanon Hezbollah",
+        "Lebanon strikes israel",
+        "Lebanon Israel strikes",
+        "Lebanon israel launches deadly",
+        "Lebanon strikes Israel",
+        "Lebanon strikes site:reuters.com OR site:apnews.com OR site:bbc.co.uk OR site:theguardian.com OR site:abc.net.au OR site:cbc.ca"
+      ],
+      "queriesRejected": 0,
+      "publisherRecoveries": 0,
+      "alternateRecoveries": 0,
+      "thirdSourceRecoveries": 0,
+      "sameEventPass": 2,
+      "sameEventReject": 0
+    }
+  ]
+}

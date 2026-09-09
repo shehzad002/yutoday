@@ -1,0 +1,49 @@
+{
+ "text": "Police charged three suspects in Manchester after a night raid on Tuesday. Officers said the operation recovered weapons and cash totaling £240,000. Prosecutors confirmed court dates next month for the defendants. Neighbors described hearing shouts before dawn near the warehouse. Local councilors demanded more patrols on several streets. A community meeting was scheduled for Friday evening at city hall. Detectives also seized vehicles linked to prior robberies across Greater Manchester.",
+ "facts": [
+  {
+   "subject": "Police",
+   "predicate": "charged",
+   "object": "three suspects in Manchester",
+   "evidence": "Police charged three suspects in Manchester after a night raid on Tuesday.",
+   "date": "Tuesday",
+   "location": "Manchester",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Officers",
+   "predicate": "said",
+   "object": "the operation recovered weapons and cash totaling £240,000",
+   "evidence": "Officers said the operation recovered weapons and cash totaling £240,000.",
+   "date": null,
+   "location": null,
+   "quantity": "£240,000",
+   "modality": "announced",
+   "attributedTo": "Officers"
+  },
+  {
+   "subject": "Prosecutors",
+   "predicate": "confirmed",
+   "object": "court dates next month for the defendants",
+   "evidence": "Prosecutors confirmed court dates next month for the defendants.",
+   "date": "next month",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Prosecutors"
+  },
+  {
+   "subject": "Detectives",
+   "predicate": "seized",
+   "object": "vehicles linked to prior robberies across Greater Manchester",
+   "evidence": "Detectives also seized vehicles linked to prior robberies across Greater Manchester.",
+   "date": null,
+   "location": "Greater Manchester",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

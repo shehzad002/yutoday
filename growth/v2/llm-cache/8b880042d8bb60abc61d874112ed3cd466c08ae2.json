@@ -1,0 +1,38 @@
+{
+ "text": "Courtney Lawes signed a one-year deal with Sale and is backed to regain his England place.\n\nIn other rugby news, Brive completed the signing of an unrelated French prop on Tuesday.",
+ "facts": [
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "signed",
+   "object": "a one-year deal with Sale",
+   "evidence": "Courtney Lawes signed a one-year deal with Sale and is backed to regain his England place.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Courtney Lawes",
+   "predicate": "is backed",
+   "object": "to regain his England place",
+   "evidence": "Courtney Lawes signed a one-year deal with Sale and is backed to regain his England place.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Brive",
+   "predicate": "completed",
+   "object": "the signing of an unrelated French prop",
+   "evidence": "Brive completed the signing of an unrelated French prop on Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

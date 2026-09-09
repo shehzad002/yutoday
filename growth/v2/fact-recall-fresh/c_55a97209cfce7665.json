@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_55a97209cfce7665",
+  "title": "John Healey backs growth but says Labour must be honest on spending",
+  "sources": [
+    "https://www.theguardian.com/politics/2026/jun/11/john-healey-resigns-defence-secretary-military-spending",
+    "https://www.bbc.co.uk/news/live/c6x2z89exk4kt"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0.2;contaminants=igns-defence-secretary-military-spending:Former defence secretary accuses PM of putting UK’s security|igns-defence-secretary-military-spending:In a blistering resignation letter, Healey accused Starmer a",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/politics/2026/jun/11/john-healey-resigns-defence-secretary-military-spending",
+      "sample": [
+        "Former defence secretary accuses PM of putting UK’s security at risk at a time of growing international threats",
+        "Keir Starmer’s premiership has been pushed to the brink of collapse after the shock resignation of John Healey as defence secretary undermined his security credentials and risked shredding his remaining political authority.",
+        "In a blistering resignation letter, Healey accused Starmer and his chancellor, Rachel Reeves, of putting the country’s security at risk, saying the long-awaited defence investment plan (Dip) fell well short of what was required."
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/live/c6x2z89exk4kt",
+      "sample": [
+        "Healey acknowledges high government borrowing costs but won't 'speculate' on tax changes published at 14:13 BST 14:13 BST",
+        "In his first major speech as chancellor, John Healey spoke of a Britain \"turning a corner\" while acknowledging that borrowing costs remain high.",
+        "He said fiscal discipline remains the \"first priority\" as he announced a £150m fund to help northern scale-up businesses and plans for a roadmap to fiscal devolution to return power into the hands of local leaders."
+      ]
+    }
+  ]
+}

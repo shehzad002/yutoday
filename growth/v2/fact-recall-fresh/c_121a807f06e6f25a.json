@@ -1,0 +1,29 @@
+{
+  "clusterId": "c_121a807f06e6f25a",
+  "title": "Bernie Ecclestone questioned after shotgun found on his private jet in Portugal",
+  "sources": [
+    "https://www.theguardian.com/sport/2026/sep/07/bernie-ecclestone-questioned-shotgun-portugal-formula-one",
+    "https://www.bbc.com/sport/formula1/articles/cy9zx52xen2o"
+  ],
+  "factGraphValid": false,
+  "rejectionReason": "event_purity=0.375;contaminants=-questioned-shotgun-portugal-formula-one:Under standard procedure in such cases, the firearm is seize|-questioned-shotgun-portugal-formula-one:Responding to reports he had been arrested, Ecclestone told ",
+  "multiCore": [],
+  "passages": [
+    {
+      "url": "https://www.theguardian.com/sport/2026/sep/07/bernie-ecclestone-questioned-shotgun-portugal-formula-one",
+      "sample": [
+        "Bernie Ecclestone was detained in Portugal on Monday after customs authorities found him in possession of an undocumented shotgun. The Guardian has independently confirmed the incident with multiple authorities involved in the matter.",
+        "The detention of the 95‑year‑old took place at Tires Aerodrome in Cascais, shortly after the former Formula One chief’s private jet landed. After a routine inspection of the aircraft and its passengers, authorities reportedly discovered a shotgun in Ecclestone’s possession. He wa",
+        "Under standard procedure in such cases, the firearm is seized and the person found carrying it is formally made a defendant in criminal proceedings. It is not yet known what the outcome of Ecclestone’s case will be."
+      ]
+    },
+    {
+      "url": "https://www.bbc.com/sport/formula1/articles/cy9zx52xen2o",
+      "sample": [
+        "Former Formula 1 boss Bernie Ecclestone has denied being arrested at an airport in Portugal after arriving with a shotgun he intended to use in a clay pigeon shooting competition.",
+        "Ecclestone, 95, said he was stopped and questioned by four police officers and customs officials at the Tires Aerodrome in Cascais on Monday after arriving from Switzerland.",
+        "The British businessman told the Press Association he had to \"surrender\" the weapon he travelled with as he did not have the right documents to correctly import it."
+      ]
+    }
+  ]
+}

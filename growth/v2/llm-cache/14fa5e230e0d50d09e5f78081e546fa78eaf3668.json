@@ -1,0 +1,17 @@
+{
+ "text": "Acme Corp will pay $12 million to settle SEC disclosure charges announced Tuesday.",
+ "facts": [
+  {
+   "subject": "Acme Corp",
+   "predicate": "will pay",
+   "family": "settled",
+   "object": "$12 million to settle SEC disclosure charges",
+   "evidence": "Acme Corp will pay $12 million to settle SEC disclosure charges announced Tuesday.",
+   "date": null,
+   "location": null,
+   "quantity": "$12 million",
+   "modality": "announced",
+   "attributedTo": null
+  }
+ ]
+}

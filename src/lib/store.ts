@@ -3,10 +3,37 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFile
 import path from "path";
 import { collapseNearDuplicates, canonicalizeUrl, isNearDuplicateStory } from "./dedupe";
 import { clearThumbnail } from "./media";
-import { inferRegion } from "./regions";
+import {
+  getArticleFromPg,
+  listArticlesFromPg,
+  upsertEstablishedArticle,
+  withPg,
+} from "./pg";
+import { PAGE_SIZE, paginateItems } from "./pagination";
+import type { FeedItem } from "./pg";
+import {
+  fetchRemoteArticle,
+  fetchRemoteCatalog,
+  fetchRemoteFeed,
+  newsApiEnabled,
+  postRemoteArticle,
+} from "./remote-catalog";
+import { isKeptNewsSlug, isPublicArticleSlug, keepModeEnabled } from "./keep-pages";
+import { inferRegion, looksLikeMeStory, looksLikeUkStory } from "./regions";
 import { rankSearch } from "./search";
 import type { Article } from "./types";
-import { articlePlainText, cleanHeadline, cleanNewsText, estimateReadMinutes, hashString, postedAt } from "./utils";
+import { repairKnownBriefing } from "./source-article";
+import { isCelebrityGossip, isNonNewsContent } from "./story-quality";
+import {
+  articlePlainText,
+  cleanHeadline,
+  cleanNewsText,
+  estimateReadMinutes,
+  hashString,
+  isGenericBriefing,
+  isRelatedHeadlineDump,
+  postedAt,
+} from "./utils";
 
 const BUNDLE_ARTICLES = path.join(process.cwd(), "content", "articles");
 const LIVE_ARTICLES = process.env.VERCEL
@@ -17,7 +44,7 @@ const VIEWS_PATH = process.env.VERCEL
   : path.join(process.cwd(), "data", "views.json");
 const BLOB_PREFIX = "articles/";
 const CATALOG_BLOB = "catalog.json";
-const CATALOG_TTL_MS = 45_000;
+const CATALOG_TTL_MS = 180_000;
 
 function blobTimeoutMs() {
   return process.env.VERCEL ? 12_000 : 2_500;
@@ -60,6 +87,10 @@ function blobEnabled() {
 
 function blobReadEnabled() {
   return Boolean(process.env.VERCEL) && blobEnabled();
+}
+
+function pgEnabled() {
+  return Boolean(process.env.DATABASE_URL);
 }
 
 async function withTimeout<T>(work: Promise<T>, ms: number) {
@@ -309,6 +340,23 @@ async function rebuildCatalogFromBlob() {
 }
 
 async function loadCatalog(force = false) {
+  if (newsApiEnabled()) {
+    if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
+    const articles = await fetchRemoteCatalog();
+    catalogCache = articles.map(sanitizeCatalogEntry);
+    catalogLoadedAt = Date.now();
+    return;
+  }
+
+  if (pgEnabled()) {
+    if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
+    const articles = await withPg((client) => listArticlesFromPg(client));
+    catalogCache = articles.map(articleToCatalog);
+    catalogLoadedAt = Date.now();
+    for (const article of articles) fullArticleCache.set(article.slug, article);
+    return;
+  }
+
   if (!blobReadEnabled()) {
     if (!force && catalogCache && Date.now() - catalogLoadedAt < CATALOG_TTL_MS) return;
     catalogCache = buildCatalogFromDisk();
@@ -423,7 +471,9 @@ function dropRepeatedThumbs(articles: Article[]) {
 }
 
 function liveArticles() {
-  return listArticles().filter((article) => !article.onDemand);
+  const articles = listArticles();
+  if (!keepModeEnabled()) return articles;
+  return articles.filter((article) => isPublicArticleSlug(article.slug, postedAt(article)));
 }
 
 /** Homepage, latest, feeds — excludes on-demand archive lookups. */
@@ -433,7 +483,7 @@ export function listPublicArticles(): Article[] {
 
 /** Search and article lookup — includes on-demand archive briefings. */
 export function listSearchableArticles(): Article[] {
-  return dropRepeatedThumbs(collapseNearDuplicates(listArticles()));
+  return dropRepeatedThumbs(collapseNearDuplicates(liveArticles()));
 }
 
 export function listLatestArticles(maxHours = 36): Article[] {
@@ -454,9 +504,82 @@ export function listLatestArticles(maxHours = 36): Article[] {
     : dropRepeatedThumbs(collapseNearDuplicates(liveArticles().slice(0, 40)));
 }
 
+function normalizeArticle(article: Article): Article {
+  const title = cleanHeadline(article.title);
+  const fromSportsUrl = /\/sports?\//i.test(article.sourceUrl || "");
+  const category =
+    fromSportsUrl && article.category === "world" ? "sports" : article.category || "world";
+  return {
+    ...article,
+    title,
+    seoTitle: cleanHeadline(article.seoTitle || title),
+    category,
+    views: readViews()[article.slug] ?? article.views ?? 0,
+    sections: article.sections || [],
+    keywords: article.keywords || [],
+    tags: article.tags || [],
+    keyTakeaways: article.keyTakeaways || [],
+    faq: article.faq || [],
+    images: article.images || [],
+    lead: article.lead || article.excerpt || "",
+    excerpt: article.excerpt || "",
+    whatNext: article.whatNext || "",
+  };
+}
+
+/** Never fetch external pages on the request path — that was timing out stories to 500. */
+function fillThinArticle(article: Article) {
+  const withViews = normalizeArticle(article);
+  try {
+    const known = repairKnownBriefing(withViews);
+    if (known) {
+      fullArticleCache.set(known.slug, known);
+      if (newsApiEnabled()) {
+        void postRemoteArticle(known).catch((error) =>
+          console.error("[articles] known repair persist failed", known.slug, error),
+        );
+      }
+      return known;
+    }
+  } catch (error) {
+    console.error("[articles] known repair failed", article.slug, error);
+  }
+  return withViews;
+}
+
+/**
+ * Whether a story is public depends on when it was published, so it has to be
+ * loaded before it can be judged. Withdrawn pages from the old desk resolve to
+ * undefined here, which the article route turns into the 404 that tells Google
+ * to drop them.
+ */
 export async function getArticle(slug: string): Promise<Article | undefined> {
+  const article = await loadArticle(slug);
+  if (!article) return undefined;
+  return isPublicArticleSlug(slug, postedAt(article)) ? article : undefined;
+}
+
+/** Reads a story from whichever backend has it, public or not. */
+export async function loadArticle(slug: string): Promise<Article | undefined> {
+
   const cached = fullArticleCache.get(slug);
-  if (cached) return { ...cached, views: readViews()[slug] ?? cached.views ?? 0 };
+  if (cached) return fillThinArticle({ ...cached, views: readViews()[slug] ?? cached.views ?? 0 });
+
+  if (newsApiEnabled()) {
+    const article = await fetchRemoteArticle(slug);
+    if (article) {
+      fullArticleCache.set(slug, article);
+      return fillThinArticle(article);
+    }
+  }
+
+  if (pgEnabled()) {
+    const article = await withPg((client) => getArticleFromPg(client, slug));
+    if (article) {
+      fullArticleCache.set(slug, article);
+      return fillThinArticle(article);
+    }
+  }
 
   ensureDirs();
   for (const filePath of [
@@ -468,7 +591,7 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
     if (article) {
       article.views = readViews()[slug] ?? article.views ?? 0;
       fullArticleCache.set(slug, article);
-      return article;
+      return fillThinArticle(article);
     }
   }
 
@@ -481,7 +604,7 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
         const article = sanitizeArticle(JSON.parse(text) as Article);
         article.views = readViews()[slug] ?? article.views ?? 0;
         fullArticleCache.set(slug, article);
-        return article;
+        return fillThinArticle(article);
       }
     } catch (error) {
       console.error("[articles] getArticle blob failed", slug, error);
@@ -499,8 +622,131 @@ export function getArticlesByCategory(slug: string) {
 
 export function getArticlesByRegion(slug: string) {
   return collapseNearDuplicates(
-    liveArticles().filter((article) => article.region === slug),
+    liveArticles().filter((article) => {
+      const text = `${article.title} ${article.excerpt}`;
+      if (slug === "united-kingdom") {
+        return (
+          article.region === "united-kingdom" ||
+          (article.region === "europe" && looksLikeUkStory(text))
+        );
+      }
+      if (slug === "middle-east") {
+        return article.region === "middle-east" || looksLikeMeStory(text);
+      }
+      if (slug === "europe") {
+        return article.region === "europe" && !looksLikeUkStory(text) && !looksLikeMeStory(text);
+      }
+      if (slug === "asia" || slug === "africa") {
+        return article.region === slug && !looksLikeMeStory(text);
+      }
+      return article.region === slug;
+    }),
   );
+}
+
+function isFeedWorthy(article: Article, category?: string) {
+  // Feed cards stay lenient. Incomplete full stories are gated on /news/[slug].
+  if (isNonNewsContent(article.title, article.excerpt || article.lead || "")) return false;
+  if (!category || category === "world") {
+    if (isCelebrityGossip(article.title, article.excerpt || "")) return false;
+  }
+  const excerpt = cleanNewsText(article.excerpt || article.lead || article.title || "");
+  if (excerpt.length < 40) return false;
+  if (isGenericBriefing(excerpt)) return false;
+  if (isRelatedHeadlineDump(excerpt)) return false;
+  return true;
+}
+
+function feedItemToArticle(item: FeedItem): Article {
+  return catalogToArticle({
+    slug: item.slug,
+    title: item.title,
+    seoTitle: item.title,
+    metaDescription: item.excerpt,
+    excerpt: item.excerpt,
+    lead: item.excerpt,
+    category: item.category,
+    region: item.region,
+    tags: [],
+    keywords: [],
+    thumbnail: item.thumbnail,
+    sourceUrl: "",
+    sourceName: "",
+    publishedAt: item.publishedAt,
+    updatedAt: item.updatedAt,
+    readTimeMinutes: item.readTimeMinutes,
+    views: item.views,
+  });
+}
+
+export async function getFeedPage(opts: {
+  page?: number;
+  region?: string;
+  category?: string;
+  limit?: number;
+}) {
+  const page = Math.max(1, opts.page || 1);
+  const limit = opts.limit || PAGE_SIZE;
+
+  // Keep-mode: paginate only GSC keeper stories (ignore the full remote desk).
+  if (newsApiEnabled() && keepModeEnabled()) {
+    try {
+      const catalog = await fetchRemoteCatalog();
+      let articles = catalog
+        .filter((entry) => isKeptNewsSlug(entry.slug))
+        .map(catalogToArticle)
+        .filter((article) => isFeedWorthy(article, opts.category));
+      if (opts.category) {
+        articles = articles.filter((article) => article.category === opts.category);
+      }
+      if (opts.region) {
+        articles = articles.filter((article) => article.region === opts.region);
+      }
+      articles.sort(
+        (a, b) => new Date(postedAt(b)).getTime() - new Date(postedAt(a)).getTime(),
+      );
+      return paginateItems(articles, page, limit);
+    } catch (error) {
+      console.error("[feed] keep catalog failed", error);
+    }
+  }
+
+  if (newsApiEnabled()) {
+    try {
+      // Over-fetch so post-filters never leave sparse/empty pages.
+      const fetchLimit = Math.min(48, Math.max(limit * 2, limit + 8));
+      const feed = await fetchRemoteFeed({
+        page,
+        limit: fetchLimit,
+        region: opts.region,
+        category: opts.category,
+      });
+      if (feed) {
+        const items = feed.articles
+          .map(feedItemToArticle)
+          .filter((article) => isFeedWorthy(article, opts.category))
+          .slice(0, limit);
+        return {
+          items,
+          page: feed.page,
+          totalPages: feed.totalPages,
+          total: feed.total,
+        };
+      }
+    } catch (error) {
+      console.error("[feed] remote failed", error);
+    }
+  }
+
+  await ensureArticles();
+  let articles = listPublicArticles().filter((article) => isFeedWorthy(article, opts.category));
+  if (opts.region) {
+    articles = getArticlesByRegion(opts.region).filter((article) =>
+      isFeedWorthy(article, opts.category),
+    );
+  }
+  if (opts.category) articles = getArticlesByCategory(opts.category);
+  return paginateItems(articles, page, limit);
 }
 
 export function toFeedArticle(article: Article) {
@@ -546,28 +792,61 @@ export function getTrending(limit = 12) {
     .slice(0, limit);
 }
 
-export function getRelated(article: Article, limit = 10) {
-  return collapseNearDuplicates(
-    listPublicArticles().filter(
-      (candidate) =>
-        candidate.slug !== article.slug && !isNearDuplicateStory(candidate, article),
-    ),
-  )
-    .sort((a, b) => {
-      const score = (item: Article) => {
-        let value = item.category === article.category ? 5 : 0;
-        value += item.tags.filter((tag) => article.tags.includes(tag)).length * 2;
-        if (item.region && item.region === article.region) value += 2;
-        const ageHours = Math.max(
-          0,
-          (Date.now() - new Date(postedAt(item)).getTime()) / 3_600_000,
-        );
-        value += 1 / (1 + ageHours / 24);
-        return value;
-      };
-      return score(b) - score(a);
-    })
-    .slice(0, limit);
+export async function getRelated(article: Article, limit = 10) {
+  const fromCatalog = () => {
+    if (!catalogCache?.length) return [] as Article[];
+    return collapseNearDuplicates(
+      listPublicArticles().filter(
+        (candidate) =>
+          candidate.slug !== article.slug && !isNearDuplicateStory(candidate, article),
+      ),
+    )
+      .sort((a, b) => {
+        const score = (item: Article) => {
+          let value = item.category === article.category ? 5 : 0;
+          value += item.tags.filter((tag) => article.tags.includes(tag)).length * 2;
+          if (item.region && item.region === article.region) value += 2;
+          const ageHours = Math.max(
+            0,
+            (Date.now() - new Date(postedAt(item)).getTime()) / 3_600_000,
+          );
+          value += 1 / (1 + ageHours / 24);
+          return value;
+        };
+        return score(b) - score(a);
+      })
+      .slice(0, limit);
+  };
+
+  const local = fromCatalog();
+  if (local.length) return local;
+
+  // Optional remote related — capped so a slow API never stalls the story page.
+  if (newsApiEnabled()) {
+    try {
+      const feed = await Promise.race([
+        fetchRemoteFeed({
+          category: article.category,
+          limit: Math.max(limit + 4, 16),
+        }),
+        new Promise<null>((resolve) => setTimeout(() => resolve(null), 900)),
+      ]);
+      if (feed?.articles.length) {
+        return feed.articles
+          .filter(
+            (item) =>
+              item.slug !== article.slug &&
+              (!keepModeEnabled() || isKeptNewsSlug(item.slug)),
+          )
+          .slice(0, limit)
+          .map(feedItemToArticle);
+      }
+    } catch (error) {
+      console.error("[related] remote failed", error);
+    }
+  }
+
+  return [];
 }
 
 export function articleExistsBySource(sourceUrl: string) {
@@ -635,10 +914,16 @@ export async function saveArticle(
   catalogLoadedAt = Date.now();
 
   try {
-    await persistArticleBlob(full);
-    await persistCatalog(catalogCache);
+    if (newsApiEnabled()) {
+      await postRemoteArticle(full);
+    } else if (pgEnabled()) {
+      await withPg((client) => upsertEstablishedArticle(client, full));
+    } else {
+      await persistArticleBlob(full);
+      await persistCatalog(catalogCache);
+    }
   } catch (error) {
-    console.error("[articles] blob put failed", full.slug, error);
+    console.error("[articles] persist failed", full.slug, error);
   }
   return full;
 }
@@ -664,10 +949,16 @@ export async function updateArticle(slug: string, patch: Partial<Article>) {
   catalogCache = currentCatalog.map((item) => (item.slug === next.slug ? entry : item));
   catalogLoadedAt = Date.now();
   try {
-    await persistArticleBlob(next);
-    await persistCatalog(catalogCache);
+    if (newsApiEnabled()) {
+      await postRemoteArticle(next);
+    } else if (pgEnabled()) {
+      await withPg((client) => upsertEstablishedArticle(client, next));
+    } else {
+      await persistArticleBlob(next);
+      await persistCatalog(catalogCache);
+    }
   } catch (error) {
-    console.error("[articles] blob update failed", next.slug, error);
+    console.error("[articles] update persist failed", next.slug, error);
   }
   return next;
 }

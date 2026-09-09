@@ -1,0 +1,16 @@
+{
+ "text": "Hurricane Lowell maximum sustained winds were recorded at 115 mph near Hawaii.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "were recorded at",
+   "object": "115 mph near Hawaii",
+   "evidence": "Hurricane Lowell maximum sustained winds were recorded at 115 mph near Hawaii.",
+   "date": null,
+   "location": null,
+   "quantity": "115 mph",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}
