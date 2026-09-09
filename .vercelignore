@@ -5,3 +5,8 @@ data/views.json
 content/articles
 .env*
 !*.example
+growth
+scripts
+deploy
+.agents
+.cursor

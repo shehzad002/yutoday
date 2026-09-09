@@ -204,7 +204,7 @@ export type FactSupportStats = {
   coreFacts: number;
   multiSupportedCoreFacts: number;
   /** Verified multi-core after integrity (may be lower than raw multi CORE). */
-  verifiedMultiSupportedCoreFacts?: number;
+  verifiedMultiSupportedCoreFacts: number;
   dominantSourceUrl?: string;
   dominantSourceRatio: number;
   sourceFactCounts: Record<string, number>;

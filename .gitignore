@@ -56,3 +56,4 @@ growth/v2/archive/
 growth/v2/writer-validation/
 growth/v2/writer-regression/
 growth/v2/fact-recall-diagnose/
+.admin-secret.txt

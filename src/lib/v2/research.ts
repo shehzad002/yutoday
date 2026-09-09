@@ -992,7 +992,7 @@ export async function researchCluster(
         stats: braveStats,
       });
       for (const hit of braveHits) {
-        if (sourcesUsed.length >= 2 && verifiedPeek > 0 && sameEventReject === 0) break;
+        if (sourcesUsed.length >= 2 && (verifiedPeek ?? 0) > 0 && sameEventReject === 0) break;
         if (seenUrl.has(hit.url) || seenFamily.has(sourceFamily(hit.url, hit.domain))) continue;
         const cand: Candidate = {
           url: hit.url,
