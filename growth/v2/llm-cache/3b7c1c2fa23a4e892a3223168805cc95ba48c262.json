@@ -1,0 +1,128 @@
+{
+ "text": "Last week a letter writer to this publication suggested that Anthony Albanese’s political cynicism and duplicity knew no bounds.\n\nIn this instance, it was prompted by the distance between his statements and actions in dealing with Pacific Island leaders when it came to climate change. But it could have been written about many topics.\n\nIndeed, over recent months, readers have returned to the same theme again and again: the widening gap between what this prime minister says and what his government actually does.\n\nIt’s a common theme emerging from voters who took Albanese at his word that his government would be more open, transparent and honest than the last.\n\nWhat they’ve been given in return is the opposite. Time and time again, the public have been gaslighted by a prime minister who constantly accused his predecessor of having a loose relationship with the truth.\n\nFor Albanese to stand in front of a camera this morning declaring the ABC “should do better” after exposing blatant hypocrisy in the Labor government’s attitude toward dishing out taxpayer funds was verging on Trumpian.\n\nAlbanese wrote in his ministerial code of conduct that his government would adhere to the highest standards of integrity, honesty, and accountability. Instead, he behaves as indignantly as those he claims are damaging democracy.\n\nLet’s look briefly at his outrageous response on Wednesday to a genuine news story by the ABC’s Jake Evans.\n\nTo catch you up, a Centre for Public Integrity report named Public money, political advantage? this week found Labor has used a $500 million Commonwealth fund to pork-barrel. Marginal, ALP-competitive seats received $66.5 million more than a proportional distribution would produce, whereas marginal ALP-non-competitive seats and safe/fairly safe non-ALP seats received a combined $116.6 million less than expected.\n\nThis, of course, triggered memories of the Morrison government’s so-called sports rort fund, which was condemned by the Auditor-General and led to then sports minister Bridget McKenzie losing her job over an undeclared conflict of interest.\n\nThe report into the Labor grants, conducted by eminent and non-partisan professionals, found that for every $1 spent in a Coalition-held seat, more than $3.20 was spent in an ALP-held seat.\n\nThen came the news that the prime minister’s local golf course, where he holds an undeclared honorary membership, received a grant. It is not an exact carbon copy of the McKenzie case, but there’s an equal whiff of sloppiness.\n\nIndeed, the code of conduct he authored spells out that all interests by ministers, pecuniary or otherwise, should be declared.\n\nInstead of acknowledging an oversight, he played the man, not the ball.",
+ "facts": [
+  {
+   "subject": "Centre for Public Integrity",
+   "predicate": "found",
+   "object": "Labor has used a $500 million Commonwealth fund to pork-barrel",
+   "evidence": "a Centre for Public Integrity report named Public money, political advantage? this week found Labor has used a $500 million Commonwealth fund to pork-barrel.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Centre for Public Integrity",
+   "predicate": "found",
+   "object": "Marginal, ALP-competitive seats received $66.5 million more than a proportional distribution would produce",
+   "evidence": "Marginal, ALP-competitive seats received $66.5 million more than a proportional distribution would produce, whereas marginal ALP-non-competitive seats and safe/fairly safe non-ALP seats received a combined $116.6 million less than expected.",
+   "date": null,
+   "location": null,
+   "quantity": "$66.5 million",
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Centre for Public Integrity",
+   "predicate": "found",
+   "object": "marginal ALP-non-competitive seats and safe/fairly safe non-ALP seats received a combined $116.6 million less than expected",
+   "evidence": "Marginal, ALP-competitive seats received $66.5 million more than a proportional distribution would produce, whereas marginal ALP-non-competitive seats and safe/fairly safe non-ALP seats received a combined $116.6 million less than expected.",
+   "date": null,
+   "location": null,
+   "quantity": "$116.6 million",
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Auditor-General",
+   "predicate": "condemned",
+   "family": "accused",
+   "object": "the Morrison government’s so-called sports rort fund",
+   "evidence": "This, of course, triggered memories of the Morrison government’s so-called sports rort fund, which was condemned by the Auditor-General and led to then sports minister Bridget McKenzie losing her job over an undeclared conflict of interest.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Bridget McKenzie",
+   "predicate": "lost",
+   "family": "fired",
+   "object": "her job",
+   "evidence": "This, of course, triggered memories of the Morrison government’s so-called sports rort fund, which was condemned by the Auditor-General and led to then sports minister Bridget McKenzie losing her job over an undeclared conflict of interest.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Centre for Public Integrity",
+   "predicate": "found",
+   "object": "for every $1 spent in a Coalition-held seat, more than $3.20 was spent in an ALP-held seat",
+   "evidence": "The report into the Labor grants, conducted by eminent and non-partisan professionals, found that for every $1 spent in a Coalition-held seat, more than $3.20 was spent in an ALP-held seat.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "prime minister’s local golf course",
+   "predicate": "received",
+   "family": "received",
+   "object": "a grant",
+   "evidence": "Then came the news that the prime minister’s local golf course, where he holds an undeclared honorary membership, received a grant.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "holds",
+   "object": "an undeclared honorary membership",
+   "evidence": "Then came the news that the prime minister’s local golf course, where he holds an undeclared honorary membership, received a grant.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Anthony Albanese",
+   "predicate": "wrote",
+   "object": "in his ministerial code of conduct that his government would adhere to the highest standards of integrity, honesty, and accountability",
+   "evidence": "Albanese wrote in his ministerial code of conduct that his government would adhere to the highest standards of integrity, honesty, and accountability.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "code of conduct",
+   "predicate": "spells out",
+   "object": "that all interests by ministers, pecuniary or otherwise, should be declared",
+   "evidence": "Indeed, the code of conduct he authored spells out that all interests by ministers, pecuniary or otherwise, should be declared.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  }
+ ]
+}

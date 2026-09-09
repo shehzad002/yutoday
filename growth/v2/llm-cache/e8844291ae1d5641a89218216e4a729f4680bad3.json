@@ -1,0 +1,115 @@
+{
+ "text": "Health ministers and senior officials from the WHO South-East Asia Region will meet in Dili, Timor-Leste, next week to advance action on equitable access to specialized care, accelerate efforts to end tuberculosis, and harness digital health and artificial intelligence, among other priorities, to improve health and health systems across a Region home to nearly 2 billion people.\n\nThe Seventy-ninth Session of the WHO Regional Committee for South-East Asia, the annual governing body meeting of WHO in the Region, is being hosted by Timor-Leste from 7 to 10 September. The meeting brings together Ministers of Health and senior officials from Member States across the Region.\n\nWHO Director-General Dr Tedros Adhanom Ghebreyesus, Office-in-Charge for WHO South-East Asia, Dr Nilesh Buddha, and other senior WHO officials are expected to participate.\n\nA Ministerial Round Table on ‘Human Resources for Health: Equity in Specialized Care’ will examine how countries can better ensure access to specialized health services as populations age and health needs evolve.\n\nThe South-East Asia Region remains at the centre of the global tuberculosis epidemic, with an estimated 3.68 million new TB cases and 433 000 deaths in 2024. While progress has been made, Member States will consider strategic priorities to close remaining gaps and accelerate action towards ending TB, including through early diagnosis, prevention and stronger integration of TB services within primary health care.\n\nOpportunities offered by digital technologies and artificial intelligence will be discussed to advance universal health coverage and strengthen health systems.\n\nThe Regional Committee will also review progress towards universal health coverage and the health-related Sustainable Development Goals, as continued efforts are needed to strengthen primary health care, quality of care, financial protection and health systems and ensure that progress reaches everyone.\n\nWith more than 35 communicable disease elimination milestones achieved in the Region since 2014, Member States will consider how a more integrated, people-centred approach can accelerate progress towards the remaining 2030 elimination targets, particularly in the last mile.\n\nOther priorities include improving access to quality medical devices and diagnostics, including through a life-cycle approach covering their selection, procurement, use and maintenance; and strengthening the resilience of health facilities so they can withstand emergencies and climate-related risks while maintaining essential health services.",
+ "facts": [
+  {
+   "subject": "Health ministers",
+   "predicate": "will meet",
+   "object": "in Dili, Timor-Leste, next week",
+   "evidence": "Health ministers and senior officials from the WHO South-East Asia Region will meet in Dili, Timor-Leste, next week to advance action on equitable access to specialized care, accelerate efforts to end tuberculosis, and harness digital health and artificial intelligence, among other priorities, to improve health and health systems across a Region home to nearly 2 billion people.",
+   "date": null,
+   "location": "Dili, Timor-Leste",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "senior officials from the WHO South-East Asia Region",
+   "predicate": "will meet",
+   "object": "in Dili, Timor-Leste, next week",
+   "evidence": "Health ministers and senior officials from the WHO South-East Asia Region will meet in Dili, Timor-Leste, next week to advance action on equitable access to specialized care, accelerate efforts to end tuberculosis, and harness digital health and artificial intelligence, among other priorities, to improve health and health systems across a Region home to nearly 2 billion people.",
+   "date": null,
+   "location": "Dili, Timor-Leste",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Seventy-ninth Session of the WHO Regional Committee for South-East Asia",
+   "predicate": "is being hosted",
+   "object": "by Timor-Leste from 7 to 10 September",
+   "evidence": "The Seventy-ninth Session of the WHO Regional Committee for South-East Asia, the annual governing body meeting of WHO in the Region, is being hosted by Timor-Leste from 7 to 10 September.",
+   "date": "7 to 10 September",
+   "location": "Timor-Leste",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The meeting",
+   "predicate": "brings together",
+   "object": "Ministers of Health and senior officials from Member States across the Region",
+   "evidence": "The meeting brings together Ministers of Health and senior officials from Member States across the Region.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A Ministerial Round Table",
+   "predicate": "will examine",
+   "object": "how countries can better ensure access to specialized health services as populations age and health needs evolve",
+   "evidence": "A Ministerial Round Table on ‘Human Resources for Health: Equity in Specialized Care’ will examine how countries can better ensure access to specialized health services as populations age and health needs evolve.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The South-East Asia Region",
+   "predicate": "remains",
+   "object": "at the centre of the global tuberculosis epidemic",
+   "evidence": "The South-East Asia Region remains at the centre of the global tuberculosis epidemic, with an estimated 3.68 million new TB cases and 433 000 deaths in 2024.",
+   "date": "2024",
+   "location": "South-East Asia Region",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Member States",
+   "predicate": "will consider",
+   "object": "strategic priorities to close remaining gaps and accelerate action towards ending TB, including through early diagnosis, prevention and stronger integration of TB services within primary health care",
+   "evidence": "While progress has been made, Member States will consider strategic priorities to close remaining gaps and accelerate action towards ending TB, including through early diagnosis, prevention and stronger integration of TB services within primary health care.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Opportunities offered by digital technologies and artificial intelligence",
+   "predicate": "will be discussed",
+   "object": "to advance universal health coverage and strengthen health systems",
+   "evidence": "Opportunities offered by digital technologies and artificial intelligence will be discussed to advance universal health coverage and strengthen health systems.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Regional Committee",
+   "predicate": "will also review",
+   "object": "progress towards universal health coverage and the health-related Sustainable Development Goals",
+   "evidence": "The Regional Committee will also review progress towards universal health coverage and the health-related Sustainable Development Goals, as continued efforts are needed to strengthen primary health care, quality of care, financial protection and health systems and ensure that progress reaches everyone.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Member States",
+   "predicate": "will consider",
+   "object": "how a more integrated, people-centred approach can accelerate progress towards the remaining 2030 elimination targets, particularly in the last mile",
+   "evidence": "With more than 35 communicable disease elimination milestones achieved in the Region since 2014, Member States will consider how a more integrated, people-centred approach can accelerate progress towards the remaining 2030 elimination targets, particularly in the last mile.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "text": "It appeared as if Los Angeles Dodgers right fielder Teoscar Hernández was going to have an inside-the-park home run during Tuesday's game against the Cincinnati Reds.\n\nAnd then Elly De La Cruz unleashed a throw fast enough to make most roller coasters blush.\n\nThe Cincinnati Reds shortstop took the relay throw from the outfield and unleashed a 105.3 mph throw to the plate. By the time it arrived, tagging Hernández out was the easy part for catcher Jose Trevino.\n\nFor context, Andrew Destin of the Associated Press reported last season that Pittsburgh Pirates outfielder Oneil Cruz threw out J.P. Crawford of the Seattle Mariners at the plate with a 105.2 mph throw.\n\nIt was the second-fastest thrown ball for an outfield assist since Statcast began tracking such totals in 2015. Aaron Hicks of the New York Yankees threw one 105.5 mph during the 2016 campaign.\n\nHe has also been dominant at the plate of late and entered Tuesday's game with a.500/.556/.917 slash line, three home runs and seven RBI in six September games.\n\nWhile the Reds are on the outside of the National League playoff picture looking, De La Cruz has been quite the bright spot. And he provided one of the highlights of the season to prevent a run Tuesday.",
+ "facts": [
+  {
+   "subject": "Teoscar Hernández",
+   "predicate": "was going to have",
+   "object": "an inside-the-park home run",
+   "evidence": "It appeared as if Los Angeles Dodgers right fielder Teoscar Hernández was going to have an inside-the-park home run during Tuesday's game against the Cincinnati Reds.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "Elly De La Cruz",
+   "predicate": "unleashed",
+   "object": "a throw fast enough to make most roller coasters blush",
+   "evidence": "And then Elly De La Cruz unleashed a throw fast enough to make most roller coasters blush.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Elly De La Cruz",
+   "predicate": "took",
+   "object": "the relay throw from the outfield",
+   "evidence": "The Cincinnati Reds shortstop took the relay throw from the outfield and unleashed a 105.3 mph throw to the plate.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Elly De La Cruz",
+   "predicate": "unleashed",
+   "object": "a 105.3 mph throw to the plate",
+   "evidence": "The Cincinnati Reds shortstop took the relay throw from the outfield and unleashed a 105.3 mph throw to the plate.",
+   "date": null,
+   "location": null,
+   "quantity": "105.3 mph",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jose Trevino",
+   "predicate": "tagged",
+   "object": "Hernández out",
+   "evidence": "By the time it arrived, tagging Hernández out was the easy part for catcher Jose Trevino.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Andrew Destin",
+   "predicate": "reported",
+   "family": "told",
+   "object": "last season that Pittsburgh Pirates outfielder Oneil Cruz threw out J.P. Crawford of the Seattle Mariners at the plate with a 105.2 mph throw",
+   "evidence": "For context, Andrew Destin of the Associated Press reported last season that Pittsburgh Pirates outfielder Oneil Cruz threw out J.P. Crawford of the Seattle Mariners at the plate with a 105.2 mph throw.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Oneil Cruz",
+   "predicate": "threw out",
+   "object": "J.P. Crawford of the Seattle Mariners at the plate with a 105.2 mph throw",
+   "evidence": "For context, Andrew Destin of the Associated Press reported last season that Pittsburgh Pirates outfielder Oneil Cruz threw out J.P. Crawford of the Seattle Mariners at the plate with a 105.2 mph throw.",
+   "date": "last season",
+   "location": null,
+   "quantity": "105.2 mph",
+   "modality": "completed",
+   "attributedTo": "Andrew Destin"
+  },
+  {
+   "subject": "Aaron Hicks",
+   "predicate": "threw",
+   "object": "one 105.5 mph during the 2016 campaign",
+   "evidence": "Aaron Hicks of the New York Yankees threw one 105.5 mph during the 2016 campaign.",
+   "date": "2016",
+   "location": null,
+   "quantity": "105.5 mph",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Elly De La Cruz",
+   "predicate": "entered",
+   "object": "Tuesday's game with a .500/.556/.917 slash line, three home runs and seven RBI in six September games",
+   "evidence": "He has also been dominant at the plate of late and entered Tuesday's game with a.500/.556/.917 slash line, three home runs and seven RBI in six September games.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Elly De La Cruz",
+   "predicate": "provided",
+   "object": "one of the highlights of the season to prevent a run Tuesday",
+   "evidence": "And he provided one of the highlights of the season to prevent a run Tuesday.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

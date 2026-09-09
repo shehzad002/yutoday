@@ -1,0 +1,64 @@
+{
+ "text": "More than half of people who have had money stolen through fraud in the past two years feel the experience has negatively affected their mental health, according to Which?.\n\nThe consumer group commissioned a survey of more than 1,500 people across the UK who had lost money to scams in the past two years.\n\nUnauthorised fraud was the most common type reported in the survey, with people having their bank account or card details harvested (44%), or losingtheir physical card, mobile phone or other device to opportunistic thieves (16%).\n\nImpersonation scams accounted for 35%, with victims having been groomed into authorising payments to fraudsters purporting to be trusted organisations or individuals. The remaining 5% was made up of other types of scams.\n\nPeople reported their experience had a negative impact on their stress levels (63%) and mental health (54%) as well as their financial situation (47%).\n\n“I haven’t fully told my family. I have tried to cover up the full financial loss.”\n\nAnother said: “I was so nervous and stressed. It had a big impact on my marriage as well.\n\n“My husband thinks I don’t have enough knowledge to maintain my finances. I’m so depressed.”\n\nA third person said their mental health “was affected very badly”, adding: “I feel like a failure.”\n\nA Facebook user who fell victim to a scam on the platform felt the situation “was handled very poorly”, according to Which?\n\nWhich? argued tech giants should be doing more to combat scams on their platforms.\n\nRocio Concha, Which? director of policy and advocacy, said: “Fraud takes a serious toll on victims’ stress levels and mental health as well as their finances, and many were left too ashamed to tell the people closest to them.\n\n“Despite the financial harm and human misery they cause, we believe that the tech giants who profit from scams on their platforms will not take enough action against fraudsters unless they are legally compelled to do so.”\n\nA spokesperson for Meta told Which?: “Scammers are determined criminals who use increasingly sophisticated tactics to defraud people and evade detection on our platforms and across the internet.",
+ "facts": [
+  {
+   "subject": "Which?",
+   "predicate": "commissioned",
+   "object": "a survey of more than 1,500 people across the UK who had lost money to scams in the past two years",
+   "evidence": "The consumer group commissioned a survey of more than 1,500 people across the UK who had lost money to scams in the past two years.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Which?",
+   "predicate": "argued",
+   "family": "called_for",
+   "object": "tech giants should be doing more to combat scams on their platforms",
+   "evidence": "Which? argued tech giants should be doing more to combat scams on their platforms.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Rocio Concha",
+   "predicate": "said",
+   "family": "told",
+   "object": "\"Fraud takes a serious toll on victims’ stress levels and mental health as well as their finances, and many were left too ashamed to tell the people closest to them.\"",
+   "evidence": "Rocio Concha, Which? director of policy and advocacy, said: \"Fraud takes a serious toll on victims’ stress levels and mental health as well as their finances, and many were left too ashamed to tell the people closest to them.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Rocio Concha"
+  },
+  {
+   "subject": "Rocio Concha",
+   "predicate": "said",
+   "family": "told",
+   "object": "\"Despite the financial harm and human misery they cause, we believe that the tech giants who profit from scams on their platforms will not take enough action against fraudsters unless they are legally compelled to do so.\"",
+   "evidence": "\"Despite the financial harm and human misery they cause, we believe that the tech giants who profit from scams on their platforms will not take enough action against fraudsters unless they are legally compelled to do so.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Rocio Concha"
+  },
+  {
+   "subject": "A spokesperson for Meta",
+   "predicate": "told",
+   "family": "told",
+   "object": "Which?",
+   "evidence": "A spokesperson for Meta told Which?: “Scammers are determined criminals who use increasingly sophisticated tactics to defraud people and evade detection on our platforms and across the internet.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "A spokesperson for Meta"
+  }
+ ]
+}

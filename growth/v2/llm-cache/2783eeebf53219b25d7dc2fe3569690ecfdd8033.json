@@ -1,0 +1,52 @@
+{
+ "text": "The US military says it destroyed five Iranian oil tankers on Tuesday, local time, in response to the latest attacks on its warships.\n\nTehran says it hit back at American targets in Jordan and attacked 10 ships in the Strait of Hormuz, including two US vessels.\n\nJordan's military says its air defence systems intercepted 18 ballistic missiles launched toward its territory.",
+ "facts": [
+  {
+   "subject": "US military",
+   "predicate": "destroyed",
+   "family": "destroyed",
+   "object": "five Iranian oil tankers",
+   "evidence": "The US military says it destroyed five Iranian oil tankers on Tuesday, local time, in response to the latest attacks on its warships.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": "five",
+   "modality": "announced",
+   "attributedTo": "US military"
+  },
+  {
+   "subject": "Tehran",
+   "predicate": "hit back at",
+   "family": "retaliated",
+   "object": "American targets in Jordan",
+   "evidence": "Tehran says it hit back at American targets in Jordan and attacked 10 ships in the Strait of Hormuz, including two US vessels.",
+   "date": null,
+   "location": "Jordan",
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Tehran"
+  },
+  {
+   "subject": "Tehran",
+   "predicate": "attacked",
+   "family": "retaliated",
+   "object": "10 ships in the Strait of Hormuz",
+   "evidence": "Tehran says it hit back at American targets in Jordan and attacked 10 ships in the Strait of Hormuz, including two US vessels.",
+   "date": null,
+   "location": "Strait of Hormuz",
+   "quantity": "10",
+   "modality": "announced",
+   "attributedTo": "Tehran"
+  },
+  {
+   "subject": "Jordan's military",
+   "predicate": "intercepted",
+   "object": "18 ballistic missiles launched toward its territory",
+   "evidence": "Jordan's military says its air defence systems intercepted 18 ballistic missiles launched toward its territory.",
+   "date": null,
+   "location": null,
+   "quantity": "18",
+   "modality": "announced",
+   "attributedTo": "Jordan's military"
+  }
+ ]
+}

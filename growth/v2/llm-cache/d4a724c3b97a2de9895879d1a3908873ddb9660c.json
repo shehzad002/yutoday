@@ -1,0 +1,118 @@
+{
+ "text": "As Hurricane Lowell moves away from Hawaii after bringing damaging winds, heavy rain and dangerous surf to parts of the state, most public schools are set to reopen Wednesday, while closures will continue on Kauaʻi and Niʻihau.\n\nGovernor Josh Green announced Tuesday that Hawaii Department of Education public schools and offices on Oʻahu, Maui County and Hawaiʻi Island will reopen September 9. All public schools on Kauaʻi will remain closed through Friday because of continuing storm impacts, as will Niʻihau High and Elementary School on the small island of Niʻihau.\n\n“Conditions have improved enough for Oʻahu to fully reopen Wednesday, but Kauaʻi continues to face significant impacts from Hurricane Lowell,” Green said.",
+ "facts": [
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "moves away",
+   "object": "from Hawaii",
+   "evidence": "As Hurricane Lowell moves away from Hawaii after bringing damaging winds, heavy rain and dangerous surf to parts of the state, most public schools are set to reopen Wednesday, while closures will continue on Kauaʻi and Niʻihau.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Hurricane Lowell",
+   "predicate": "bringing",
+   "family": "battered",
+   "object": "damaging winds, heavy rain and dangerous surf to parts of the state",
+   "evidence": "As Hurricane Lowell moves away from Hawaii after bringing damaging winds, heavy rain and dangerous surf to parts of the state, most public schools are set to reopen Wednesday, while closures will continue on Kauaʻi and Niʻihau.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "most public schools",
+   "predicate": "are set to reopen",
+   "family": "resumed",
+   "object": "Wednesday",
+   "evidence": "As Hurricane Lowell moves away from Hawaii after bringing damaging winds, heavy rain and dangerous surf to parts of the state, most public schools are set to reopen Wednesday, while closures will continue on Kauaʻi and Niʻihau.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "closures",
+   "predicate": "will continue",
+   "object": "on Kauaʻi and Niʻihau",
+   "evidence": "As Hurricane Lowell moves away from Hawaii after bringing damaging winds, heavy rain and dangerous surf to parts of the state, most public schools are set to reopen Wednesday, while closures will continue on Kauaʻi and Niʻihau.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Governor Josh Green",
+   "predicate": "announced",
+   "family": "announced",
+   "object": "that Hawaii Department of Education public schools and offices on Oʻahu, Maui County and Hawaiʻi Island will reopen September 9",
+   "evidence": "Governor Josh Green announced Tuesday that Hawaii Department of Education public schools and offices on Oʻahu, Maui County and Hawaiʻi Island will reopen September 9.",
+   "date": "Tuesday",
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Hawaii Department of Education public schools and offices",
+   "predicate": "will reopen",
+   "family": "resumed",
+   "object": "September 9",
+   "evidence": "Governor Josh Green announced Tuesday that Hawaii Department of Education public schools and offices on Oʻahu, Maui County and Hawaiʻi Island will reopen September 9.",
+   "date": null,
+   "location": "Oʻahu, Maui County and Hawaiʻi Island",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": "Governor Josh Green",
+   "confidence": 1
+  },
+  {
+   "subject": "All public schools on Kauaʻi",
+   "predicate": "will remain closed",
+   "object": "through Friday",
+   "evidence": "All public schools on Kauaʻi will remain closed through Friday because of continuing storm impacts, as will Niʻihau High and Elementary School on the small island of Niʻihau.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Niʻihau High and Elementary School",
+   "predicate": "will remain closed",
+   "object": "through Friday",
+   "evidence": "All public schools on Kauaʻi will remain closed through Friday because of continuing storm impacts, as will Niʻihau High and Elementary School on the small island of Niʻihau.",
+   "date": null,
+   "location": "Niʻihau",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null,
+   "confidence": 1
+  },
+  {
+   "subject": "Green",
+   "predicate": "said",
+   "family": "told",
+   "object": "\"Conditions have improved enough for Oʻahu to fully reopen Wednesday, but Kauaʻi continues to face significant impacts from Hurricane Lowell\"",
+   "evidence": "“Conditions have improved enough for Oʻahu to fully reopen Wednesday, but Kauaʻi continues to face significant impacts from Hurricane Lowell,” Green said.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "Green",
+   "confidence": 1
+  }
+ ]
+}

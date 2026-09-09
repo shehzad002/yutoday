@@ -1,0 +1,104 @@
+{
+ "text": "South Africa’s transition to a greener economy will need skilled young people. A new renewable energy training centre in the Eastern Cape is a welcome step, but the bigger challenge will be making sure those opportunities reach the young people who need them most.\n\nSouth Africa’s green economy is gathering momentum, and its classrooms need to keep pace with the changing world of work. A new Renewable Energy Training Centre at Ingwe TVET College’s Ngqungqushe Campus in Lusikisiki aims to do just that, creating a pathway into an industry expected to play an increasingly important role in the country’s future.\n\nDeputy Minister of Higher Education and Training, Dr Nomusa Dube-Ncube, is set to preside over the official co-launch and handover of the campus and training centre on Thursday. On paper, it’s precisely the kind of investment South Africa needs.\n\nThe campus forms part of the government’s efforts to expand access to post-school education and training, particularly in rural communities. The Renewable Energy Training Centre aims to develop skills needed for the renewable energy sector and the country’s Just Energy Transition.\n\nBut there is also a question that should not get lost in the excitement: who will actually get access to these opportunities?\n\nYoung people in rural areas face enormous barriers to quality post-school education, while the cost of tuition, transport, accommodation, food and learning materials can turn an opportunity into a luxury. A state-of-the-art training centre can have all the equipment in the world, but its impact will ultimately depend on whether the young people sitting outside its doors can afford to walk through them.\n\nThat is why the investment at Ngqungqushe matters, but so does what comes next. Young people need information about available courses, financial support, transport, accommodation solutions, career guidance and work-based learning. Most importantly, they need a credible bridge from the classroom into employment.\n\nOtherwise, we risk building excellent training facilities without building an equally strong pipeline of students able to use them.\n\nThe new Renewable Energy Training Centre is therefore more than a building with shiny new equipment. It is a test of whether South Africa can make its green transition an inclusive one. If it succeeds, the rewards could extend far beyond the campus, giving young people skills that can power households, businesses and communities while helping the country build a more sustainable energy future.",
+ "facts": [
+  {
+   "subject": "South Africa",
+   "predicate": "will need",
+   "object": "skilled young people",
+   "evidence": "South Africa’s transition to a greener economy will need skilled young people.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "forecast",
+   "attributedTo": null
+  },
+  {
+   "subject": "A new renewable energy training centre",
+   "predicate": "is",
+   "object": "a welcome step",
+   "evidence": "A new renewable energy training centre in the Eastern Cape is a welcome step, but the bigger challenge will be making sure those opportunities reach the young people who need them most.",
+   "date": null,
+   "location": "Eastern Cape",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "South Africa’s green economy",
+   "predicate": "is gathering",
+   "object": "momentum",
+   "evidence": "South Africa’s green economy is gathering momentum, and its classrooms need to keep pace with the changing world of work.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "its classrooms",
+   "predicate": "need to keep pace",
+   "object": "with the changing world of work",
+   "evidence": "South Africa’s green economy is gathering momentum, and its classrooms need to keep pace with the changing world of work.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "A new Renewable Energy Training Centre",
+   "predicate": "aims",
+   "object": "to do just that",
+   "evidence": "A new Renewable Energy Training Centre at Ingwe TVET College’s Ngqungqushe Campus in Lusikisiki aims to do just that, creating a pathway into an industry expected to play an increasingly important role in the country’s future.",
+   "date": null,
+   "location": "Ingwe TVET College’s Ngqungqushe Campus in Lusikisiki",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "A new Renewable Energy Training Centre",
+   "predicate": "creating",
+   "object": "a pathway into an industry expected to play an increasingly important role in the country’s future",
+   "evidence": "A new Renewable Energy Training Centre at Ingwe TVET College’s Ngqungqushe Campus in Lusikisiki aims to do just that, creating a pathway into an industry expected to play an increasingly important role in the country’s future.",
+   "date": null,
+   "location": "Ingwe TVET College’s Ngqungqushe Campus in Lusikisiki",
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "Dr Nomusa Dube-Ncube",
+   "predicate": "is set to preside over",
+   "object": "the official co-launch and handover of the campus and training centre on Thursday",
+   "evidence": "Deputy Minister of Higher Education and Training, Dr Nomusa Dube-Ncube, is set to preside over the official co-launch and handover of the campus and training centre on Thursday.",
+   "date": "Thursday",
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  },
+  {
+   "subject": "The campus",
+   "predicate": "forms part of",
+   "object": "the government’s efforts to expand access to post-school education and training, particularly in rural communities",
+   "evidence": "The campus forms part of the government’s efforts to expand access to post-school education and training, particularly in rural communities.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "The Renewable Energy Training Centre",
+   "predicate": "aims to develop",
+   "object": "skills needed for the renewable energy sector and the country’s Just Energy Transition",
+   "evidence": "The Renewable Energy Training Centre aims to develop skills needed for the renewable energy sector and the country’s Just Energy Transition.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "planned",
+   "attributedTo": null
+  }
+ ]
+}

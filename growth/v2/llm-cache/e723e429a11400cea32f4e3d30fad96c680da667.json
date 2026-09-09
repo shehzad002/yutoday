@@ -1,0 +1,178 @@
+{
+ "text": "Stefany Shaheen and Republican businessman Anthony DiLorenzo won their respective primaries on Tuesday to replace Democratic Rep. Chris Pappas in New Hampshire's 1st Congressional District, CBS News projects.\n\nPappas is running for the Senate seat held by Democratic Sen. Jeanne Shaheen, who is not seeking reelection.\n\nThe House Republicans' campaign arm, the National Republican Congressional Committee, considers the seat a top target this year. Democrats have held the southeastern New Hampshire seat since 2017, but it was highly competitive in the decade before, switching parties five times since the 2006 election.\n\nThe University of Virginia's Center for Politics ranks it as lean Democrat, while the Cook Political Report ranks it likely Democrat.\n\nStefany Shaheen bested Maura Sullivan in the crowded Democratic primary, despite trailing Sullivan significantly in fundraising. Sullivan, a Marine Corps veteran, also had an edge over Shaheen in recent polling.\n\nShaheen, a former Portsmouth City councilor, is the daughter of the current retiring Democratic senator.\n\nIt was Sullivan's second unsuccessful bid for the seat. She lost the 2018 Democratic primary to Pappas.\n\nThe primary became increasingly bitter in the final weeks, with an attack ad from Shaheen accusing Sullivan of being bankrolled by the pro-Israel lobby and corporate interests. A responding ad from Sullivan said Shaheen \"was born on third base and thought she hit a triple.\"\n\nTrump-backed DiLorenzo won the Republican contest, fending off a handful of other candidates in the race.\n\nPresident Trump gave DiLorenzo his \"complete and total endorsement\" in July, calling him \"a very successful businessman and entrepreneur.\"\n\nDiLorenzo had a significant fundraising advantage over Novel Iron Works CEO Hollie Noveletsky, who was considered another frontrunner, but the most recent polling showed the two were statistically tied in the race.",
+ "facts": [
+  {
+   "subject": "Stefany Shaheen",
+   "predicate": "won",
+   "family": "won",
+   "object": "her primary",
+   "evidence": "Stefany Shaheen and Republican businessman Anthony DiLorenzo won their respective primaries on Tuesday to replace Democratic Rep. Chris Pappas in New Hampshire's 1st Congressional District, CBS News projects.",
+   "date": "Tuesday",
+   "location": "New Hampshire's 1st Congressional District",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "CBS News"
+  },
+  {
+   "subject": "Anthony DiLorenzo",
+   "predicate": "won",
+   "family": "won",
+   "object": "his primary",
+   "evidence": "Stefany Shaheen and Republican businessman Anthony DiLorenzo won their respective primaries on Tuesday to replace Democratic Rep. Chris Pappas in New Hampshire's 1st Congressional District, CBS News projects.",
+   "date": "Tuesday",
+   "location": "New Hampshire's 1st Congressional District",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "CBS News"
+  },
+  {
+   "subject": "Chris Pappas",
+   "predicate": "is running",
+   "object": "for the Senate seat held by Democratic Sen. Jeanne Shaheen",
+   "evidence": "Pappas is running for the Senate seat held by Democratic Sen. Jeanne Shaheen, who is not seeking reelection.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jeanne Shaheen",
+   "predicate": "is not seeking",
+   "object": "reelection",
+   "evidence": "Pappas is running for the Senate seat held by Democratic Sen. Jeanne Shaheen, who is not seeking reelection.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "National Republican Congressional Committee",
+   "predicate": "considers",
+   "object": "the seat a top target this year",
+   "evidence": "The House Republicans' campaign arm, the National Republican Congressional Committee, considers the seat a top target this year.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Democrats",
+   "predicate": "have held",
+   "object": "the southeastern New Hampshire seat since 2017",
+   "evidence": "Democrats have held the southeastern New Hampshire seat since 2017, but it was highly competitive in the decade before, switching parties five times since the 2006 election.",
+   "date": null,
+   "location": "southeastern New Hampshire",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "University of Virginia's Center for Politics",
+   "predicate": "ranks",
+   "object": "it as lean Democrat",
+   "evidence": "The University of Virginia's Center for Politics ranks it as lean Democrat, while the Cook Political Report ranks it likely Democrat.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Cook Political Report",
+   "predicate": "ranks",
+   "object": "it likely Democrat",
+   "evidence": "The University of Virginia's Center for Politics ranks it as lean Democrat, while the Cook Political Report ranks it likely Democrat.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Stefany Shaheen",
+   "predicate": "bested",
+   "family": "won",
+   "object": "Maura Sullivan in the crowded Democratic primary",
+   "evidence": "Stefany Shaheen bested Maura Sullivan in the crowded Democratic primary, despite trailing Sullivan significantly in fundraising.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Maura Sullivan",
+   "predicate": "lost",
+   "family": "lost",
+   "object": "the 2018 Democratic primary to Pappas",
+   "evidence": "It was Sullivan's second unsuccessful bid for the seat. She lost the 2018 Democratic primary to Pappas.",
+   "date": "2018",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Shaheen",
+   "predicate": "accused",
+   "family": "accused",
+   "object": "Sullivan of being bankrolled by the pro-Israel lobby and corporate interests",
+   "evidence": "The primary became increasingly bitter in the final weeks, with an attack ad from Shaheen accusing Sullivan of being bankrolled by the pro-Israel lobby and corporate interests.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Sullivan",
+   "predicate": "said",
+   "family": "told",
+   "object": "Shaheen \"was born on third base and thought she hit a triple\"",
+   "evidence": "A responding ad from Sullivan said Shaheen \"was born on third base and thought she hit a triple.\"",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Trump-backed DiLorenzo",
+   "predicate": "won",
+   "family": "won",
+   "object": "the Republican contest",
+   "evidence": "Trump-backed DiLorenzo won the Republican contest, fending off a handful of other candidates in the race.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Trump",
+   "predicate": "gave",
+   "object": "DiLorenzo his \"complete and total endorsement\" in July",
+   "evidence": "President Trump gave DiLorenzo his \"complete and total endorsement\" in July, calling him \"a very successful businessman and entrepreneur.\"",
+   "date": "July",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "President Trump",
+   "predicate": "called",
+   "family": "called_for",
+   "object": "him \"a very successful businessman and entrepreneur\"",
+   "evidence": "President Trump gave DiLorenzo his \"complete and total endorsement\" in July, calling him \"a very successful businessman and entrepreneur.\"",
+   "date": "July",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

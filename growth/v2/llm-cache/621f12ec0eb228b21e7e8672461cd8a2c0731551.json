@@ -1,0 +1,41 @@
+{
+ "text": "Israeli forces and settlers have killed four Palestinians in Nablus, Qalqilya and Tulkarm over the past 24 hours, the Palestinian Health Ministry reported.\n\nThis raises the death toll of Palestinians in the occupied West Bank since the start of the year to 100.\n\nThe latest killings come amid an escalation in Israeli violence targeting Palestinians and their properties across the West Bank.",
+ "facts": [
+  {
+   "subject": "Israeli forces",
+   "predicate": "have killed",
+   "family": "died_or_killed",
+   "object": "four Palestinians",
+   "evidence": "Israeli forces and settlers have killed four Palestinians in Nablus, Qalqilya and Tulkarm over the past 24 hours, the Palestinian Health Ministry reported.",
+   "date": null,
+   "location": "Nablus, Qalqilya and Tulkarm",
+   "quantity": "four",
+   "modality": "completed",
+   "attributedTo": "Palestinian Health Ministry"
+  },
+  {
+   "subject": "settlers",
+   "predicate": "have killed",
+   "family": "died_or_killed",
+   "object": "four Palestinians",
+   "evidence": "Israeli forces and settlers have killed four Palestinians in Nablus, Qalqilya and Tulkarm over the past 24 hours, the Palestinian Health Ministry reported.",
+   "date": null,
+   "location": "Nablus, Qalqilya and Tulkarm",
+   "quantity": "four",
+   "modality": "completed",
+   "attributedTo": "Palestinian Health Ministry"
+  },
+  {
+   "subject": "Palestinian Health Ministry",
+   "predicate": "reported",
+   "family": "told",
+   "object": "Israeli forces and settlers have killed four Palestinians in Nablus, Qalqilya and Tulkarm over the past 24 hours",
+   "evidence": "Israeli forces and settlers have killed four Palestinians in Nablus, Qalqilya and Tulkarm over the past 24 hours, the Palestinian Health Ministry reported.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

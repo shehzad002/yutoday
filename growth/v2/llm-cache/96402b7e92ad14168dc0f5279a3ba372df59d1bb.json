@@ -1,0 +1,175 @@
+{
+ "text": "The parents of two Australian surfers killed alongside their American friend attended the start of the murder trial Monday of three men accused in their killings in Mexico. (AP Video by Tashiro Malekium)\n\n2 of 2 | Martin Robinson, the father of Australian brothers Callum and Jake Robinson, leaves a courthouse in Ensenada, Mexico after the trial of men accused of murder in connection with the deaths of two Australians and a U.S. citizen, Monday, Sept. 7, 2026. (AP Photo/Tashiro Malekium)\n\nENSENADA, Mexico (AP) — Three men charged with murder in the 2024 killings of two Australian brothers and an American friend went on trial Monday in Mexico’s Baja California state, court officials said.\n\nThe three men are charged with murder and aggravated robbery in the killing of the three people who went missing while camping and surfing at a remote beach in Baja.\n\nJesús Gerardo García, known as “El Kekas,” and two others identified as Irineo Francisco N. and Ángel Jesús N. appeared in court in the coastal city of Ensenada over the deaths of Callum Ryan Robinson, 33, Jake Martin Robinson, 30 and Jack Carter Rhoad, 30. The surnames of the latter two defendants were withheld in according with Mexican criminal procedure.\n\nTheir bodies were found several days later, dumped in a cliff-top shaft with gunshot wounds to their heads.\n\nMartin Robinson, the father of the Australian brothers, attended the hearing with his wife.\n\n“I know they would want us to be here; they would do the same for us,” he told reporters before entering the courthouse.\n\nProsecutors say the men were killed during an attempt to steal their pickup truck, which was later found burned near their bodies.\n\nGarcía former partner, Silva Raya, was sentenced to 20 years in prison last year after admitting she instigated the robbery to steal the pickup’s tires.\n\nAP misidentified the reporter for the story. His name is Francisco Javier Cruz Villa.",
+ "facts": [
+  {
+   "subject": "The parents of two Australian surfers",
+   "predicate": "attended",
+   "object": "the start of the murder trial Monday of three men accused in their killings in Mexico",
+   "evidence": "The parents of two Australian surfers killed alongside their American friend attended the start of the murder trial Monday of three men accused in their killings in Mexico.",
+   "date": "Monday, Sept. 7, 2026",
+   "location": "Mexico",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Martin Robinson",
+   "predicate": "leaves",
+   "object": "a courthouse in Ensenada, Mexico",
+   "evidence": "Martin Robinson, the father of Australian brothers Callum and Jake Robinson, leaves a courthouse in Ensenada, Mexico after the trial of men accused of murder in connection with the deaths of two Australians and a U.S. citizen, Monday, Sept. 7, 2026.",
+   "date": "Monday, Sept. 7, 2026",
+   "location": "Ensenada, Mexico",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Three men",
+   "predicate": "charged",
+   "family": "charged",
+   "object": "with murder",
+   "evidence": "Three men charged with murder in the 2024 killings of two Australian brothers and an American friend went on trial Monday in Mexico’s Baja California state, court officials said.",
+   "date": null,
+   "location": "Mexico’s Baja California state",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "court officials"
+  },
+  {
+   "subject": "Three men",
+   "predicate": "went on trial",
+   "object": "Monday in Mexico’s Baja California state",
+   "evidence": "Three men charged with murder in the 2024 killings of two Australian brothers and an American friend went on trial Monday in Mexico’s Baja California state, court officials said.",
+   "date": "Monday, Sept. 7, 2026",
+   "location": "Mexico’s Baja California state",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": "court officials"
+  },
+  {
+   "subject": "The three men",
+   "predicate": "are charged",
+   "family": "charged",
+   "object": "with murder and aggravated robbery",
+   "evidence": "The three men are charged with murder and aggravated robbery in the killing of the three people who went missing while camping and surfing at a remote beach in Baja.",
+   "date": null,
+   "location": "Baja",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Jesús Gerardo García",
+   "predicate": "appeared",
+   "object": "in court in the coastal city of Ensenada",
+   "evidence": "Jesús Gerardo García, known as “El Kekas,” and two others identified as Irineo Francisco N. and Ángel Jesús N. appeared in court in the coastal city of Ensenada over the deaths of Callum Ryan Robinson, 33, Jake Martin Robinson, 30 and Jack Carter Rhoad, 30.",
+   "date": null,
+   "location": "Ensenada",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Irineo Francisco N.",
+   "predicate": "appeared",
+   "object": "in court in the coastal city of Ensenada",
+   "evidence": "Jesús Gerardo García, known as “El Kekas,” and two others identified as Irineo Francisco N. and Ángel Jesús N. appeared in court in the coastal city of Ensenada over the deaths of Callum Ryan Robinson, 33, Jake Martin Robinson, 30 and Jack Carter Rhoad, 30.",
+   "date": null,
+   "location": "Ensenada",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Ángel Jesús N.",
+   "predicate": "appeared",
+   "object": "in court in the coastal city of Ensenada",
+   "evidence": "Jesús Gerardo García, known as “El Kekas,” and two others identified as Irineo Francisco N. and Ángel Jesús N. appeared in court in the coastal city of Ensenada over the deaths of Callum Ryan Robinson, 33, Jake Martin Robinson, 30 and Jack Carter Rhoad, 30.",
+   "date": null,
+   "location": "Ensenada",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Their bodies",
+   "predicate": "were found",
+   "object": "several days later, dumped in a cliff-top shaft with gunshot wounds to their heads",
+   "evidence": "Their bodies were found several days later, dumped in a cliff-top shaft with gunshot wounds to their heads.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Martin Robinson",
+   "predicate": "attended",
+   "object": "the hearing",
+   "evidence": "Martin Robinson, the father of the Australian brothers, attended the hearing with his wife.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "he",
+   "predicate": "told",
+   "family": "told",
+   "object": "reporters before entering the courthouse",
+   "evidence": "“I know they would want us to be here; they would do the same for us,” he told reporters before entering the courthouse.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Prosecutors",
+   "predicate": "say",
+   "family": "said",
+   "object": "the men were killed during an attempt to steal their pickup truck",
+   "evidence": "Prosecutors say the men were killed during an attempt to steal their pickup truck, which was later found burned near their bodies.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": "Prosecutors"
+  },
+  {
+   "subject": "their pickup truck",
+   "predicate": "was found",
+   "object": "burned near their bodies",
+   "evidence": "Prosecutors say the men were killed during an attempt to steal their pickup truck, which was later found burned near their bodies.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "García former partner, Silva Raya",
+   "predicate": "was sentenced",
+   "family": "sentenced",
+   "object": "to 20 years in prison last year",
+   "evidence": "García former partner, Silva Raya, was sentenced to 20 years in prison last year after admitting she instigated the robbery to steal the pickup’s tires.",
+   "date": null,
+   "location": null,
+   "quantity": "20 years",
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Silva Raya",
+   "predicate": "admitted",
+   "object": "she instigated the robbery to steal the pickup’s tires",
+   "evidence": "García former partner, Silva Raya, was sentenced to 20 years in prison last year after admitting she instigated the robbery to steal the pickup’s tires.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

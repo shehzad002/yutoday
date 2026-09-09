@@ -1,0 +1,99 @@
+{
+ "text": "Apple is unveiling its latest generation of iPhones, widely expected to include a foldable version, on Wednesday at an event headlined by new CEO John Ternus, who took over from Tim Cook on Sept. 1.\n\nMany of Apple’s biggest rivals, such as Samsung, Motorola and Google, have already come out with foldable smartphones. But Apple is not one to rush on new technologies.\n\n“The foldable launch is straight out of Apple’s playbook: Wait for the product to work out its kinks and for the market to offer glimpses of viability, then enter and shape the category,” said Forrester analyst Dipanjan Chatterjee. “The difference is that foldables still represent a minuscule share of the smartphone market. The test of Apple’s ambition will be whether it can expand that niche into a meaningful new segment.”\n\nCompared with earlier generations, the iPhone 18 likely will cost more due partly to a global memory chip shortage. The iPhone 17's price ranges from $799 to $1,999 depending on the model.\n\nEarlier this year, Apple unveiled artificial intelligence advances, including upgrades to its Siri assistant, emphasizing a focus on privacy and day-to-day use as the company tries to catch up with rivals on AI.",
+ "facts": [
+  {
+   "subject": "Apple",
+   "predicate": "is unveiling",
+   "family": "announced",
+   "object": "its latest generation of iPhones",
+   "evidence": "Apple is unveiling its latest generation of iPhones, widely expected to include a foldable version, on Wednesday at an event headlined by new CEO John Ternus, who took over from Tim Cook on Sept. 1.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "John Ternus",
+   "predicate": "took over",
+   "family": "appointed",
+   "object": "from Tim Cook",
+   "evidence": "Apple is unveiling its latest generation of iPhones, widely expected to include a foldable version, on Wednesday at an event headlined by new CEO John Ternus, who took over from Tim Cook on Sept. 1.",
+   "date": "Sept. 1",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Samsung",
+   "predicate": "have come out with",
+   "family": "launched",
+   "object": "foldable smartphones",
+   "evidence": "Many of Apple’s biggest rivals, such as Samsung, Motorola and Google, have already come out with foldable smartphones.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Motorola",
+   "predicate": "have come out with",
+   "family": "launched",
+   "object": "foldable smartphones",
+   "evidence": "Many of Apple’s biggest rivals, such as Samsung, Motorola and Google, have already come out with foldable smartphones.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Google",
+   "predicate": "have come out with",
+   "family": "launched",
+   "object": "foldable smartphones",
+   "evidence": "Many of Apple’s biggest rivals, such as Samsung, Motorola and Google, have already come out with foldable smartphones.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Apple",
+   "predicate": "unveiled",
+   "family": "announced",
+   "object": "artificial intelligence advances",
+   "evidence": "Earlier this year, Apple unveiled artificial intelligence advances, including upgrades to its Siri assistant, emphasizing a focus on privacy and day-to-day use as the company tries to catch up with rivals on AI.",
+   "date": "Earlier this year",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Apple",
+   "predicate": "emphasizing",
+   "object": "a focus on privacy and day-to-day use",
+   "evidence": "Earlier this year, Apple unveiled artificial intelligence advances, including upgrades to its Siri assistant, emphasizing a focus on privacy and day-to-day use as the company tries to catch up with rivals on AI.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "the company",
+   "predicate": "tries to catch up",
+   "object": "with rivals on AI",
+   "evidence": "Earlier this year, Apple unveiled artificial intelligence advances, including upgrades to its Siri assistant, emphasizing a focus on privacy and day-to-day use as the company tries to catch up with rivals on AI.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}

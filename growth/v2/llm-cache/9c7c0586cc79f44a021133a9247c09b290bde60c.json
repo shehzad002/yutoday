@@ -1,0 +1,132 @@
+{
+ "text": "1 of 3 | Michigan’s wide receiver JJ Buchanan (6) makes the game-winning catch to win over Western Michigan with a last-second touchdown during an NCAA college football game in Ann Arbor, Mich., Saturday, Sept. 5 2026. (Jacob Hamilton/Ann Arbor News via AP)\n\n2 of 3 | Western Michigan quarterback Broc Lowry (12) and Hunter Whitenack (77) watch from the bench at the end of the second half of an NCAA college football game against the Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich. (AP Photo/Paul Sancya)\n\n3 of 3 | Michigan quarterback Bryce Underwood (19) talks with Chris Bracy (7) after an NCAA college football game against the Western Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich. (AP Photo/Paul Sancya)\n\nKALAMAZOO, Mich. (AP) — After review, the Mid-American Conference wants Western Michigan recognized as having defeated Michigan after all.\n\nCiting what it believes to be an “extraordinary” circumstance in appealing the outcome of the Michigan-Western Michigan game, the MAC asked NCAA and College Football Playoff administrators on Tuesday to recognize the Broncos as the winner instead of the Wolverines. The CFP’s bracket selection choices in December carry significant financial benefits to teams that make the playoff.\n\nA few hours later, the NCAA said the result will stand, noting its playing rules do not have a protocol for overturning the outcome of a game and the Division I Football Bowl Subdivision Oversight Committee does not have the authority to do so. According to the NCAA Football Rules Book, the team with the most points at the end of the game is the winner and the score is final when the referee declares the game has ended.\n\n“No rule decision may be changed after the ball is next legally snapped, legally free-kicked or the second or fourth periods have ended,” the rule book says.\n\nMichigan won 13-12 on a Hail Mary pass Saturday night after the replay official had put one second back on the clock when Bryce Underwood’s first try was incomplete.",
+ "facts": [
+  {
+   "subject": "JJ Buchanan",
+   "predicate": "makes",
+   "family": "scored_or_defeated",
+   "object": "the game-winning catch to win over Western Michigan with a last-second touchdown",
+   "evidence": "Michigan’s wide receiver JJ Buchanan (6) makes the game-winning catch to win over Western Michigan with a last-second touchdown during an NCAA college football game in Ann Arbor, Mich., Saturday, Sept. 5 2026.",
+   "date": "2026-09-05",
+   "location": "Ann Arbor, Mich.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Broc Lowry",
+   "predicate": "watch",
+   "object": "from the bench at the end of the second half of an NCAA college football game against the Michigan",
+   "evidence": "Western Michigan quarterback Broc Lowry (12) and Hunter Whitenack (77) watch from the bench at the end of the second half of an NCAA college football game against the Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich.",
+   "date": "2026-09-05",
+   "location": "Ann Arbor, Mich.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Hunter Whitenack",
+   "predicate": "watch",
+   "object": "from the bench at the end of the second half of an NCAA college football game against the Michigan",
+   "evidence": "Western Michigan quarterback Broc Lowry (12) and Hunter Whitenack (77) watch from the bench at the end of the second half of an NCAA college football game against the Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich.",
+   "date": "2026-09-05",
+   "location": "Ann Arbor, Mich.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Bryce Underwood",
+   "predicate": "talks",
+   "object": "with Chris Bracy after an NCAA college football game against the Western Michigan",
+   "evidence": "Michigan quarterback Bryce Underwood (19) talks with Chris Bracy (7) after an NCAA college football game against the Western Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich.",
+   "date": "2026-09-05",
+   "location": "Ann Arbor, Mich.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Chris Bracy",
+   "predicate": "talks",
+   "object": "with Bryce Underwood after an NCAA college football game against the Western Michigan",
+   "evidence": "Michigan quarterback Bryce Underwood (19) talks with Chris Bracy (7) after an NCAA college football game against the Western Michigan Saturday, Sept. 5, 2026, in Ann Arbor, Mich.",
+   "date": "2026-09-05",
+   "location": "Ann Arbor, Mich.",
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mid-American Conference",
+   "predicate": "wants",
+   "family": "called_for",
+   "object": "Western Michigan recognized as having defeated Michigan after all",
+   "evidence": "After review, the Mid-American Conference wants Western Michigan recognized as having defeated Michigan after all.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Mid-American Conference",
+   "predicate": "asked",
+   "family": "called_for",
+   "object": "NCAA and College Football Playoff administrators to recognize the Broncos as the winner instead of the Wolverines",
+   "evidence": "Citing what it believes to be an “extraordinary” circumstance in appealing the outcome of the Michigan-Western Michigan game, the MAC asked NCAA and College Football Playoff administrators on Tuesday to recognize the Broncos as the winner instead of the Wolverines.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "NCAA",
+   "predicate": "said",
+   "family": "told",
+   "object": "the result will stand",
+   "evidence": "A few hours later, the NCAA said the result will stand, noting its playing rules do not have a protocol for overturning the outcome of a game and the Division I Football Bowl Subdivision Oversight Committee does not have the authority to do so.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "NCAA",
+   "predicate": "noted",
+   "family": "told",
+   "object": "its playing rules do not have a protocol for overturning the outcome of a game and the Division I Football Bowl Subdivision Oversight Committee does not have the authority to do so",
+   "evidence": "A few hours later, the NCAA said the result will stand, noting its playing rules do not have a protocol for overturning the outcome of a game and the Division I Football Bowl Subdivision Oversight Committee does not have the authority to do so.",
+   "date": null,
+   "location": null,
+   "quantity": null,
+   "modality": "announced",
+   "attributedTo": null
+  },
+  {
+   "subject": "Michigan",
+   "predicate": "won",
+   "family": "scored_or_defeated",
+   "object": "13-12 on a Hail Mary pass Saturday night",
+   "evidence": "Michigan won 13-12 on a Hail Mary pass Saturday night after the replay official had put one second back on the clock when Bryce Underwood’s first try was incomplete.",
+   "date": "2026-09-05",
+   "location": null,
+   "quantity": null,
+   "modality": "completed",
+   "attributedTo": null
+  },
+  {
+   "subject": "replay official",
+   "predicate": "had put",
+   "object": "one second back on the clock",
+   "evidence": "Michigan won 13-12 on a Hail Mary pass Saturday night after the replay official had put one second back on the clock when Bryce Underwood’s first try was incomplete.",
+   "date": "2026-09-05",
+   "location": null,
+   "quantity": "one second",
+   "modality": "completed",
+   "attributedTo": null
+  }
+ ]
+}
