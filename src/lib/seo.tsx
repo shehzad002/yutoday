@@ -2,7 +2,7 @@ import { articleImageUrl, publisherLogoUrl } from "./brand-images";
 import { getCategory } from "./categories";
 import { CONTACT_EMAIL, SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "./site";
 import type { Article } from "./types";
-import { articlePlainText, postedAt, wordCount } from "./utils";
+import { articlePlainText, modifiedAt, postedAt, wordCount } from "./utils";
 
 export function articleUrl(article: Article) {
   return `${getSiteUrl()}/news/${article.slug}`;
@@ -97,7 +97,7 @@ export function articleJsonLd(article: Article) {
         },
       ],
       datePublished: postedAt(article),
-      dateModified: article.updatedAt || postedAt(article),
+      dateModified: modifiedAt(article),
       dateline: article.region || "World",
       mainEntityOfPage: {
         "@type": "WebPage",

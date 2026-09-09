@@ -8,9 +8,11 @@
  * the claim says, not whether the article reads well.
  */
 import { cookies } from "next/headers";
+import Link from "next/link";
 import { listReadyDrafts } from "@/lib/v2/store";
 import { isProtectedKeeper } from "@/lib/keep-pages";
-import { adminSessionValid } from "@/lib/v2/admin-auth";
+import { adminSessionValid, ADMIN_SESSION_COOKIE } from "@/lib/v2/admin-auth";
+import { AdminLogoutButton } from "../logout-button";
 import { ReviewActions } from "./review-actions";
 import type { V2EventObject } from "@/lib/v2/event";
 import type { AtomicFact } from "@/lib/v2/facts";
@@ -32,12 +34,14 @@ function coreClaims(event: V2EventObject | undefined): CoreClaim[] {
 }
 
 export default async function ReviewQueue() {
-  const authorised = adminSessionValid((await cookies()).get("yt_admin")?.value);
+  const authorised = adminSessionValid((await cookies()).get(ADMIN_SESSION_COOKIE)?.value);
   if (!authorised) {
     return (
       <main style={{ padding: 40, fontFamily: "system-ui" }}>
         <h1>Review queue</h1>
-        <p>Sign in at /api/admin/login?key=YOUR_ADMIN_SECRET</p>
+        <p>
+          <Link href="/admin/login">Sign in</Link> to review drafts.
+        </p>
       </main>
     );
   }
@@ -46,7 +50,14 @@ export default async function ReviewQueue() {
 
   return (
     <main style={{ padding: "32px 24px", maxWidth: 940, margin: "0 auto", fontFamily: "system-ui" }}>
-      <h1 style={{ marginBottom: 4 }}>Review queue</h1>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12 }}>
+        <h1 style={{ marginBottom: 4 }}>Review queue</h1>
+        <p style={{ margin: 0, fontSize: 14 }}>
+          <Link href="/admin/settings">Settings</Link>
+          {" · "}
+          <AdminLogoutButton />
+        </p>
+      </div>
       <p style={{ color: "#555", marginTop: 0 }}>
         {drafts.length} {drafts.length === 1 ? "story" : "stories"} waiting. Check each claim against
         its evidence before publishing.

@@ -28,7 +28,13 @@ export function formatViews(value: number) {
   return `${formatCount(count)} view${count === 1 ? "" : "s"}`;
 }
 
+/** When the story was first published — used for “X ago” on cards and feeds. */
 export function postedAt(article: { updatedAt?: string; publishedAt: string }) {
+  return article.publishedAt;
+}
+
+/** Last editorial/repair touch — for structured data only, not feed timestamps. */
+export function modifiedAt(article: { updatedAt?: string; publishedAt: string }) {
   return article.updatedAt || article.publishedAt;
 }
 

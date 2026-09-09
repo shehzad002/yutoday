@@ -100,7 +100,6 @@ function applySeoBoost(article: Article): Article {
       metaDescription:
         cleanNewsText(article.metaDescription || article.excerpt || article.lead).slice(0, 160) ||
         clampText(title, 155),
-      updatedAt: new Date().toISOString(),
       onDemand: false,
     };
   }
@@ -110,7 +109,6 @@ function applySeoBoost(article: Article): Article {
     metaDescription: boost.metaDescription,
     keywords: [...new Set([...(article.keywords || []), ...boost.keywords])].slice(0, 12),
     tags: [...new Set([...(article.tags || []), ...boost.keywords.slice(0, 4)])].slice(0, 12),
-    updatedAt: new Date().toISOString(),
     onDemand: false,
   };
 }

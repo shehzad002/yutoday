@@ -1,13 +1,13 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
-import { adminSessionValid } from "@/lib/v2/admin-auth";
+import { adminSessionValid, ADMIN_SESSION_COOKIE } from "@/lib/v2/admin-auth";
 import { publishV2Article } from "@/lib/v2/publish";
 import { readReadyDraft, settleReadyDraft } from "@/lib/v2/store";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
-  if (!adminSessionValid((await cookies()).get("yt_admin")?.value)) {
+  if (!adminSessionValid((await cookies()).get(ADMIN_SESSION_COOKIE)?.value)) {
     return NextResponse.json({ error: "unauthorised" }, { status: 401 });
   }
 
