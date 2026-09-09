@@ -6,7 +6,7 @@ function deskOpenDay(): string {
   return (process.env.V2_DESK_OPEN_AT || "2026-09-09T00:00:00.000Z").slice(0, 10);
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   if (!KEEP_MODE) return NextResponse.next();
 
   const match = request.nextUrl.pathname.match(/^\/news\/([^/]+)\/?$/);
