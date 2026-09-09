@@ -15,6 +15,8 @@ export type EventType =
 
 export type EventSpine = {
   eventType: EventType;
+  /** False when the markers were too thin or too evenly split to trust. */
+  eventTypeSettled: boolean;
   primaryEntities: string[];
   secondaryEntities: string[];
   action: string | null;
@@ -155,31 +157,68 @@ function extractLocation(text: string): string | null {
   return places ? places[0] : null;
 }
 
-function detectEventType(text: string, categoryHint?: string): EventType {
-  const t = `${text} ${categoryHint || ""}`.toLowerCase();
-  if (COMPETITION.test(t) || /\b(match|fixture|score|goal|grand prix|box office)\b/i.test(t) || /sport/i.test(categoryHint || "")) {
-    return "sport";
+/**
+ * Marker words per event type. A type is chosen by weight of evidence rather
+ * than by first match, because two renderings of one story rarely contain the
+ * same incidental words: a cricket business story that mentions a board vote
+ * was typed "election", and one copy of a shooting report was typed "politics"
+ * purely because the sentence containing "police" fell outside the excerpt.
+ * A wrong type became a type_mismatch conflict that suppressed the pair score,
+ * so a single stray word could sink two sources reporting the same event.
+ */
+const TYPE_MARKERS: { type: EventType; re: RegExp }[] = [
+  { type: "sport", re: /\b(match|fixture|score[ds]?|goals?|grand prix|kick-?off|innings|wickets?|season|squad|coach|striker|tournament|semi-?final|quarter-?final)\b/gi },
+  { type: "election", re: /\b(election|byelection|by-election|ballot|constituency|candidates?|polling|electorate|seats?\s+in\s+parliament)\b/gi },
+  { type: "court", re: /\b(court|judge|trial|lawsuit|plea|sentenc\w*|prosecutors?|defendants?|jury|verdict|appeal)\b/gi },
+  { type: "crime", re: /\b(murder\w*|killing|police|arrested?|charged|crime|victims?|suspects?|shooting|assault)\b/gi },
+  { type: "business", re: /\b(company|companies|merger|acquisition|earnings|tariffs?|stock|shares|revenue|investors?|investment|profits?|takeover)\b/gi },
+  { type: "politics", re: /\b(government|ministers?|parliament|policy|senate|congress|president|prime\s+minister|sanctions?|diplomat\w*)\b/gi },
+  { type: "science", re: /\b(researchers?|study|studies|scientists?|climate|patients?|vaccine|emissions|species|hurricane|earthquake|wildfire)\b/gi },
+];
+
+const HINT_TYPES: { type: EventType; re: RegExp }[] = [
+  { type: "sport", re: /sport/i },
+  { type: "business", re: /business|econom/i },
+  { type: "politics", re: /politic|world/i },
+  { type: "science", re: /science|health|climate|weather/i },
+  { type: "crime", re: /crime/i },
+];
+
+/**
+ * How many distinct marker words each type found, so a type backed by one
+ * passing mention never outranks the subject of the story.
+ */
+function scoreEventTypes(text: string, categoryHint?: string): Map<EventType, number> {
+  const scores = new Map<EventType, number>();
+  for (const { type, re } of TYPE_MARKERS) {
+    const hits = new Set((text.match(re) || []).map((m) => m.toLowerCase()));
+    if (hits.size) scores.set(type, hits.size);
   }
-  if (/\b(tour|concert|album|festival|arena shows?|box office)\b/i.test(t) || /entertainment/i.test(categoryHint || "")) {
-    return "other";
+  // A named competition settles the type on its own. It also switches on the
+  // check that two reports naming the same competition must still name the same
+  // sides, without which two different fixtures in one league look identical.
+  if (COMPETITION.test(text)) scores.set("sport", (scores.get("sport") || 0) + 3);
+  // Entertainment is deliberately left as "other": it has no marker set of its
+  // own, and typing it as sport on the word "tour" caused false mismatches.
+  if (/entertainment/i.test(categoryHint || "")) return new Map();
+  for (const { type, re } of HINT_TYPES) {
+    if (re.test(categoryHint || "")) scores.set(type, (scores.get(type) || 0) + 2);
   }
-  if (/\b(election|byelection|by-election|ballot|constituency|candidate|votes|polling)\b/i.test(t)) {
-    return "election";
-  }
-  if (/\b(court|judge|trial|lawsuit|plea|sentenc|prosecutor|defendant)\b/i.test(t)) {
-    return "court";
-  }
-  if (/\b(murder|kill|police|arrest|charged|crime|victim)\b/i.test(t)) {
-    return "crime";
-  }
-  if (/\b(company|merger|acquisition|earnings|tariff|stock|shares|deal)\b/i.test(t) || /business/i.test(categoryHint || "")) {
-    return "business";
-  }
-  if (/\b(government|minister|parliament|policy|bill|nhs|senate)\b/i.test(t) || /politic/i.test(categoryHint || "")) {
-    return "politics";
-  }
-  if (/science|health|climate/i.test(categoryHint || "")) return "science";
-  return "other";
+  return scores;
+}
+
+/**
+ * The type only counts as settled when it is clearly ahead of the runner-up.
+ * An unsettled type reads as "other", which is compatible with everything, so
+ * the pair is judged on entities and wording instead of on a coin-flip label.
+ */
+function detectEventType(text: string, categoryHint?: string): { type: EventType; settled: boolean } {
+  const scores = scoreEventTypes(text, categoryHint);
+  if (!scores.size) return { type: "other", settled: false };
+  const ranked = [...scores.entries()].sort((a, b) => b[1] - a[1]);
+  const [topType, topScore] = ranked[0];
+  const runnerUp = ranked[1]?.[1] || 0;
+  return { type: topType, settled: topScore >= 2 && topScore >= runnerUp * 2 };
 }
 
 function detectOutcomes(text: string): string[] {
@@ -219,6 +258,30 @@ function competitionOrInstitution(text: string): string | null {
 }
 
 /** Sport teams / clubs often appear as proper names or known tokens. */
+/**
+ * Events that carry a proper name of their own — a named storm, operation or
+ * summit. The name denotes one event by construction, so two reports using the
+ * same one are describing the same thing, which no amount of shared common
+ * nouns can establish on its own.
+ */
+function namedEvent(text: string): string | null {
+  const all = text.matchAll(
+    /\b(hurricane|tropical storm|typhoon|cyclone|storm|wildfire|operation|summit|referendum)\s+([A-Za-z][A-Za-z]{2,})/gi,
+  );
+  for (const m of all) {
+    const name = m[2];
+    // The name must be capitalised, or "storm damage" and "summit talks" read
+    // as names. Every candidate is checked because the same text often states
+    // the designator in lower case first.
+    if (name[0] !== name[0].toUpperCase()) continue;
+    if (/^(damage|talks?|season|warning|watch|surge|update|force|system|track|path)$/i.test(name)) continue;
+    // "Storm Storm" is the designator repeating, not a name.
+    if (name.toLowerCase() === m[1].toLowerCase()) continue;
+    return `${m[1].toLowerCase()} ${name.toLowerCase()}`;
+  }
+  return null;
+}
+
 function sportSides(text: string): string[] {
   const known =
     text.match(
@@ -237,7 +300,8 @@ export function buildEventSpine(input: {
 }): EventSpine {
   const title = (input.title || "").trim();
   const text = `${title}\n${(input.text || "").slice(0, 4000)}`;
-  const eventType = detectEventType(text, input.categoryHint);
+  const typed = detectEventType(text, input.categoryHint);
+  const eventType = typed.type;
   const names = extractProperNames(`${title}. ${text.slice(0, 1200)}`);
   const primaryEntities = [...new Set(names)].slice(0, 6);
   const secondaryEntities = [...new Set(names)].slice(6, 12);
@@ -292,6 +356,7 @@ export function buildEventSpine(input: {
 
   return {
     eventType,
+    eventTypeSettled: typed.settled,
     primaryEntities,
     secondaryEntities,
     action,
@@ -386,7 +451,15 @@ export function assessSameEvent(input: {
   } else if (typeOk) {
     score += 0.08;
     evidence.push(`compatible_type:${spineA.eventType}/${spineB.eventType}`);
-  } else if (spineA.eventType !== "other" && spineB.eventType !== "other") {
+  } else if (
+    spineA.eventType !== "other" &&
+    spineB.eventType !== "other" &&
+    // Only a type both sides actually established can contradict the other.
+    // An unsettled label is a guess, and penalising a guess sank pairs that
+    // agreed on every entity, number and date they stated.
+    spineA.eventTypeSettled &&
+    spineB.eventTypeSettled
+  ) {
     conflicts.push(`type_mismatch:${spineA.eventType}_vs_${spineB.eventType}`);
     score -= 0.25;
   }
@@ -564,12 +637,29 @@ export function assessSameEvent(input: {
     }
   }
 
-  // Competition alone is never enough (Italian GP Hamilton ≠ Antonelli win)
+  const namedA = namedEvent(`${spineA.signature} ${input.textA || ""}`);
+  const namedB = namedEvent(`${spineB.signature} ${input.textB || ""}`);
+  if (namedA && namedB && namedA === namedB) {
+    score += 0.15;
+    evidence.push(`shared_named_event:${namedA}`);
+  } else if (namedA && namedB && namedA !== namedB) {
+    conflicts.push(`named_event_mismatch:${namedA}_vs_${namedB}`);
+    score -= 0.2;
+  }
+
+  // Competition alone is never enough (Italian GP Hamilton ≠ Antonelli win).
+  // The competition is the venue both events share, so naming it cannot be the
+  // shared identity that admits the pair: two fixtures in one league name the
+  // same league while being different events. Only participants count here.
   const hasCompetition =
     spineA.competitionOrInstitution &&
     spineB.competitionOrInstitution &&
     spineA.competitionOrInstitution === spineB.competitionOrInstitution;
-  if (hasCompetition && ents.shared.length < 1) {
+  const competitionName = (spineA.competitionOrInstitution || "").toLowerCase();
+  const sharedParticipants = ents.shared.filter(
+    (e) => !competitionName || !e.toLowerCase().includes(competitionName),
+  );
+  if (hasCompetition && sharedParticipants.length < 1) {
     const sidesA = sportSides(`${spineA.signature} ${input.textA || ""}`);
     const sidesB = sportSides(`${spineB.signature} ${input.textB || ""}`);
     const sideShare = sidesA.filter((s) => sidesB.includes(s));

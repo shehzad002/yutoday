@@ -222,5 +222,83 @@ function check(name: string, ok: boolean, detail?: string) {
   check("J_gary_oldman_bond_same_event", pair.ok, `conf=${pair.same_event_confidence}`);
 }
 
+// K. Two fixtures in one league are not one event. The competition is the venue
+// both share, so naming it cannot be the shared identity that admits the pair.
+{
+  const pair = assessSourcePairSameEvent({
+    titleA: "Arsenal beat Chelsea 3-0 in the Premier League",
+    textA: "Arsenal beat Chelsea 3-0 in the Premier League on Saturday.",
+    titleB: "Liverpool beat Everton 2-1 in the Premier League",
+    textB: "Liverpool beat Everton 2-1 in the Premier League on Saturday.",
+    categoryHint: "sport",
+  });
+  check("K_same_league_different_fixtures_reject", !pair.ok, `conf=${pair.same_event_confidence}`);
+}
+
+{
+  const pair = assessSourcePairSameEvent({
+    titleA: "Arsenal beat Chelsea 3-0 in the Premier League",
+    textA: "Arsenal beat Chelsea 3-0 in the Premier League on Saturday.",
+    titleB: "Chelsea lose 3-0 to Arsenal in Premier League clash",
+    textB: "Chelsea lost 3-0 to Arsenal in their Premier League clash on Saturday.",
+    categoryHint: "sport",
+  });
+  check("K_same_fixture_still_matches", pair.ok, `conf=${pair.same_event_confidence}`);
+}
+
+// L. A named storm denotes one event, which shared common nouns cannot.
+{
+  const pair = assessSourcePairSameEvent({
+    titleA: "Hurricane Lowell damages homes, knocks out power to most of Kauai",
+    textA: "Hurricane Lowell damaged homes and knocked out power to most of Kauai.",
+    titleB: "Hawaiian homes devastated by Hurricane Lowell",
+    textB: "Homes in Hawaii were devastated by Hurricane Lowell this week.",
+    categoryHint: "weather",
+  });
+  check("L_shared_named_storm_matches", pair.ok, `conf=${pair.same_event_confidence}`);
+}
+
+{
+  const pair = assessSourcePairSameEvent({
+    titleA: "Hurricane Lowell damages homes on Kauai",
+    textA: "Hurricane Lowell damaged homes on Kauai.",
+    titleB: "Hurricane Marco damages homes in Florida",
+    textB: "Hurricane Marco damaged homes in Florida.",
+    categoryHint: "weather",
+  });
+  check("L_different_named_storms_reject", !pair.ok, `conf=${pair.same_event_confidence}`);
+}
+
+{
+  const pair = assessSourcePairSameEvent({
+    titleA: "Storm damage closes roads in Kent",
+    textA: "Storm damage closed several roads across Kent overnight.",
+    titleB: "Storm damage shuts schools in Devon",
+    textB: "Storm damage forced schools in Devon to shut on Monday.",
+    categoryHint: "weather",
+  });
+  check("L_storm_damage_is_not_a_name", !pair.ok, `conf=${pair.same_event_confidence}`);
+}
+
+// M. An event type nobody established cannot contradict the other side. One
+// stray word used to flip the type and sink a pair that agreed on everything.
+{
+  const shooting =
+    "One killed, one injured in a Denver shooting that stemmed from a verbal altercation, police said.";
+  const pair = assessSourcePairSameEvent({
+    titleA: "One killed, one injured in Denver shooting that stemmed from verbal altercation",
+    textA: shooting,
+    titleB: "One killed, one injured in Denver shooting that stemmed from verbal altercation",
+    textB: `${shooting} The mayor's office said the city is reviewing its policy.`,
+    categoryHint: "crime",
+  });
+  check("M_stray_word_does_not_flip_type", pair.ok, `conf=${pair.same_event_confidence}`);
+  check(
+    "M_no_fabricated_type_mismatch",
+    !pair.same_event_conflicts.some((c) => c.startsWith("type_mismatch")),
+    pair.same_event_conflicts.join(",") || "none",
+  );
+}
+
 console.log("\nSUMMARY", { total, failed });
 process.exit(failed ? 1 : 0);
