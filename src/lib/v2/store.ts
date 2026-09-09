@@ -4,7 +4,10 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, rmSync
 import { join } from "path";
 import type { V2Cluster, V2DraftArticle, V2PipelineStats } from "./types";
 
-const ROOT = join(process.cwd(), "growth/v2/dry-run");
+// Vercel's filesystem is read-only outside /tmp; the review queue itself lives in Blob.
+const ROOT = process.env.VERCEL
+  ? join("/tmp", "yutoday-v2-dry-run")
+  : join(process.cwd(), "growth/v2/dry-run");
 const READY_DRAFT_PREFIX = "v2-drafts/ready/";
 const SETTLED_DRAFT_PREFIX = "v2-drafts/settled/";
 

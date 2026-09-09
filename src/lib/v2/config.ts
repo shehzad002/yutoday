@@ -51,5 +51,21 @@ export function v2MaxResearchPerRun() {
   return Number(process.env.V2_MAX_RESEARCH || 25);
 }
 
+/** Scheduled desk runs on Vercel — off only when V2_DESK_CRON=false. */
+export function v2DeskCronEnabled() {
+  return process.env.V2_DESK_CRON !== "false";
+}
+
+/** Smaller than a manual dry-run so a cron invocation stays inside maxDuration. */
+export function v2CronMaxDiscover() {
+  const n = Number(process.env.V2_CRON_MAX_DISCOVER || 500);
+  return Math.min(1500, Math.max(100, Number.isFinite(n) ? n : 500));
+}
+
+export function v2CronMaxResearch() {
+  const n = Number(process.env.V2_CRON_MAX_RESEARCH || 8);
+  return Math.min(40, Math.max(1, Number.isFinite(n) ? n : 8));
+}
+
 /** Rough Mistral small chat cost estimate per 1K tokens (USD). */
 export const V2_MISTRAL_COST_PER_1K = 0.0002;

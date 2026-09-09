@@ -54,8 +54,8 @@ export default async function ReviewQueue() {
 
       {!drafts.length && (
         <p>
-          Nothing waiting. Run the desk locally (<code>npx tsx scripts/v2-dry-run.ts</code>); ready
-          drafts are mirrored to Blob and appear here for review.
+          Nothing waiting. The desk runs automatically every two hours; when a story passes
+          verification it appears here for you to approve or reject.
         </p>
       )}
 
