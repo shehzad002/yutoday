@@ -42,7 +42,7 @@ export default async function ReviewQueue() {
     );
   }
 
-  const drafts = listReadyDrafts();
+  const drafts = await listReadyDrafts();
 
   return (
     <main style={{ padding: "32px 24px", maxWidth: 940, margin: "0 auto", fontFamily: "system-ui" }}>
@@ -52,7 +52,12 @@ export default async function ReviewQueue() {
         its evidence before publishing.
       </p>
 
-      {!drafts.length && <p>Nothing waiting. Run the desk to generate drafts.</p>}
+      {!drafts.length && (
+        <p>
+          Nothing waiting. Run the desk locally (<code>npx tsx scripts/v2-dry-run.ts</code>); ready
+          drafts are mirrored to Blob and appear here for review.
+        </p>
+      )}
 
       {drafts.map((draft) => {
         const claims = coreClaims(draft.event);

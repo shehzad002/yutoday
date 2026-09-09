@@ -19,15 +19,15 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "clusterId and action required" }, { status: 400 });
   }
 
-  const draft = readReadyDraft(clusterId);
+  const draft = await readReadyDraft(clusterId);
   if (!draft) return NextResponse.json({ error: "draft not in queue" }, { status: 404 });
 
   if (action === "reject") {
-    settleReadyDraft(clusterId, "rejected", "rejected in review");
+    await settleReadyDraft(clusterId, "rejected", "rejected in review");
     return NextResponse.json({ published: false, reason: "rejected" });
   }
 
   const result = await publishV2Article(draft, { approvedBy: "review-queue" });
-  if (result.published) settleReadyDraft(clusterId, "published", result.reason);
+  if (result.published) await settleReadyDraft(clusterId, "published", result.reason);
   return NextResponse.json(result);
 }

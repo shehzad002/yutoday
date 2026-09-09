@@ -10,7 +10,7 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
 import { join } from "path";
 import { runV2Pipeline } from "../src/lib/v2/pipeline";
-import { listReadyDrafts, v2StoreRoot } from "../src/lib/v2/store";
+import { listReadyDraftsSync, v2StoreRoot } from "../src/lib/v2/store";
 
 function loadEnvFiles() {
   for (const file of [".env.v2.tmp", ".env.local", ".env"]) {
@@ -68,7 +68,7 @@ async function main() {
   });
 
   console.log("[v2-dry-run] stats", stats);
-  const ready = listReadyDrafts();
+  const ready = listReadyDraftsSync();
   console.log(`[v2-dry-run] READY drafts: ${ready.length}`);
   for (const d of ready) {
     console.log(
