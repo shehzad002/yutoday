@@ -65,8 +65,8 @@ export default async function ReviewQueue() {
 
       {!drafts.length && (
         <p>
-          Nothing waiting. The desk runs automatically every two hours; when a story passes
-          verification it appears here for you to approve or reject.
+          Nothing waiting. The desk on your Vultr server runs every two hours; when a story
+          passes verification it appears here for you to approve or reject.
         </p>
       )}
 

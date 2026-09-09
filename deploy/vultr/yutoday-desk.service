@@ -1,0 +1,14 @@
+[Unit]
+Description=YuToday V2 desk (discover, research, queue for review)
+After=docker.service yutoday-api.service
+Wants=yutoday-api.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/yutoday/app
+EnvironmentFile=/opt/yutoday/.env
+EnvironmentFile=-/opt/yutoday/desk.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npx tsx scripts/v2-desk-cron.ts
+Nice=5
+TimeoutStartSec=3600
