@@ -26,9 +26,29 @@ export function deskOpenedAt() {
   return process.env.V2_DESK_OPEN_AT || "2026-09-09T00:00:00.000Z";
 }
 
+/**
+ * Stories from the reopened desk carry their publication date at the end of the
+ * slug. The date has to be in the URL because the edge decides whether a page
+ * exists before anything can read the catalogue, and a story must be reachable
+ * the moment it is published rather than at the next deploy.
+ */
+export function datedSlug(base: string, publishedAt: string): string {
+  const day = publishedAt.slice(0, 10);
+  return DESK_SLUG_DATE.test(base) ? base : `${base}-${day}`;
+}
+
+const DESK_SLUG_DATE = /-(20\d{2}-\d{2}-\d{2})$/;
+
+/** The publication date a desk slug carries, or null for older URLs. */
+export function slugPublishedOn(slug: string): string | null {
+  return slug.match(DESK_SLUG_DATE)?.[1] ?? null;
+}
+
 export function isPublicArticleSlug(slug: string, publishedAt?: string) {
   if (!keepModeEnabled()) return true;
   if (KEEP_NEWS_SLUGS.has(slug)) return true;
+  const stamped = slugPublishedOn(slug);
+  if (stamped) return stamped >= deskOpenedAt().slice(0, 10);
   if (!publishedAt) return false;
   return publishedAt >= deskOpenedAt();
 }

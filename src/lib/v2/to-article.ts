@@ -6,6 +6,7 @@
  */
 import type { Article } from "../types";
 import { clearThumbnail } from "../media";
+import { datedSlug } from "../keep-pages";
 import { enrichStories } from "../thumbnail";
 import type { V2DraftArticle } from "./types";
 
@@ -67,7 +68,7 @@ export async function v2DraftToArticle(
   const now = new Date().toISOString();
   const attribution = attributionSection(draft);
   return {
-    slug: draft.proposedSlug,
+    slug: datedSlug(draft.proposedSlug, now),
     title: draft.title,
     seoTitle: draft.seoTitle || draft.title,
     metaDescription: draft.metaDescription,
