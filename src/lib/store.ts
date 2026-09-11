@@ -1,5 +1,13 @@
 import { get, list, put } from "@vercel/blob";
-import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from "fs";
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  renameSync,
+  rmSync,
+  writeFileSync,
+} from "fs";
 import path from "path";
 import { collapseNearDuplicates, canonicalizeUrl, isNearDuplicateStory } from "./dedupe";
 import { clearThumbnail } from "./media";
@@ -7,6 +15,7 @@ import {
   getArticleFromPg,
   listArticlesFromPg,
   upsertEstablishedArticle,
+  withdrawArticleFromPg,
   withPg,
 } from "./pg";
 import { PAGE_SIZE, paginateItems } from "./pagination";
@@ -17,11 +26,19 @@ import {
   fetchRemoteFeed,
   newsApiEnabled,
   postRemoteArticle,
+  withdrawRemoteArticle,
 } from "./remote-catalog";
-import { isKeptNewsSlug, isPublicArticleSlug, keepModeEnabled } from "./keep-pages";
+import {
+  datedSlug,
+  isKeptNewsSlug,
+  isProtectedKeeper,
+  isPublicArticleSlug,
+  keepModeEnabled,
+} from "./keep-pages";
+import { canPublishAnother, recordPublishAttempt } from "./v2/rate-limit";
 import { inferRegion, looksLikeMeStory, looksLikeUkStory } from "./regions";
 import { rankSearch } from "./search";
-import type { Article } from "./types";
+import type { Article, ArticleSection } from "./types";
 import { repairKnownBriefing } from "./source-article";
 import { isCelebrityGossip, isNonNewsContent } from "./story-quality";
 import {
@@ -30,6 +47,7 @@ import {
   cleanNewsText,
   estimateReadMinutes,
   hashString,
+  slugify,
   isGenericBriefing,
   isRelatedHeadlineDump,
   postedAt,
@@ -517,7 +535,7 @@ function normalizeArticle(article: Article): Article {
     views: readViews()[article.slug] ?? article.views ?? 0,
     sections: article.sections || [],
     keywords: article.keywords || [],
-    tags: article.tags || [],
+    tags: (article.tags || []).map((tag) => slugify(tag)).filter(Boolean),
     keyTakeaways: article.keyTakeaways || [],
     faq: article.faq || [],
     images: article.images || [],
@@ -688,12 +706,12 @@ export async function getFeedPage(opts: {
   const page = Math.max(1, opts.page || 1);
   const limit = opts.limit || PAGE_SIZE;
 
-  // Keep-mode: paginate only GSC keeper stories (ignore the full remote desk).
+  // Keep-mode: keepers plus desk stories published on or after V2_DESK_OPEN_AT.
   if (newsApiEnabled() && keepModeEnabled()) {
     try {
       const catalog = await fetchRemoteCatalog();
       let articles = catalog
-        .filter((entry) => isKeptNewsSlug(entry.slug))
+        .filter((entry) => isPublicArticleSlug(entry.slug, entry.publishedAt))
         .map(catalogToArticle)
         .filter((article) => isFeedWorthy(article, opts.category));
       if (opts.category) {
@@ -766,8 +784,12 @@ export function toFeedArticle(article: Article) {
 }
 
 export function getArticlesByTag(tag: string) {
+  const needle = slugify(decodeURIComponent(tag || ""));
+  if (!needle) return [];
   return collapseNearDuplicates(
-    liveArticles().filter((article) => article.tags.includes(tag)),
+    liveArticles().filter((article) =>
+      (article.tags || []).some((item) => slugify(item) === needle),
+    ),
   );
 }
 
@@ -913,19 +935,178 @@ export async function saveArticle(
   );
   catalogLoadedAt = Date.now();
 
-  try {
-    if (newsApiEnabled()) {
-      await postRemoteArticle(full);
-    } else if (pgEnabled()) {
-      await withPg((client) => upsertEstablishedArticle(client, full));
-    } else {
-      await persistArticleBlob(full);
-      await persistCatalog(catalogCache);
-    }
-  } catch (error) {
-    console.error("[articles] persist failed", full.slug, error);
+  if (newsApiEnabled()) {
+    await postRemoteArticle(full);
+  } else if (pgEnabled()) {
+    const ok = await withPg((client) => upsertEstablishedArticle(client, full));
+    if (!ok) throw new Error("postgres upsert rejected");
+  } else {
+    await persistArticleBlob(full);
+    await persistCatalog(catalogCache);
   }
   return full;
+}
+
+export type AdminPublishInput = {
+  title: string;
+  seoTitle?: string;
+  metaDescription?: string;
+  excerpt?: string;
+  lead: string;
+  sections: ArticleSection[];
+  category: string;
+  region: string;
+  thumbnail?: string;
+  images?: string[];
+  tags?: string[];
+  keywords?: string[];
+  sourceUrl: string;
+  sourceName?: string;
+};
+
+function adminProposedSlug(title: string) {
+  const base = slugify(title);
+  const suffix = hashString(title).toString(16).padStart(4, "0").slice(-4);
+  return `${base}-${suffix}`;
+}
+
+/** Write and publish a new story from the admin desk. */
+export async function adminPublishArticle(
+  input: AdminPublishInput,
+): Promise<{ article: Article } | { reason: string }> {
+  const title = input.title.trim();
+  if (!title) return { reason: "title_required" };
+  if (!input.lead.trim()) return { reason: "lead_required" };
+  if (!input.sourceUrl.trim()) return { reason: "source_url_required" };
+
+  const baseSlug = adminProposedSlug(title);
+  if (isProtectedKeeper(baseSlug)) return { reason: "keeper_slug_collision" };
+
+  const now = new Date().toISOString();
+  const slug = datedSlug(baseSlug, now);
+  if (isProtectedKeeper(slug)) return { reason: "keeper_slug_collision" };
+
+  const gate = canPublishAnother();
+  if (!gate.allowed) {
+    return { reason: `rate_limit:${gate.publishedToday}/${gate.limit}` };
+  }
+
+  const sections = input.sections.filter((s) => s.heading.trim() && s.body.trim());
+  const lead = input.lead.trim();
+  const excerpt = (input.excerpt || lead).trim().slice(0, 280);
+  const body = articlePlainText({ lead, sections, excerpt, title } as Article);
+
+  const draft: Omit<Article, "id" | "views"> & Partial<Pick<Article, "id" | "views">> = {
+    slug,
+    title,
+    seoTitle: (input.seoTitle || title).trim(),
+    metaDescription: (input.metaDescription || excerpt).trim().slice(0, 160),
+    excerpt,
+    lead,
+    sections,
+    keyTakeaways: [],
+    faq: [],
+    whatNext: "",
+    category: input.category || "world",
+    region: input.region || "united-states",
+    tags: input.tags || [],
+    keywords: input.keywords || [],
+    thumbnail: input.thumbnail || "",
+    images: input.images || (input.thumbnail ? [input.thumbnail] : []),
+    sourceUrl: input.sourceUrl.trim(),
+    sourceName: (input.sourceName || "YuToday").trim(),
+    publishedAt: now,
+    updatedAt: now,
+    readTimeMinutes: estimateReadMinutes(body),
+    writtenBy: "desk",
+  };
+
+  try {
+    const article = await saveArticle(draft);
+    recordPublishAttempt(true);
+    return { article };
+  } catch (error) {
+    recordPublishAttempt(false);
+    return {
+      reason: error instanceof Error ? error.message : "publish_failed",
+    };
+  }
+}
+
+/** Load, merge, and persist — works against the remote API from Vercel admin. */
+export async function adminUpdateArticle(
+  slug: string,
+  patch: Partial<Article>,
+): Promise<Article | undefined> {
+  const current = await loadArticle(slug);
+  if (!current) return undefined;
+
+  const sections = patch.sections ?? current.sections;
+  const next: Article = {
+    ...current,
+    ...patch,
+    slug: current.slug,
+    id: current.id,
+    views: current.views,
+    sections,
+    tags: patch.tags ?? current.tags,
+    keywords: patch.keywords ?? current.keywords,
+    keyTakeaways: patch.keyTakeaways ?? current.keyTakeaways,
+    faq: patch.faq ?? current.faq,
+    images: patch.images ?? current.images,
+    updatedAt: new Date().toISOString(),
+    readTimeMinutes:
+      patch.readTimeMinutes ??
+      estimateReadMinutes(articlePlainText({ ...current, ...patch, sections })),
+  };
+
+  if (newsApiEnabled()) {
+    await postRemoteArticle(next);
+  } else if (pgEnabled()) {
+    const ok = await withPg((client) => upsertEstablishedArticle(client, next));
+    if (!ok) throw new Error("postgres upsert rejected");
+  } else {
+    writeJsonAtomic(path.join(LIVE_ARTICLES, `${next.slug}.json`), next);
+    await persistArticleBlob(next);
+  }
+
+  fullArticleCache.set(next.slug, next);
+  if (catalogCache) {
+    const entry = articleToCatalog(next);
+    catalogCache = catalogCache.map((item) => (item.slug === next.slug ? entry : item));
+    catalogLoadedAt = Date.now();
+  }
+  return next;
+}
+
+/** Unpublish a story (404 on site). Keeper slugs cannot be withdrawn. */
+export async function adminWithdrawArticle(slug: string): Promise<{ ok: boolean; reason?: string }> {
+  if (isProtectedKeeper(slug)) {
+    return { ok: false, reason: "keeper_protected" };
+  }
+
+  if (newsApiEnabled()) {
+    const withdrawn = await withdrawRemoteArticle(slug);
+    if (!withdrawn) return { ok: false, reason: "not_found" };
+  } else if (pgEnabled()) {
+    const withdrawn = await withPg((client) => withdrawArticleFromPg(client, slug));
+    if (!withdrawn) return { ok: false, reason: "not_found" };
+  } else {
+    return { ok: false, reason: "no_backend" };
+  }
+
+  fullArticleCache.delete(slug);
+  if (catalogCache) {
+    catalogCache = catalogCache.filter((item) => item.slug !== slug);
+    catalogLoadedAt = Date.now();
+  }
+  try {
+    const file = path.join(LIVE_ARTICLES, `${slug}.json`);
+    if (existsSync(file)) rmSync(file);
+  } catch {
+    /* ignore */
+  }
+  return { ok: true };
 }
 
 export async function updateArticle(slug: string, patch: Partial<Article>) {

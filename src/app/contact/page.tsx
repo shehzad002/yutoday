@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 import { SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: `Contact ${SITE_NAME}`,
   description: `Send corrections, tips, or partnership notes to the ${SITE_NAME} editorial desk.`,
-  alternates: { canonical: "/contact" },
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

@@ -12,6 +12,7 @@ import {
   isGenericBriefing,
   postedAt,
   sanitizeBriefing,
+  slugify,
 } from "@/lib/utils";
 import { toFeedArticle } from "@/lib/store";
 import { RelatedCard } from "./RelatedCard";
@@ -155,7 +156,7 @@ export function ArticleBody({
             {(article.tags || []).map((tag) => (
               <Link
                 key={tag}
-                href={`/tag/${tag}`}
+                href={`/tag/${slugify(tag)}`}
                 className="rounded-full bg-yn-chip px-3 py-1.5 text-xs hover:bg-yn-hover"
               >
                 #{tag}

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 import { SITE_NAME, SITE_DOMAIN, CONTACT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: "Terms of Service",
   description: `Terms of service for ${SITE_NAME}. Read before using the site.`,
-  alternates: { canonical: "/terms" },
-};
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (

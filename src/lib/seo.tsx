@@ -1,6 +1,8 @@
 import { articleImageUrl, publisherLogoUrl } from "./brand-images";
 import { getCategory } from "./categories";
-import { CONTACT_EMAIL, SITE_NAME, SITE_STAFF, SITE_TAGLINE, getSiteUrl } from "./site";
+import type { Metadata } from "next";
+import { defaultOgImageUrl } from "./brand-images";
+import { CONTACT_EMAIL, SITE_NAME, SITE_TAGLINE, getSiteUrl } from "./site";
 import type { Article } from "./types";
 import { articlePlainText, modifiedAt, postedAt, wordCount } from "./utils";
 
@@ -116,11 +118,10 @@ export function articleJsonLd(article: Article) {
         name: keyword,
       })),
       author: {
-        "@type": "Person",
-        name: SITE_STAFF,
-        jobTitle: "Editor",
-        url: `${site}/about`,
-        worksFor: { "@id": `${site}/#organization` },
+        "@type": "NewsMediaOrganization",
+        "@id": `${site}/#organization`,
+        name: SITE_NAME,
+        url: site,
       },
       publisher: {
         "@id": `${site}/#organization`,
@@ -186,6 +187,37 @@ export function articleJsonLd(article: Article) {
         }
       : null,
   ].filter(Boolean);
+}
+
+export function staticPageMetadata({
+  title,
+  description,
+  path,
+}: {
+  title: string;
+  description: string;
+  path: string;
+}): Metadata {
+  const url = `${getSiteUrl()}${path}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      type: "website",
+      url,
+      title,
+      description,
+      siteName: SITE_NAME,
+      images: [{ url: defaultOgImageUrl(), width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [defaultOgImageUrl()],
+    },
+  };
 }
 
 export function collectionPageJsonLd(name: string, description: string, path = "/") {

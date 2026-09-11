@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 import { SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: `About ${SITE_NAME}`,
-  description: `${SITE_NAME} is a video-style newsroom covering world, politics, business, technology, sports, and more. Learn about our mission and editorial standards.`,
-  alternates: { canonical: "/about" },
-};
+  description: `${SITE_NAME} is an original-briefing newsroom covering world, politics, business, technology, sports, and more. Learn about our mission and editorial standards.`,
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

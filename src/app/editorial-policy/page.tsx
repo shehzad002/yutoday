@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: "Editorial policy",
   description: "How YuToday sources stories, attributes originals, and handles corrections.",
-  alternates: { canonical: "/editorial-policy" },
-};
+  path: "/editorial-policy",
+});
 
 export default function EditorialPolicyPage() {
   return (

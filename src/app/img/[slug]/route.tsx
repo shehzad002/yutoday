@@ -20,7 +20,8 @@ async function brandedPng(title: string, category: string) {
 }
 
 export async function GET(_request: Request, { params }: Params) {
-  const { slug } = await params;
+  const { slug: raw } = await params;
+  const slug = decodeURIComponent(raw).replace(/\.(jpe?g|png|webp)$/i, "");
   const article = await getArticle(slug);
 
   if (!article) {

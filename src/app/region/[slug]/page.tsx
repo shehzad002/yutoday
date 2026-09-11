@@ -3,7 +3,8 @@ import { parsePage } from "@/lib/pagination";
 import { REGIONS, getRegion } from "@/lib/regions";
 import { JsonLd, itemListJsonLd } from "@/lib/seo";
 import { getFeedPage, toFeedArticle } from "@/lib/store";
-import { getSiteUrl } from "@/lib/site";
+import { SITE_NAME, getSiteUrl } from "@/lib/site";
+import { defaultOgImageUrl } from "@/lib/brand-images";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -27,10 +28,20 @@ export async function generateMetadata({
   if (!region) notFound();
   const page = parsePage(pageParam);
   const base = `${getSiteUrl()}/region/${region.slug}`;
+  const canonical = page > 1 ? `${base}?page=${page}` : base;
+  const title = page > 1 ? `${region.label} news · Page ${page}` : `${region.label} news`;
   return {
-    title: page > 1 ? `${region.label} news · Page ${page}` : `${region.label} news`,
+    title,
     description: region.description,
-    alternates: { canonical: page > 1 ? `${base}?page=${page}` : base },
+    alternates: { canonical },
+    openGraph: {
+      type: "website",
+      url: canonical,
+      title,
+      description: region.description,
+      siteName: SITE_NAME,
+      images: [{ url: defaultOgImageUrl(), width: 1200, height: 630, alt: title }],
+    },
   };
 }
 

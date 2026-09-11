@@ -52,13 +52,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     };
   });
 
-  const tags = [...new Set(articles.flatMap((article) => article.tags))].slice(0, 500);
-  const tagRoutes = tags.map((tag) => ({
-    url: `${site}/tag/${encodeURIComponent(tag)}`,
-    lastModified: now,
-    changeFrequency: "daily" as const,
-    priority: 0.4,
-  }));
-
-  return [...staticRoutes, ...articleRoutes, ...tagRoutes];
+  return [...staticRoutes, ...articleRoutes];
 }

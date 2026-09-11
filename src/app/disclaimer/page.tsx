@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 import { SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: "Disclaimer",
   description: `Disclaimer for ${SITE_NAME}. Understand the limitations of our content.`,
-  alternates: { canonical: "/disclaimer" },
-};
+  path: "/disclaimer",
+});
 
 export default function DisclaimerPage() {
   return (

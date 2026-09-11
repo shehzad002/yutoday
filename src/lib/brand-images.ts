@@ -3,7 +3,7 @@ import { getSiteUrl } from "./site";
 
 /** Self-hosted article image Google/social crawlers can fetch (not under /api). */
 export function articleImageUrl(slug: string) {
-  return `${getSiteUrl()}/img/${encodeURIComponent(slug)}`;
+  return `${getSiteUrl()}/img/${encodeURIComponent(slug)}.jpg`;
 }
 
 /** Bump when the mark changes so Google recrawls favicon + Organization logo. */

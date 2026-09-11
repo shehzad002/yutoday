@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { staticPageMetadata } from "@/lib/seo";
 import { SITE_NAME, SITE_DOMAIN, CONTACT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = staticPageMetadata({
   title: "Privacy Policy",
   description: `Privacy policy for ${SITE_NAME}. Learn how we collect, use, and protect your information.`,
-  alternates: { canonical: "/privacy" },
-};
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

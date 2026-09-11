@@ -35,16 +35,6 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "news",
-    "breaking news",
-    "live news",
-    "world news",
-    "YuToday",
-    "yutoday.com",
-    "latest news",
-    "video news",
-  ],
   authors: [{ name: SITE_STAFF, url: `${siteUrl}/about` }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -76,7 +66,7 @@ export const metadata: Metadata = {
         url: defaultOgImageUrl(),
         width: 1200,
         height: 630,
-        alt: `${SITE_NAME} — Watch the latest news`,
+        alt: `${SITE_NAME} — Latest news today`,
         type: "image/png",
       },
     ],
@@ -98,7 +88,6 @@ export const metadata: Metadata = {
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,
-      "max-video-preview": -1,
     },
   },
 };
@@ -109,17 +98,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <meta name="google-adsense-account" content="ca-pub-2675431647979265" />
         <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2675431647979265"
-          crossOrigin="anonymous"
-        />
-        <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=localStorage.getItem('yn-theme');if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');}catch(e){}})();`,
           }}
         />
       </head>
       <body className="min-h-full">
+        <Script
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2675431647979265"
+          strategy="lazyOnload"
+          crossOrigin="anonymous"
+        />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
           strategy="afterInteractive"

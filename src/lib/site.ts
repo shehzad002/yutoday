@@ -2,7 +2,7 @@ export const SITE_NAME = "YuToday";
 export const SITE_DOMAIN = "yutoday.com";
 export const SITE_TAGLINE = "Watch the latest news, updated as stories break.";
 export const SITE_DESCRIPTION =
-  "YuToday is a video-style newsroom for world, politics, business, technology, sports, and more. Watch briefings, browse channels, and catch what matters now.";
+  "YuToday publishes original news briefings on world, politics, business, technology, sports, and more. Updated as stories break.";
 export const SITE_STAFF = "YuToday Staff";
 export const CONTACT_EMAIL = "tips@yutoday.com";
 

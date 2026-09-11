@@ -1,8 +1,10 @@
+import { getCategory } from "@/lib/categories";
+import { getRegion } from "@/lib/regions";
+import type { FeedArticle } from "@/lib/types";
 import { CategoryChips } from "./CategoryChips";
 import { FeaturedHero } from "./FeaturedHero";
 import { Pagination } from "./Pagination";
 import { VideoCard } from "./VideoCard";
-import type { FeedArticle } from "@/lib/types";
 
 export function LiveHome({
   initial,
@@ -24,14 +26,24 @@ export function LiveHome({
   const showFeatured = page <= 1;
   const featured = showFeatured ? initial[0] : undefined;
   const rest = showFeatured ? initial.slice(1) : initial;
+  const deskCopy = category
+    ? getCategory(category)?.description
+    : region
+      ? getRegion(region)?.description
+      : "";
 
   return (
     <div className="py-3 sm:py-4">
       <CategoryChips active={category} region={region} />
       {page <= 1 ? (
-        <h1 className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
-          Latest news today
-        </h1>
+        <div className="mb-3 sm:mb-4">
+          <h1 className="text-xs font-semibold tracking-wide text-yn-muted">
+            {category || region ? "Desk briefing" : "Latest news today"}
+          </h1>
+          {deskCopy ? (
+            <p className="mt-2 max-w-3xl text-sm leading-6 text-yn-muted">{deskCopy}</p>
+          ) : null}
+        </div>
       ) : (
         <p className="mb-3 text-xs font-semibold tracking-wide text-yn-muted sm:mb-4">
           Page {page} of {totalPages} · {total.toLocaleString()} briefings

@@ -143,6 +143,42 @@ async function main() {
 
   const sitemap = fetched["/news-sitemap.xml"]?.text || "";
   const locCount = (sitemap.match(/<loc>/g) || []).length;
+  if (/-\d{4}-\d{2}-\d{2}</.test(sitemap) || /-\d{4}-\d{2}-\d{2}\//.test(sitemap) || /-\d{4}-\d{2}-\d{2}<\/loc>/.test(sitemap)) {
+    findings.push({
+      level: "ok",
+      id: "news-sitemap-dated",
+      message: "News sitemap includes current dated slugs.",
+    });
+  } else if (locCount > 0) {
+    findings.push({
+      level: "fail",
+      id: "news-sitemap-legacy-only",
+      message: "News sitemap has URLs but none use the current dated slug format.",
+      fix: "Include last-48h public articles in news-sitemap, not only KEEP_NEWS_SLUGS.",
+    });
+  }
+
+  const fullSitemap = fetched["/sitemap.xml"]?.text || "";
+  const tagUrls = (fullSitemap.match(/\/tag\//g) || []).length;
+  if (tagUrls > 20) {
+    findings.push({
+      level: "fail",
+      id: "tag-bloat",
+      message: `Main sitemap still lists ${tagUrls} tag URLs.`,
+      fix: "Remove /tag/* from src/app/sitemap.ts.",
+    });
+  }
+
+  const about = fetched["/about"]?.text || "";
+  if (/og:url[^>]+content="https:\/\/yutoday\.com\/?"/i.test(about) && !/og:url[^>]+content="https:\/\/yutoday\.com\/about"/i.test(about)) {
+    findings.push({
+      level: "fail",
+      id: "about-og",
+      message: "/about Open Graph url still points at the homepage.",
+      fix: "Set page-specific openGraph.url on static pages.",
+    });
+  }
+
   if (locCount < 10) {
     findings.push({
       level: "warn",
@@ -159,6 +195,14 @@ async function main() {
   }
 
   const robots = fetched["/robots.txt"]?.text || "";
+  if (/User-agent:\s*GPTBot[\s\S]{0,80}Disallow:\s*\//i.test(robots) && !/User-agent:\s*GPTBot[\s\S]{0,80}Allow:\s*\//i.test(robots)) {
+    findings.push({
+      level: "warn",
+      id: "cf-ai-block",
+      message: "robots.txt still blocks GPTBot (Cloudflare managed AI crawler block).",
+      fix: "In Cloudflare, turn off the managed AI crawler block. Keep ai-train=no.",
+    });
+  }
   if (!/news-sitemap\.xml/i.test(robots)) {
     findings.push({
       level: "fail",
